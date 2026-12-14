@@ -1,0 +1,18 @@
+{
+  "images": [
+    {
+      "file": "assets/christ-the-redeemer-rio.jpg",
+      "title": "Redentor Over Clouds 1",
+      "subject": "Christ the Redeemer, Rio de Janeiro, Brazil",
+      "photographer": "Donatas Dabravolskas",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redentor_Over_Clouds_1.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Redentor_Over_Clouds_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 1920,
+      "height": 1280,
+      "sha256": "4cf45abc82e083d98889c91f8a0d4bff76f884dd492ad4d60b1f930f1b33f9ee",
+      "modifications": "Wikimedia-generated resized JPEG; no local pixel edits. CSS crops the displayed background to fit and adds a soft overlay. The photograph and any photo adaptation retain CC BY-SA 4.0; this does not apply a license to the entire website."
+    }
+  ]
+}

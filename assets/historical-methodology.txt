@@ -1,0 +1,58 @@
+Historical map source notes
+Sources reviewed November 15, 2026.
+
+1776 · late colonial
+
+Measure: Share of recorded congregations
+
+Denominator: Recorded congregations
+
+Source: Stark & Finke (1988), distributed by ARDA
+
+https://www.thearda.com/data-archive?fid=RELHIST&tab=2
+
+https://doi.org/10.2307/3711102
+
+Reconstruction for 1775–76 published by Rodney Stark and Roger Finke in 1988, based on the Paullin/Jernegan atlas and colonial clergy records; selected percentages are also distributed by ARDA. The denomination percentages in Table 3 use located congregations as their base. They are not a contemporaneous census or a survey of the population. Jewish percentages are calculated from the five located synagogues in the Table 4 footnote and each region’s recorded congregation total. Values of 0 mean none in this reconstruction, not that a belief was absent. Indigenous mission congregations were excluded; Indigenous traditions, Islam, unaffiliated people, and many informal communities are not measured. These percentages must not be interpreted as modern affiliation rates. Not all denominations are displayed, and values are rounded.
+
+The source separates Maine and Vermont from Massachusetts and New Hampshire. Other values belong to named 1776 colonial regions, whose borders do not match modern states. Modern outlines provide navigation only; totals are not redistributed to later states such as West Virginia, Kentucky, or Tennessee.
+
+Selected denominations in a retrospective reconstruction. These are shares of located congregations, not measured shares of residents. Unlisted or informal communities and Indigenous religious life are not fully represented. Reported zero means none recorded in this reconstruction.
+
+----------------------------------------
+
+1850 · recorded worship buildings
+
+Measure: Share of the state’s recorded churches and other stated places of worship
+
+Denominator: Recorded worship buildings, all denominations
+
+Source: U.S. Census Office, The Seventh Census of the United States (1850), Table XXXVIII, p. lvii
+
+https://www2.census.gov/library/publications/decennial/1850/1850a/1850a-10.pdf
+
+Percentages are calculated from published building counts, not people, members, attendance, or belief. The census collected churches and other stated places of worship, including halls and chapels. A blank denomination cell is transcribed as zero recorded buildings. It does not establish the absence of a religion. Nine selected denomination columns are included; category shares do not form a complete breakdown. Other original columns remain outside this extraction; these selected categories do not comprehensively represent all traditions. Virginia refers to its 1850 boundaries, including present-day West Virginia. Territories are excluded from the state choropleth because their boundaries do not match current states. Other missing modern states were not 1850 states. Four additional original columns are Friends, Lutheran, Presbyterian and Jewish worship buildings. They retain the same all-denomination building denominator as the existing columns. Dotted source cells mean no buildings recorded in that column, not no adherents or religious practice. The Jewish category reports institutional buildings, not the number of Jewish people. Territories remain excluded from the state map, and Virginia includes present-day West Virginia.
+
+The source covers 31 states and the District of Columbia. Virginia includes present-day West Virginia. Territories are excluded from this layer; modern outlines locate historical records and do not recreate 1850 boundaries.
+
+Counts of recorded churches and other stated places of worship, not people or membership. Selected denomination columns were independently checked against the original state rows. The Presbyterian column has a documented conflict between its row sum and printed national footer. Blank source cells mean no buildings recorded; they do not establish the absence of religious practice. Nine selected denominations are shown, not a complete breakdown.
+
+----------------------------------------
+
+1890 · reported membership
+
+Measure: Share of transcribed reported religious members
+
+Denominator: All transcribed reported religious members
+
+Source: U.S. Census Office (1890), via ARDA transcription
+
+https://www.thearda.com/data-archive?fid=1890CENSST
+
+https://www.census.gov/library/publications/1894/dec/volume-9.html
+
+Reported communicants or members from the 1890 Census of Churches, transcribed by the Association of Religion Data Archives (ARDA). Each percentage is this denomination or family’s recorded members divided by the sum of all 141 transcribed membership fields for that jurisdiction, multiplied by 100. This measures the composition of reported religious membership, not the share of all residents or a survey of personal belief. Denominations used different membership rules and ages; the result cannot be compared directly with modern adult-affiliation surveys. Blanks remain unreported rather than being converted into zero. Selected family totals add disjoint membership variables listed in the dataset metadata. ARDA warns that difficult scan readings can cause small transcription discrepancies; the transcribed national membership sum is 20,595,359 compared with 20,612,806 in the original summary (difference 17,447, under 0.1%). Percentages are calculated from this transcription rather than claiming to reproduce the original printed percentages.
+
+Modern state outlines are used for orientation. Then-territories are included where reported; Hawaii is unavailable. Oklahoma Territory and Indian Territory are combined for the later Oklahoma footprint.
+
+Share of all reported religious members in the ARDA transcription, excluding residents not recorded as members. Membership rules and ages differed by denomination. Selected families are not a complete breakdown. The transcription has small discrepancies from the printed census; the original report remains the authority.
