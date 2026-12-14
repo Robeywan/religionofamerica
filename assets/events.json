@@ -1928,6 +1928,14 @@
     "sourceUrl": "https://www.archives.gov/education/lessons/frank-petition.html"
   },
   {
+    "year": 1916,
+    "title": "The Assemblies of God adopts its Statement of Fundamental Truths",
+    "tradition": "Protestant Christianity",
+    "summary": "In October, the Assemblies of God General Council meets in St. Louis and adopts a Statement of Fundamental Truths. It affirms the Trinity amid disagreement among Pentecostals about baptism and the nature of God. The statement gives the young fellowship a doctrinal basis for its ministers and congregations.",
+    "sourceLabel": "Flower Pentecostal Heritage Center, 1916 General Council minutes",
+    "sourceUrl": "https://archives.ifphc.org/DigitalPublications/USA/Assemblies%20of%20God%20USA/Minutes%20General%20Council/Unregistered/1916/FPHC/1916.pdf#page=10"
+  },
+  {
     "year": 1917,
     "title": "The Jewish Publication Society publishes its English Bible",
     "tradition": "Judaism",
@@ -2048,6 +2056,14 @@
     "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep283/usrep283605/usrep283605.pdf"
   },
   {
+    "year": 1932,
+    "title": "Protestant lay leaders publish Re-thinking Missions",
+    "tradition": "Protestant Christianity",
+    "summary": "An inquiry sponsored by American Protestant lay leaders publishes Re-thinking Missions, a report chaired by philosopher William Ernest Hocking. It calls for missionaries to pay greater attention to local cultures and to cooperate with people of other faiths. The report prompts a debate among U.S. churches over the purpose of overseas missions.",
+    "sourceLabel": "Harper & Brothers, 1932 edition via Google Books",
+    "sourceUrl": "https://books.google.com/books/about/Re_thinking_missions.html?id=04gKAQAAMAAJ"
+  },
+  {
     "year": 1933,
     "title": "The Catholic Worker begins",
     "tradition": "Christianity",
@@ -2064,12 +2080,116 @@
     "sourceUrl": "https://pluralism.org/early-american-mosques"
   },
   {
+    "year": 1935,
+    "title": "Alcoholics Anonymous begins in Akron",
+    "tradition": "Other traditions",
+    "summary": "Bill Wilson and Dr. Robert Smith meet in Akron, Ohio, and begin a fellowship for people seeking sobriety. Their early approach draws on spiritual practices associated with the Oxford Group, including self-examination and helping others. The organization develops a spiritual program that people from many religious backgrounds can use.",
+    "sourceLabel": "Alcoholics Anonymous, history of the organization",
+    "sourceUrl": "https://www.aa.org/the-start-and-growth-of-aa"
+  },
+  {
+    "year": 1936,
+    "title": "Father Charles Coughlin backs the Union Party’s presidential campaign",
+    "tradition": "Religion and public records",
+    "summary": "Catholic priest and radio broadcaster Charles Coughlin helps organize support for the Union Party and its presidential candidate, William Lemke. His radio audience gives him a national platform for attacking the New Deal and promoting his own economic proposals. The campaign makes the political influence of a priest’s independent radio ministry visible.",
+    "sourceLabel": "United States Holocaust Memorial Museum, biography of Charles Coughlin",
+    "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/charles-e-coughlin"
+  },
+  {
+    "year": 1937,
+    "title": "Reform rabbis adopt the Columbus Platform",
+    "tradition": "Judaism",
+    "summary": "The Central Conference of American Rabbis adopts its Guiding Principles of Reform Judaism at Columbus, Ohio. The platform restates the movement’s commitments to Jewish religious practice, the Jewish people and social justice. It also affirms a role for rebuilding Jewish life in Palestine.",
+    "sourceLabel": "Central Conference of American Rabbis, 1937 Columbus Platform",
+    "sourceUrl": "https://www.ccarnet.org/rabbinic-voice/platforms/article-guiding-principles-reform-judaism/"
+  },
+  {
+    "year": 1938,
+    "title": "American Catholic leaders condemn the Nazi attacks of Kristallnacht on radio",
+    "tradition": "Interfaith",
+    "summary": "On November 16, American Catholic leaders use a national radio broadcast to condemn the recent attacks on Jews and Jewish institutions in Germany and Austria. The speakers respond publicly as Catholics to anti-Jewish violence. The broadcast brings that response to listeners across the United States.",
+    "sourceLabel": "Catholic University of America, archive on the American Catholic response to Kristallnacht",
+    "sourceUrl": "https://guides.lib.cua.edu/c.php?g=1410352&p=10444163"
+  },
+  {
+    "year": 1939,
+    "title": "Three Methodist denominations unite while retaining racial segregation",
+    "tradition": "Protestant Christianity",
+    "summary": "At a uniting conference in Kansas City, the Methodist Episcopal Church, the Methodist Episcopal Church, South, and the Methodist Protestant Church come together as The Methodist Church. The merger establishes a Central Jurisdiction for most Black Methodist congregations, keeping them administratively separate from the church’s geographically organized jurisdictions.",
+    "sourceLabel": "University of Kansas, Religion in Kansas project on Methodist history",
+    "sourceUrl": "https://ksreligion.omeka.net/exhibits/show/manypathsoffaith/per-aspera--methodism-in-kansa"
+  },
+  {
+    "year": 1940,
+    "title": "The Supreme Court upholds mandatory flag salutes in a public school",
+    "tradition": "Religious freedom",
+    "summary": "On June 3, the Supreme Court decides Minersville School District v. Gobitis. The case concerns two Pennsylvania students who are Jehovah’s Witnesses and object to saluting the flag on religious grounds. The Court allows the district to require the salute, a ruling it reverses in a later case in 1943.",
+    "sourceLabel": "U.S. Reports, Minersville School District v. Gobitis",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep310/usrep310586/usrep310586.pdf"
+  },
+  {
+    "year": 1941,
+    "title": "A Civilian Public Service camp opens for conscientious objectors",
+    "tradition": "Religious freedom",
+    "summary": "Civilian Public Service opens one of its first camps at Patapsco, Maryland, in May. The program gives men recognized as conscientious objectors a way to carry out civilian work during the draft. Quakers, Mennonites and the Church of the Brethren help administer camps in partnership with the federal government.",
+    "sourceLabel": "Civilian Public Service archive, history of the wartime program",
+    "sourceUrl": "https://stcpsarchive.z9.web.core.windows.net/cpsarchive/nationalimportance.html"
+  },
+  {
     "year": 1942,
     "title": "Incarceration disrupts Buddhist communities",
     "tradition": "Buddhism",
     "summary": "Wartime removal and incarceration devastate Japanese American communities, with Buddhist priests singled out among leaders arrested. Priests continue serving people in camps. Religious pressures accompany racial exclusion as some public assumptions equate American loyalty with Christianity, placing Buddhist institutions under particular strain.",
     "sourceLabel": "Harvard Pluralism Project",
     "sourceUrl": "https://pluralism.org/internment-crisis"
+  },
+  {
+    "year": 1943,
+    "title": "Four Army chaplains minister to passengers aboard the Dorchester",
+    "tradition": "Interfaith",
+    "summary": "On February 3, two Protestant ministers, a Catholic priest and a rabbi serve together as Army chaplains aboard the Dorchester. They comfort passengers and help them escape as the transport sinks. All four die, and their service becomes a widely remembered example of cooperation among U.S. military chaplains of different faiths.",
+    "sourceLabel": "U.S. Congress, resolution commemorating the Four Chaplains",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-108hconres195ih/html/BILLS-108hconres195ih.htm"
+  },
+  {
+    "year": 1944,
+    "title": "Japanese American Buddhists incorporate the Buddhist Churches of America",
+    "tradition": "Buddhism",
+    "summary": "The Buddhist Mission of North America incorporates as the Buddhist Churches of America while many Japanese Americans remain incarcerated during World War II. Ministers and lay members maintain services and work to support congregations separated by forced removal. The new organization provides a structure for rebuilding temple communities after the war.",
+    "sourceLabel": "Buddhist Churches of America, history of the wartime reorganization",
+    "sourceUrl": "https://www.buddhistchurchesofamerica.org/post/looking-at-our-past-as-we-look-to-our-future"
+  },
+  {
+    "year": 1945,
+    "title": "Billy Graham becomes Youth for Christ’s first full-time evangelist",
+    "tradition": "Protestant Christianity",
+    "summary": "When Chicago pastor Torrey Johnson launches Youth for Christ International, Billy Graham leaves his local pastorate to become its first full-time employee. He travels to speak at youth rallies in the United States and abroad. The work gives him a national platform before his independent evangelistic campaigns.",
+    "sourceLabel": "Billy Graham Center Archives at Wheaton College, Youth for Christ history",
+    "sourceUrl": "https://www2.wheaton.edu/bgc/archives/exhibits/YFC%201945/02%20background.html"
+  },
+  {
+    "year": 1946,
+    "title": "Edna Rose Ritchings becomes Mother Divine in the Peace Mission movement",
+    "tradition": "Other traditions",
+    "summary": "Father Divine marries Edna Rose Ritchings, a Canadian member of his International Peace Mission movement. She becomes known as Mother Divine and takes a public role in the community. After Father Divine’s death, she goes on to lead the movement and preserve its institutions near Philadelphia.",
+    "sourceLabel": "Encyclopedia of Greater Philadelphia, history of the International Peace Mission",
+    "sourceUrl": "https://philadelphiaencyclopedia.org/essays/international-peace-mission-movement-and-father-divine/"
+  },
+  {
+    "year": 1947,
+    "title": "The Supreme Court rules on school transportation and religious schools",
+    "tradition": "Religious freedom",
+    "summary": "On February 10, the Supreme Court decides Everson v. Board of Education. It applies the First Amendment’s Establishment Clause to the states and upholds a New Jersey program that reimburses families for bus fares, including fares for children attending religious schools. The decision shapes later disputes over public aid to religious education.",
+    "sourceLabel": "U.S. Reports, Everson v. Board of Education",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep330/usrep330001/usrep330001.pdf"
+  },
+  {
+    "year": 1948,
+    "title": "Pentecostal denominations organize a North American fellowship",
+    "tradition": "Protestant Christianity",
+    "summary": "In October, Pentecostal delegates meet in Des Moines, Iowa, to organize the Pentecostal Fellowship of North America. Its constitution provides a way for Pentecostal believers and denominations to cooperate while keeping their existing forms of church government. The fellowship gives participating churches a common forum for national work.",
+    "sourceLabel": "Dixon Pentecostal Research Center, founding convention minutes",
+    "sourceUrl": "https://www.dixonprc.org/uploads/1/3/1/6/131606484/pfna1_iowa_oct26-28-1948.pdf#page=1"
   },
   {
     "year": 1949,
@@ -2080,12 +2200,84 @@
     "sourceUrl": "https://www.wheaton.edu/about-wheaton/museums-library-and-collections/wheaton-archives-and-special-collections/research/billy-graham-resources"
   },
   {
+    "year": 1950,
+    "title": "Churches form the National Council of Churches in Cleveland",
+    "tradition": "Christianity",
+    "summary": "In November, delegates meeting in Cleveland organize the National Council of the Churches of Christ in the USA. The new council brings the Federal Council of Churches and several other agencies into one organization. It gives participating denominations a common way to coordinate Christian education, public service and national advocacy.",
+    "sourceLabel": "Congressional Record, account of the National Council’s organization",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt4/pdf/GPO-CRECB-1960-pt4-2-2.pdf#page=19"
+  },
+  {
+    "year": 1951,
+    "title": "Menachem Mendel Schneerson assumes leadership of Chabad-Lubavitch",
+    "tradition": "Judaism",
+    "summary": "On January 17, Rabbi Menachem Mendel Schneerson accepts leadership of Chabad-Lubavitch in Brooklyn, a year after the death of his predecessor and father-in-law, Rabbi Yosef Yitzchak Schneersohn. He becomes the movement’s seventh rebbe. Under his leadership, its Brooklyn base becomes the center of an expanding religious outreach network.",
+    "sourceLabel": "Chabad-Lubavitch World Headquarters, history of Schneerson’s leadership",
+    "sourceUrl": "https://www.lubavitch.com/from-humble-beginnings-a-global-achievement/"
+  },
+  {
+    "year": 1952,
+    "title": "Congress establishes an annual National Day of Prayer",
+    "tradition": "Religion and public records",
+    "summary": "On April 17, a joint resolution directs the president to proclaim a National Day of Prayer each year. President Harry S. Truman selects July 4 for the first observance under the law. The resolution turns presidential calls to national prayer into a recurring federal observance.",
+    "sourceLabel": "Harry S. Truman Presidential Library, National Day of Prayer proclamation",
+    "sourceUrl": "https://www.trumanlibrary.gov/library/proclamations/2978/national-day-prayer-1952"
+  },
+  {
+    "year": 1953,
+    "title": "President Dwight D. Eisenhower joins a Presbyterian congregation",
+    "tradition": "Protestant Christianity",
+    "summary": "On February 1, less than two weeks after his inauguration, President Dwight D. Eisenhower is baptized and joins the National Presbyterian Church in Washington, D.C. His decision follows conversations with its pastor, the Reverend Edward L. R. Elson. The congregation becomes his church during his presidency.",
+    "sourceLabel": "Dwight D. Eisenhower Presidential Library, prayers and religious readings",
+    "sourceUrl": "https://www.eisenhowerlibrary.gov/sites/default/files/file/prayers_readings.pdf#page=7"
+  },
+  {
     "year": 1954,
     "title": "Under God enters the Pledge",
     "tradition": "Religious freedom",
     "summary": "Congress adds the words under God to the Pledge of Allegiance, and President Eisenhower signs the measure. The change connects public religious language with Cold War national identity. It becomes a marker in continuing arguments about citizenship, belief and government-sponsored expressions of religion.",
     "sourceLabel": "The American Presidency Project",
     "sourceUrl": "https://www.presidency.ucsb.edu/documents/statement-the-president-upon-signing-bill-include-the-words-under-god-the-pledge-the-flag"
+  },
+  {
+    "year": 1955,
+    "title": "Black ministers and community leaders organize the Montgomery bus boycott",
+    "tradition": "Black Baptist Christianity",
+    "summary": "On December 5, Black ministers and community leaders form the Montgomery Improvement Association and elect Martin Luther King Jr. as president. That evening, an overflow crowd at Holt Street Baptist Church supports continuing the bus boycott. Churches give the association places to meet, share information and sustain participation.",
+    "sourceLabel": "Stanford King Institute, history of the Montgomery Improvement Association",
+    "sourceUrl": "https://kinginstitute.stanford.edu/montgomery-improvement-association-mia"
+  },
+  {
+    "year": 1956,
+    "title": "Christianity Today publishes its first issue",
+    "tradition": "Protestant Christianity",
+    "summary": "On October 15, Christianity Today publishes its first issue. Evangelist Billy Graham helps establish the magazine, and theologian Carl F. H. Henry becomes its first editor. The publication gives evangelical writers a national forum for addressing Christian theology, church affairs and American public life.",
+    "sourceLabel": "Christianity Today, digital archive of its first issue",
+    "sourceUrl": "https://www.christianitytoday.com/magazine/1956/october-15/"
+  },
+  {
+    "year": 1957,
+    "title": "Southern clergy form the organization that becomes the SCLC",
+    "tradition": "Black Baptist Christianity",
+    "summary": "In January, clergy and civil rights leaders meet in Atlanta to build on the Montgomery bus boycott and coordinate nonviolent work across the South. They continue organizing in February at a church in New Orleans and select Martin Luther King Jr. as president. Their regional network becomes the Southern Christian Leadership Conference.",
+    "sourceLabel": "Stanford King Institute, history of the Southern Christian Leadership Conference",
+    "sourceUrl": "https://kinginstitute.stanford.edu/southern-christian-leadership-conference-sclc"
+  },
+  {
+    "year": 1958,
+    "title": "Two Presbyterian denominations unite in Pittsburgh",
+    "tradition": "Protestant Christianity",
+    "summary": "On May 28, the Presbyterian Church in the United States of America and the United Presbyterian Church of North America unite in Pittsburgh. The new denomination takes the name United Presbyterian Church in the United States of America. The union brings congregations with different histories into a single national Presbyterian body.",
+    "sourceLabel": "Presbyterian Historical Society, retrospective on the Pittsburgh union",
+    "sourceUrl": "https://pcusa.org/news-storytelling/blogs/historical-society-blog/revisiting-pittsburgh"
+  },
+  {
+    "year": 1959,
+    "title": "Catholics dedicate the upper church of the National Shrine",
+    "tradition": "Catholicism",
+    "summary": "On November 20, Cardinal Francis Spellman celebrates the dedication of the National Shrine of the Immaculate Conception in Washington, D.C. Catholics from around the country had contributed to the building project, which began decades earlier. The completed upper church provides a large national setting for Marian devotion and pilgrimage.",
+    "sourceLabel": "National Shrine of the Immaculate Conception, dedication history",
+    "sourceUrl": "https://www.nationalshrine.org/blog/jubilee-celebration/"
   },
   {
     "year": 1960,
@@ -2104,6 +2296,14 @@
     "sourceUrl": "https://pluralism.org/unitarian-universalism"
   },
   {
+    "year": 1962,
+    "title": "The Supreme Court strikes down a state-written public school prayer",
+    "tradition": "Religious freedom",
+    "summary": "On June 25, the Supreme Court rules in Engel v. Vitale that a public school district may not direct students to recite a prayer composed by New York’s Board of Regents. The case concerns a prayer described by the state as voluntary and nondenominational. The Court holds that government sponsorship violates the Establishment Clause.",
+    "sourceLabel": "U.S. Reports, Engel v. Vitale",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-370/pdf/USREPORTS-370-421.pdf"
+  },
+  {
     "year": 1963,
     "title": "Letter from Birmingham Jail",
     "tradition": "Christianity",
@@ -2118,6 +2318,14 @@
     "summary": "The Muslim Students Association is established at the University of Illinois Urbana-Champaign. Student networks help expand organized American Muslim life alongside African American movements and immigrant congregations. These overlapping histories make Islam’s American presence much broader than any one migration or institution.",
     "sourceLabel": "Harvard Pluralism Project",
     "sourceUrl": "https://pluralism.org/new-immigration-and-the-first-organizations"
+  },
+  {
+    "year": 1964,
+    "title": "The Civil Rights Act bars religious discrimination in covered settings",
+    "tradition": "Religion and public records",
+    "summary": "On July 2, President Lyndon B. Johnson signs the Civil Rights Act of 1964. The law includes religion among the protected grounds in covered public accommodations and employment. Title VII also creates the Equal Employment Opportunity Commission to administer the new employment protections.",
+    "sourceLabel": "National Archives, Civil Rights Act of 1964",
+    "sourceUrl": "https://www.archives.gov/milestone-documents/civil-rights-act"
   },
   {
     "year": 1965,
