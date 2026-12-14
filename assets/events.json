@@ -2144,12 +2144,28 @@
     "sourceUrl": "https://iskconnyc.com/about/"
   },
   {
+    "year": 1966,
+    "title": "Twenty families start a Jain center in New York",
+    "tradition": "Jainism",
+    "summary": "Twenty Jain families establish the first Jain center in the United States in New York City. The families initially hold festival celebrations at Columbia University. The center gives a small community a way to practice Jain traditions together while similar groups take shape around the country.",
+    "sourceLabel": "Harvard Pluralism Project, Building Temples and Networks",
+    "sourceUrl": "https://pluralism.org/building-temples-and-networks"
+  },
+  {
     "year": 1967,
     "title": "Martin Luther King Jr. speaks against the Vietnam War at Riverside Church",
     "tradition": "Interfaith",
     "summary": "On April 4, King speaks at New York’s Riverside Church at a gathering of Clergy and Laymen Concerned about Vietnam. Rabbi Abraham Joshua Heschel and Protestant leaders join him. King argues that the war harms Vietnamese civilians and diverts resources from poor Americans.",
     "sourceLabel": "Stanford University’s King Institute, Beyond Vietnam",
     "sourceUrl": "https://kinginstitute.stanford.edu/encyclopedia/beyond-vietnam"
+  },
+  {
+    "year": 1967,
+    "title": "Catholic educators call for academic freedom at Land O’Lakes",
+    "tradition": "Catholicism",
+    "summary": "Catholic educators gather in Land O’Lakes, Wisconsin, and issue a statement on July 23. They argue that Catholic universities need academic freedom and the authority to govern their own teaching and research. They also give theology a place in conversation with other fields.",
+    "sourceLabel": "University of Notre Dame, the 1967 Land O’Lakes Statement",
+    "sourceUrl": "https://cushwa.nd.edu/assets/245340/landolakesstatement.pdf#page=5"
   },
   {
     "year": 1968,
@@ -2160,12 +2176,28 @@
     "sourceUrl": "https://www.nps.gov/articles/000/places-of-c%C3%A9sar-ch%C3%A1vez.htm"
   },
   {
+    "year": 1968,
+    "title": "Hawaiʻi dedicates a temple honoring Japanese immigrants",
+    "tradition": "Buddhism",
+    "summary": "Byodo-In Temple is dedicated in Kāneʻohe on Oʻahu to mark a century since the first Japanese immigrant group arrived in Hawaiʻi. The building takes its design from the Byōdō-in in Uji, Japan. A Japanese garden surrounds the temple in the Valley of the Temples.",
+    "sourceLabel": "Manitoba Education, Buddhism guide to places of worship",
+    "sourceUrl": "https://www.edu.gov.mb.ca/k12/docs/support/world_religions/buddhism/places.pdf#page=6"
+  },
+  {
     "year": 1969,
     "title": "James Cone publishes Black Theology and Black Power",
     "tradition": "Protestant Christianity",
     "summary": "Theologian James H. Cone publishes Black Theology and Black Power. He puts the Black freedom struggle at the center of his reading of Christianity and asks what the life of Jesus means for people confronting racism. The book helps establish Black liberation theology in the United States.",
     "sourceLabel": "Georgetown University Library, Black Liberation Theology",
     "sourceUrl": "https://library.georgetown.edu/woodstock/black-liberation-theology"
+  },
+  {
+    "year": 1969,
+    "title": "Gay and lesbian Catholics organize in Southern California",
+    "tradition": "Catholicism",
+    "summary": "Gay and lesbian Catholics begin meeting in Southern California with help from Augustinian priest Patrick Nidorf. They seek a place for worship and mutual support within their faith tradition. These gatherings lay the groundwork for Dignity, which grows into a lay-led Catholic organization.",
+    "sourceLabel": "DignityUSA, organization history",
+    "sourceUrl": "https://www.dignityusa.org/history"
   },
   {
     "year": 1970,
@@ -2176,12 +2208,28 @@
     "sourceUrl": "https://taospueblo.com/blue-lake/"
   },
   {
+    "year": 1970,
+    "title": "Zen Mind, Beginner’s Mind reaches American readers",
+    "tradition": "Buddhism",
+    "summary": "A book drawn from talks by Japanese Sōtō Zen teacher Shunryu Suzuki appears in the summer. His students help turn his oral teaching into a guide for readers new to Zen. The book carries teachings from Suzuki’s California practice communities to people beyond the meditation hall.",
+    "sourceLabel": "San Francisco Zen Center, the fiftieth anniversary of Zen Mind, Beginner’s Mind",
+    "sourceUrl": "https://blogs.sfzc.org/blog/2020/06/23/zen-mind-beginners-mind-turns-50/"
+  },
+  {
     "year": 1971,
     "title": "The Supreme Court sets a test for government aid to religious schools",
     "tradition": "Religious freedom",
     "summary": "On June 28, the Supreme Court strikes down programs subsidizing instruction in religious schools in Pennsylvania and Rhode Island. Lemon v. Kurtzman sets out a test for church–state cases that examines a law’s purpose, its main effect on religion and the degree of government involvement it creates.",
     "sourceLabel": "U.S. Supreme Court, Lemon v. Kurtzman",
     "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep403/usrep403602/usrep403602.pdf#page=1"
+  },
+  {
+    "year": 1971,
+    "title": "The Missionaries of Charity arrive in New York",
+    "tradition": "Catholicism",
+    "summary": "The Missionaries of Charity, the order founded by Mother Teresa of Kolkata, begin their work in North America in New York City. The sisters first share a residence with the Franciscan Handmaids of Mary in Harlem. They later establish a convent in the South Bronx and serve people in need there.",
+    "sourceLabel": "Archdiocese of New York, the Missionaries of Charity in New York",
+    "sourceUrl": "https://www.archny.org/posts/carrying-on-st-teresas-mission-in-new-york"
   },
   {
     "year": 1972,
@@ -2192,12 +2240,28 @@
     "sourceUrl": "https://huc.edu/news/biography-of-rabbi-sally-priesand-72-first-woman-rabbi-ordained-in-north-america/"
   },
   {
+    "year": 1972,
+    "title": "Amish parents win a challenge to compulsory high school",
+    "tradition": "Religious freedom",
+    "summary": "On May 15, the Supreme Court decides Wisconsin v. Yoder. The Court rules that Wisconsin cannot require the Amish and Conservative Amish Mennonite families in the case to send their children to formal school after eighth grade. The families had argued that high school attendance conflicted with their religious way of life.",
+    "sourceLabel": "U.S. Supreme Court, Wisconsin v. Yoder",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-406/pdf/USREPORTS-406-205.pdf#page=1"
+  },
+  {
     "year": 1973,
     "title": "A New Orleans church mourns the Up Stairs Lounge victims",
     "tradition": "Christianity",
     "summary": "On June 24, a fire at the Up Stairs Lounge in New Orleans kills thirty-two people, including the pastor of the local Metropolitan Community Church. St. George’s Episcopal Church hosts a memorial. A larger service takes place the following week at St. Mark’s Methodist Church.",
     "sourceLabel": "The Historic New Orleans Collection, Up Stairs Lounge oral history",
     "sourceUrl": "https://tripodnola.hnoc.org/episodes/arson-at-the-upstairs-lounge/"
+  },
+  {
+    "year": 1973,
+    "title": "New York-area Zoroastrians form a regional association",
+    "tradition": "Zoroastrianism",
+    "summary": "Zoroastrians who have shared New Year gatherings and other observances meet at a home on Staten Island to organize a regional association. They elect Erach Munshi as their first president. The association gives families scattered across the New York area a way to sustain religious and community life together.",
+    "sourceLabel": "Zoroastrian Association of Greater New York, community history",
+    "sourceUrl": "https://zagny.org/history-of-zagny/"
   },
   {
     "year": 1974,
@@ -2208,12 +2272,28 @@
     "sourceUrl": "https://episcopalnewsservice.org/2024/07/16/churchwide-celebrations-planned-around-july-29-to-mark-50-years-of-womens-ordination/"
   },
   {
+    "year": 1974,
+    "title": "The Naropa Institute holds its first summer sessions",
+    "tradition": "Buddhism",
+    "summary": "The Naropa Institute brings Buddhist practice and the arts together at its first summer sessions in Boulder, Colorado. It grows out of Tibetan Buddhist teacher Chögyam Trungpa’s plans for a school. Poets Allen Ginsberg and Anne Waldman and composer John Cage are among those who come to teach or participate.",
+    "sourceLabel": "Naropa University, The First Summer Sessions",
+    "sourceUrl": "https://www.naropa.edu/about-naropa/history-of-naropa/the-first-summer-sessions/"
+  },
+  {
     "year": 1975,
     "title": "Warith Deen Mohammed leads a religious shift",
     "tradition": "Islam",
     "summary": "After Elijah Muhammad’s death, Warith Deen Mohammed leads much of the Nation of Islam membership toward mainstream Islamic teaching. Later organizational developments create different institutional paths. African American Muslim history therefore cannot be treated as one unchanged organization or a single uniform theology.",
     "sourceLabel": "Harvard Pluralism Project",
     "sourceUrl": "https://pluralism.org/african-american-islam-reformed-%E2%80%9Cblack-muslims%E2%80%9D-and-the-universal-ummah"
+  },
+  {
+    "year": 1975,
+    "title": "Catholic women gather to press for ordination",
+    "tradition": "Catholicism",
+    "summary": "From November 28 to 30, Catholic women and their supporters gather in the Detroit area to discuss women’s ordination to the priesthood. More than 1,200 people attend, including many religious sisters. The meeting leads to a national organization that continues advocating for women’s ordination.",
+    "sourceLabel": "Women’s Ordination Conference, organization history",
+    "sourceUrl": "https://www.womensordination.org/about-us/our-story/"
   },
   {
     "year": 1976,
@@ -2224,12 +2304,28 @@
     "sourceUrl": "https://www.dharma.org/about-us/ims-history/"
   },
   {
+    "year": 1976,
+    "title": "Philadelphia hosts an international Eucharistic congress",
+    "tradition": "Catholicism",
+    "summary": "Catholics from around the world come to Philadelphia for the forty-first International Eucharistic Congress. The gathering brings prayer and Mass into the city during the U.S. Bicentennial. President Gerald Ford attends the August 8 closing in John F. Kennedy Stadium and speaks about hunger and peace.",
+    "sourceLabel": "Gerald Ford’s remarks at the closing of the congress, American Presidency Project",
+    "sourceUrl": "https://www.presidency.ucsb.edu/documents/remarks-the-conclusion-the-international-eucharistic-congress-philadelphia-pennsylvania"
+  },
+  {
     "year": 1977,
     "title": "Hindu congregations consecrate temples in Pittsburgh and Queens",
     "tradition": "Hinduism",
     "summary": "The Sri Venkateswara Temple in the Pittsburgh area is consecrated on June 8. On July 4, the Hindu Temple Society of North America consecrates its Ganesha temple in Flushing, Queens. Both projects grow from local congregations that organized to build permanent places of worship.",
     "sourceLabel": "Harvard Pluralism Project, The Temple Builders",
     "sourceUrl": "https://pluralism.org/the-temple-builders"
+  },
+  {
+    "year": 1977,
+    "title": "A worker’s Saturday Sabbath reaches the Supreme Court",
+    "tradition": "Religious freedom",
+    "summary": "On June 16, the Supreme Court rules for Trans World Airlines in the case of an employee whose faith keeps him from working on Saturdays. The justices say federal employment law does not require the airline to override its seniority agreement or incur more than a minimal cost to give him Saturdays off.",
+    "sourceLabel": "U.S. Supreme Court, Trans World Airlines v. Hardison",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep432/usrep432063/usrep432063.pdf#page=1"
   },
   {
     "year": 1978,
@@ -2240,12 +2336,28 @@
     "sourceUrl": "https://www.nps.gov/subjects/archeology/napgra.htm"
   },
   {
+    "year": 1978,
+    "title": "Latter-day Saints lift racial restrictions on priesthood and temple rites",
+    "tradition": "Latter-day Saints",
+    "summary": "On June 8, leaders of the Church of Jesus Christ of Latter-day Saints announce a change that opens priesthood ordination to Black men of African descent. Black women and men also gain access to temple ceremonies previously barred to them. Church members accept the announcement as scripture at the September general conference.",
+    "sourceLabel": "Church of Jesus Christ of Latter-day Saints, Official Declaration 2",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/2?lang=eng"
+  },
+  {
     "year": 1979,
     "title": "The Moral Majority is founded",
     "tradition": "Christianity",
     "summary": "Jerry Falwell establishes the Moral Majority, helping organize the modern Christian right. Its coalition links participants across denominational boundaries around political goals. Evangelical identity remains broader than the movement, and Christians continue to disagree about its priorities and their relation to religious teaching.",
     "sourceLabel": "Liberty University",
     "sourceUrl": "https://www.liberty.edu/about/founder-jerry-falwell-senior/"
+  },
+  {
+    "year": 1979,
+    "title": "The City of Ten Thousand Buddhas opens in Northern California",
+    "tradition": "Buddhism",
+    "summary": "On November 4, the City of Ten Thousand Buddhas holds opening ceremonies in Talmage, California. Buddhist teacher Hsuan Hua establishes the community on the grounds of a former state hospital. The site gives monastics and laypeople space for study, worship and training.",
+    "sourceLabel": "City of Ten Thousand Buddhas, history of its Mountain Gate",
+    "sourceUrl": "https://cttbusa.org/mountain_gate/cttb.asp.html"
   },
   {
     "year": 1980,
@@ -2256,12 +2368,28 @@
     "sourceUrl": "https://punjabidiaspora.ucdavis.edu/contributions/religion/yuba-citys-sikh-parade/"
   },
   {
+    "year": 1980,
+    "title": "Catholic Worker co-founder Dorothy Day dies at Maryhouse",
+    "tradition": "Catholicism",
+    "summary": "On November 29, Dorothy Day dies in her room at Maryhouse, a Catholic Worker house of hospitality in New York City. She and Peter Maurin began the movement in 1933. Its newspapers and hospitality houses connect Catholic faith with work alongside people facing poverty.",
+    "sourceLabel": "Catholic Worker Movement, Dorothy Day timeline",
+    "sourceUrl": "https://catholicworker.org/wp-content/uploads/2022/10/Catholic-Worker-timeline.pdf#page=8"
+  },
+  {
     "year": 1981,
     "title": "Jain communities form a North American federation",
     "tradition": "Jainism",
     "summary": "Representatives of Jain communities meet in Los Angeles and adopt a constitution for the Federation of Jain Associations in North America. The federation gives independent Jain centers a way to share information, coordinate activities and build connections across the United States and Canada.",
     "sourceLabel": "Harvard Pluralism Project, Building Temples and Networks",
     "sourceUrl": "https://pluralism.org/building-temples-and-networks"
+  },
+  {
+    "year": 1981,
+    "title": "Religious student groups win equal use of public university rooms",
+    "tradition": "Religious freedom",
+    "summary": "Cornerstone, a Christian student group, challenges the University of Missouri–Kansas City after it closes meeting rooms to religious worship and teaching. On December 8, the Supreme Court rules that a public university that opens facilities to student organizations cannot exclude the group’s meetings because of their religious content.",
+    "sourceLabel": "U.S. Supreme Court, Widmar v. Vincent",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep454/usrep454263/usrep454263.pdf#page=1"
   },
   {
     "year": 1982,
@@ -2272,12 +2400,28 @@
     "sourceUrl": "https://lib.arizona.edu/special-collections/collections/sanctuary-movement-trial-papers"
   },
   {
+    "year": 1982,
+    "title": "The Unification Church holds a mass wedding in New York",
+    "tradition": "Unification Church",
+    "summary": "On July 1, the Rev. Sun Myung Moon leads the Unification Church’s marriage blessing for 2,075 couples at Madison Square Garden. The ceremony brings the church’s practice of blessing couples together into a major public venue and draws national attention to the movement.",
+    "sourceLabel": "Michael Mickler, 40 Years in America",
+    "sourceUrl": "https://www.tparents.org/Library/Unification/Books/40Years/40-4-10.htm"
+  },
+  {
     "year": 1983,
     "title": "Reform rabbis adopt a policy for children with one Jewish parent",
     "tradition": "Judaism",
     "summary": "On March 15, the Central Conference of American Rabbis adopts a policy for children with one Jewish parent. The resolution recognizes descent through either parent and calls for public acts of Jewish identification, such as receiving a Hebrew name or studying Torah.",
     "sourceLabel": "Central Conference of American Rabbis, 1983 resolution",
     "sourceUrl": "https://www.ccarnet.org/ccar-resolutions/status-of-children-of-mixed-marriages-1983/"
+  },
+  {
+    "year": 1983,
+    "title": "U.S. Catholic bishops publish a pastoral letter on nuclear weapons",
+    "tradition": "Catholicism",
+    "summary": "Meeting in Chicago on May 3, U.S. Catholic bishops approve The Challenge of Peace. They address the arms race as a moral issue, accept nuclear deterrence only under limited conditions and urge steps toward disarmament. The letter asks Catholics to take part in public discussions about war and peace.",
+    "sourceLabel": "U.S. Conference of Catholic Bishops, The Challenge of Peace",
+    "sourceUrl": "https://www.usccb.org/resources/challenge-peace-gods-promise-and-our-response-may-3-1983"
   },
   {
     "year": 1984,
@@ -2288,12 +2432,28 @@
     "sourceUrl": "https://www.usccb.org/resources/what-we-have-seen-and-heard"
   },
   {
+    "year": 1984,
+    "title": "Livermore’s Shiva-Vishnu Temple takes shape",
+    "tradition": "Hinduism",
+    "summary": "In June, N. T. Rama Rao, chief minister of Andhra Pradesh, lays the foundation stone for a Hindu temple in Livermore, California. The project receives its building permit in September and construction starts in October. The plans give Shiva and Vishnu their own shrines in the same temple.",
+    "sourceLabel": "Hindu Community and Cultural Center, history of the Shiva-Vishnu Temple",
+    "sourceUrl": "https://www.livermoretemple.org/hints/content/html/2022/temple-history.pdf#page=16"
+  },
+  {
     "year": 1985,
     "title": "Amy Eilberg becomes the first woman ordained a Conservative rabbi",
     "tradition": "Judaism",
     "summary": "The Jewish Theological Seminary in New York ordains Amy Eilberg on May 12, making her the first woman ordained in Conservative Judaism. The seminary voted to admit women to its rabbinical school in 1983. Eilberg begins classes the following fall.",
     "sourceLabel": "The Rabbinical Assembly, proclamation honoring Rabbi Amy Eilberg",
     "sourceUrl": "https://www.rabbinicalassembly.org/proclamation-honor-rabbi-amy-eilberg"
+  },
+  {
+    "year": 1985,
+    "title": "The Missionaries of Charity open an AIDS hospice in Manhattan",
+    "tradition": "Catholicism",
+    "summary": "In December, Mother Teresa opens Gift of Love in the former rectory of St. Veronica’s Catholic Church in Greenwich Village. Her Missionaries of Charity staff the fourteen-bed hospice with church volunteers. It provides care and shelter for homeless people with AIDS.",
+    "sourceLabel": "NYC LGBT Historic Sites Project, St. Veronica’s Catholic Church",
+    "sourceUrl": "https://www.nyclgbtsites.org/site/village-aids-memorial-at-st-veronicas-roman-catholic-church/"
   },
   {
     "year": 1986,
@@ -2304,12 +2464,28 @@
     "sourceUrl": "https://bahai.works/Bah%C3%A1%E2%80%99%C3%AD_News/Issue_678/Text"
   },
   {
+    "year": 1986,
+    "title": "An Air Force officer challenges a ban on wearing his yarmulke",
+    "tradition": "Religious freedom",
+    "summary": "Air Force psychologist and Orthodox rabbi Simcha Goldman challenges an order barring him from wearing his yarmulke indoors while on duty in uniform. On March 25, the Supreme Court upholds the uniform regulation as applied to Goldman, deferring to the military’s judgment about uniformity.",
+    "sourceLabel": "U.S. Supreme Court, Goldman v. Weinberger",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep475/usrep475503/usrep475503.pdf#page=1"
+  },
+  {
     "year": 1987,
     "title": "Pope John Paul II meets with Native American leaders in Phoenix",
     "tradition": "Catholicism",
     "summary": "On September 14, Pope John Paul II addresses Native Americans gathered at the Phoenix Memorial Coliseum. After listening to their representatives, he acknowledges the disruption and injustices caused by European colonization, praises the work of missionaries and calls for reconciliation.",
     "sourceLabel": "Vatican archive, address to Native Americans in Phoenix",
     "sourceUrl": "https://www.vatican.va/content/john-paul-ii/en/speeches/1987/september/documents/hf_jp-ii_spe_19870914_amerindi-phoenix.html"
+  },
+  {
+    "year": 1987,
+    "title": "Zoroastrian associations form a North American federation",
+    "tradition": "Zoroastrianism",
+    "summary": "Zoroastrian organizations in the United States and Canada sign a common charter, creating the Federation of Zoroastrian Associations of North America. The federation registers in Illinois on June 2. It gives regional associations a way to coordinate between their North American congresses.",
+    "sourceLabel": "FEZANA Journal, history of the federation",
+    "sourceUrl": "https://fezana.org/fjissue/FEZANA_2012_02_Summer.pdf#page=12"
   },
   {
     "year": 1988,
@@ -2320,12 +2496,28 @@
     "sourceUrl": "https://www.latimes.com/archives/la-xpm-1988-12-01-ga-714-story.html"
   },
   {
+    "year": 1988,
+    "title": "A forest road dispute tests protection for Native sacred sites",
+    "tradition": "Indigenous traditions",
+    "summary": "Yurok, Karuk and Tolowa people have long used part of California’s Six Rivers National Forest for ceremonies. In Lyng v. Northwest Indian Cemetery Protective Association, the Supreme Court rules that the Free Exercise Clause does not bar the federal road and timber plans at issue, despite the harm they could cause to religious practice.",
+    "sourceLabel": "U.S. Supreme Court, Lyng v. Northwest Indian Cemetery Protective Association",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep485/usrep485439/usrep485439.pdf#page=1"
+  },
+  {
     "year": 1989,
     "title": "Barbara Harris becomes the first woman bishop in the Anglican Communion",
     "tradition": "Christianity",
     "summary": "On February 11, the Episcopal Church consecrates Barbara Harris in Boston as an assisting bishop for the Diocese of Massachusetts. She is the first woman to become a bishop in the worldwide Anglican Communion. A Cambridge African Methodist Episcopal choir sings at the service.",
     "sourceLabel": "Episcopal News Service, account of Harris’s consecration",
     "sourceUrl": "https://digitalarchives.episcopalarchives.org/cgi-bin/ENS/ENSpress_release.pl?pr_number=89025A"
+  },
+  {
+    "year": 1989,
+    "title": "Jewish scholars meet the Dalai Lama in New Jersey",
+    "tradition": "Interfaith",
+    "summary": "In September, rabbis and Jewish scholars meet the Dalai Lama at the Tibetan Buddhist Learning Center in Washington, New Jersey. They discuss prayer, meditation and how Jewish communities have sustained a religious identity in exile. The meeting begins a longer exchange between Jewish and Tibetan Buddhist leaders.",
+    "sourceLabel": "Turning Wheel, account of the meeting in the University of Idaho archives",
+    "sourceUrl": "https://objects.lib.uidaho.edu/bpf/turningwheel-winter1990.pdf#page=25"
   },
   {
     "year": 1990,
@@ -2336,12 +2528,28 @@
     "sourceUrl": "https://www.nps.gov/subjects/archeology/napgra.htm"
   },
   {
+    "year": 1990,
+    "title": "A Native American Church case reaches the Supreme Court",
+    "tradition": "Indigenous traditions",
+    "summary": "Two Native American Church members lose their jobs in Oregon after taking peyote as a sacrament. On April 17, the Supreme Court upholds the state’s denial of unemployment benefits. The ruling says that the Free Exercise Clause generally does not require religious exemptions from laws that apply regardless of faith.",
+    "sourceLabel": "U.S. Supreme Court, Employment Division v. Smith",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-494/pdf/USREPORTS-494-872.pdf#page=1"
+  },
+  {
     "year": 1991,
     "title": "An environmental justice summit affirms the sacredness of the Earth",
     "tradition": "Religion and public records",
     "summary": "On October 27, delegates at the first National People of Color Environmental Leadership Summit adopt seventeen principles in Washington, D.C. The meeting is sponsored by the United Church of Christ’s Commission for Racial Justice. The first principle ties the sacredness of the Earth to a right to live free from environmental destruction.",
     "sourceLabel": "United Church of Christ, Principles of Environmental Justice",
     "sourceUrl": "https://www.ucc.org/what-we-do/justice-local-church-ministries/efam/environmental-justice/principles_of_environmental_justice/"
+  },
+  {
+    "year": 1991,
+    "title": "Crown Heights grapples with violence and division",
+    "tradition": "Judaism",
+    "summary": "In August, seven-year-old Gavin Cato is killed by a car in a rabbi’s motorcade in Brooklyn’s Crown Heights. Unrest follows, and Jewish scholar Yankel Rosenbaum is killed. An oral history project later records how Caribbean, African American and Hasidic residents experienced those days and sought reconciliation.",
+    "sourceLabel": "NYU Special Collections, Crown Heights History Project",
+    "sourceUrl": "https://findingaids.library.nyu.edu/cbh/arms_1994_006_crown_heights/"
   },
   {
     "year": 1992,
@@ -2352,12 +2560,28 @@
     "sourceUrl": "https://cbst.org/about/history/"
   },
   {
+    "year": 1992,
+    "title": "The Supreme Court rules on clergy-led graduation prayer",
+    "tradition": "Religious freedom",
+    "summary": "A principal in Providence, Rhode Island, invites a rabbi to pray at a public middle school graduation. In Lee v. Weisman, the Supreme Court rules that including clergy-led prayers as part of the official ceremony violates the Establishment Clause. The justices cite the pressure students face to take part.",
+    "sourceLabel": "U.S. Supreme Court, Lee v. Weisman",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep505/usrep505577/usrep505577.pdf#page=1"
+  },
+  {
     "year": 1993,
     "title": "Congress enacts the Religious Freedom Restoration Act",
     "tradition": "Religious freedom",
     "summary": "The Religious Freedom Restoration Act became law on November 16. It established a legal standard for substantial government burdens on religious exercise and provided for people to raise a claim or defense under the act.",
     "sourceLabel": "United States Statutes at Large, Public Law 103–141",
     "sourceUrl": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1488.pdf"
+  },
+  {
+    "year": 1993,
+    "title": "Faith leaders endorse a global ethic at the Chicago Parliament",
+    "tradition": "Interfaith",
+    "summary": "A century after the first World’s Parliament of Religions in Chicago, participants return to the city. An assembly of 250 religious and spiritual leaders endorses Towards a Global Ethic. The declaration sets out shared commitments that include nonviolence, fairness, tolerance and equal rights for women and men.",
+    "sourceLabel": "Parliament of the World’s Religions, 1993 Chicago convening",
+    "sourceUrl": "https://parliamentofreligions.org/parliament/1993-chicago/"
   },
   {
     "year": 1994,
@@ -2368,12 +2592,28 @@
     "sourceUrl": "https://www.law.cornell.edu/uscode/text/42/1996a"
   },
   {
+    "year": 1994,
+    "title": "Chabad-Lubavitch mourns Rabbi Menachem Mendel Schneerson",
+    "tradition": "Judaism",
+    "summary": "Rabbi Menachem Mendel Schneerson dies on June 12 after leading Chabad-Lubavitch from Brooklyn for more than four decades. During his tenure, he sends emissaries to build centers of Jewish learning and observance. His death marks a transition for a movement whose reach extends well beyond Crown Heights.",
+    "sourceLabel": "Jewish Telegraphic Agency, archival coverage of Rabbi Schneerson’s death",
+    "sourceUrl": "https://www.jta.org/2014/06/12/culture/from-the-archive-mourning-the-rebbe-under-overcast-skies"
+  },
+  {
     "year": 1995,
     "title": "The Nation of Islam helps organize the Million Man March",
     "tradition": "Islam",
     "summary": "On October 16, crowds gather on the National Mall in Washington, D.C., for the Million Man March. Nation of Islam leader Louis Farrakhan calls for the gathering, which frames personal responsibility and reconciliation among Black men as a day of atonement.",
     "sourceLabel": "PBS, This Far by Faith, The Million Man March",
     "sourceUrl": "https://www.pbs.org/thisfarbyfaith/journey_5/p_6.html"
+  },
+  {
+    "year": 1995,
+    "title": "Oklahoma City holds a prayer service after the bombing",
+    "tradition": "Interfaith",
+    "summary": "On April 23, mourners gather in Oklahoma City for a prayer service honoring the people killed or injured in the bombing of the federal building. The service welcomes people of different faiths. The Rev. Billy Graham participates, and President Bill Clinton speaks to families and survivors.",
+    "sourceLabel": "Clinton White House archive, A Time of Healing prayer service",
+    "sourceUrl": "https://clintonwhitehouse4.archives.gov/WH/EOP/OP/html/okla.html"
   },
   {
     "year": 1996,
@@ -2384,12 +2624,28 @@
     "sourceUrl": "https://tricycle.org/magazine/conferences-second-gethsemani-encounter/"
   },
   {
+    "year": 1996,
+    "title": "Sikh volunteers organize to improve public understanding of their faith",
+    "tradition": "Sikhism",
+    "summary": "Sikh volunteers establish the Sikh Mediawatch and Resource Task Force to track media portrayals and educate the public. The organization later becomes the Sikh American Legal Defense and Education Fund. It expands its work to include religious accommodation and civil rights advocacy.",
+    "sourceLabel": "Sikh American Legal Defense and Education Fund, organization history",
+    "sourceUrl": "https://saldef.org/our-history/"
+  },
+  {
     "year": 1997,
     "title": "A Texas church dispute narrows a federal religious freedom law",
     "tradition": "Religious freedom",
     "summary": "Officials in Boerne, Texas, cite historic preservation rules when they deny a permit to enlarge a Catholic church. On June 25, in City of Boerne v. Flores, the Supreme Court rules that Congress exceeded its authority by imposing the Religious Freedom Restoration Act’s requirements on state and local governments.",
     "sourceLabel": "U.S. Supreme Court, City of Boerne v. Flores",
     "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep521/usrep521507/usrep521507.pdf#page=1"
+  },
+  {
+    "year": 1997,
+    "title": "Promise Keepers gather for prayer on the National Mall",
+    "tradition": "Protestant Christianity",
+    "summary": "On October 4, the evangelical men’s movement Promise Keepers holds its Stand in the Gap gathering on the National Mall in Washington, D.C. The program includes congregational worship, extended prayer and a session on race and the church.",
+    "sourceLabel": "The Washington Post, program for the Stand in the Gap gathering",
+    "sourceUrl": "https://www.washingtonpost.com/archive/local/1997/10/04/promise-keepers-events/ac337d58-d52c-4c55-98c2-001a583a4d0c/"
   },
   {
     "year": 1998,
@@ -2400,12 +2656,28 @@
     "sourceUrl": "https://zah.org/about-us/"
   },
   {
+    "year": 1998,
+    "title": "The United States makes religious freedom part of its foreign policy reporting",
+    "tradition": "Religious freedom",
+    "summary": "On October 27, the International Religious Freedom Act becomes law. It establishes a State Department office and ambassador for international religious freedom, along with an independent commission. The law also calls for an annual report on religious freedom abroad.",
+    "sourceLabel": "U.S. Commission on International Religious Freedom, first annual report",
+    "sourceUrl": "https://www.uscirf.gov/sites/default/files/2021-04/2000%20Annual%20Report.pdf#page=13"
+  },
+  {
     "year": 1999,
     "title": "Wiccan worship at Fort Hood sparks a national debate",
     "tradition": "Wicca",
     "summary": "When news coverage brings attention to Wiccan soldiers gathering at Fort Hood, Texas, some religious leaders and a member of Congress object. Army officials had recognized the Fort Hood Open Circle in 1997. They defend the soldiers’ ability to practice their faith under the same rules as other religious groups.",
     "sourceLabel": "The Washington Post, reporting on the Fort Hood Open Circle",
     "sourceUrl": "https://www.washingtonpost.com/archive/politics/1999/06/08/an-army-controversy-should-the-witches-be-welcome-flap-over-wiccans-tests-militarys-religious-tolerance/3df01886-7539-4c7b-bbab-331f8156904c/"
+  },
+  {
+    "year": 1999,
+    "title": "U.S. Lutherans and Catholics take up an agreement on salvation",
+    "tradition": "Interfaith",
+    "summary": "On October 31, the Roman Catholic Church and member churches of the Lutheran World Federation formally receive a joint declaration on justification, the question of how people come into right relationship with God. The agreement becomes part of a longstanding dialogue between Lutherans and Catholics in the United States.",
+    "sourceLabel": "U.S. Lutheran–Roman Catholic Dialogue, The Hope of Eternal Life",
+    "sourceUrl": "https://www.usccb.org/resources/The-Hope-of-Eternal-Life1.pdf#page=3"
   },
   {
     "year": 2000,
@@ -2416,12 +2688,28 @@
     "sourceUrl": "https://www.govinfo.gov/content/pkg/PLAW-106publ274/pdf/PLAW-106publ274.pdf"
   },
   {
+    "year": 2000,
+    "title": "An international interfaith network signs its charter in Pittsburgh",
+    "tradition": "Interfaith",
+    "summary": "In June, participants sign the United Religions Initiative charter in Pittsburgh. Religious and spiritual communities have spent several years drafting it together. The initiative organizes around local Cooperation Circles, where people from different traditions work on shared concerns.",
+    "sourceLabel": "United Religions Initiative, History and Charter",
+    "sourceUrl": "https://www.uri.org/who-we-are/History-and-Charter"
+  },
+  {
     "year": 2001,
     "title": "September 11 and religious minority communities",
     "tradition": "Islam",
     "summary": "The September 11 attacks intensify suspicion and violence against Muslim Americans and people perceived as Muslim. Interfaith support and civil rights organizing also grow. The murder of Sikh American Balbir Singh Sodhi illustrates how racialized hostility can target people whose actual religion is different.",
     "sourceLabel": "Harvard Pluralism Project",
     "sourceUrl": "https://pluralism.org/islam-in-america-post-911"
+  },
+  {
+    "year": 2001,
+    "title": "Soka University opens a Buddhist-inspired campus in California",
+    "tradition": "Buddhism",
+    "summary": "On May 3, Soka University of America opens its liberal arts campus in Aliso Viejo. Its first undergraduate class brings students from eighteen countries and eighteen U.S. states. The school traces its approach to education to Tsunesaburo Makiguchi, a Japanese educator and Buddhist leader.",
+    "sourceLabel": "Soka University of America, institutional history",
+    "sourceUrl": "https://www.soka.edu/about/proud-heritage"
   },
   {
     "year": 2002,
@@ -2432,12 +2720,28 @@
     "sourceUrl": "https://www.usccb.org/topics/catholic-safeguards/dallas-charter"
   },
   {
+    "year": 2002,
+    "title": "Eboo Patel starts Interfaith Youth Core in Chicago",
+    "tradition": "Interfaith",
+    "summary": "Eboo Patel establishes Interfaith Youth Core in Chicago’s Albany Park neighborhood. The organization brings young people of different religious backgrounds together through service. It grows from a local effort into a network that works with college campuses and community organizations.",
+    "sourceLabel": "The Interfaith Observer, profile of Eboo Patel and Interfaith Youth Core",
+    "sourceUrl": "https://www.theinterfaithobserver.org/journal-articles/2012/3/15/eboo-patel-spokesperson-in-the-making.html"
+  },
+  {
     "year": 2003,
     "title": "The Episcopal Church consecrates Gene Robinson",
     "tradition": "Christianity",
     "summary": "On November 2, bishops consecrate Gene Robinson in Durham, New Hampshire. He becomes the Episcopal Church’s first openly gay bishop. Church leaders and members in the United States and abroad disagree over the decision, making it a point of debate across the Anglican Communion.",
     "sourceLabel": "Episcopal News Service, reporting from Robinson’s consecration",
     "sourceUrl": "https://digitalarchives.episcopalarchives.org/cgi-bin/ENS/ENSpress_release.pl?pr_number=031102-2-A"
+  },
+  {
+    "year": 2003,
+    "title": "Congress protects Pueblo of Sandia access to sacred mountain land",
+    "tradition": "Indigenous traditions",
+    "summary": "On February 20, Congress establishes the T’uf Shur Bien Preservation Trust Area within New Mexico’s Cibola National Forest. The law protects the Pueblo of Sandia’s access for traditional and cultural uses in a part of the Sandia Mountains that the Pueblo regards as sacred.",
+    "sourceLabel": "United States Code, T’uf Shur Bien Preservation Trust Area Act",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2009-title16/pdf/USCODE-2009-title16-chap2-subchapI-sec539m-1.pdf#page=2"
   },
   {
     "year": 2004,
@@ -2448,12 +2752,28 @@
     "sourceUrl": "https://www.chron.com/news/houston-texas/article/New-Hindu-temple-is-dedicated-in-Stafford-1659580.php"
   },
   {
+    "year": 2004,
+    "title": "A Boston church holds legally recognized same-sex weddings",
+    "tradition": "Unitarian Universalism",
+    "summary": "As Massachusetts begins legally recognizing same-sex marriages, the Rev. Kim K. Crawford Harvie marries David Wilson and Robert Compton at Arlington Street Church in Boston. Three days later, the Unitarian Universalist congregation hosts a day of weddings for fifty-five couples.",
+    "sourceLabel": "Arlington Street Church, congregation history",
+    "sourceUrl": "https://arlingtonstreet.org/about/history/"
+  },
+  {
     "year": 2005,
     "title": "Amina Wadud leads Friday prayers in Manhattan",
     "tradition": "Islam",
     "summary": "On March 18, scholar Amina Wadud leads Muslim Friday prayers for women and men at Synod House, part of the Episcopal Cathedral of St. John the Divine. The service draws attention to a debate among American Muslims over who may lead congregational prayer.",
     "sourceLabel": "Harvard Pluralism Project Archive, Amina Wadud",
     "sourceUrl": "https://pluralismarchive.hsites.harvard.edu/amina-wadud-2005"
+  },
+  {
+    "year": 2005,
+    "title": "A federal court blocks a Pennsylvania district’s intelligent design policy",
+    "tradition": "Religious freedom",
+    "summary": "On December 20, a federal judge rules against the Dover Area School District’s policy requiring ninth-grade biology students to hear a statement about intelligent design. In Kitzmiller v. Dover, the judge finds that the policy promotes a religious view in a public school and violates the Establishment Clause.",
+    "sourceLabel": "U.S. District Court, Kitzmiller v. Dover Area School District",
+    "sourceUrl": "https://www.pamd.uscourts.gov/sites/pamd/files/kitzmiller_342.pdf"
   },
   {
     "year": 2006,
@@ -2464,12 +2784,28 @@
     "sourceUrl": "https://guides.loc.gov/jewish-american-heritage-month/history-overview"
   },
   {
+    "year": 2006,
+    "title": "Jōdo Shinshū Buddhists open an education center in Berkeley",
+    "tradition": "Buddhism",
+    "summary": "The Buddhist Churches of America opens the Jōdo Shinshū Center in Berkeley, California. The center brings together the Institute of Buddhist Studies and programs for the wider community. It gives the Japanese Pure Land tradition a permanent home for classes, scholarship and gatherings.",
+    "sourceLabel": "Buddhist Churches of America, Jodo Shinshu Center",
+    "sourceUrl": "https://www.buddhistchurchesofamerica.org/jodo-shinshu-center"
+  },
+  {
     "year": 2007,
     "title": "Keith Ellison becomes the first Muslim member of Congress",
     "tradition": "Islam",
     "summary": "Keith Ellison of Minnesota began serving in the House in January. During his ceremonial swearing-in, he used a copy of the Quran that had belonged to Thomas Jefferson and is held by the Library of Congress.",
     "sourceLabel": "Library of Congress, account of Thomas Jefferson’s Quran",
     "sourceUrl": "https://blogs.loc.gov/loc/2021/10/thomas-jeffersons-quran-at-the-world-expo-in-dubai/"
+  },
+  {
+    "year": 2007,
+    "title": "Veterans Affairs adds the Wiccan pentacle to its headstone emblems",
+    "tradition": "Wicca",
+    "summary": "On April 23, the Department of Veterans Affairs agrees to allow the Wiccan pentacle on government-provided headstones. The agreement follows lawsuits brought on behalf of veterans’ families and Wiccan groups. Families can now request the emblem to reflect a veteran’s faith.",
+    "sourceLabel": "American Civil Liberties Union, announcement of the headstone settlement",
+    "sourceUrl": "https://www.aclu.org/press-releases/veterans-win-right-post-religious-symbol-headstones"
   },
   {
     "year": 2008,
@@ -2480,12 +2816,28 @@
     "sourceUrl": "https://www.pewresearch.org/2008/02/25/the-us-religious-landscape-survey-reveals-a-fluid-and-diverse-pattern-of-faith/"
   },
   {
+    "year": 2008,
+    "title": "Pope Benedict XVI meets survivors of clergy abuse in Washington",
+    "tradition": "Catholicism",
+    "summary": "On April 17, Pope Benedict XVI meets a small group of survivors of clergy sexual abuse at the Vatican’s diplomatic residence in Washington, D.C. Boston Cardinal Seán O’Malley accompanies them. Benedict prays with the group and listens to their accounts during his visit to the United States.",
+    "sourceLabel": "Holy See Press Office, account of the April 17 meeting",
+    "sourceUrl": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2008/04/17/0255/00607.pdf#page=1"
+  },
+  {
     "year": 2009,
     "title": "The Army grants religious accommodations to two Sikh officers",
     "tradition": "Sikhism",
     "summary": "The U.S. Army grants individual accommodations to Captain Kamaljeet Singh Kalsi, a physician, and Captain Tejdeep Singh Rattan, a dentist. Both can serve while wearing a turban and keeping uncut hair and a beard, articles of their Sikh faith. Sikh organizations and members of Congress had urged the Army to act.",
     "sourceLabel": "U.S. Army, account of Kalsi’s and Rattan’s accommodations",
     "sourceUrl": "https://www.army.mil/article/44944/second_sikh_doctor_allowed_to_wear_articles_of_faith_enlisted_soldier_in_training"
+  },
+  {
+    "year": 2009,
+    "title": "Alysa Stanton becomes the first African American woman rabbi",
+    "tradition": "Judaism",
+    "summary": "On June 6, Hebrew Union College–Jewish Institute of Religion ordains Alysa Stanton in Cincinnati. Stanton, who has worked as a psychotherapist, becomes the first African American woman ordained a rabbi. She takes a post at Congregation Bayt Shalom in Greenville, North Carolina.",
+    "sourceLabel": "Hebrew Union College, profile of Rabbi Alysa Stanton",
+    "sourceUrl": "https://huc.edu/news/breaking-barriers-building-legacies-celebrating-hebrew-union-colleges-trailblazing-women-for-womens-history-month/"
   },
   {
     "year": 2010,
@@ -2496,12 +2848,28 @@
     "sourceUrl": "https://council.nyc.gov/press/2010/08/03/993/"
   },
   {
+    "year": 2010,
+    "title": "A museum of American Jewish history opens on Independence Mall",
+    "tradition": "Judaism",
+    "summary": "In November, the National Museum of American Jewish History opens its new building near Independence Hall in Philadelphia. Previously housed next to Congregation Mikveh Israel, the museum now has room for exhibits on immigration, worship, and how Jewish communities have made a life in the United States.",
+    "sourceLabel": "Jewish Telegraphic Agency, coverage of the museum opening",
+    "sourceUrl": "https://www.jta.org/2010/11/16/united-states/philly-museum-opens-with-stars-speeches-and-plenty-of-american-nostalgia"
+  },
+  {
     "year": 2011,
     "title": "Tibetan Buddhists gather for Kalachakra teachings in Washington",
     "tradition": "Buddhism",
     "summary": "The Capital Area Tibetan Association brings the Dalai Lama to Washington, D.C., for a gathering centered on the Kalachakra, a Tibetan Buddhist teaching and ceremony. On July 9, he speaks about inner peace on the Capitol’s West Lawn after monks from Namgyal Monastery offer prayers.",
     "sourceLabel": "Office of the Dalai Lama, report on the Washington peace gathering",
     "sourceUrl": "https://www.dalailama.com/news/2011/his-holiness-emphasizes-importance-of-inner-peace-at-public-talk-near-us-capitol"
+  },
+  {
+    "year": 2011,
+    "title": "Presbyterians change national ordination standards",
+    "tradition": "Presbyterian Christianity",
+    "summary": "On July 10, a Presbyterian Church (U.S.A.) amendment changes ordination standards that had required fidelity in a marriage between a man and a woman or chastity in singleness. Local ordaining bodies assess individual candidates under the revised rules, opening clergy and other ordained roles to openly gay and lesbian Presbyterians.",
+    "sourceLabel": "Presbyterian Church (U.S.A.), Amendment 10-A and ordination standards",
+    "sourceUrl": "https://www.pcusa.org/sites/default/files/10a-faq.pdf#page=1"
   },
   {
     "year": 2012,
@@ -2512,12 +2880,28 @@
     "sourceUrl": "https://www.justice.gov/archives/opa/blog/visit-oak-creek"
   },
   {
+    "year": 2012,
+    "title": "The Catholic Church canonizes Kateri Tekakwitha",
+    "tradition": "Catholicism",
+    "summary": "On October 21, Pope Benedict XVI canonizes Kateri Tekakwitha. Born in what is now New York to a Mohawk father and a Christian Algonquin mother, she is baptized as a young adult. She spends her final years at a Christian Indigenous community near present-day Montréal.",
+    "sourceLabel": "Holy See Press Office, October 21 canonization homily",
+    "sourceUrl": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2012/10/21/0597/01359.html"
+  },
+  {
     "year": 2013,
     "title": "Tulsi Gabbard becomes the first Hindu member of Congress",
     "tradition": "Hinduism",
     "summary": "Tulsi Gabbard of Hawaiʻi entered the House with the 113th Congress. She chose her copy of the Bhagavad Gita for her swearing-in ceremony.",
     "sourceLabel": "U.S. House of Representatives, Asian and Pacific Islander Americans in Congress, pp. 545–547",
     "sourceUrl": "https://www.govinfo.gov/content/pkg/GPO-CDOC-108hdoc226/pdf/GPO-CDOC-108hdoc226-3.pdf"
+  },
+  {
+    "year": 2013,
+    "title": "Yeshivat Maharat ordains its first graduating class",
+    "tradition": "Judaism",
+    "summary": "On June 16, three women graduate from Yeshivat Maharat in New York City and are ordained to serve as Orthodox Jewish clergy. They have studied Jewish law and trained in pastoral leadership. The ceremony gives some Orthodox congregations a new way to bring trained women into clergy roles.",
+    "sourceLabel": "Yeshivat Maharat, institutional history",
+    "sourceUrl": "https://yeshivatmaharat.org/about/history/"
   },
   {
     "year": 2014,
@@ -2528,12 +2912,28 @@
     "sourceUrl": "https://www.supremecourt.gov/opinions/boundvolumes/573BV.pdf#page=725"
   },
   {
+    "year": 2014,
+    "title": "Georgetown appoints its first Hindu chaplain",
+    "tradition": "Hinduism",
+    "summary": "In October, Pratima Dharm joins Georgetown University as its first Hindu chaplain. She comes to the Jesuit university after serving as the U.S. Army’s first Hindu chaplain. At Georgetown she leads the Hindu ministry and supports students in their religious practice on campus.",
+    "sourceLabel": "Georgetown University, announcement of Pratima Dharm’s appointment",
+    "sourceUrl": "https://www.georgetown.edu/news/former-army-chaplain-now-heads-hindu-ministry-at-georgetown/"
+  },
+  {
     "year": 2015,
     "title": "Pope Francis addresses a joint meeting of Congress",
     "tradition": "Christianity",
     "summary": "On September 24, Francis became the first pope to address a joint meeting of the U.S. Congress. He spoke about the role of religious communities in public life and drew on the examples of Abraham Lincoln, Martin Luther King Jr., Dorothy Day, and Thomas Merton.",
     "sourceLabel": "The Holy See, transcript of the address to the U.S. Congress",
     "sourceUrl": "https://www.vatican.va/content/francesco/en/speeches/2015/september/documents/papa-francesco_20150924_usa-us-congress.html"
+  },
+  {
+    "year": 2015,
+    "title": "Mother Emanuel AME Church mourns nine people killed at Bible study",
+    "tradition": "Protestant Christianity",
+    "summary": "On June 17, nine people are killed during Bible study at Mother Emanuel AME Church in Charleston, South Carolina. At the June 26 funeral for the church’s pastor, the Rev. Clementa Pinckney, President Barack Obama speaks about the Black church’s role in public life and leads mourners in Amazing Grace.",
+    "sourceLabel": "Obama White House archive, eulogy for the Rev. Clementa Pinckney",
+    "sourceUrl": "https://obamawhitehouse.archives.gov/the-press-office/2015/06/26/remarks-president-eulogy-honorable-reverend-clementa-pinckney/"
   },
   {
     "year": 2016,
@@ -2544,12 +2944,28 @@
     "sourceUrl": "https://tribalcollegejournal.org/ron-his-horse-is-thunder-speaks-out-on-standing-rock/"
   },
   {
+    "year": 2016,
+    "title": "Zoroastrians open a new Dar-e-Mehr in Pomona",
+    "tradition": "Zoroastrianism",
+    "summary": "On March 26, the New York-area Zoroastrian community inaugurates its new Dar-e-Mehr in Pomona, New York. The building provides a larger place for worship and community programs than the center in New Rochelle. Local leaders describe it as a place for younger generations to learn and carry on the faith.",
+    "sourceLabel": "Zoroastrian Association of Greater New York, history of the Dar-e-Mehr",
+    "sourceUrl": "https://zagny.org/history-of-zagny/"
+  },
+  {
     "year": 2017,
     "title": "Unitarian Universalists elect their first woman president",
     "tradition": "Other traditions",
     "summary": "Delegates to the Unitarian Universalist Association’s General Assembly in New Orleans elected the Rev. Susan Frederick-Gray president on June 24. She was the first woman elected to lead the association.",
     "sourceLabel": "Unitarian Universalists for Social Justice, report from the 2017 General Assembly",
     "sourceUrl": "https://uusj.net/wp1/roundup-general-assembly-ga-2017-june-21-25-new-orleans-la/"
+  },
+  {
+    "year": 2017,
+    "title": "The Army makes religious uniform accommodations easier to obtain",
+    "tradition": "Religious freedom",
+    "summary": "A January 3 Army directive lets brigade commanders approve certain religious accommodations, including turbans, hijabs and beards. Previously, requests went to the Pentagon. Approved accommodations generally stay with soldiers when they move between assignments.",
+    "sourceLabel": "U.S. Army, report on its January 2017 uniform directive",
+    "sourceUrl": "https://www.army.mil/article/181080/turbans_beards_dreadlocks_now_permissible_for_some_soldiers"
   },
   {
     "year": 2018,
@@ -2560,12 +2976,28 @@
     "sourceUrl": "https://www.heinzhistorycenter.org/research/rauh-jewish-history-program-archives/digital-resources/"
   },
   {
+    "year": 2018,
+    "title": "U.S. Catholic bishops approve a pastoral letter against racism",
+    "tradition": "Catholicism",
+    "summary": "On November 14, U.S. Catholic bishops meeting in Baltimore approve Open Wide Our Hearts. The letter addresses racism in American society and within the church. It calls on Catholics and their institutions to listen to people affected by racism, teach about it and take action against it.",
+    "sourceLabel": "U.S. Conference of Catholic Bishops, study guide for Open Wide Our Hearts",
+    "sourceUrl": "https://www.usccb.org/issues-and-action/human-life-and-dignity/racism/upload/study-guide-open-wide-hearts-final_0.pdf#page=1"
+  },
+  {
     "year": 2019,
     "title": "Latter-day Saints change baptism rules for children of LGBT parents",
     "tradition": "Latter-day Saints",
     "summary": "On April 4, the Church of Jesus Christ of Latter-day Saints announces that children with lesbian, gay, bisexual or transgender parents can be baptized without special approval from the First Presidency. Custodial parents must give permission and understand the teachings and commitments involved.",
     "sourceLabel": "Church of Jesus Christ of Latter-day Saints, April 2019 announcement",
     "sourceUrl": "https://newsroom.churchofjesuschrist.org/article/first-presidency-messages-general-conference-leadership-session-april-2019"
+  },
+  {
+    "year": 2019,
+    "title": "The Satanic Temple receives federal tax-exempt status",
+    "tradition": "Other traditions",
+    "summary": "In April, The Satanic Temple announces that the IRS has recognized it as a tax-exempt church. The Salem, Massachusetts, group uses Satan as a symbol and advocates for equal treatment of religious groups in public institutions.",
+    "sourceLabel": "GBH News, interview about The Satanic Temple’s IRS recognition",
+    "sourceUrl": "https://www.wgbh.org/news/local/2019-04-30/salems-satanic-temple-gets-irs-recognition"
   },
   {
     "year": 2020,
@@ -2576,12 +3008,28 @@
     "sourceUrl": "https://www.pewresearch.org/religious-landscape-study/2020/08/07/attending-and-watching-religious-services-in-the-age-of-the-coronavirus/"
   },
   {
+    "year": 2020,
+    "title": "Wilton Gregory becomes the first African American Catholic cardinal",
+    "tradition": "Catholicism",
+    "summary": "On November 28, Pope Francis elevates Wilton Gregory to the College of Cardinals. Gregory is serving as archbishop of Washington, D.C., and previously led the U.S. Conference of Catholic Bishops. He is the first African American cardinal in the Catholic Church.",
+    "sourceLabel": "Archdiocese of Washington, biography of Cardinal Wilton Gregory",
+    "sourceUrl": "https://adw.org/about-us/who-we-are/cardinal-gregory/"
+  },
+  {
     "year": 2021,
     "title": "The Interior Department launches a review of federal Indian boarding schools",
     "tradition": "Indigenous traditions",
     "summary": "On June 22, Interior Secretary Deb Haaland announces the Federal Indian Boarding School Initiative. It examines a system that separated Native children from their families and pressured them to give up their languages, identities and beliefs. The review includes locating school records and identifying possible burial sites.",
     "sourceLabel": "U.S. Department of the Interior, announcement of the boarding school initiative",
     "sourceUrl": "https://www.doi.gov/node/37844"
+  },
+  {
+    "year": 2021,
+    "title": "Zahid Quraishi becomes the first Muslim American federal district judge",
+    "tradition": "Islam",
+    "summary": "Zahid Quraishi receives his commission as a U.S. district judge for New Jersey on June 23. He had served as a federal magistrate judge. The appointment makes him the first Muslim American to hold a federal district judgeship under Article III of the U.S. Constitution.",
+    "sourceLabel": "Administrative Office of the U.S. Courts, judicial milestones profile",
+    "sourceUrl": "https://www.uscourts.gov/about-federal-courts/about-federal-judges/judicial-milestones/zahid-n-quraishi"
   },
   {
     "year": 2022,
@@ -2592,12 +3040,28 @@
     "sourceUrl": "https://www.supremecourt.gov/opinions/21pdf/21-418_i425.pdf"
   },
   {
+    "year": 2022,
+    "title": "The Global Methodist Church launches as a new denomination",
+    "tradition": "Protestant Christianity",
+    "summary": "On May 1, the Global Methodist Church launches as an independent Wesleyan denomination. It emerges from disputes over United Methodist rules on same-sex weddings and the ordination of clergy in same-sex relationships. It begins receiving congregations that leave The United Methodist Church.",
+    "sourceLabel": "Global Methodist Church, formation and launch",
+    "sourceUrl": "https://www.globalmethodist.org/launch-information"
+  },
+  {
     "year": 2023,
     "title": "The Parliament of the World’s Religions returns to Chicago",
     "tradition": "Interfaith",
     "summary": "From August 14 to 18, the Parliament of the World’s Religions convenes at McCormick Place, 130 years after its first gathering in Chicago. Faith leaders and other participants bring their traditions into discussions of human rights, religious freedom and environmental responsibility.",
     "sourceLabel": "Parliament of the World’s Religions, 2023 annual report",
     "sourceUrl": "https://parliamentofreligions.org/wp-content/uploads/2024/06/2023-Annual-Report-1.pdf#page=4"
+  },
+  {
+    "year": 2023,
+    "title": "A Swaminarayan Hindu temple is dedicated in New Jersey",
+    "tradition": "Hinduism",
+    "summary": "On October 8, Mahant Swami Maharaj leads the dedication of BAPS Swaminarayan Akshardham in Robbinsville, New Jersey. Volunteers help build the complex and take part in the celebrations. The central temple gives the Swaminarayan community a new place for worship, pilgrimage and public gatherings.",
+    "sourceLabel": "Swaminarayan Bliss, first anniversary of the Akshardham dedication",
+    "sourceUrl": "https://download.baps.org/Data/Sites/1/Media/Otherfiles/Bliss_Sept_Oct__2024.pdf#page=25"
   },
   {
     "year": 2024,
@@ -2608,6 +3072,14 @@
     "sourceUrl": "https://www.umnews.org/news/40-year-ban-on-gay-clergy-struck-down"
   },
   {
+    "year": 2024,
+    "title": "Indianapolis hosts the first National Eucharistic Congress since 1941",
+    "tradition": "Catholicism",
+    "summary": "From July 17 to 21, Catholics gather in Indianapolis for Mass, Eucharistic adoration and a procession through downtown. The congress is part of the U.S. church’s National Eucharistic Revival, which encourages Catholics to renew their understanding and practice of the Eucharist.",
+    "sourceLabel": "National Eucharistic Congress, history of the congresses",
+    "sourceUrl": "https://eucharisticcongress.org/congress-legacy/"
+  },
+  {
     "year": 2025,
     "title": "A new Religious Landscape Study is published",
     "tradition": "Other traditions",
@@ -2616,11 +3088,27 @@
     "sourceUrl": "https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/"
   },
   {
+    "year": 2025,
+    "title": "Cardinals elect the first pope born in the United States",
+    "tradition": "Catholicism",
+    "summary": "On May 8, cardinals elect Robert Francis Prevost, who takes the name Leo XIV. He is a Chicago-born Augustinian who spent years ministering in Peru and later led the Vatican office responsible for bishops. He becomes the first pope born in the United States.",
+    "sourceLabel": "Vatican News, biography of Pope Leo XIV",
+    "sourceUrl": "https://www.vaticannews.va/en/pope/news/2025-05/biography-of-robert-francis-prevost-pope-leo-xiv.html"
+  },
+  {
     "year": 2026,
     "title": "A report examines Christian nationalism by state",
     "tradition": "Christianity",
     "summary": "PRRI publishes a report based on its 2025 American Values Atlas. The study measures agreement with statements connecting Christianity, national identity and government. Its categories describe a survey instrument and should not be treated as denominations, church attendance or a synonym for Christian identity.",
     "sourceLabel": "Public Religion Research Institute",
     "sourceUrl": "https://prri.org/research/mapping-christian-nationalism-across-the-50-states-insights-from-prris-2025-american-values-atlas/"
+  },
+  {
+    "year": 2026,
+    "title": "Buddhist monks bring the Walk for Peace to Washington",
+    "tradition": "Buddhism",
+    "summary": "In February, Theravada Buddhist monks reach Washington, D.C., after walking about 2,300 miles from Fort Worth, Texas. At George Washington University, they chant a blessing and lead a public meditation. Local clergy and a campus interfaith center help welcome the group.",
+    "sourceLabel": "George Washington University, report on the Walk for Peace",
+    "sourceUrl": "https://gwtoday.gwu.edu/gw-welcomes-walk-peace"
   }
 ]
