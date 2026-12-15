@@ -12200,6 +12200,14 @@
     "sourceUrl": "https://www.christies.com/en/lot/lot-4531509"
   },
   {
+    "year": 1700,
+    "title": "Jesuit Paul du Ru keeps a journal on the lower Mississippi",
+    "tradition": "Catholicism",
+    "summary": "Du Ru travels with Pierre Le Moyne d’Iberville from the Gulf Coast into the lower Mississippi Valley. His journal records encounters with Indigenous communities from the perspective of a Catholic priest accompanying the French expedition.",
+    "sourceLabel": "Newberry Library, Paul du Ru’s 1700 Travel Journal",
+    "sourceUrl": "https://collections.newberry.org/archive/-2KXJ8ZS7P6OH2.html"
+  },
+  {
     "year": 1701,
     "title": "Pennsylvania’s Charter of Privileges sets terms for religious liberty",
     "tradition": "Religious freedom",
@@ -12246,6 +12254,14 @@
     "summary": "Itinerant minister John Richardson preaches on Nantucket. Mary Coffin Starbuck takes an interest in Quakerism after hearing him, several years before she helps organize the island’s monthly meeting.",
     "sourceLabel": "Nantucket Cultural District, Quaker Meeting House",
     "sourceUrl": "https://nantucketculturaldistrict.org/organization/quaker-meeting-house/"
+  },
+  {
+    "year": 1701,
+    "title": "A Welsh Baptist congregation crosses the Atlantic together",
+    "tradition": "Protestant Christianity",
+    "summary": "Baptists organize a congregation in Wales and arrive in Philadelphia that September with their minister. They worship in the area before moving to the Welsh Tract near Iron Hill in present-day Delaware.",
+    "sourceLabel": "Delaware Public Archives, Inventory of the Church Archives of Delaware",
+    "sourceUrl": "https://archivesfiles.delaware.gov/markers/pdfs/NCC-040-05.pdf#page=2"
   },
   {
     "year": 1702,
@@ -12296,6 +12312,14 @@
     "sourceUrl": "https://westjerseyhistory.org/books/smith/smith13.htm"
   },
   {
+    "year": 1702,
+    "title": "Plymouth Friends ask to hold worship closer to home",
+    "tradition": "Protestant Christianity",
+    "summary": "Friends living across the Schuylkill ask Haverford Monthly Meeting to approve Sunday worship at Hugh Jones’s home and meetings in other households during the week. The request gives a glimpse of how a new Quaker meeting begins before it has a building.",
+    "sourceLabel": "Friends Journal, Early Records of Plymouth Friends Meeting",
+    "sourceUrl": "https://friendsjournal.s3.us-east-1.amazonaws.com/friendsjournal/wp-content/uploads/emember/downloads/1977/HC12-50628.pdf#page=21"
+  },
+  {
     "year": 1703,
     "title": "Anglicans lay the cornerstone of Old St. Mary’s in Burlington",
     "tradition": "Protestant Christianity",
@@ -12342,6 +12366,14 @@
     "summary": "The Kaskaskia move their settlement to the Mississippi River, and Jesuit Pierre-Gabriel Marest continues his ministry there. The new location ties the mission to a growing French and Indigenous community in the Illinois Country.",
     "sourceLabel": "Dictionary of Canadian Biography, Pierre-Gabriel Marest",
     "sourceUrl": "https://www.biographi.ca/en/bio/marest_pierre_gabriel_2E.html"
+  },
+  {
+    "year": 1703,
+    "title": "Québec’s bishop establishes a Catholic parish at Mobile",
+    "tradition": "Catholicism",
+    "summary": "Bishop Saint-Vallier authorizes a parish at Fort Louis de la Mobile, then the capital of French Louisiana. The parish provides a base for Catholic worship and pastoral care on the Gulf Coast.",
+    "sourceLabel": "Encyclopedia of Alabama, Archdiocese of Mobile",
+    "sourceUrl": "https://encyclopediaofalabama.org/article/archdiocese-of-mobile/"
   },
   {
     "year": 1704,
@@ -12392,6 +12424,14 @@
     "sourceUrl": "https://www.huguenotsocietyofamerica.org/wp-content/uploads/2018/06/HSA_summer2011.pdf#page=3"
   },
   {
+    "year": 1704,
+    "title": "South Carolina makes Anglican conformity a condition of legislative service",
+    "tradition": "Religious freedom",
+    "summary": "The colonial assembly requires its members to conform to Church of England worship. The act places a religious condition on political office in a colony with substantial Protestant dissenting communities.",
+    "sourceLabel": "Library of Congress, Historical Sketch of the Huguenot Congregations of South Carolina",
+    "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/historicalsketch00rave/historicalsketch00rave_bw.pdf#page=24"
+  },
+  {
     "year": 1705,
     "title": "Queen Anne grants farmland to Trinity Church in New York",
     "tradition": "Protestant Christianity",
@@ -12438,6 +12478,14 @@
     "summary": "Connecticut’s General Court separated the Horseneck society from the existing Congregational society in Greenwich. Residents gained a local basis for organizing worship in what became the Second Congregational Church.",
     "sourceLabel": "First Congregational Church of Greenwich, Timeline of Events",
     "sourceUrl": "https://fccog.org/timeline-of-events"
+  },
+  {
+    "year": 1705,
+    "title": "Robert Beverley publishes an account of Indigenous religion in Virginia",
+    "tradition": "Indigenous traditions",
+    "summary": "Beverley’s history devotes a section to the beliefs and practices of Virginia’s Indigenous peoples. Published in London, it gives English readers a description filtered through a colonial landowner’s perspective.",
+    "sourceLabel": "Encyclopedia Virginia, The History and Present State of Virginia",
+    "sourceUrl": "https://encyclopediavirginia.org/951hpr-4f817131b3db52a/"
   },
   {
     "year": 1706,
@@ -12488,6 +12536,14 @@
     "sourceUrl": "https://www.southcarolinapublicradio.org/show/south-carolina-from-a-to-z/2020-02-04/s-is-for-st-andrews-parish"
   },
   {
+    "year": 1706,
+    "title": "Queen Anne disallows South Carolina’s earlier church acts",
+    "tradition": "Religious freedom",
+    "summary": "The Crown overturns the colony’s disputed religious legislation after an appeal to authorities in England. The decision sets aside the requirement that assembly members conform to Anglican worship.",
+    "sourceLabel": "University of Georgia Libraries, Religious Dissent in Colonial South Carolina",
+    "sourceUrl": "https://openscholar.uga.edu/nanna/record/8991/files/gray-white_kathryn_l_201005_phd.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=128"
+  },
+  {
     "year": 1707,
     "title": "A New York jury acquits Francis Makemie after he preaches without a license",
     "tradition": "Religious freedom",
@@ -12534,6 +12590,14 @@
     "summary": "Supporters of Church of England worship in Stratford choose wardens and vestry members. They organize what becomes Christ Church, an early Anglican congregation in a colony dominated by Congregational churches.",
     "sourceLabel": "Episcopal Church in Connecticut Archives, parish histories",
     "sourceUrl": "https://ecct1archives.omeka.net/items/browse?tags=Parish+History"
+  },
+  {
+    "year": 1707,
+    "title": "John Archdale publishes a Quaker account of governing Carolina",
+    "tradition": "Protestant Christianity",
+    "summary": "The former Carolina governor publishes an account of the colony that interprets events through divine providence. His work records a Quaker officeholder’s perspective on a colony divided over religion and government.",
+    "sourceLabel": "University of South Florida Libraries, A New Description of Carolina",
+    "sourceUrl": "https://digitalcommons.usf.edu/envir_publications/86/"
   },
   {
     "year": 1708,
@@ -12584,6 +12648,14 @@
     "sourceUrl": "https://speccoll.cofc.edu/wp-content/uploads/2016/06/Letters-from-the-Clergy-of-the-Anglican-Church-in-SC.pdf"
   },
   {
+    "year": 1708,
+    "title": "Francis Makemie dies after helping organize American Presbyterianism",
+    "tradition": "Protestant Christianity",
+    "summary": "Makemie dies after years of ministry in the colonies, including on the Chesapeake’s Eastern Shore. His work in scattered congregations helped bring Presbyterian ministers together in the first presbytery in Philadelphia.",
+    "sourceLabel": "Francis Makemie Society, History of Francis Makemie",
+    "sourceUrl": "https://francismakemiesociety.org/history.html"
+  },
+  {
     "year": 1709,
     "title": "Daniel Bondet’s Huguenot congregation in New Rochelle adopts Anglican worship",
     "tradition": "Protestant Christianity",
@@ -12630,6 +12702,14 @@
     "summary": "Nathaniel Starbuck deeds land to the Nantucket Meeting for a meetinghouse and burial ground. The gift gives the young Quaker meeting a permanent site as it grows beyond home gatherings.",
     "sourceLabel": "Town of Nantucket, Friends Burial Ground history",
     "sourceUrl": "https://www.nantucket-ma.gov/2570/Quaker-Cemetery-Friends-Burial-Ground"
+  },
+  {
+    "year": 1709,
+    "title": "Queen Anne grants a new charter to St. Mary’s in Burlington",
+    "tradition": "Protestant Christianity",
+    "summary": "The royal charter replaces the congregation’s earlier charter from Governor Cornbury and formally names it St. Mary’s. The action gives the New Jersey Anglican parish recognition from the Crown.",
+    "sourceLabel": "St. Mary’s Church, Parish History",
+    "sourceUrl": "https://www.stmarysburlington.org/history/"
   },
   {
     "year": 1710,
@@ -12680,6 +12760,14 @@
     "sourceUrl": "https://speccoll.cofc.edu/wp-content/uploads/2016/06/Letters-from-the-Clergy-of-the-Anglican-Church-in-SC.pdf#page=110"
   },
   {
+    "year": 1710,
+    "title": "Mansfield organizes the First Church of Christ",
+    "tradition": "Protestant Christianity",
+    "summary": "Residents of Mansfield, Connecticut, organize a church and settle Eleazar Williams as minister. Establishing a local pastorate fulfills an early condition attached to the town’s incorporation.",
+    "sourceLabel": "Mansfield Historical Society, The Congregational Church",
+    "sourceUrl": "https://mansfieldct-history.org/the-congregational-church-mansfield-center/"
+  },
+  {
     "year": 1711,
     "title": "Eusebio Kino dies during a visit to Magdalena",
     "tradition": "Catholicism",
@@ -12726,6 +12814,14 @@
     "summary": "A fire destroys the First Church’s meetinghouse in Boston. The congregation worships in borrowed space while rebuilding, putting its ties to other Congregational churches into practice.",
     "sourceLabel": "Colonial Society of Massachusetts, The Records of the First Church in Boston",
     "sourceUrl": "https://www.colonialsociety.org/node/1066"
+  },
+  {
+    "year": 1711,
+    "title": "William Penn grants a new charter to Philadelphia’s Quaker school",
+    "tradition": "Protestant Christianity",
+    "summary": "Penn grants a third charter to the public school overseen by Philadelphia Friends. It places the school on a lasting institutional footing and helps the Quaker community sustain education across generations.",
+    "sourceLabel": "Friends Journal, Early Quaker Education in Philadelphia",
+    "sourceUrl": "https://friendsjournal.s3.us-east-1.amazonaws.com/friendsjournal/wp-content/uploads/emember/downloads/1964/HC12-50345.pdf#page=10"
   },
   {
     "year": 1712,
@@ -12776,6 +12872,14 @@
     "sourceUrl": "https://palrb.gov/getfile.cfm?file=resources%2Fpreservation-project%2Fstatutesatlarge%2F17001799%2F1712%2F0%2Fact%2F0192.pdf&view=true#page=2"
   },
   {
+    "year": 1712,
+    "title": "Gabriel Marest describes the Kaskaskia mission in a letter",
+    "tradition": "Indigenous traditions",
+    "summary": "Writing from Kaskaskia, Marest describes the Indigenous community and the Jesuits’ work there. The letter records changes in religious life in the Illinois Country as a missionary reported them to his order.",
+    "sourceLabel": "The Jesuit Relations, Gabriel Marest’s Letter of November 9, 1712",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cornell_University_Library_digitization_%28IA_cu31924092207491%29.pdf#page=223"
+  },
+  {
     "year": 1713,
     "title": "The Treaty of Utrecht provides for Catholic worship in ceded Acadia",
     "tradition": "Religious freedom",
@@ -12822,6 +12926,14 @@
     "summary": "John Ensor and his wife deeded Baltimore County land to a trustee for Quaker worship. A meetinghouse rose there by the following year, giving Friends near Jones Falls a regular gathering place.",
     "sourceLabel": "Maryland Historical Magazine, Quaker Meetinghouses",
     "sourceUrl": "https://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000114/pdf/msa_sc_5881_1_114.pdf#page=30"
+  },
+  {
+    "year": 1713,
+    "title": "Boston’s First Church opens its replacement meetinghouse",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation enters its new meetinghouse in May, following the loss of its earlier building in the 1711 fire. It can again worship together in its own space after relying on the help of other Boston churches.",
+    "sourceLabel": "Colonial Society of Massachusetts, Records of the First Church in Boston",
+    "sourceUrl": "https://www.colonialsociety.org/node/1070"
   },
   {
     "year": 1714,
@@ -12872,6 +12984,14 @@
     "sourceUrl": "https://collections.lowermerionhistory.org/home/full-text/contents/merion-friends/"
   },
   {
+    "year": 1714,
+    "title": "Albany Anglicans obtain land for St. Peter’s Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Governor Robert Hunter grants land to the Anglican congregation by letters patent. The grant gives missionary Thomas Barclay and Albany’s Anglicans a site for a permanent church.",
+    "sourceLabel": "The Annals of Albany, St. Peter’s Church Charter Petition",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/The_annals_of_Albany_%28IA_annalsofalbany06unse%29.pdf#page=70"
+  },
+  {
     "year": 1715,
     "title": "Yamasee refugees return to Spanish Florida after war in South Carolina",
     "tradition": "Indigenous traditions",
@@ -12918,6 +13038,14 @@
     "summary": "Pierre Daillé dies while serving Boston’s French Protestant congregation. His ministry links the Huguenot communities of New England with earlier French Reformed congregations in New York.",
     "sourceLabel": "Library of Congress, The Records of Oxford, Massachusetts",
     "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/recordsofoxfordm00free/recordsofoxfordm00free_bw.pdf#page=150"
+  },
+  {
+    "year": 1715,
+    "title": "Mattituck residents secure a site for a meetinghouse",
+    "tradition": "Protestant Christianity",
+    "summary": "Residents of western Southold on Long Island agree to build a meetinghouse, and James Reeve deeds land for it. Their project gives the growing settlement a place to gather closer to home.",
+    "sourceLabel": "Charles Edmiston Craven, A History of Mattituck",
+    "sourceUrl": "https://static1.squarespace.com/static/590be125ff7c502a07752a5b/t/5e12601b62ad5d43f3ca4026/1578262584155/Craven%2C%2BCharles%2BEdmiston%2C%2BA%2BHistory%2Bof%2BMattituck%2C%2BLong%2BIsland%2C%2BN.Y..pdf#page=84"
   },
   {
     "year": 1716,
@@ -12968,6 +13096,14 @@
     "sourceUrl": "https://njs.libraries.rutgers.edu/index.php/njs/article/download/392/489#page=2"
   },
   {
+    "year": 1716,
+    "title": "The Saint-François-Xavier mission moves with its Mohawk community",
+    "tradition": "Indigenous traditions",
+    "summary": "The Mohawk community and its Jesuit mission move to the present site of Kahnawà:ke on the St. Lawrence River. The move begins a lasting association between this site and Mohawk Catholic life.",
+    "sourceLabel": "Parks Canada, Caughnawaga Mission National Historic Site",
+    "sourceUrl": "https://www.pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=621"
+  },
+  {
     "year": 1717,
     "title": "Presbyterian ministers convene the first Synod of Philadelphia",
     "tradition": "Protestant Christianity",
@@ -13014,6 +13150,14 @@
     "summary": "The Mashpee meetinghouse is moved within the Wampanoag community. Its continued use preserves a place for Christian worship shaped by local families and Indigenous ministers.",
     "sourceLabel": "West Falmouth Library, Wampanoags Speak exhibition",
     "sourceUrl": "https://www.westfalmouthlibrary.org/wp-content/uploads/2024/07/WAMPANOAGS-SPEAK-Erica-H-ADAMS.pdf#page=17"
+  },
+  {
+    "year": 1717,
+    "title": "Christ Church records baptisms of Black and Indigenous Philadelphians",
+    "tradition": "Protestant Christianity",
+    "summary": "Philadelphia’s Christ Church records the baptisms of people including William, formerly called Cudgio, and an Indigenous girl named Jane. The entries document Black and Indigenous participation in one of the city’s earliest Anglican congregations.",
+    "sourceLabel": "National Park Service, Building a Nation Within a Nation",
+    "sourceUrl": "https://www.nps.gov/inde/learn/education/timeline-early-black-philadelphia-nation.htm"
   },
   {
     "year": 1718,
@@ -13064,6 +13208,14 @@
     "sourceUrl": "https://www.dhr.virginia.gov/wp-content/uploads/2019/11/HA-081_High_Plains_Sappony_NCVA_Christie_Indian_Settlement_2017_WM_report.pdf#page=24"
   },
   {
+    "year": 1718,
+    "title": "Cotton Mather publishes a new translation of the Psalms",
+    "tradition": "Protestant Christianity",
+    "summary": "Mather translates the Psalms into blank verse that can be sung to tunes already used in New England churches. His book proposes a new text for a familiar form of congregational worship.",
+    "sourceLabel": "Pitts Theology Library, Psalterium Americanum",
+    "sourceUrl": "https://digital.pitts.emory.edu/s/digital-collections/item/14039"
+  },
+  {
     "year": 1719,
     "title": "East Texas Franciscans withdraw to San Antonio amid war with France",
     "tradition": "Catholicism",
@@ -13110,6 +13262,14 @@
     "summary": "Residents opened their meetinghouse after petitioning Connecticut to establish a separate religious society. The building gave families on the west side of New Haven Harbor a local place for worship.",
     "sourceLabel": "First Congregational Church of West Haven, Founding of First Church",
     "sourceUrl": "https://fccwesthaven.org/our-history/founding-of-first-church"
+  },
+  {
+    "year": 1719,
+    "title": "Worcester ordains Andrew Gardner as the First Church’s minister",
+    "tradition": "Protestant Christianity",
+    "summary": "Worcester’s First Church installs Andrew Gardner as its first settled minister. The congregation also gains a meetinghouse that year, giving the resettled Massachusetts town a regular place for Congregational worship.",
+    "sourceLabel": "American Antiquarian Society, First Church of Worcester Records",
+    "sourceUrl": "https://americanantiquarian.org/Findingaids/first_church_worcester.pdf#page=1"
   },
   {
     "year": 1720,
@@ -13160,6 +13320,14 @@
     "sourceUrl": "https://firstunitarianprov.org/about-us/our-history/history-first-unitarian/"
   },
   {
+    "year": 1720,
+    "title": "An early Catholic congregation takes shape in Philadelphia",
+    "tradition": "Catholicism",
+    "summary": "Philadelphia Catholics organize a congregation around 1720. Their community takes shape before the city has a dedicated Catholic chapel, which follows in the next decade.",
+    "sourceLabel": "Commonwealth of Pennsylvania, The Pennsylvania Manual",
+    "sourceUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dgs/documents/publications/documents/the%20pennsylvania%20manual%20volume%20127.pdf#page=36"
+  },
+  {
     "year": 1721,
     "title": "Cotton Mather advocates inoculation during Boston’s smallpox outbreak",
     "tradition": "Protestant Christianity",
@@ -13206,6 +13374,14 @@
     "summary": "Massachusetts minister Thomas Walter publishes a guide to reading music for congregational psalm singing. The book supports a movement to teach regular singing in New England churches.",
     "sourceLabel": "American Antiquarian Society, Notes on Grounds and Rules of Musick",
     "sourceUrl": "https://www.americanantiquarian.org/proceedings/44817363.pdf#page=3"
+  },
+  {
+    "year": 1721,
+    "title": "Palmer’s River families organize a church in Rehoboth",
+    "tradition": "Protestant Christianity",
+    "summary": "Ten families organize a congregation with David Turner as pastor in the Palmer’s River part of Rehoboth, Massachusetts. The parent church contributes to the effort, helping support worship in another part of town.",
+    "sourceLabel": "Town of Rehoboth, Guide to Historic Sites",
+    "sourceUrl": "https://www.rehobothma.gov/sites/g/files/vyhlif4911/f/uploads/rehoboth_historic_sites_booklet.pdf#page=11"
   },
   {
     "year": 1722,
@@ -13256,6 +13432,14 @@
     "sourceUrl": "https://theclergydatabase.org.uk/jsp/persons/DisplayPerson.jsp?PersonID=127959"
   },
   {
+    "year": 1722,
+    "title": "Jesuit historian Charlevoix reaches New Orleans",
+    "tradition": "Catholicism",
+    "summary": "Pierre-François-Xavier de Charlevoix reaches New Orleans after traveling through the Great Lakes and down the Mississippi. Observations from his journey later appear in his history of New France, an account of the French settlements and missions he encountered.",
+    "sourceLabel": "Louisiana Historical Association, Dictionary of Louisiana Biography",
+    "sourceUrl": "https://www.lahistory.org/resources/dictionary-louisiana-biography/dictionary-louisiana-biography-c/"
+  },
+  {
     "year": 1723,
     "title": "Brethren organize a congregation in Germantown",
     "tradition": "Christianity",
@@ -13302,6 +13486,14 @@
     "summary": "Increase Mather dies after serving Boston’s North Church for decades and holding the presidency of Harvard. His career spans debates over Congregational membership, the colony’s charter, and the religious mission of the college.",
     "sourceLabel": "Harvard University Archives, Papers of Increase Mather",
     "sourceUrl": "https://hollisarchives.lib.harvard.edu/catalog/hua28004"
+  },
+  {
+    "year": 1723,
+    "title": "Samuel Johnson begins Anglican ministry at Stratford",
+    "tradition": "Protestant Christianity",
+    "summary": "After taking Anglican orders in England, Johnson returns to Connecticut as a missionary at Stratford. His appointment brings the congregation a minister who had previously served a Congregational church.",
+    "sourceLabel": "Connecticut General Assembly, Biographical Sketches of the Graduates of Yale College",
+    "sourceUrl": "https://www.cga.ct.gov/hco/books/Biographical_Sketches_of_Grads_of_Yale_1701-1745_1885.pdf#page=132"
   },
   {
     "year": 1724,
@@ -13352,6 +13544,14 @@
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/In_and_around_the_old_St._Louis_Cathedral_of_New_Orleans_%28IA_inaroundoldstlou00cham%29.pdf#page=26"
   },
   {
+    "year": 1724,
+    "title": "Cotton Mather publishes a biography of Increase Mather",
+    "tradition": "Protestant Christianity",
+    "summary": "A Boston printer issues Cotton Mather’s account of his father’s life. The biography preserves a son’s view of Increase Mather’s ministry and the religious convictions that guided it.",
+    "sourceLabel": "American Antiquarian Society, The Autobiography of Increase Mather",
+    "sourceUrl": "https://www.americanantiquarian.org/proceedings/44525082.pdf#page=1"
+  },
+  {
     "year": 1725,
     "title": "Pennsylvania Mennonite ministers adopt the Dordrecht Confession",
     "tradition": "Protestant Christianity",
@@ -13398,6 +13598,14 @@
     "summary": "Residents in western Amesbury, Massachusetts, organized a second religious parish. They founded their own Congregational church the following year, establishing a local center of worship in what is now Merrimac.",
     "sourceLabel": "Congregational Library and Archives, Pilgrim Congregational Church Records",
     "sourceUrl": "https://www.congregationallibrary.org/wp-content/uploads/2023/08/MerrimacMAPilgrim-0123.pdf#page=4"
+  },
+  {
+    "year": 1725,
+    "title": "Benjamin Franklin publishes a pamphlet on free will and divine power",
+    "tradition": "Other traditions",
+    "summary": "While working as a printer in London, Franklin publishes a short work that questions whether human freedom can coexist with an all-powerful God. The pamphlet records an early stage in his thinking about religion and moral responsibility.",
+    "sourceLabel": "Teaching American History, A Dissertation on Liberty and Necessity, Pleasure and Pain",
+    "sourceUrl": "https://teachingamericanhistory.org/document/a-dissertation-on-liberty-and-necessity-pleasure-and-pain/"
   },
   {
     "year": 1726,
@@ -13448,6 +13656,14 @@
     "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-I29-PURL-LPS114253/pdf/GOVPUB-I29-PURL-LPS114253.pdf#page=31"
   },
   {
+    "year": 1726,
+    "title": "Westchester residents petition for a second church society in Colchester",
+    "tradition": "Protestant Christianity",
+    "summary": "Sixteen residents petition Connecticut’s General Assembly for a separate ecclesiastical society. The petition gives Westchester families a path toward supporting their own Congregational minister and meetinghouse.",
+    "sourceLabel": "Town of Colchester, Westchester Congregational Church History",
+    "sourceUrl": "https://www.colchesterct.gov/sites/g/files/vyhlif16021/f/uploads/acga_program_final.compressed.pdf#page=19"
+  },
+  {
     "year": 1727,
     "title": "Ursuline sisters begin their work in New Orleans",
     "tradition": "Christianity",
@@ -13494,6 +13710,14 @@
     "summary": "Paul du Poisson arrives to serve at Arkansas Post. He begins a Catholic ministry that includes learning about Quapaw customs and tending to both Indigenous and French residents.",
     "sourceLabel": "Encyclopedia of Arkansas, European Exploration and Settlement",
     "sourceUrl": "https://encyclopediaofarkansas.net/entries/European-Exploration-and-Settlement-1541-through-1802-2916/"
+  },
+  {
+    "year": 1727,
+    "title": "Falmouth gathers a church and ordains Thomas Smith",
+    "tradition": "Protestant Christianity",
+    "summary": "A Congregational church formally organizes in what is now Portland, Maine. Thomas Smith becomes its minister, giving the coastal settlement an enduring pastorate after years of disrupted English settlement.",
+    "sourceLabel": "Records of First Church in Falmouth, Maine",
+    "sourceUrl": "https://usgenwebsites.org/MECumberland/births_batisms_of_first_church_in_falmouth_1727-1815.pdf#page=69"
   },
   {
     "year": 1728,
@@ -13544,6 +13768,14 @@
     "sourceUrl": "https://www.crt.louisiana.gov/Assets/OCD/hp/nationalregister/historic_contexts/Education_in_Louisiana.pdf#page=8"
   },
   {
+    "year": 1728,
+    "title": "New York’s Jewish congregation records its rules of governance",
+    "tradition": "Judaism",
+    "summary": "Shearith Israel’s earliest surviving minute book sets out how the congregation elects its leaders. Its English and Portuguese entries document how a Sephardic Jewish community governs itself in colonial New York.",
+    "sourceLabel": "Posen Library of Jewish Culture and Civilization, Minute Book of Congregation Shearith Israel",
+    "sourceUrl": "https://www.posenlibrary.com/entry/minute-book-congregation-shearith-israel"
+  },
+  {
     "year": 1729,
     "title": "Presbyterian synod adopts the Westminster standards",
     "tradition": "Protestant Christianity",
@@ -13590,6 +13822,14 @@
     "summary": "Natchez people rise against French colonial encroachment near Fort Rosalie. Among those killed is Jesuit Paul du Poisson, whose death interrupts the young Catholic mission at Arkansas Post.",
     "sourceLabel": "National Park Service, The Arkansas Post Story",
     "sourceUrl": "https://npshistory.com/publications/arpo/history/chap2.htm"
+  },
+  {
+    "year": 1729,
+    "title": "Alexander Mack brings a Brethren group to Germantown",
+    "tradition": "Protestant Christianity",
+    "summary": "Mack arrives with fellow Brethren from Europe and joins the Germantown congregation in Pennsylvania. The migration strengthens the community through which the denomination spreads to other settlements.",
+    "sourceLabel": "Church of the Brethren, History of the Church of the Brethren",
+    "sourceUrl": "https://www.brethren.org/about/history/"
   },
   {
     "year": 1730,
@@ -13640,6 +13880,14 @@
     "sourceUrl": "https://webdoc.sub.gwdg.de/ebook/p/2005/dins_doc/www.dinsdoc.com/weeks-1-3.htm"
   },
   {
+    "year": 1730,
+    "title": "Thompson formally organizes a Congregational church",
+    "tradition": "Protestant Christianity",
+    "summary": "Residents of the Thompson parish form a church after creating their own ecclesiastical society. The organization gives settlers in northeastern Connecticut a congregation of their own.",
+    "sourceLabel": "Connecticut General Assembly, A Modern History of Windham County",
+    "sourceUrl": "https://www.cga.ct.gov/hco/books/History_of_Windham_County_Vol1.pdf#page=452"
+  },
+  {
     "year": 1731,
     "title": "Canary Island settlers establish San Fernando parish",
     "tradition": "Catholicism",
@@ -13686,6 +13934,14 @@
     "summary": "Freehold Presbyterians establish a meetinghouse on White Hill in Monmouth County. The site gives a growing congregation room to accommodate worshippers from nearby settlements.",
     "sourceLabel": "New Jersey Archive, History of the Old Tennent Church",
     "sourceUrl": "https://www.njarchive.org/books/NJA-B-SG3ZBZV2"
+  },
+  {
+    "year": 1731,
+    "title": "Gloria Dei receives a Swedish baptismal font",
+    "tradition": "Protestant Christianity",
+    "summary": "A baptismal font from Sweden arrives at Philadelphia’s Gloria Dei Church. The font preserves a material link between the congregation’s worship and the country from which many of its members’ families came.",
+    "sourceLabel": "National Park Service, Gloria Dei National Historic Site",
+    "sourceUrl": "https://home.nps.gov/articles/gloriadei.htm"
   },
   {
     "year": 1732,
@@ -13736,6 +13992,14 @@
     "sourceUrl": "https://library.harvard.edu/collections/colonial-church-record-books"
   },
   {
+    "year": 1732,
+    "title": "Settlers begin holding Presbyterian worship at Opequon",
+    "tradition": "Protestant Christianity",
+    "summary": "Families who settle near Opequon Creek in Virginia’s Shenandoah Valley begin gathering for worship. Their gatherings precede the formal organization of the Opequon Presbyterian congregation.",
+    "sourceLabel": "Opequon Presbyterian Church, Congregational History",
+    "sourceUrl": "https://www.opequonchurch.org/about-us"
+  },
+  {
     "year": 1733,
     "title": "A Philadelphia Jesuit acquires land for a Catholic chapel",
     "tradition": "Christianity",
@@ -13782,6 +14046,14 @@
     "summary": "An organ associated with George Berkeley enters service at Newport’s Trinity Church. It expands the musical resources of the Anglican parish and marks a difference from nearby congregations that worship without instruments.",
     "sourceLabel": "Trinity Church Newport, Tricentennial Organ",
     "sourceUrl": "https://www.trinitynewport.org/a-new-organ-for-trinity"
+  },
+  {
+    "year": 1733,
+    "title": "Amos and Mary Janney settle in what becomes Waterford",
+    "tradition": "Protestant Christianity",
+    "summary": "The Janneys move from Bucks County, Pennsylvania, to northern Virginia. Other Friends join them, and the settlement becomes a center of Quaker worship in what is now Loudoun County.",
+    "sourceLabel": "Waterford Foundation, The Quakers",
+    "sourceUrl": "https://www.waterfordfoundation.org/history/quakers/"
   },
   {
     "year": 1734,
@@ -13832,6 +14104,14 @@
     "sourceUrl": "https://digitalcommons.unl.edu/libraryscience/25/"
   },
   {
+    "year": 1734,
+    "title": "Friends establish Hopewell Meeting in the Shenandoah Valley",
+    "tradition": "Protestant Christianity",
+    "summary": "Friends who move into the lower Shenandoah Valley establish a meeting in Frederick County. Hopewell gives the growing community a place for Quaker worship and business in the Virginia backcountry.",
+    "sourceLabel": "Virginia Department of Historic Resources, Hopewell Friends Meeting House",
+    "sourceUrl": "https://www.dhr.virginia.gov/historic-registers/034-0006/"
+  },
+  {
     "year": 1735,
     "title": "Moravian missionaries arrive in Georgia",
     "tradition": "Protestant Christianity",
@@ -13878,6 +14158,14 @@
     "summary": "Anna and Maria Eicher begin living together as the first women in Ephrata’s celibate community. Their household becomes the beginning of a sisterhood with its own communal work and worship.",
     "sourceLabel": "Historic Ephrata Cloister, site of the first communal house",
     "sourceUrl": "https://ephratacloister.org/visit/virtual-tour/"
+  },
+  {
+    "year": 1735,
+    "title": "Eleazar Wheelock takes up a Congregational pastorate in Lebanon",
+    "tradition": "Protestant Christianity",
+    "summary": "Wheelock is ordained at the Second Congregational Church of Lebanon, Connecticut. His pastorate becomes the base for his later preaching during the Great Awakening and his work in Indigenous education.",
+    "sourceLabel": "Congregational Library and Archives, Eleazar Wheelock Papers",
+    "sourceUrl": "https://congregationallibrary.org/nehh-personal-papers-and-documents"
   },
   {
     "year": 1736,
@@ -13928,6 +14216,14 @@
     "sourceUrl": "https://www.dhr.virginia.gov/historic-registers/134-0025/"
   },
   {
+    "year": 1736,
+    "title": "Lancaster’s Reformed congregation builds its first church",
+    "tradition": "Protestant Christianity",
+    "summary": "Lancaster’s Reformed congregation builds a place of worship in the growing Pennsylvania town. The construction establishes a permanent home for a congregation that had begun meeting earlier in the decade.",
+    "sourceLabel": "LancasterHistory, Earliest Reformed Church in Lancaster County",
+    "sourceUrl": "https://lancasterhistory.org/images/stories/JournalArticles/vol5no1pp3_16_378944.pdf#page=2"
+  },
+  {
     "year": 1737,
     "title": "Jonathan Edwards’s account of the Northampton revival appears in London",
     "tradition": "Protestant Christianity",
@@ -13974,6 +14270,14 @@
     "summary": "Boston’s West Church begins serving a growing part of town. The congregation later calls Jonathan Mayhew, whose sermons link Congregational theology with controversies over political and religious authority.",
     "sourceLabel": "The West End Museum, Boston’s Original West Church",
     "sourceUrl": "https://thewestendmuseum.org/history/era/new-fields/bostons-original-west-church-a-revolutionary-meetinghouse/"
+  },
+  {
+    "year": 1737,
+    "title": "Massachusetts charters the Mohican mission settlement at Indian Town",
+    "tradition": "Indigenous traditions",
+    "summary": "The colonial legislature charters Indian Town, the Mohican settlement that becomes Stockbridge. The charter gives the settlement formal standing as the community pursues Christian worship and schooling under missionary John Sergeant.",
+    "sourceLabel": "U.S. Environmental Protection Agency, Housatonic River Study on Native American Sites",
+    "sourceUrl": "https://semspub.epa.gov/work/01/519880.pdf#page=25"
   },
   {
     "year": 1738,
@@ -14024,6 +14328,14 @@
     "sourceUrl": "https://www.brethren.org/bhla/hiddengems/for-the-glory-of-god-and-my-neighbors-good/"
   },
   {
+    "year": 1738,
+    "title": "Peter Böhler arrives as a Moravian minister in Georgia",
+    "tradition": "Protestant Christianity",
+    "summary": "Böhler joins the Moravian community in Savannah after leaving England. His assignment also takes him into South Carolina, where he undertakes Christian ministry among enslaved people near Purrysburg.",
+    "sourceLabel": "Methodist History, Peter Böhler and the Wesleys",
+    "sourceUrl": "https://archives.gcah.org/server/api/core/bitstreams/b4a1c970-07be-402d-aebc-031e3a886f3b/content#page=7"
+  },
+  {
     "year": 1739,
     "title": "Whitefield connects revival communities",
     "tradition": "Christianity",
@@ -14070,6 +14382,14 @@
     "summary": "Residents established their first Congregational church in Bethlehem, Connecticut. The congregation became the base for founding pastor Joseph Bellamy’s work as a revival preacher and theologian.",
     "sourceLabel": "Town of Bethlehem, First Church of Bethlehem",
     "sourceUrl": "https://bethlehemct.org/index.asp?DE=52C7C0F8-0D07-4877-A170-732D9A6BB37C&SEC=3F708C56-089B-4687-A073-68FD6ECFD5A0"
+  },
+  {
+    "year": 1739,
+    "title": "John Wesley publishes the first extract of his Georgia journal",
+    "tradition": "Protestant Christianity",
+    "summary": "Wesley publishes selections from his journal covering his voyage to Georgia and his return to London. The book gives readers his account of the religious expectations and disputes that shaped his colonial ministry.",
+    "sourceLabel": "Digital Library of Georgia, An Extract of John Wesley’s Journal",
+    "sourceUrl": "https://dlg.usg.edu/record/guan_rbko_rbko-780"
   },
   {
     "year": 1740,
@@ -14120,6 +14440,14 @@
     "sourceUrl": "https://rocklib.omeka.net/items/show/471"
   },
   {
+    "year": 1740,
+    "title": "Philadelphia’s Jewish community gains a communal burial ground",
+    "tradition": "Judaism",
+    "summary": "Nathan Levy acquires additional land on Spruce Street, where a private burial plot becomes a communal Jewish cemetery. The site gives Philadelphia Jews a place to bury their dead according to their religious traditions.",
+    "sourceLabel": "American Jewish Archives, Mikveh Israel’s Burial Ground",
+    "sourceUrl": "https://www.americanjewisharchives.org/snapshots/mikveh-israels-burial-ground-philadelphia-1740/"
+  },
+  {
     "year": 1741,
     "title": "Moravians establish Bethlehem in Pennsylvania",
     "tradition": "Christianity",
@@ -14166,6 +14494,14 @@
     "summary": "A Philadelphia edition of Whitefield’s letter answered Wesley’s sermon Free Grace. The pamphlet brought their disagreement about predestination into colonial print during the revivals.",
     "sourceLabel": "Open Library, George Whitefield’s Letter to John Wesley, Philadelphia Edition",
     "sourceUrl": "https://openlibrary.org/works/OL42751027W/A_letter_from_the_Reverend_Mr._George_Whtiefield_sic_to_the_Reverend_Mr._John_Wesley"
+  },
+  {
+    "year": 1741,
+    "title": "German-speaking Jesuits begin a Catholic mission in Lancaster",
+    "tradition": "Catholicism",
+    "summary": "Jesuits working in the Pennsylvania interior begin a Catholic mission in Lancaster. It becomes St. Mary’s parish and gives Catholics in the area an enduring center for worship.",
+    "sourceLabel": "Diocese of Harrisburg, The Growth of Catholicism in Our Area",
+    "sourceUrl": "https://www.hbgdiocese.org/about/growth-of-catholicism/"
   },
   {
     "year": 1742,
@@ -14216,6 +14552,14 @@
     "sourceUrl": "https://collections.dartmouth.edu/archive/text/occom/ctx/personography/pers0003.ocp.html"
   },
   {
+    "year": 1742,
+    "title": "Anthony Benezet begins teaching at Philadelphia’s Friends’ English School",
+    "tradition": "Protestant Christianity",
+    "summary": "Benezet joins the teaching staff at a school overseen by Philadelphia Quakers. His work there begins a long association with the Friends’ educational institutions, which later support his efforts to expand schooling.",
+    "sourceLabel": "Thomas Woody, Early Quaker Education in Pennsylvania",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/72371/pg72371-images.html"
+  },
+  {
     "year": 1743,
     "title": "Christoph Saur prints a complete German Bible in Germantown",
     "tradition": "Protestant Christianity",
@@ -14262,6 +14606,14 @@
     "summary": "Brainerd began preaching at a Mohican settlement near the border of New York and Massachusetts. An interpreter helped him communicate with residents during this early assignment before his later work among Lenape communities.",
     "sourceLabel": "Dartmouth Libraries, David Brainerd",
     "sourceUrl": "https://collections.dartmouth.edu/archive/text/occom/ctx/personography/pers0003.ocp.html"
+  },
+  {
+    "year": 1743,
+    "title": "Sarah Osborn writes a memoir of her conversion",
+    "tradition": "Protestant Christianity",
+    "summary": "The Newport schoolteacher writes about her spiritual awakening and her family’s financial hardship. Her memoir preserves a woman’s account of evangelical faith during the Great Awakening.",
+    "sourceLabel": "Yale University Press, Sarah Osborn’s World",
+    "sourceUrl": "https://yalebooks.yale.edu/book/9780300226911/sarah-osborns-world/"
   },
   {
     "year": 1744,
@@ -14312,6 +14664,14 @@
     "sourceUrl": "https://www.stamfordhistory.org/dav_james1.htm"
   },
   {
+    "year": 1744,
+    "title": "The Church of Christ in Middlesex installs Moses Mather",
+    "tradition": "Protestant Christianity",
+    "summary": "Residents of Middlesex, later Darien, formally organize a Congregational church and settle Moses Mather as minister. The church gives families a closer place to worship than the meetinghouse in Stamford.",
+    "sourceLabel": "Museum of Darien, The First Congregational Church",
+    "sourceUrl": "https://museumofdarien.org/the-first-congregational-church/"
+  },
+  {
     "year": 1745,
     "title": "Lenape converts gather at the Crossweeksung mission",
     "tradition": "Indigenous traditions",
@@ -14358,6 +14718,14 @@
     "summary": "The congregation completed a stone church during Henry Melchior Muhlenberg’s pastorate. The surviving meeting place preserves the architectural traditions and religious life of Pennsylvania’s German-speaking settlers.",
     "sourceLabel": "Historic Trappe, Augustus Lutheran Church",
     "sourceUrl": "https://historictrappe.org/augustus-lutheran-church/"
+  },
+  {
+    "year": 1745,
+    "title": "Yale rector Thomas Clap publishes a letter about Whitefield",
+    "tradition": "Protestant Christianity",
+    "summary": "Clap publishes his account of an allegation that George Whitefield wanted to replace many colonial ministers. The letter moves a dispute over the revival preacher’s intentions into print.",
+    "sourceLabel": "Wellcome Collection, Thomas Clap’s Letter to a Friend in Boston",
+    "sourceUrl": "https://wellcomecollection.org/works/jp5tvhnr"
   },
   {
     "year": 1746,
@@ -14408,6 +14776,14 @@
     "sourceUrl": "https://sah-archipedia.org/buildings/PA-02-LA31"
   },
   {
+    "year": 1746,
+    "title": "Isaac Backus and other revival supporters form a church in Norwich",
+    "tradition": "Protestant Christianity",
+    "summary": "Backus and several other members withdraw from their Congregational church and gather a New Light congregation. Their decision shows how disagreements about the Great Awakening could divide an established church.",
+    "sourceLabel": "Yale University Library, Guide to the Isaac Backus Papers",
+    "sourceUrl": "https://ead-pdfs.library.yale.edu/10689.pdf#page=4"
+  },
+  {
     "year": 1747,
     "title": "Samuel Davies gains a license to preach in Virginia",
     "tradition": "Religious freedom",
@@ -14454,6 +14830,14 @@
     "summary": "The Society for the Propagation of the Gospel appointed William Sturgeon as a catechist. Working with Christ Church, he gave instruction in Christianity to Black residents, including enslaved people.",
     "sourceLabel": "Pennsylvania History, Race, Death, and Public Health in Early Philadelphia",
     "sourceUrl": "https://pa-history.org/wp-content/uploads/2020/05/pennhistory.87.2.0364-Marshall.pdf#page=5"
+  },
+  {
+    "year": 1747,
+    "title": "Friends establish Warrington Monthly Meeting",
+    "tradition": "Protestant Christianity",
+    "summary": "Quakers establish a monthly meeting in what becomes York County, Pennsylvania. It gives Friends in the surrounding settlements a nearby body to oversee marriages, membership, and other community affairs.",
+    "sourceLabel": "Quaker Meetings, Warrington Monthly Meeting",
+    "sourceUrl": "https://quakermeetings.com/meetings/1970.html"
   },
   {
     "year": 1748,
@@ -14504,6 +14888,14 @@
     "sourceUrl": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0600/pa0651/data/pa0651data.pdf"
   },
   {
+    "year": 1748,
+    "title": "Franciscans formally establish Mission San Francisco Xavier de Horcasitas",
+    "tradition": "Catholicism",
+    "summary": "Franciscans formally establish a mission along the San Gabriel River after an earlier temporary mission. It becomes a Catholic outpost in a region home to several Indigenous peoples, including the Yojuane and Mayeye.",
+    "sourceLabel": "Texas Department of Transportation, Tonkawa Tribe of Oklahoma Research Report",
+    "sourceUrl": "https://ftp.dot.state.tx.us/pub/txdot-info/env/toolkit/415-09-rpt%20.pdf#page=6"
+  },
+  {
     "year": 1749,
     "title": "Charleston Jews establish Kahal Kadosh Beth Elohim",
     "tradition": "Judaism",
@@ -14550,6 +14942,14 @@
     "summary": "Croswell’s pamphlet recounts the gathering of a Boston congregation and the opposition he faced from the South Church. His defense also preserves a dispute over the meaning of saving faith after the revivals.",
     "sourceLabel": "Wellcome Collection, A Narrative of the Founding and Settling the New-Gathered Congregational Church in Boston",
     "sourceUrl": "https://wellcomecollection.org/works/pzspw6q4"
+  },
+  {
+    "year": 1749,
+    "title": "Boston Anglicans lay the cornerstone of the new King’s Chapel",
+    "tradition": "Protestant Christianity",
+    "summary": "Governor William Shirley lays the cornerstone as work begins on a stone church designed by Peter Harrison. The project replaces the congregation’s earlier wooden chapel and expands its presence in Boston.",
+    "sourceLabel": "Colonial Society of Massachusetts, Records of the Rebuilding of King’s Chapel",
+    "sourceUrl": "https://www.colonialsociety.org/node/3649"
   },
   {
     "year": 1750,
@@ -14600,6 +15000,14 @@
     "sourceUrl": "https://www.georgiaencyclopedia.org/articles/history-archaeology/slavery-in-colonial-georgia/"
   },
   {
+    "year": 1750,
+    "title": "John Ogilvie takes up Anglican missionary work at Fort Hunter",
+    "tradition": "Indigenous traditions",
+    "summary": "Ogilvie begins work at St. Peter’s in Albany and takes responsibility for the Anglican mission among Mohawk worshippers at Fort Hunter. His subsequent work helps bring Anglican prayers into print in the Mohawk language.",
+    "sourceLabel": "Dictionary of Canadian Biography, John Ogilvie",
+    "sourceUrl": "https://www.biographi.ca/en/bio/ogilvie_john_4E.html"
+  },
+  {
     "year": 1751,
     "title": "Jonathan Edwards takes up the Stockbridge mission",
     "tradition": "Indigenous traditions",
@@ -14646,6 +15054,14 @@
     "summary": "Oliver Hart helped bring four South Carolina Baptist congregations into a regional association. It gave scattered churches a way to cooperate and became a model for later Baptist associations in the South.",
     "sourceLabel": "Charleston Baptist Association, Our History",
     "sourceUrl": "https://www.charlestonbaptist.net/history"
+  },
+  {
+    "year": 1751,
+    "title": "Freehold Presbyterians start building a larger church at White Hill",
+    "tradition": "Protestant Christianity",
+    "summary": "The Freehold congregation begins work on a larger building at its existing site in Monmouth County, New Jersey. The structure later known as Old Tennent Church replaces an earlier meetinghouse on the hill.",
+    "sourceLabel": "New Jersey Archive, History of the Old Tennent Church",
+    "sourceUrl": "https://www.njarchive.org/books/NJA-B-SG3ZBZV2"
   },
   {
     "year": 1752,
@@ -14696,6 +15112,14 @@
     "sourceUrl": "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6309312_003/ldpd_6309312_003.pdf#page=16"
   },
   {
+    "year": 1752,
+    "title": "Congregationalists from South Carolina settle at Midway",
+    "tradition": "Protestant Christianity",
+    "summary": "Families from Dorchester, South Carolina, move to coastal Georgia and establish the settlement that becomes Midway. Their migration brings Congregational worship to the area, where settlers organize the Midway Society two years later.",
+    "sourceLabel": "Digital Library of Georgia, Midway",
+    "sourceUrl": "https://dlg.usg.edu/record/nge_ngen_midway"
+  },
+  {
     "year": 1753,
     "title": "Moravians establish Bethabara in North Carolina",
     "tradition": "Protestant Christianity",
@@ -14742,6 +15166,14 @@
     "summary": "Smith used an imagined college called Mirania to propose how colonial students could study science, moral philosophy, and religion. The pamphlet set out ideas he would put into practice in Philadelphia.",
     "sourceLabel": "Maryland Historical Magazine, William Smith and the College of Mirania",
     "sourceUrl": "https://msa.maryland.gov/megafile/msa/speccol/sc5800/sc5881/000001/000000/000336/pdf/msa_sc_5881_1_336.pdf#page=46"
+  },
+  {
+    "year": 1753,
+    "title": "Presbyterians organize the congregation that becomes Griers Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Presbyterians organize a congregation in what is now Caswell County, North Carolina. It becomes a center of worship for settlers who establish churches in the Carolina Piedmont.",
+    "sourceLabel": "North Carolina State Historic Preservation Office, Griers Presbyterian Church",
+    "sourceUrl": "https://files.nc.gov/historic-preservation/nr/CS0073.pdf#page=4"
   },
   {
     "year": 1754,
@@ -14792,6 +15224,14 @@
     "sourceUrl": "https://archive.carpentershall.org/exhibits/show/changing-the-face-of-the-city/creating-buildings-that-last/christ-church"
   },
   {
+    "year": 1754,
+    "title": "Esther Edwards Burr begins a journal in letters to Sarah Prince",
+    "tradition": "Protestant Christianity",
+    "summary": "Burr begins recording her life in letters addressed to her friend Sarah Prince. The journal connects everyday concerns and family life with the writer’s reflections on faith in the years after the Great Awakening.",
+    "sourceLabel": "Yale University Press, The Journal of Esther Edwards Burr",
+    "sourceUrl": "https://www.jstor.org/stable/j.ctt211qvqr"
+  },
+  {
     "year": 1755,
     "title": "Separate Baptists organize Sandy Creek Church",
     "tradition": "Protestant Christianity",
@@ -14838,6 +15278,14 @@
     "summary": "Stiles became minister of Newport’s Second Congregational Church. His pastorate placed him in a port with many faith communities, where he began keeping records that now help document colonial religious life.",
     "sourceLabel": "Rhode Island Heritage Hall of Fame, Ezra Stiles",
     "sourceUrl": "https://riheritagehalloffame.com/Rev-Ezra-Stiles/"
+  },
+  {
+    "year": 1755,
+    "title": "Samuel Davies preaches to Virginia volunteers about religion and duty",
+    "tradition": "Protestant Christianity",
+    "summary": "Davies addresses volunteers in Hanover County during the French and Indian War. His sermon ties military service to Christian moral obligations and shows how a dissenting minister speaks to a public crisis.",
+    "sourceLabel": "Wellcome Collection, Religion and Patriotism the Constituents of a Good Soldier",
+    "sourceUrl": "https://wellcomecollection.org/works/xywtzdu5"
   },
   {
     "year": 1756,
@@ -14888,6 +15336,14 @@
     "sourceUrl": "https://warrenhistoricalsocietyct.org/"
   },
   {
+    "year": 1756,
+    "title": "German Protestants in Halifax acquire a building for worship",
+    "tradition": "Protestant Christianity",
+    "summary": "German-speaking settlers obtain a wooden building and move it to their burial ground in Halifax. The building becomes the Little Dutch Church and serves as a place for worship, schooling, and community gatherings.",
+    "sourceLabel": "Parks Canada, Little Dutch Church National Historic Site",
+    "sourceUrl": "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=1769"
+  },
+  {
     "year": 1757,
     "title": "Samuel Davies urges enslavers to allow Christian instruction",
     "tradition": "Protestant Christianity",
@@ -14934,6 +15390,14 @@
     "summary": "The Quaker minister weighed his obligation to civil authorities against his conviction that Christians should refrain from supporting war. His journal records how the French and Indian War made that question immediate for Friends in Pennsylvania and New Jersey.",
     "sourceLabel": "Christian Classics Ethereal Library, The Journal of John Woolman",
     "sourceUrl": "https://ccel.org/ccel/w/woolman/journal/cache/journal.pdf#page=66"
+  },
+  {
+    "year": 1757,
+    "title": "Chestnut Hill’s congregation secures a deed for its church and cemetery",
+    "tradition": "Protestant Christianity",
+    "summary": "Andreas Engelman conveys about an acre to the Reformed congregation in Lower Milford, Pennsylvania. The deed documents an existing church and burial ground at a site later shared by Lutheran and Reformed congregations.",
+    "sourceLabel": "Alfred Mathews and Austin N. Hungerford, History of the Counties of Lehigh and Carbon",
+    "sourceUrl": "https://archive.org/details/historyofcountie01math"
   },
   {
     "year": 1758,
@@ -14984,6 +15448,14 @@
     "sourceUrl": "https://collections.dartmouth.edu/archive/text/occom/ctx/personography/pers0021.ocp.html"
   },
   {
+    "year": 1758,
+    "title": "New Jersey sets aside land for the Lenape community at Brotherton",
+    "tradition": "Indigenous traditions",
+    "summary": "New Jersey’s assembly purchases land for Lenape residents in the Pinelands. Brotherton becomes a home for Lenape families and a center for the Christian ministry of John Brainerd.",
+    "sourceLabel": "New Jersey State Library, History of the Brotherton Reservation",
+    "sourceUrl": "https://dspace.njstatelib.org/server/api/core/bitstreams/77b3b463-8238-4fbc-9332-b48f59328a9b/content#page=65"
+  },
+  {
     "year": 1759,
     "title": "Samson Occom is ordained as a Presbyterian minister",
     "tradition": "Indigenous traditions",
@@ -15030,6 +15502,14 @@
     "summary": "The congregation began construction of a permanent synagogue designed by Peter Harrison. Its members had previously gathered in private homes for worship.",
     "sourceLabel": "Touro Synagogue Foundation, History of Touro Synagogue",
     "sourceUrl": "https://tsfnewport.org/history/"
+  },
+  {
+    "year": 1759,
+    "title": "Québec’s Ursulines care for soldiers after the siege",
+    "tradition": "Catholicism",
+    "summary": "After the British take Québec, the Ursulines provide lodging and medical care for British soldiers in their damaged monastery. The arrangement allows the Catholic sisters to resume teaching, briefly including Protestant pupils.",
+    "sourceLabel": "City of Québec, Monastery of the Ursulines of Québec",
+    "sourceUrl": "https://www.ville.quebec.qc.ca/en/citoyens/patrimoine/quartiers/vieux_quebec/interet/monastere_des_ursulines_de_quebec.aspx"
   },
   {
     "year": 1760,
@@ -15080,6 +15560,14 @@
     "sourceUrl": "https://baltimorepresbytery.org/history/"
   },
   {
+    "year": 1760,
+    "title": "The Bray School opens in Williamsburg",
+    "tradition": "Protestant Christianity",
+    "summary": "Ann Wager begins teaching free and enslaved Black children at a school supported by the Associates of Dr. Bray. Instruction in reading is closely tied to the prayers and teachings of the Church of England.",
+    "sourceLabel": "William & Mary, Williamsburg Bray School Initiative",
+    "sourceUrl": "https://www.wm.edu/sites/brayschool/about/bray-initiative/"
+  },
+  {
     "year": 1761,
     "title": "Samson Occom begins missionary work among the Oneida",
     "tradition": "Indigenous traditions",
@@ -15126,6 +15614,14 @@
     "summary": "Christ Church’s growing parish opened St. Peter’s to serve residents in the southern part of Philadelphia. The new chapel extended Anglican worship in a city with several established religious communities.",
     "sourceLabel": "St. Peter’s Church, History",
     "sourceUrl": "https://www.stpetersphila.org/about-st-peters/history/"
+  },
+  {
+    "year": 1761,
+    "title": "Charleston’s St. Michael’s Church opens for worship",
+    "tradition": "Protestant Christianity",
+    "summary": "St. Michael’s opens in February after years of construction in colonial Charleston. The building gives a new Anglican parish its own place of worship as the city grows.",
+    "sourceLabel": "South Carolina Historical Society, St. Michael’s Church Records",
+    "sourceUrl": "https://schistory.org/wp-content/uploads/2015/06/St.-Michaels-Church-records-320.00.pdf#page=1"
   },
   {
     "year": 1762,
@@ -15176,6 +15672,14 @@
     "sourceUrl": "https://openlibrary.org/works/OL2817910W/A_sermon_preached_at_the_Thursday-lecture_in_Boston_September_16_1762_before_the_Great_and_General_c"
   },
   {
+    "year": 1762,
+    "title": "Charleston’s Coming Street Jewish cemetery is established",
+    "tradition": "Judaism",
+    "summary": "Charleston’s Jewish community gains a burial ground on Coming Street. It becomes a lasting record of the families associated with Kahal Kadosh Beth Elohim and is the oldest surviving Jewish burial ground in the South.",
+    "sourceLabel": "Kahal Kadosh Beth Elohim, Historic Cemeteries",
+    "sourceUrl": "https://www.kkbe.org/cemeteries/"
+  },
+  {
     "year": 1763,
     "title": "Newport’s Jewish congregation dedicates its synagogue",
     "tradition": "Judaism",
@@ -15222,6 +15726,14 @@
     "summary": "Wheelock described the school’s finances and his plans to train Indigenous students as teachers and missionaries. The printed report carried his case for support to readers beyond Connecticut.",
     "sourceLabel": "Google Books, Wheelock’s Plain and Faithful Narrative",
     "sourceUrl": "https://books.google.com/books/about/A_plain_and_faithful_narrative_of_the_or.html?id=lOICAAAAQAAJ"
+  },
+  {
+    "year": 1763,
+    "title": "A dispute over Anglican clergy pay reaches a Virginia jury",
+    "tradition": "Religion and public records",
+    "summary": "The Reverend James Maury sues his vestry for wages in the dispute known as the Parsons’ Cause. Patrick Henry’s defense turns a case about paying Virginia’s established clergy into an argument over the Crown’s power to overturn colonial laws.",
+    "sourceLabel": "Encyclopedia Virginia, Patrick Henry",
+    "sourceUrl": "https://encyclopediavirginia.org/entries/henry-patrick-1736-1799/"
   },
   {
     "year": 1764,
@@ -15272,6 +15784,14 @@
     "sourceUrl": "https://journals.ku.edu/ygas/article/download/18733/16754#page=8"
   },
   {
+    "year": 1764,
+    "title": "Benjamin Franklin condemns the killing of Conestoga people",
+    "tradition": "Indigenous traditions",
+    "summary": "Franklin publishes a pamphlet denouncing the killing of Conestoga people in Lancaster County the previous year. He uses Christian moral language to challenge the attackers’ conduct and their claim to be defending their community.",
+    "sourceLabel": "Gilder Lehrman Institute, A Narrative of the Late Massacres",
+    "sourceUrl": "https://www.gilderlehrman.org/sites/default/files/2024-05/GLI_Colonial%20Penn%20and%20Paxton_2024.pdf#page=27"
+  },
+  {
     "year": 1765,
     "title": "Samson Occom sails to Britain to raise money for Indigenous education",
     "tradition": "Indigenous traditions",
@@ -15318,6 +15838,14 @@
     "summary": "Capuchin priest Jean-François de Civrey recorded baptisms and burials as Acadian refugees settled in what is now southwestern Louisiana. Those records trace families rebuilding community life after deportation from Acadia.",
     "sourceLabel": "Acadian Memorial, Early Attakapas Baptism and Burial Records",
     "sourceUrl": "https://acadianmemorial.org/wp-content/uploads/2024/02/51-may2015.pdf#page=5"
+  },
+  {
+    "year": 1765,
+    "title": "Boston’s First Baptist Church installs Samuel Stillman",
+    "tradition": "Protestant Christianity",
+    "summary": "Stillman becomes minister of Boston’s First Baptist Church. The pastorate gives a Baptist congregation a long-serving minister in a city where Congregational churches still hold a privileged place.",
+    "sourceLabel": "Yale University Library, Andover Newton Miscellaneous Personal Papers",
+    "sourceUrl": "https://ead-pdfs.library.yale.edu/10949.pdf#page=65"
   },
   {
     "year": 1766,
@@ -15368,6 +15896,14 @@
     "sourceUrl": "https://wellcomecollection.org/works/pyx9fbyg"
   },
   {
+    "year": 1766,
+    "title": "Jean-Olivier Briand takes office as bishop of Québec",
+    "tradition": "Catholicism",
+    "summary": "Briand returns to Québec as bishop after consecration in France. His arrival restores a resident bishop to the Catholic diocese under British rule after a vacancy of several years.",
+    "sourceLabel": "Dictionary of Canadian Biography, Jean-Olivier Briand",
+    "sourceUrl": "https://www.biographi.ca/en/bio/briand_jean_olivier_4E.html"
+  },
+  {
     "year": 1767,
     "title": "Thomas Bradbury Chandler calls for an Anglican bishop in America",
     "tradition": "Protestant Christianity",
@@ -15414,6 +15950,14 @@
     "summary": "Webb helped bring Philadelphia Methodists together as a local society. The group took shape before it acquired the building that became St. George’s Church.",
     "sourceLabel": "United Methodist General Commission on Archives and History, Historic St. George’s",
     "sourceUrl": "https://gcah.org/landmarks/historic-st-georges-um-church/"
+  },
+  {
+    "year": 1767,
+    "title": "Charles Woodmason brings Anglican preaching to Granny Quarter Creek",
+    "tradition": "Protestant Christianity",
+    "summary": "Woodmason preaches near Granny Quarter Creek in the South Carolina backcountry. His account of the gathering describes the difficulty of providing regular Anglican services to scattered settlements.",
+    "sourceLabel": "Monmouth College, Charles Woodmason and the Carolina Backcountry",
+    "sourceUrl": "https://www.monmouthcollege.edu/live/files/761-mjur-i07-2017-9-bersellpdf#page=19"
   },
   {
     "year": 1768,
@@ -15464,6 +16008,14 @@
     "sourceUrl": "https://www.lva.virginia.gov/collections/dvb/bio/craig-lewis"
   },
   {
+    "year": 1768,
+    "title": "John Woolman publishes Considerations on Pure Wisdom and Human Policy",
+    "tradition": "Protestant Christianity",
+    "summary": "Woolman writes about labor, education, and the use of material goods. The Quaker essay applies religious convictions to everyday decisions about what people buy, produce, and teach.",
+    "sourceLabel": "George Fox University, John Woolman’s Published Works",
+    "sourceUrl": "https://www.georgefox.edu/offices/peace_justice/woolman-forum.html"
+  },
+  {
     "year": 1769,
     "title": "Franciscans establish Mission San Diego de Alcalá",
     "tradition": "Christianity",
@@ -15510,6 +16062,14 @@
     "summary": "Hopkins preached for five successive Sundays in Newport that fall before settling there as a Congregational minister in 1770. The visit introduced him to the congregation and to religious networks that became part of his later work against slavery.",
     "sourceLabel": "Rhode Island Historical Society, The Path of Duty Plain",
     "sourceUrl": "https://www.rihs.org/assetts/files/publications/2000_Aug.pdf#page=7"
+  },
+  {
+    "year": 1769,
+    "title": "New York printers publish Anglican prayers in the Mohawk language",
+    "tradition": "Indigenous traditions",
+    "summary": "The book gathers prayers, sacramental services, and passages of Scripture translated into Mohawk. It gives Mohawk-speaking worshippers a printed text for Anglican services in their own language.",
+    "sourceLabel": "Wellcome Collection, The Order for Morning and Evening Prayer",
+    "sourceUrl": "https://wellcomecollection.org/works/zdnfp9uz"
   },
   {
     "year": 1770,
@@ -15560,6 +16120,14 @@
     "sourceUrl": "https://philadelphiaencyclopedia.org/essays/educational-reform/"
   },
   {
+    "year": 1770,
+    "title": "Germantown Brethren build their first American meetinghouse",
+    "tradition": "Protestant Christianity",
+    "summary": "The Germantown congregation builds a stone meetinghouse after decades of worship in private homes. The building gives the Brethren a permanent place to gather in Pennsylvania.",
+    "sourceLabel": "Brethren Historical Library and Archives, Germantown Meetinghouse",
+    "sourceUrl": "https://www.brethren.org/bhla/germantowntours/"
+  },
+  {
     "year": 1771,
     "title": "Francis Asbury arrives in Philadelphia",
     "tradition": "Protestant Christianity",
@@ -15606,6 +16174,14 @@
     "summary": "Congregations linked to the Sandy Creek Association established a General Association of Separate Baptists in Virginia. The new body united churches in a colony where dissenting ministers still faced prosecution.",
     "sourceLabel": "Encyclopedia Virginia, Baptists in Colonial Virginia",
     "sourceUrl": "https://encyclopediavirginia.org/entries/baptists-in-colonial-virginia/"
+  },
+  {
+    "year": 1771,
+    "title": "Dartmouth holds its first commencement",
+    "tradition": "Protestant Christianity",
+    "summary": "Four students make up the first graduating class at Eleazar Wheelock’s Dartmouth College. The commencement marks an early stage in the development of a college whose charter links education with Christian missionary work among Indigenous peoples.",
+    "sourceLabel": "Dartmouth Libraries, The Indian History of an American Institution",
+    "sourceUrl": "https://collections.dartmouth.edu/xcdas-derivative/calloway-indian-2010/pdf/calloway-indian-2010.pdf?disposition=inline#page=51"
   },
   {
     "year": 1772,
@@ -15656,6 +16232,14 @@
     "sourceUrl": "https://americainclass.org/sources/makingrevolution/crisis/text6/allenorationbeauties.pdf#page=1"
   },
   {
+    "year": 1772,
+    "title": "Daniel Marshall organizes Kiokee Baptist Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Marshall organizes a Baptist congregation near Kiokee Creek, west of Augusta. Kiokee becomes a base for Baptist preaching and the growth of congregations in Georgia.",
+    "sourceLabel": "Georgia Historical Society, First Baptist Church in Georgia",
+    "sourceUrl": "https://www.georgiahistory.com/ghmi_marker_updated/first-baptist-church-in-georgia/"
+  },
+  {
     "year": 1773,
     "title": "Phillis Wheatley’s Christian literary voice",
     "tradition": "Christianity",
@@ -15702,6 +16286,14 @@
     "summary": "Residents used the Congregational meetinghouse for large public meetings about the arrival of taxed tea. The gatherings show how an established place of worship also served as a civic forum in the years before independence.",
     "sourceLabel": "Massachusetts Commonwealth Museum, Road to Revolution: The Boston Tea Party",
     "sourceUrl": "https://www.sec.state.ma.us/divisions/commonwealth-museum/exhibits/online/the_boston_tea_party/the_boston_tea_party_11.htm"
+  },
+  {
+    "year": 1773,
+    "title": "Felix petitions Massachusetts for relief from slavery",
+    "tradition": "Religion and public records",
+    "summary": "A petitioner signing as Felix appeals to the Massachusetts legislature on behalf of enslaved people in Boston and other towns. The petition places the lawmakers’ judgment under God as it asks them to recognize the hardships of bondage.",
+    "sourceLabel": "PBS, Felix’s Petition",
+    "sourceUrl": "https://www.pbs.org/wgbh/aia/part2/2h22t.html"
   },
   {
     "year": 1774,
@@ -15752,6 +16344,14 @@
     "sourceUrl": "https://tile.loc.gov/storage-services/service/rbc/rbaapc/10000/10000.pdf#page=28"
   },
   {
+    "year": 1774,
+    "title": "Massachusetts Baptists carry their religious grievances to Philadelphia",
+    "tradition": "Religious freedom",
+    "summary": "A Baptist association sends Isaac Backus to present complaints about compulsory church support to delegates at the Continental Congress. The delegation brings a local dispute over religious taxes into a wider discussion of colonial liberties.",
+    "sourceLabel": "University of Chicago Press, Isaac Backus in The Founders’ Constitution",
+    "sourceUrl": "https://press-pubs.uchicago.edu/founders/documents/amendI_religions21.html"
+  },
+  {
     "year": 1775,
     "title": "Continental Congress calls for a day of fasting and prayer",
     "tradition": "Religion and public records",
@@ -15798,6 +16398,14 @@
     "summary": "The Universalist preacher served as chaplain to Rhode Island troops during the siege of Boston. George Washington sustained his appointment when other chaplains questioned his theology.",
     "sourceLabel": "Dictionary of Unitarian and Universalist Biography, John Murray",
     "sourceUrl": "https://www.uudb.org/murray-john/"
+  },
+  {
+    "year": 1775,
+    "title": "Philadelphia reformers organize an antislavery society",
+    "tradition": "Protestant Christianity",
+    "summary": "Anthony Benezet and other reformers establish a society to help free people wrongfully held in bondage. The organization gives Quaker antislavery advocacy a means to pursue individual cases through legal and public action.",
+    "sourceLabel": "PBS, Founding of the Pennsylvania Abolition Society",
+    "sourceUrl": "https://www.pbs.org/wgbh/aia/part3/3p249.html"
   },
   {
     "year": 1776,
