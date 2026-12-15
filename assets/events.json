@@ -336,12 +336,132 @@
     "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/llscd/lljc001/lljc001.pdf"
   },
   {
+    "year": 1776,
+    "title": "Virginia adopts a declaration protecting the free exercise of religion",
+    "tradition": "Religious freedom",
+    "summary": "Virginia’s Declaration of Rights affirms that people may practice religion according to conscience. The provision becomes an early model for protecting religious exercise in American constitutions.",
+    "sourceLabel": "National Archives",
+    "sourceUrl": "https://www.archives.gov/founding-docs/virginia-declaration-of-rights"
+  },
+  {
+    "year": 1776,
+    "title": "Franciscans establish Mission Dolores in San Francisco",
+    "tradition": "Catholicism",
+    "summary": "Spanish colonists establish a Franciscan mission on Ohlone land near the Presidio. The mission links Catholic evangelization with Spanish settlement around San Francisco Bay.",
+    "sourceLabel": "National Park Service",
+    "sourceUrl": "https://www.nps.gov/prsf/learn/historyculture/spanish-period.htm"
+  },
+  {
+    "year": 1777,
+    "title": "New York guarantees free exercise in its first state constitution",
+    "tradition": "Religious freedom",
+    "summary": "The constitution protects religious profession and worship across traditions while reserving the state’s authority over conduct that threatens public peace or safety.",
+    "sourceLabel": "Historical Society of the New York Courts",
+    "sourceUrl": "https://history.nycourts.gov/wp-content/uploads/2019/01/Publications_1777-NY-Constitution-compressed.pdf#page=14"
+  },
+  {
+    "year": 1777,
+    "title": "Pennsylvania officials exile Philadelphia Quakers to Virginia",
+    "tradition": "Protestant Christianity",
+    "summary": "Revolutionary authorities send a group of Philadelphia Quakers and other detainees to Winchester. Their detention shows the risks Quakers faced when wartime neutrality drew suspicion.",
+    "sourceLabel": "Thomas Gilpin, Exiles in Virginia",
+    "sourceUrl": "https://archive.org/details/exilesinvirginia00gilp_0/page/n185/mode/1up"
+  },
+  {
+    "year": 1778,
+    "title": "South Carolina establishes Protestantism in its state constitution",
+    "tradition": "Religious freedom",
+    "summary": "The constitution recognizes Christianity in its Protestant form as the established religion and sets conditions under which congregations may organize and receive legal recognition.",
+    "sourceLabel": "Yale Law School, Avalon Project",
+    "sourceUrl": "https://avalon.law.yale.edu/18th_century/sc02.asp"
+  },
+  {
+    "year": 1778,
+    "title": "Francis Asbury takes refuge in Delaware after refusing a loyalty oath",
+    "tradition": "Protestant Christianity",
+    "summary": "The Methodist itinerant’s refusal to swear allegiance limits his ability to preach in parts of the new United States. He takes refuge with Methodist supporters in Delaware.",
+    "sourceLabel": "Delaware Public Archives",
+    "sourceUrl": "https://archivesfiles.delaware.gov/ebooks/Delaware_Bicentennial_History.pdf#page=96"
+  },
+  {
+    "year": 1779,
+    "title": "Jefferson’s religious freedom bill is introduced in Virginia",
+    "tradition": "Religious freedom",
+    "summary": "Virginia lawmakers receive a proposal protecting religious opinion and practice and ending compulsory support for religious institutions. The legislature enacts a version of it in 1786.",
+    "sourceLabel": "Encyclopedia Virginia, A Bill for Establishing Religious Freedom",
+    "sourceUrl": "https://encyclopediavirginia.org/primary-documents/a-bill-for-establishing-religious-freedom-1779/"
+  },
+  {
+    "year": 1779,
+    "title": "Virginia Methodists vote to administer their own sacraments",
+    "tradition": "Protestant Christianity",
+    "summary": "Preachers meeting in Fluvanna County authorize sacramental ministry among their own ranks. Their decision produces a dispute with Methodists who still look to Anglican clergy for baptism and Communion.",
+    "sourceLabel": "Methodist History",
+    "sourceUrl": "https://archives.gcah.org/server/api/core/bitstreams/e3150cda-c2b5-416d-84c1-4c904ae38866/content#page=5"
+  },
+  {
+    "year": 1780,
+    "title": "Massachusetts authorizes public support for Protestant worship",
+    "tradition": "Religious freedom",
+    "summary": "The new constitution gives towns authority to support public Protestant worship and teachers of religion. The state retains this form of religious establishment until 1833.",
+    "sourceLabel": "Massachusetts Law Libraries",
+    "sourceUrl": "https://www.mass.gov/news/massachusetts-declaration-of-rights-article-3"
+  },
+  {
+    "year": 1780,
+    "title": "New York authorities imprison Shaker leader Ann Lee",
+    "tradition": "Other traditions",
+    "summary": "Officials detain Lee and other Shakers during the Revolution. The community’s refusal to bear arms or swear allegiance had placed it under suspicion.",
+    "sourceLabel": "National Park Service",
+    "sourceUrl": "https://home.nps.gov/people/ann-lee.htm"
+  },
+  {
+    "year": 1781,
+    "title": "Philadelphia Catholics celebrate a thanksgiving Mass after Yorktown",
+    "tradition": "Catholicism",
+    "summary": "A Mass at St. Mary’s Church marks the American and French victory at Yorktown. It gives Catholic worship a public place in celebrations of the Revolutionary victory.",
+    "sourceLabel": "Boston College Libraries, Woodstock Letters",
+    "sourceUrl": "https://web.bc.edu/jsdc/jsl/wlet_19130601.pdf#page=6"
+  },
+  {
+    "year": 1781,
+    "title": "Ann Lee brings Shaker preaching to Harvard, Massachusetts",
+    "tradition": "Other traditions",
+    "summary": "Lee and fellow missionaries visit Harvard during a preaching tour through New England. Converts there build one of the earliest Shaker settlements in the United States.",
+    "sourceLabel": "Harvard Historical Society",
+    "sourceUrl": "https://harvardhistory.org/anne-lee/"
+  },
+  {
     "year": 1782,
     "title": "Pennsylvania militia kills Christian Lenape at Gnadenhutten",
     "tradition": "Christianity",
     "summary": "Lenape residents associated with Moravian missions return to their Ohio Country settlement to harvest crops after a forced relocation. Pennsylvania militiamen kill more than 90 people at Gnadenhutten, including children.",
     "sourceLabel": "National Park Service • Timeline of the Moravian Lenape",
     "sourceUrl": "https://www.nps.gov/articles/000/timeline-moravian-lenape-at-pilgerruh.htm"
+  },
+  {
+    "year": 1782,
+    "title": "Congress endorses Robert Aitken’s Bible",
+    "tradition": "Protestant Christianity",
+    "summary": "The Confederation Congress recommends a Philadelphia-printed English Bible after its chaplains review the edition. Aitken’s work helps meet wartime demand for Bibles when imports are difficult.",
+    "sourceLabel": "Library of Congress",
+    "sourceUrl": "https://www.loc.gov/exhibits/religion/rel04.html"
+  },
+  {
+    "year": 1783,
+    "title": "Maryland Catholic clergy convene at White Marsh",
+    "tradition": "Catholicism",
+    "summary": "Clergy meet at White Marsh to coordinate the Catholic mission and its property in the new nation. Their deliberations help prepare a permanent organization for American Catholic clergy.",
+    "sourceLabel": "Maryland State Archives",
+    "sourceUrl": "https://msa.maryland.gov/megafile/msa/speccol/sc5400/sc5496/020400/020400/html/020400bio.html"
+  },
+  {
+    "year": 1783,
+    "title": "Maryland Episcopalians plan a church independent of England",
+    "tradition": "Protestant Christianity",
+    "summary": "Anglican clergy in Maryland hold conventions after independence and work out principles for the new Episcopal church. State organization helps prepare the way for a national church.",
+    "sourceLabel": "Maryland Historical Trust",
+    "sourceUrl": "https://apps.mht.maryland.gov/medusa/PDF/Kent/K-51.pdf#page=5"
   },
   {
     "year": 1784,
@@ -352,12 +472,44 @@
     "sourceUrl": "https://www.umc.org/en/content/the-christmas-conference-10-days-that-started-a-church"
   },
   {
+    "year": 1784,
+    "title": "Samuel Seabury is consecrated bishop in Scotland",
+    "tradition": "Protestant Christianity",
+    "summary": "Scottish Episcopal bishops consecrate Seabury in Aberdeen. He returns to Connecticut as the first bishop of the Episcopal Church in the United States.",
+    "sourceLabel": "The Episcopal Church",
+    "sourceUrl": "https://www.episcopalchurch.org/who-we-are/our-history/past-presiding-bishops/"
+  },
+  {
+    "year": 1785,
+    "title": "James Madison circulates his Memorial and Remonstrance",
+    "tradition": "Religious freedom",
+    "summary": "Madison opposes a proposed Virginia tax to support teachers of Christianity. The petition argues that the civil government should leave religious judgment to individual conscience.",
+    "sourceLabel": "Library of Congress, The Writings of James Madison",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/gdc/gdclccn/01/02/08/07/v2/01020807v2/01020807v2.pdf#page=201"
+  },
+  {
+    "year": 1785,
+    "title": "Congregationalists ordain Lemuel Haynes",
+    "tradition": "Protestant Christianity",
+    "summary": "Haynes becomes an ordained Congregational minister and goes on to pastor churches in New England. His career is a landmark in the history of Black Protestant ministry.",
+    "sourceLabel": "Congregational Library and Archives",
+    "sourceUrl": "https://congregationallibrary.org/nehh-personal-papers-and-documents"
+  },
+  {
     "year": 1786,
     "title": "Virginia’s religious freedom statute",
     "tradition": "Religious freedom",
     "summary": "Virginia adopts its Statute for Establishing Religious Freedom after a campaign involving Jefferson, Madison and religious dissenters. The law challenges religious coercion and publicly supported religious privilege. Its passage forms one part of an uneven movement away from established churches.",
     "sourceLabel": "Encyclopedia Virginia",
     "sourceUrl": "https://encyclopediavirginia.org/entries/virginia-statute-for-establishing-religious-freedom-1786/"
+  },
+  {
+    "year": 1786,
+    "title": "Franciscans establish Mission Santa Barbara",
+    "tradition": "Catholicism",
+    "summary": "Fermín de Lasuén founds a mission on Chumash land. It becomes a center of Spanish Catholic religious activity and colonial settlement in the Santa Barbara area.",
+    "sourceLabel": "City of Santa Barbara",
+    "sourceUrl": "https://santabarbaraca.gov/history-santa-barbara"
   },
   {
     "year": 1787,
@@ -368,12 +520,44 @@
     "sourceUrl": "https://www.archives.gov/founding-docs/constitution-transcript"
   },
   {
+    "year": 1787,
+    "title": "Philadelphia organizers establish the Free African Society",
+    "tradition": "Interfaith",
+    "summary": "Richard Allen, Absalom Jones, and other free Black Philadelphians organize mutual aid across denominational lines. Their work gives members a base for building independent Black religious institutions.",
+    "sourceLabel": "National Park Service",
+    "sourceUrl": "https://www.nps.gov/inde/national-register-amendment.htm"
+  },
+  {
+    "year": 1788,
+    "title": "Andrew Bryan is ordained to lead a Black Baptist church in Savannah",
+    "tradition": "Black Baptist Christianity",
+    "summary": "Abraham Marshall and Jesse Peter help organize Bryan’s congregation and ordain him. Bryan carries on the Baptist work George Liele had begun among Black worshippers in Savannah.",
+    "sourceLabel": "New Georgia Encyclopedia",
+    "sourceUrl": "https://www.georgiaencyclopedia.org/articles/arts-culture/andrew-bryan-1737-1812/"
+  },
+  {
+    "year": 1788,
+    "title": "Presbyterians adopt a national form of government",
+    "tradition": "Protestant Christianity",
+    "summary": "The Synod of New York and Philadelphia adopts a constitution for American Presbyterians. Its rules prepare the denomination to govern itself through a national General Assembly.",
+    "sourceLabel": "The Constitution of the Presbyterian Church, 1789 edition",
+    "sourceUrl": "https://static1.squarespace.com/static/590be125ff7c502a07752a5b/t/6355f21cb8891e729d03735b/1666576924353/Witherspoon%2C%2BJohn%2C%2B1789%2BPreliminary%2BPrinciples.pdf#page=2"
+  },
+  {
     "year": 1789,
     "title": "The first United States Catholic diocese",
     "tradition": "Christianity",
     "summary": "Baltimore becomes the first Catholic diocese in the United States, with John Carroll appointed its bishop. His consecration follows in 1790. The distinction between establishing a diocese, appointing its leader and consecrating that leader helps clarify the development of American Catholic institutions.",
     "sourceLabel": "Archdiocese of Baltimore",
     "sourceUrl": "https://www.archbalt.org/the-archdiocese/our-history/father-john-carroll-appointed-first-bishop-of-baltimore-1789/"
+  },
+  {
+    "year": 1789,
+    "title": "Episcopalians adopt an American Book of Common Prayer",
+    "tradition": "Protestant Christianity",
+    "summary": "American Episcopalians publish a prayer book for their newly organized church, adapting Anglican services for use in the United States.",
+    "sourceLabel": "The Episcopal Church",
+    "sourceUrl": "https://www.episcopalchurch.org/who-we-are/how-we-worship/book-of-common-prayer/"
   },
   {
     "year": 1790,
@@ -384,12 +568,28 @@
     "sourceUrl": "https://www.mountvernon.org/education/primary-source-collections/primary-source-collections/article/to-the-hebrew-congregation-in-newport-rhode-island"
   },
   {
+    "year": 1790,
+    "title": "Universalists adopt articles of faith in Philadelphia",
+    "tradition": "Unitarian Universalism",
+    "summary": "Delegates adopt a shared declaration expressing belief in the ultimate restoration of humanity. The gathering helps connect emerging Universalist congregations.",
+    "sourceLabel": "Unitarian Universalist Association",
+    "sourceUrl": "https://uuaimg-archive.s3.amazonaws.com/mfc/Faith_Affirmations_1790-1985.pdf#page=1"
+  },
+  {
     "year": 1791,
     "title": "The First Amendment is ratified",
     "tradition": "Religious freedom",
     "summary": "The Bill of Rights prohibits federal religious establishment and protects free exercise. These provisions initially restrict the federal government while separate state arrangements continue. Ratification is therefore a crucial constitutional event without immediately ending every form of religious restriction in American public life.",
     "sourceLabel": "National Archives",
     "sourceUrl": "https://www.archives.gov/founding-docs/bill-of-rights-transcript?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "year": 1791,
+    "title": "Sulpicians establish a Catholic seminary in Baltimore",
+    "tradition": "Catholicism",
+    "summary": "Priests from the Society of Saint Sulpice establish St. Mary’s Seminary, creating an American institution for preparing men for the Catholic priesthood.",
+    "sourceLabel": "Sulpicians, Province of the United States",
+    "sourceUrl": "https://sulpicians.org/who-we-are/beginnings/"
   },
   {
     "year": 1792,
@@ -400,12 +600,76 @@
     "sourceUrl": "https://web.sos.ky.gov/ofx/timeline?id=1"
   },
   {
+    "year": 1792,
+    "title": "Philadelphia’s African Church begins building a meetinghouse",
+    "tradition": "Protestant Christianity",
+    "summary": "Black Philadelphians begin building an independent house of worship. It is dedicated two years later and becomes the African Episcopal Church of St. Thomas.",
+    "sourceLabel": "Archives of the Episcopal Church",
+    "sourceUrl": "https://digitalarchives.episcopalarchives.org/cgi-bin/acts/acts_resolution-complete.pl?resolution=2022-A009"
+  },
+  {
+    "year": 1793,
+    "title": "John Carroll ordains Stephen Badin in Baltimore",
+    "tradition": "Catholicism",
+    "summary": "The bishop ordains Badin, the first Catholic priest ordained in the United States. Badin goes on to serve Catholics in Kentucky and other western settlements.",
+    "sourceLabel": "University of Notre Dame Archives",
+    "sourceUrl": "https://archives.nd.edu/pr/pdf/PR_1953_04.pdf#page=22"
+  },
+  {
+    "year": 1793,
+    "title": "Members of the Free African Society help fight yellow fever",
+    "tradition": "Interfaith",
+    "summary": "Absalom Jones, Richard Allen, and other Black Philadelphians help care for the sick and bury the dead. Their work draws on the community’s existing mutual-aid network.",
+    "sourceLabel": "National Park Service",
+    "sourceUrl": "https://www.nps.gov/articles/000/independence-mayorscommittee.htm"
+  },
+  {
     "year": 1794,
     "title": "Orthodox missionaries arrive in Alaska",
     "tradition": "Christianity",
     "summary": "Russian Orthodox missionaries arrive at Kodiak, extending an enduring Christian tradition in Alaska before United States sovereignty. Their work belongs to the history of the present fifty states even though it develops outside the political history of the thirteen British colonies.",
     "sourceLabel": "Orthodox Church in America",
     "sourceUrl": "https://www.nps.gov/subjects/nhlalaska/russian-alaska.htm"
+  },
+  {
+    "year": 1794,
+    "title": "Richard Allen’s congregation dedicates Bethel Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Black Methodists dedicate a church of their own in Philadelphia. Bethel later becomes a center of the African Methodist Episcopal denomination.",
+    "sourceLabel": "National Park Service, Historic Resource Study",
+    "sourceUrl": "https://npshistory.com/publications/inde/hr-mother-bethel-african-methodist-episcopal-church.pdf#page=8"
+  },
+  {
+    "year": 1795,
+    "title": "A fire destroys the Methodist Cokesbury College",
+    "tradition": "Protestant Christianity",
+    "summary": "The fire ends instruction at the Abingdon site of an early Methodist college, disrupting the denomination’s attempt to establish its own institutions of higher education.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/landmarks/cokesbury-college-site/"
+  },
+  {
+    "year": 1795,
+    "title": "Absalom Jones becomes an Episcopal deacon",
+    "tradition": "Protestant Christianity",
+    "summary": "Bishop William White ordains Jones a deacon after the African Episcopal Church of St. Thomas joins the diocese. Jones later becomes an Episcopal priest.",
+    "sourceLabel": "Archives of the Episcopal Church",
+    "sourceUrl": "https://www.episcopalarchives.org/sites/default/files/gc_resolutions/2022-A009.pdf#page=3"
+  },
+  {
+    "year": 1796,
+    "title": "Black Methodists organize separate worship in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "Black worshippers leave John Street Methodist Church and organize services of their own. Their congregation helps lay the foundation for the African Methodist Episcopal Zion Church.",
+    "sourceLabel": "National Park Service, National Register nomination",
+    "sourceUrl": "https://npgallery.nps.gov/NRHP/GetAsset/55b6bcf1-2b93-4289-ad38-d19bc6304540#page=8"
+  },
+  {
+    "year": 1796,
+    "title": "Washington discusses religion and public virtue in his Farewell Address",
+    "tradition": "Religion and public records",
+    "summary": "As he prepares to retire, Washington presents religion and morality as supports for republican government. Newspapers circulate the address nationally.",
+    "sourceLabel": "U.S. Senate, Washington’s Farewell Address",
+    "sourceUrl": "https://www.senate.gov/artandhistory/history/resources/pdf/Washingtons_Farewell_Address.pdf#page=20"
   },
   {
     "year": 1797,
@@ -416,12 +680,60 @@
     "sourceUrl": "https://avalon.law.yale.edu/18th_century/bar1796t.asp"
   },
   {
+    "year": 1797,
+    "title": "Franciscans establish Mission San José in Alta California",
+    "tradition": "Catholicism",
+    "summary": "The Spanish mission begins work east of San Francisco Bay, extending the Franciscan mission system into another Indigenous homeland.",
+    "sourceLabel": "National Park Service, National Register nomination",
+    "sourceUrl": "https://npgallery.nps.gov/GetAsset/b9241a29-e642-411c-9733-a60bf32f2437#page=3"
+  },
+  {
+    "year": 1798,
+    "title": "Connecticut Congregationalists organize a missionary society",
+    "tradition": "Protestant Christianity",
+    "summary": "Congregationalists establish the Missionary Society of Connecticut, creating an organization to send clergy and support churches in expanding settlements.",
+    "sourceLabel": "Museum of Connecticut History",
+    "sourceUrl": "https://portal.ct.gov/museumofcthistory/knowledge-base/articles/resources/governor-biographies/john-treadwell"
+  },
+  {
+    "year": 1798,
+    "title": "Moravian migrants establish Goshen in Ohio",
+    "tradition": "Protestant Christianity",
+    "summary": "David Zeisberger and Indigenous Moravians return from a settlement in Canada and start a new community on the Tuscarawas River, where the Moravian mission had worked before the Revolution.",
+    "sourceLabel": "Moravian Church in North America",
+    "sourceUrl": "https://www.moravian.org/ccd/2021/03/19/coffee-with-moravian-ancestors-david-zeisberger/"
+  },
+  {
+    "year": 1799,
+    "title": "Joasaph Bolotov is consecrated bishop of Kodiak",
+    "tradition": "Orthodox Christianity",
+    "summary": "The Russian Orthodox Church consecrates its first bishop for Alaska. Joasaph dies at sea on the return voyage, delaying the establishment of a resident bishop.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/holy-Synod/past-primates/joasaph-bolotov"
+  },
+  {
+    "year": 1799,
+    "title": "George Washington’s funeral includes Episcopal and Masonic ceremonies",
+    "tradition": "Christianity",
+    "summary": "Washington is buried at Mount Vernon following a service that includes Episcopal prayers and Masonic rites, reflecting ties he maintained to both institutions.",
+    "sourceLabel": "George Washington’s Mount Vernon",
+    "sourceUrl": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/freemasonry"
+  },
+  {
     "year": 1800,
     "title": "A religious revival draws worshippers to Red River",
     "tradition": "Christianity",
     "summary": "Presbyterian minister James McGready records a large June communion gathering at Red River in Logan County, Kentucky. His account describes preaching and prayer across several days. Other revival gatherings follow at Gasper River.",
     "sourceLabel": "National Park Service • Red River Presbyterian Meeting House site",
     "sourceUrl": "https://npgallery.nps.gov/GetAsset/532f0cce-e16c-4972-82bb-964b3b059373"
+  },
+  {
+    "year": 1800,
+    "title": "Worship services begin in the U.S. House chamber",
+    "tradition": "Protestant Christianity",
+    "summary": "After the federal government moves to Washington, Sunday services take place in the House chamber. Congressional chaplains and visiting ministers preach there.",
+    "sourceLabel": "Library of Congress",
+    "sourceUrl": "https://www.loc.gov/exhibits/religion/rel06-2.html"
   },
   {
     "year": 1801,
@@ -432,12 +744,28 @@
     "sourceUrl": "https://www.religioninamerica.org/rahp_objects/cane-ridge-ky-the-cane-ridge-revival-august-1801/"
   },
   {
+    "year": 1801,
+    "title": "Presbyterians and Congregationalists adopt a Plan of Union",
+    "tradition": "Protestant Christianity",
+    "summary": "The two traditions agree on rules for cooperating in newer settlements. Ministers can serve congregations whose members come from either form of church government.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=235"
+  },
+  {
     "year": 1802,
     "title": "Jefferson replies to the Danbury Baptists",
     "tradition": "Religious freedom",
     "summary": "On January 1, President Thomas Jefferson answers the Danbury Baptist Association of Connecticut. He describes the First Amendment’s protections for religion as building a “wall of separation” between church and state.",
     "sourceLabel": "Jefferson’s letter · Library of Congress",
     "sourceUrl": "https://www.loc.gov/loc/lcib/9806/danpre.html"
+  },
+  {
+    "year": 1802,
+    "title": "Absalom Jones is ordained an Episcopal priest",
+    "tradition": "Protestant Christianity",
+    "summary": "Jones becomes the first Black priest in the Episcopal Church. He leads the African Episcopal Church of St. Thomas in Philadelphia.",
+    "sourceLabel": "The Episcopal Church",
+    "sourceUrl": "https://www.episcopalchurch.org/who-we-are/our-history/timeline-of-the-episcopal-church/"
   },
   {
     "year": 1803,
@@ -448,12 +776,28 @@
     "sourceUrl": "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty"
   },
   {
+    "year": 1803,
+    "title": "Universalists adopt the Winchester Profession",
+    "tradition": "Unitarian Universalism",
+    "summary": "Delegates meeting in New Hampshire agree on a common statement of belief. Its language allows for differing views within Universalism while affirming salvation for all.",
+    "sourceLabel": "Dictionary of Unitarian and Universalist Biography",
+    "sourceUrl": "https://www.uudb.org/winchester-profession/"
+  },
+  {
     "year": 1804,
     "title": "The Springfield Presbytery dissolves",
     "tradition": "Christianity",
     "summary": "On June 28 at Cane Ridge, Kentucky, six members including Barton W. Stone sign the Last Will and Testament of Springfield Presbytery. The document dissolves their governing body and calls for congregations to choose their own ministers and look to the Bible for guidance. It becomes a foundational text for churches in the Stone-Campbell movement.",
     "sourceLabel": "The Last Will and Testament of Springfield Presbytery, transcript hosted by Abilene Christian University",
     "sourceUrl": "https://webfiles.acu.edu/departments/Library/HR/restmov_nov11/www.mun.ca/rels/restmov/texts/rmcnemar/krso/KRSO402.HTM"
+  },
+  {
+    "year": 1804,
+    "title": "Middlebury College awards Lemuel Haynes an honorary degree",
+    "tradition": "Protestant Christianity",
+    "summary": "The Vermont college recognizes the Black Congregational pastor with an honorary Master of Arts, an unusual recognition for a Black minister in the early republic.",
+    "sourceLabel": "National Capital Planning Commission, Beyond Fireworks",
+    "sourceUrl": "https://centennial.ncpc.gov/pdf/Beyond_Fireworks_AABC_1976.pdf#page=42"
   },
   {
     "year": 1805,
@@ -464,12 +808,28 @@
     "sourceUrl": "https://books.google.com/books?id=mQI3AAAAMAAJ"
   },
   {
+    "year": 1805,
+    "title": "Shaker missionaries establish Union Village in Ohio",
+    "tradition": "Other traditions",
+    "summary": "Shaker missionaries visit the region to investigate its revivals and attract converts. The settlement in Warren County becomes a base for Shaker communities in the West.",
+    "sourceLabel": "History of Warren County, Ohio",
+    "sourceUrl": "https://warren.ohgenweb.org/Beers/IV/tct/0448.htm"
+  },
+  {
     "year": 1806,
     "title": "Boston’s African Meeting House opens",
     "tradition": "Christianity",
     "summary": "Boston’s African Baptist congregation builds a meeting house on Beacon Hill under the leadership of the Reverend Thomas Paul. Black craftspeople provide much of the labor. The building becomes a place of worship and a center for education and antislavery organizing.",
     "sourceLabel": "National Park Service, African Meeting House historic site",
     "sourceUrl": "https://home.nps.gov/boaf/learn/historyculture/amh.htm"
+  },
+  {
+    "year": 1806,
+    "title": "Williams College students hold the Haystack Prayer Meeting",
+    "tradition": "Protestant Christianity",
+    "summary": "Samuel J. Mills and other students discuss sending missionaries overseas and pray together. The gathering later becomes a touchstone for the American Protestant foreign mission movement.",
+    "sourceLabel": "Williams College Archives",
+    "sourceUrl": "https://library.williams.edu/2018/09/08/the-haystack-mission-park-and-institutional-histories/"
   },
   {
     "year": 1807,
@@ -480,12 +840,28 @@
     "sourceUrl": "https://onlineexhibits.library.yale.edu/s/history-of-andover-newton/page/andover"
   },
   {
+    "year": 1807,
+    "title": "Baptists organize the Lake Baptist Missionary Society",
+    "tradition": "Protestant Christianity",
+    "summary": "Central New York Baptists create a society to support domestic evangelism. It later takes the name Hamilton Missionary Society.",
+    "sourceLabel": "New Schaff-Herzog Encyclopedia of Religious Knowledge",
+    "sourceUrl": "https://www.ccel.org/ccel/schaff/encyc01.html?term=Baptistines"
+  },
+  {
     "year": 1808,
     "title": "Absalom Jones preaches on the end of slave importation",
     "tradition": "Christianity",
     "summary": "On January 1, the federal ban on importing enslaved people takes effect. In a thanksgiving sermon at Philadelphia’s African Episcopal Church of St. Thomas, Absalom Jones draws on Exodus to speak about enslavement and deliverance.",
     "sourceLabel": "Absalom Jones’s original sermon · National Park Service",
     "sourceUrl": "https://home.nps.gov/articles/000/inde-1808-01-01-ajones-stthomas-thanksgiving-sermon.htm"
+  },
+  {
+    "year": 1808,
+    "title": "Rome divides the Catholic Diocese of Baltimore",
+    "tradition": "Catholicism",
+    "summary": "Pius VII creates dioceses at Boston, New York, Philadelphia, and Bardstown and makes Baltimore an archdiocese. The change brings episcopal oversight closer to growing Catholic communities.",
+    "sourceLabel": "U.S. Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/resources/Papal-Visit2015-Media-Resources.pdf#page=24"
   },
   {
     "year": 1809,
@@ -496,12 +872,44 @@
     "sourceUrl": "https://archive.org/details/MemoirLettersAndJournalOfElizabethSetonV2/page/41/mode/2up"
   },
   {
+    "year": 1809,
+    "title": "Thomas Campbell publishes the Declaration and Address",
+    "tradition": "Protestant Christianity",
+    "summary": "Writing for the Christian Association of Washington, Pennsylvania, Campbell calls for unity among Christians and argues that scripture should guide the terms of their fellowship.",
+    "sourceLabel": "Disciples of Christ Historical Society",
+    "sourceUrl": "https://digitalcommons.discipleshistory.org/files/Thomas%20Campbell%20Declaration%20and%20Address%20of%20the%20Christian%20Associa.pdf#page=8"
+  },
+  {
     "year": 1810,
     "title": "The American Board organizes for missionary work",
     "tradition": "Christianity",
     "summary": "The American Board of Commissioners for Foreign Missions holds its first annual meeting. The Protestant board recruits and supports missionaries and goes on to establish stations overseas, including in India and Hawaiʻi.",
     "sourceLabel": "American Board’s first ten annual reports, minutes of the 1810 meeting",
     "sourceUrl": "https://books.google.com/books?id=NeCRrUrj3v4C"
+  },
+  {
+    "year": 1810,
+    "title": "Ministers organize the Cumberland Presbytery",
+    "tradition": "Protestant Christianity",
+    "summary": "Reform-minded Presbyterian ministers establish an independent presbytery after disputes about doctrine and qualifications for clergy. The body grows into the Cumberland Presbyterian Church.",
+    "sourceLabel": "Tennessee Encyclopedia",
+    "sourceUrl": "https://tennesseeencyclopedia.net/entries/cumberland-presbyterian-church/"
+  },
+  {
+    "year": 1811,
+    "title": "Madison vetoes a bill to incorporate an Episcopal church",
+    "tradition": "Religious freedom",
+    "summary": "Madison rejects a federal bill incorporating an Episcopal church in Alexandria, then part of the District of Columbia. He argues that the law would give civil authority to rules of church organization.",
+    "sourceLabel": "University of Chicago Press, The Founders’ Constitution",
+    "sourceUrl": "https://press-pubs.uchicago.edu/founders/documents/amendI_religions61.html"
+  },
+  {
+    "year": 1811,
+    "title": "Elias Hicks urges readers to avoid goods made by enslaved people",
+    "tradition": "Protestant Christianity",
+    "summary": "The Quaker minister publishes an antislavery pamphlet with the approval of New York Yearly Meeting’s Meeting for Sufferings. He asks readers to consider how their purchases sustain slavery.",
+    "sourceLabel": "Henry W. Wilbur, The Life and Labors of Elias Hicks",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/The_life_and_labors_of_Elias_Hicks%3B_by_Henry_W._Wilbur_%28IA_lifelaborsofelia01wilb%29.pdf#page=101"
   },
   {
     "year": 1812,
@@ -512,12 +920,44 @@
     "sourceUrl": "https://abhsarchives.org/missionaries-sail-india-end-burma-2/"
   },
   {
+    "year": 1812,
+    "title": "Presbyterians establish Princeton Theological Seminary",
+    "tradition": "Protestant Christianity",
+    "summary": "The Presbyterian General Assembly establishes a seminary in New Jersey. Archibald Alexander teaches its first students, preparing ministers for a growing denomination.",
+    "sourceLabel": "Princeton Theological Seminary",
+    "sourceUrl": "https://ptsem.edu/about/history/"
+  },
+  {
+    "year": 1813,
+    "title": "Luther Rice returns to organize Baptist mission support",
+    "tradition": "Protestant Christianity",
+    "summary": "Rice returns from overseas to raise funds and recruit Baptist support for the work of Adoniram and Ann Judson, helping build a national network for missions.",
+    "sourceLabel": "Southern Baptist Historical Library and Archives",
+    "sourceUrl": "https://sbhla.org/wp-content/uploads/87.pdf#page=2"
+  },
+  {
+    "year": 1813,
+    "title": "Peter Spencer helps incorporate the African Union Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Black Methodists led by Spencer incorporate a church in Wilmington. The congregation’s independent organization gives Black members control of their own church government.",
+    "sourceLabel": "Delaware Public Archives",
+    "sourceUrl": "https://archivesfiles.delaware.gov/markers/pdfs/NCC_140_Chippey_AUMC_Marker_File.pdf#page=6"
+  },
+  {
     "year": 1814,
     "title": "Baptists organize a national missionary convention",
     "tradition": "Christianity",
     "summary": "Delegates from Baptist missionary societies meet in Philadelphia in May. They establish a convention and a mission board to coordinate and support overseas work on behalf of the participating societies.",
     "sourceLabel": "Original Proceedings of the Baptist Convention for Missionary Purposes, 1814",
     "sourceUrl": "https://archive.org/details/proceedingsofbap00amer"
+  },
+  {
+    "year": 1814,
+    "title": "Pius VII restores the Jesuit order worldwide",
+    "tradition": "Catholicism",
+    "summary": "The worldwide restoration gives American Jesuits, who had resumed organized work before 1814, a place in the reestablished Society of Jesus. Georgetown’s publications make that affiliation visible.",
+    "sourceLabel": "Georgetown University Library",
+    "sourceUrl": "https://library.georgetown.edu/exhibition/georgetown-college-prospectuses-1798-1848"
   },
   {
     "year": 1815,
@@ -528,12 +968,28 @@
     "sourceUrl": "https://www.govinfo.gov/content/pkg/STATUTE-6/pdf/STATUTE-6-Pg151-3.pdf"
   },
   {
+    "year": 1815,
+    "title": "The Supreme Court rules on Episcopal church property in Virginia",
+    "tradition": "Religious freedom",
+    "summary": "In Terrett v. Taylor, the Court protects Episcopal property rights in a dispute over land historically held for the parish. The case addresses the treatment of church property after disestablishment.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://www.supremecourt.gov/pdfs/USReports/USREPORTS-13_PDFA.pdf#page=42"
+  },
+  {
     "year": 1816,
     "title": "The African Methodist Episcopal Church",
     "tradition": "Christianity",
     "summary": "Black Methodist congregations organize the African Methodist Episcopal Church. Independent institutions provide leadership and communal authority in the face of discrimination within white-controlled churches. Their growth shows that Black Christianity develops through institutional initiative as well as resistance to racial exclusion.",
     "sourceLabel": "Yale Divinity School",
     "sourceUrl": "https://divinity.yale.edu/programs/certificates-denominational-focus/african-methodist-episcopal"
+  },
+  {
+    "year": 1816,
+    "title": "The American Bible Society organizes in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "Supporters from several Protestant denominations form a national society to print and distribute Bibles. It brings work previously carried out by local groups into a common organization.",
+    "sourceLabel": "American Bible Society",
+    "sourceUrl": "https://www.americanbible.org/wp-content/uploads/2024/09/American-Bible-Society-D2322-FINAL-S.pdf#page=13"
   },
   {
     "year": 1817,
@@ -544,12 +1000,28 @@
     "sourceUrl": "https://archive.org/details/ASPC0001865300"
   },
   {
+    "year": 1817,
+    "title": "Missionaries open Brainerd Mission in the Cherokee Nation",
+    "tradition": "Protestant Christianity",
+    "summary": "The American Board opens a mission and school near present-day Chattanooga. Its Christian instruction and education become part of changing relations between missionaries and Cherokee communities.",
+    "sourceLabel": "Tennessee State Library and Archives",
+    "sourceUrl": "https://sos-tn-gov-files.s3.amazonaws.com/forms/PENELOPE_JOHNSON_ALLEN_CHEROKEE_COLLECTION_1775-1878.pdf#page=14"
+  },
+  {
     "year": 1818,
     "title": "Connecticut’s constitution protects free worship",
     "tradition": "Religious freedom",
     "summary": "Connecticut adopts a constitution that guarantees freedom of worship and prohibits legal preference for any Christian sect or form of worship. The constitution ends the previous system of church establishment.",
     "sourceLabel": "Connecticut Secretary of the State, 1818 constitution, Articles First and Seventh",
     "sourceUrl": "https://portal.ct.gov/SOTS/Register-Manual/Section-I/1818-Constitution-of-the-State-of-Connecticut"
+  },
+  {
+    "year": 1818,
+    "title": "Philippine Duchesne opens a Sacred Heart school in Missouri",
+    "tradition": "Catholicism",
+    "summary": "Duchesne and other women from the Society of the Sacred Heart establish a school in St. Charles, beginning the order’s educational work in the United States.",
+    "sourceLabel": "Vatican, Biography of Rose-Philippine Duchesne",
+    "sourceUrl": "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_19880703_duchesne_en.html"
   },
   {
     "year": 1819,
@@ -560,12 +1032,28 @@
     "sourceUrl": "https://plato.stanford.edu/entries/transcendentalism/"
   },
   {
+    "year": 1819,
+    "title": "Congress authorizes the Civilization Fund",
+    "tradition": "Religion and public records",
+    "summary": "Congress authorizes federal spending on education for Indigenous people. Much of the money goes to church-run mission schools that combine schooling with Christian instruction and federal assimilation goals.",
+    "sourceLabel": "U.S. Commission on Civil Rights",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/GOVPUB-CR-c816e78d6344819fae34910316e282c6/pdf/GOVPUB-CR-c816e78d6344819fae34910316e282c6.pdf#page=153"
+  },
+  {
     "year": 1820,
     "title": "Protestant missionaries reach Hawaiʻi",
     "tradition": "Christianity",
     "summary": "American Protestant missionaries arrive in the independent Hawaiian Kingdom. Hawaiian teachers and chiefly leaders help shape education, literacy and religious change. These encounters precede United States annexation and involve Hawaiian choices and sovereignty alongside the ambitions and assumptions of visiting missionaries.",
     "sourceLabel": "University of Hawaiʻi at Mānoa",
     "sourceUrl": "https://coe.hawaii.edu/territorial-history-of-schools/territorial-hawaii-timeline/"
+  },
+  {
+    "year": 1820,
+    "title": "Lutheran delegates establish a General Synod",
+    "tradition": "Protestant Christianity",
+    "summary": "Lutherans meet at Hagerstown, Maryland, to organize cooperation across regional synods. Their General Synod becomes an early national body for American Lutheranism.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1906",
+    "sourceUrl": "https://www2.census.gov/library/publications/1910/demographics/religious-bodies-1906/1906-religious-bodies-part-2-sect02.pdf#page=24"
   },
   {
     "year": 1821,
@@ -576,12 +1064,28 @@
     "sourceUrl": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/64500618_text"
   },
   {
+    "year": 1821,
+    "title": "Baltimore dedicates the Cathedral of the Assumption",
+    "tradition": "Catholicism",
+    "summary": "After years of construction, Catholics dedicate a cathedral planned under John Carroll. The building gives the country’s oldest Catholic see a purpose-built cathedral.",
+    "sourceLabel": "Archdiocese of Baltimore",
+    "sourceUrl": "https://www.archbalt.org/archbishop-loris-homily-05-31-21/"
+  },
+  {
     "year": 1822,
     "title": "White Charlestonians destroy the African Church",
     "tradition": "Christianity",
     "summary": "Charleston authorities execute Denmark Vesey after convicting him of planning an uprising against slavery. White Charlestonians then destroy the African Church, where Vesey and other Black Methodists worshipped. The congregation later becomes known as Mother Emanuel.",
     "sourceLabel": "National Park Service, Denmark Vesey and the African Church",
     "sourceUrl": "https://home.nps.gov/people/denmark-vesey.htm"
+  },
+  {
+    "year": 1822,
+    "title": "John England launches the United States Catholic Miscellany",
+    "tradition": "Catholicism",
+    "summary": "The bishop of Charleston starts a newspaper to explain Catholic teaching and address American public questions. The paper reaches readers beyond South Carolina.",
+    "sourceLabel": "Diocese of Charleston Archives",
+    "sourceUrl": "https://dioceseofcharleston.omeka.net/exhibits/show/historyofthediocese/1788-1842/miscellany"
   },
   {
     "year": 1823,
@@ -592,12 +1096,28 @@
     "sourceUrl": "https://archive.org/details/asummaryviewmil00wellgoog"
   },
   {
+    "year": 1823,
+    "title": "Joseph Smith dates an angelic visitation to 1823",
+    "tradition": "Latter-day Saints",
+    "summary": "Smith later recounts that a messenger identified in Latter-day Saint tradition as Moroni told him about an ancient record near his home. The account becomes part of the origin story of the Book of Mormon.",
+    "sourceLabel": "Joseph Smith Papers, Doctrine and Covenants 128",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/church-historians-press/jsp-revelations/dc-128-1842_09_07_000?lang=eng"
+  },
+  {
     "year": 1824,
     "title": "The American Sunday School Union organizes nationally",
     "tradition": "Christianity",
     "summary": "A Philadelphia-based organization adopts the name American Sunday School Union as its work expands. It coordinates Sunday schools and supplies instructional materials to support Protestant religious education across denominational lines.",
     "sourceLabel": "Presbyterian Historical Society, American Sunday School Union records, RG 73",
     "sourceUrl": "https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-73"
+  },
+  {
+    "year": 1824,
+    "title": "John Veniaminov arrives in Unalaska",
+    "tradition": "Orthodox Christianity",
+    "summary": "The Orthodox priest arrives with his family to serve communities in the Aleutians. His work includes learning the Unangam Tunuu language and helping translate religious texts.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/orthodox-christians-na/chapter-1"
   },
   {
     "year": 1825,
@@ -608,12 +1128,28 @@
     "sourceUrl": "https://buffalohistory.org/artifact-spotlight-the-ararat-stone/"
   },
   {
+    "year": 1825,
+    "title": "Unitarians organize a national association",
+    "tradition": "Unitarian Universalism",
+    "summary": "American Unitarians establish an association to distribute publications and support preaching and congregations, creating a national organization for the movement.",
+    "sourceLabel": "Harvard Divinity School Library",
+    "sourceUrl": "https://div.hds.harvard.edu/library/bms/bms00571.html"
+  },
+  {
     "year": 1826,
     "title": "Maryland opens public office to Jewish citizens",
     "tradition": "Religious freedom",
     "summary": "Maryland’s General Assembly confirms the law known as the Jew Bill. Jewish citizens taking public office may declare belief in a future state of rewards and punishments in place of the previously required declaration of Christian belief.",
     "sourceLabel": "Maryland State Archives, Act for the Relief of Jews in Maryland",
     "sourceUrl": "https://msa.maryland.gov/msa/speccol/sc2200/sc2221/000025/html/transjewbill1.html"
+  },
+  {
+    "year": 1826,
+    "title": "Protestant reformers establish the American Temperance Society",
+    "tradition": "Protestant Christianity",
+    "summary": "Ministers and lay reformers organize in Boston to promote abstinence from distilled spirits. Their campaigns rely on local societies, pledges, and religious appeals.",
+    "sourceLabel": "Library of Congress",
+    "sourceUrl": "https://www.loc.gov/exhibitions/join-in-voluntary-associations-in-america/about-this-exhibition/a-nation-of-joiners/changing-america/american-temperance-society/"
   },
   {
     "year": 1827,
@@ -624,12 +1160,28 @@
     "sourceUrl": "https://web.tricolib.brynmawr.edu/speccoll/jnt/pymannses.htm"
   },
   {
+    "year": 1827,
+    "title": "Catholic missionaries arrive in Hawaiʻi",
+    "tradition": "Catholicism",
+    "summary": "Missionaries reach Honolulu and begin celebrating Mass and organizing a parish. Their arrival opens a permanent Catholic mission in the Hawaiian Kingdom.",
+    "sourceLabel": "Cathedral Basilica of Our Lady of Peace",
+    "sourceUrl": "https://honolulucathedral.org/the-first-catholic-mission-parish/"
+  },
+  {
     "year": 1828,
     "title": "The Cherokee Phoenix begins printing in Cherokee and English",
     "tradition": "Indigenous traditions",
     "summary": "The Cherokee Nation publishes the first issue of the Cherokee Phoenix at New Echota, Georgia, on February 21. Using Sequoyah’s syllabary, the newspaper makes room for prayers and religious writing alongside laws, official notices and news in Cherokee and English.",
     "sourceLabel": "Library of Congress, early Cherokee Phoenix issues and bilingual religious material",
     "sourceUrl": "https://blogs.loc.gov/headlinesandheroes/2018/11/native-american-and-indigenous-news-and-comics/"
+  },
+  {
+    "year": 1828,
+    "title": "Methodist reformers organize the Associated Methodist Churches",
+    "tradition": "Protestant Christianity",
+    "summary": "Reformers meet in Baltimore and create a provisional organization after disputes over lay representation and church authority. The group helps form the Methodist Protestant Church.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1936",
+    "sourceUrl": "https://www2.census.gov/prod2/decennial/documents/04125308p2ch1.pdf#page=58"
   },
   {
     "year": 1829,
@@ -640,12 +1192,28 @@
     "sourceUrl": "https://web.english.upenn.edu/~cavitch/pdf-library/Walker_Appeal.pdf"
   },
   {
+    "year": 1829,
+    "title": "Black Catholic women establish the Oblate Sisters of Providence",
+    "tradition": "Catholicism",
+    "summary": "Elizabeth Lange and three other women begin religious life as the Oblate Sisters of Providence in Baltimore. Their congregation educates Black children and provides charitable care.",
+    "sourceLabel": "U.S. Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/resources/Selected-Chronology-AAA.pdf#page=1"
+  },
+  {
     "year": 1830,
     "title": "The Book of Mormon and a new church",
     "tradition": "Christianity",
     "summary": "The Book of Mormon appears and Joseph Smith’s church is organized. New revelation and claims to restore original Christianity distinguish the movement from surrounding churches. Its members’ Christian identity and the objections of other Christian communities become recurring questions in American religious classification.",
     "sourceLabel": "The Church of Jesus Christ of Latter-day Saints",
     "sourceUrl": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-jr?lang=eng"
+  },
+  {
+    "year": 1830,
+    "title": "Charles Finney begins a revival in Rochester",
+    "tradition": "Protestant Christianity",
+    "summary": "Finney begins preaching in Rochester in September. His meetings continue into the following spring, making the city a prominent example of organized revivalism during the Second Great Awakening.",
+    "sourceLabel": "Association of Religion Data Archives",
+    "sourceUrl": "https://www.thearda.com/us-religion/history/timelines/entry?eid=246&etype=1"
   },
   {
     "year": 1831,
@@ -656,12 +1224,28 @@
     "sourceUrl": "https://www.dncr.nc.gov/blog/2024/01/02/omar-ibn-said-ca-1770-1863-i-89"
   },
   {
+    "year": 1831,
+    "title": "Nat Turner leads a revolt against slavery in Southampton County",
+    "tradition": "Christianity",
+    "summary": "The enslaved preacher interprets visions as a divine call to act against slavery. The revolt and its suppression prompt Virginia to tighten restrictions on Black preaching and worship.",
+    "sourceLabel": "Encyclopedia Virginia",
+    "sourceUrl": "https://encyclopediavirginia.org/entries/turners-revolt-nat-1831/"
+  },
+  {
     "year": 1832,
     "title": "The Supreme Court rules in Worcester v. Georgia",
     "tradition": "Indigenous traditions",
     "summary": "The U.S. Supreme Court reverses Georgia’s conviction of Christian missionary Samuel Worcester for living in Cherokee territory without a state license. The Court holds that Georgia’s law has no force within the Cherokee Nation and that relations with the Nation belong to the federal government.",
     "sourceLabel": "U.S. Supreme Court opinion · Library of Congress",
     "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep031/usrep031515/usrep031515.pdf"
+  },
+  {
+    "year": 1832,
+    "title": "Stone and Campbell congregations agree to unite",
+    "tradition": "Protestant Christianity",
+    "summary": "Representatives of the movements associated with Barton W. Stone and Alexander Campbell agree to fellowship in Lexington, Kentucky. Their union becomes a defining event in the Stone-Campbell movement.",
+    "sourceLabel": "Disciples of Christ Historical Society",
+    "sourceUrl": "https://digitalcommons.discipleshistory.org/files/Discipliana%20Vol-13-Nos-1-7-April-1953-December-1953.pdf#page=54"
   },
   {
     "year": 1833,
@@ -672,12 +1256,28 @@
     "sourceUrl": "https://www.law.cornell.edu/constitution-conan/amendment-1/early-interpretations-of-the-religion-clauses"
   },
   {
+    "year": 1833,
+    "title": "Oberlin Collegiate Institute opens in Ohio",
+    "tradition": "Protestant Christianity",
+    "summary": "John Jay Shipherd and Philo Stewart establish a school that combines Christian education with a wider social reform project. Women and men enter its first classes.",
+    "sourceLabel": "Oberlin College Archives",
+    "sourceUrl": "https://www2.oberlin.edu/175/timeline.html"
+  },
+  {
     "year": 1834,
     "title": "A mob burns the Ursuline Convent in Massachusetts",
     "tradition": "Christianity",
     "summary": "On August 11, a mob attacks and burns the Catholic Ursuline Convent and school at Mount Benedict in Charlestown. Students and sisters escape. The destruction becomes a prominent example of anti-Catholic violence in nineteenth-century America.",
     "sourceLabel": "Contemporary 1834 account of the Ursuline Convent fire",
     "sourceUrl": "https://bostonfirehistory.org/wp-content/uploads/sites/51/2015/08/bookfireursulineconvent1834.pdf"
+  },
+  {
+    "year": 1834,
+    "title": "Lane Seminary students organize antislavery debates",
+    "tradition": "Protestant Christianity",
+    "summary": "Theological students in Cincinnati debate slavery and colonization and organize an antislavery society. Seminary restrictions on their activity lead many students to withdraw.",
+    "sourceLabel": "Oberlin College, The Liberator archive",
+    "sourceUrl": "https://www2.oberlin.edu/external/EOG/LaneDebates/RebelsDefence.htm"
   },
   {
     "year": 1835,
@@ -688,12 +1288,28 @@
     "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/lecturesonreviva00finn_0/lecturesonreviva00finn_0.pdf#page=7"
   },
   {
+    "year": 1835,
+    "title": "Latter-day Saints publish the first Doctrine and Covenants",
+    "tradition": "Latter-day Saints",
+    "summary": "The church approves and publishes a new collection of revelations and theological lectures. The book becomes one of the movement’s standard scriptural works.",
+    "sourceLabel": "History of the Scriptures",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/manual/about-the-scriptures/history?lang=eng"
+  },
+  {
     "year": 1836,
     "title": "Ralph Waldo Emerson publishes Nature",
     "tradition": "Unitarian Universalism",
     "summary": "Ralph Waldo Emerson’s first book appears anonymously in Boston. The former Unitarian minister presents the natural world as a way to perceive spiritual truth, an idea that helps shape American Transcendentalism.",
     "sourceLabel": "Ralph Waldo Emerson, Nature, first edition, 1836",
     "sourceUrl": "https://archive.org/details/naturemunroe00emerrich"
+  },
+  {
+    "year": 1836,
+    "title": "Angelina Grimké publishes an appeal to Southern Christian women",
+    "tradition": "Protestant Christianity",
+    "summary": "The Quaker abolitionist uses the Bible to challenge slavery and calls on Southern women to oppose it through their own actions and influence.",
+    "sourceLabel": "University of Michigan, The Anti-Slavery Examiner",
+    "sourceUrl": "https://public.websites.umich.edu/alisse/PDFs/Grimke.pdf#page=1"
   },
   {
     "year": 1837,
@@ -704,12 +1320,28 @@
     "sourceUrl": "https://presidentlincoln.illinois.gov/Blog/Posts/41/Illinois-History/2020/11/The-Murder-of-an-Abolitionist/blog-post/"
   },
   {
+    "year": 1837,
+    "title": "Mary Lyon opens Mount Holyoke Female Seminary",
+    "tradition": "Protestant Christianity",
+    "summary": "The seminary opens in South Hadley, Massachusetts, combining a rigorous course of study for women with Protestant religious education.",
+    "sourceLabel": "Mount Holyoke College",
+    "sourceUrl": "https://connect.mtholyoke.edu/marketing-and-communications/Mary-lyon/founding"
+  },
+  {
     "year": 1838,
     "title": "Missouri’s governor orders action against Latter-day Saints",
     "tradition": "Religious freedom",
     "summary": "On October 27, during armed conflict in Missouri, Governor Lilburn W. Boggs instructs the state militia to treat Latter-day Saints as enemies. The order threatens the community with expulsion or death and contributes to its displacement from Missouri.",
     "sourceLabel": "Governor Boggs’s original order, Missouri State Archives",
     "sourceUrl": "https://www.sos.mo.gov/cmsimages/archives/resources/findingaids/miscMormRecs/eo/18381027_ExtermOrder.pdf"
+  },
+  {
+    "year": 1838,
+    "title": "Maryland Jesuit leaders sell enslaved people to Louisiana buyers",
+    "tradition": "Catholicism",
+    "summary": "Jesuit leaders arrange the sale of enslaved people from their Maryland plantations. Part of the proceeds helps pay Georgetown College’s debts.",
+    "sourceLabel": "Georgetown University Library",
+    "sourceUrl": "https://library.georgetown.edu/exhibition/mission-social-justice-four-centuries-maryland-province-society-jesus"
   },
   {
     "year": 1839,
@@ -720,12 +1352,44 @@
     "sourceUrl": "https://cherokee.legistar.com/LegislationDetail.aspx?FullText=1&GUID=255A0179-31FD-4C2F-ABA3-69196B5BCE0A&ID=6514029"
   },
   {
+    "year": 1839,
+    "title": "Abolitionists organize the Amistad Committee",
+    "tradition": "Protestant Christianity",
+    "summary": "Lewis Tappan, Simeon Jocelyn, and Joshua Leavitt organize support for the captive Africans. The committee draws on religious abolitionist networks to provide practical and legal help.",
+    "sourceLabel": "National Park Service",
+    "sourceUrl": "https://home.nps.gov/people/the-amistad-committee.htm"
+  },
+  {
+    "year": 1840,
+    "title": "Transcendentalists launch The Dial",
+    "tradition": "Unitarian Universalism",
+    "summary": "Margaret Fuller edits the new journal, which gives Transcendentalist writers a place to publish work on religion, philosophy, literature, and public life.",
+    "sourceLabel": "University of Pennsylvania Libraries, The Dial archives",
+    "sourceUrl": "https://onlinebooks.library.upenn.edu/webbin/serial?id=dial1840"
+  },
+  {
+    "year": 1840,
+    "title": "Construction begins on Honolulu’s Cathedral of Our Lady of Peace",
+    "tradition": "Catholicism",
+    "summary": "Catholics begin building a permanent church in Honolulu following the Hawaiian Kingdom’s grant of religious toleration. The cathedral opens three years later.",
+    "sourceLabel": "Historic Hawaiʻi Foundation",
+    "sourceUrl": "https://historichawaii.org/historic-property-oa/our-lady-of-peace-cathedral/"
+  },
+  {
     "year": 1841,
     "title": "Nauvoo adopts an ordinance protecting religious worship",
     "tradition": "Religious freedom",
     "summary": "The city council of Nauvoo, Illinois, grants equal privileges to religious groups, explicitly including Catholics, Muslims, Quakers and Latter-day Saints. The March ordinance sets penalties for disrupting religious meetings.",
     "sourceLabel": "Nauvoo City Council minute book, March 1, 1841, Joseph Smith Papers",
     "sourceUrl": "https://www.josephsmithpapers.org/paper-summary/minutes-1march-1841-copy/3"
+  },
+  {
+    "year": 1841,
+    "title": "George and Sophia Ripley establish Brook Farm",
+    "tradition": "Unitarian Universalism",
+    "summary": "A Unitarian minister and his wife launch a cooperative community in West Roxbury, Massachusetts, testing Transcendentalist ideas through shared labor, education, and daily life.",
+    "sourceLabel": "Massachusetts Department of Conservation and Recreation",
+    "sourceUrl": "https://www.mass.gov/doc/brook-farm-brochure/download#page=1"
   },
   {
     "year": 1842,
@@ -736,12 +1400,28 @@
     "sourceUrl": "https://www.josephsmithpapers.org/paper-summary/church-history-1-march-1842/5"
   },
   {
+    "year": 1842,
+    "title": "Edward Sorin founds Notre Dame in Indiana",
+    "tradition": "Catholicism",
+    "summary": "Sorin and other members of the Congregation of Holy Cross begin building a Catholic school near South Bend. The institution grows into the University of Notre Dame.",
+    "sourceLabel": "University of Notre Dame",
+    "sourceUrl": "https://www.nd.edu/about/history/"
+  },
+  {
     "year": 1843,
     "title": "The Occident begins publication",
     "tradition": "Judaism",
     "summary": "Philadelphia religious leader Isaac Leeser publishes the first issue of The Occident and American Jewish Advocate in April. He uses the new periodical to share Jewish religious learning and literature and to address issues facing Jewish communities.",
     "sourceLabel": "The Occident, first issue · National Library of Israel",
     "sourceUrl": "https://www.nli.org.il/en/newspapers/occ/1843/04/01/01/?e=-------en-20--1--img-txIN%7CtxTI--------------1"
+  },
+  {
+    "year": 1843,
+    "title": "Jewish immigrants found B’nai B’rith in New York",
+    "tradition": "Judaism",
+    "summary": "German Jewish immigrants organize a fraternal association for mutual aid and service, establishing a form of Jewish communal life that reaches beyond individual congregations.",
+    "sourceLabel": "American Jewish Archives",
+    "sourceUrl": "https://www.americanjewisharchives.org/educational-resources/timeline/"
   },
   {
     "year": 1844,
@@ -752,12 +1432,28 @@
     "sourceUrl": "https://encyclopedia.adventist.org/article?id=C9SQ"
   },
   {
+    "year": 1844,
+    "title": "A mob kills Joseph and Hyrum Smith at Carthage Jail",
+    "tradition": "Latter-day Saints",
+    "summary": "The brothers are killed while in custody in Illinois. Their deaths open a dispute over succession that reshapes the Latter-day Saint movement.",
+    "sourceLabel": "National Park Service",
+    "sourceUrl": "https://www.nps.gov/places/carthage-jail.htm"
+  },
+  {
     "year": 1845,
     "title": "Slavery divides major denominations",
     "tradition": "Christianity",
     "summary": "The Southern Baptist Convention and Methodist Episcopal Church South organize amid conflicts involving slavery and church authority. Shared Christian language supports opposing positions, exposing deep institutional divisions. These schisms anticipate national disunion while demonstrating that Christianity does not produce one agreed political or moral response.",
     "sourceLabel": "Cambridge University Press",
     "sourceUrl": "https://www.cambridge.org/core/books/abs/gospel-of-disunion/harbingers-of-disunion-the-denominational-schisms/7CF9CDCB08A9606B5006C8E6D5D087C7"
+  },
+  {
+    "year": 1845,
+    "title": "The Supreme Court rules on a New Orleans funeral ordinance",
+    "tradition": "Religious freedom",
+    "summary": "In Permoli v. First Municipality, the Court declines to review a challenge to a local rule governing Catholic funeral rites. The justices treat the First Amendment’s religious protections as limits on federal authority.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-44/pdf/USREPORTS-44-589.pdf#page=3"
   },
   {
     "year": 1846,
@@ -768,12 +1464,28 @@
     "sourceUrl": "https://ustpaul.ca/wp-content/uploads/2022/12/pfacta_1831-1846_p-179-213-1.pdf"
   },
   {
+    "year": 1846,
+    "title": "Abolitionist Christians form the American Missionary Association",
+    "tradition": "Protestant Christianity",
+    "summary": "The association grows out of missionary and abolitionist organizing that includes the Amistad Committee. It connects Christian missions with opposition to slavery and later supports schools for freedpeople.",
+    "sourceLabel": "United Church of Christ",
+    "sourceUrl": "https://www.ucc.org/ucc-firsts/"
+  },
+  {
     "year": 1847,
     "title": "Latter-day Saint pioneers enter the Salt Lake Valley",
     "tradition": "Christianity",
     "summary": "On July 24, Wilford Woodruff and Brigham Young enter the Salt Lake Valley in what is now Utah. Woodruff’s journal records Young’s approval of the valley as a place for the Latter-day Saints to settle. The migration establishes a new center for the church in the West.",
     "sourceLabel": "Wilford Woodruff’s original July 24 journal entry, Church History Library",
     "sourceUrl": "https://churchhistorylibrary.churchofjesuschrist.org/chl/foundations-of-faith-exhibit/3-6?lang=eng"
+  },
+  {
+    "year": 1847,
+    "title": "Chicago Jews organize Kehilath Anshe Ma’arav",
+    "tradition": "Judaism",
+    "summary": "Jewish residents form Chicago’s first Jewish congregation, creating a permanent organization for communal worship as the city grows.",
+    "sourceLabel": "Chicago Landmarks Commission",
+    "sourceUrl": "https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1343"
   },
   {
     "year": 1848,
@@ -784,12 +1496,28 @@
     "sourceUrl": "https://archive.org/details/missinglinkinmod00underich"
   },
   {
+    "year": 1848,
+    "title": "John Humphrey Noyes and his followers establish the Oneida Community",
+    "tradition": "Protestant Christianity",
+    "summary": "Noyes and his followers settle in central New York. They organize communal property, work, and family life around an interpretation of Christian perfectionism.",
+    "sourceLabel": "Oneida Community Mansion House",
+    "sourceUrl": "https://www.oneidacommunity.org/our-history"
+  },
+  {
     "year": 1849,
     "title": "Jewish worshippers gather for Yom Kippur in San Francisco",
     "tradition": "Judaism",
     "summary": "On September 26, about forty Jewish residents gather for Yom Kippur in a room above a store on Montgomery Street. The gathering documents organized Jewish worship in Gold Rush San Francisco.",
     "sourceLabel": "California Office of Historic Preservation, landmark record for the first Jewish religious services in San Francisco",
     "sourceUrl": "https://ohp.parks.ca.gov/ListedResources/Detail/462"
+  },
+  {
+    "year": 1849,
+    "title": "Stone-Campbell churches establish a national mission society",
+    "tradition": "Protestant Christianity",
+    "summary": "Delegates in Cincinnati organize the American Christian Missionary Society to support work across congregations. The society becomes the movement’s first cooperative mission organization.",
+    "sourceLabel": "Christian Church (Disciples of Christ)",
+    "sourceUrl": "https://disciples.org/our-identity/history-of-the-disciples/important-dates-in-disciple-history/"
   },
   {
     "year": 1850,
