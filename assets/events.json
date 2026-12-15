@@ -800,12 +800,28 @@
     "sourceUrl": "https://www.census.gov/programs-surveys/decennial-census/technical-documentation/questionnaires/1850/1850-instructions.html"
   },
   {
+    "year": 1850,
+    "title": "The first Latter-day Saint missionaries reach Hawaiʻi",
+    "tradition": "Latter-day Saints",
+    "summary": "Ten Latter-day Saint missionaries arrive in Honolulu in December and begin work in the independent Hawaiian Kingdom. They include Hiram Clark and George Q. Cannon. The mission spreads to several islands, and the first local branch is organized on Maui the following year.",
+    "sourceLabel": "Latter-day Saint Church History Department, chronology of the mission in Hawaiʻi",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/hi-chronology?lang=eng"
+  },
+  {
     "year": 1851,
     "title": "Boston organizes the first YMCA in the United States",
     "tradition": "Christianity",
     "summary": "Retired sea captain Thomas Valentine Sullivan helps establish the first U.S. Young Men’s Christian Association in Boston. A group from several churches adapts the British YMCA model to offer fellowship, Bible study and prayer meetings.",
     "sourceLabel": "YMCA of Greater Boston, institutional history",
     "sourceUrl": "https://ymcaboston.org/about-us/"
+  },
+  {
+    "year": 1851,
+    "title": "Jewish residents form two congregations in Gold Rush San Francisco",
+    "tradition": "Judaism",
+    "summary": "San Francisco’s Jewish residents organize Congregation Emanu-El and Congregation Sherith Israel. Local Jews had already held High Holy Day services and organized mutual aid. The new congregations maintain distinct worship traditions and give a growing immigrant population permanent institutions in the city.",
+    "sourceLabel": "University of California, Berkeley, Magnes Collection, Congregation Sherith Israel records",
+    "sourceUrl": "https://magnes.berkeley.edu/collections/archives/congregation-sherith-israel-records-1851-2003/"
   },
   {
     "year": 1852,
@@ -816,12 +832,28 @@
     "sourceUrl": "https://dlg.usg.edu/record/geusc_afamlit_b689t"
   },
   {
+    "year": 1852,
+    "title": "Latter-day Saint leaders publicly announce plural marriage",
+    "tradition": "Latter-day Saints",
+    "summary": "At a special church conference in Salt Lake City on August 29, apostle Orson Pratt gives a public address explaining and defending plural marriage. The conference proceedings record the announcement of a practice some church members had already observed and make the church’s position available outside Utah Territory.",
+    "sourceLabel": "Brigham Young University Religious Studies Center, minutes of the August 1852 conference",
+    "sourceUrl": "https://rsc.byu.edu/sites/default/files/pub_content/pdf/Appendix%201%20Minutes%20of%20the%20August%201852%20Special%20Conference.pdf#page=3"
+  },
+  {
     "year": 1853,
     "title": "Anthony Bowen organizes the first Black YMCA",
     "tradition": "Christianity",
     "summary": "Anthony Bowen organizes a Young Men’s Christian Association for Black residents of Washington, D.C. Its early meetings take place in his home, where the association provides a setting for religious fellowship and educational and community activities.",
     "sourceLabel": "National Park Service, Twelfth Street YMCA National Historic Landmark",
     "sourceUrl": "https://www.nps.gov/places/twelfth-street-ymca.htm"
+  },
+  {
+    "year": 1853,
+    "title": "A Chinese Presbyterian congregation organizes in San Francisco",
+    "tradition": "Presbyterian Christianity",
+    "summary": "Presbyterian missionary William Speer helps organize a Chinese congregation in San Francisco in November. Speer had worked in southern China and could preach in Cantonese. The congregation becomes an early institution serving Chinese immigrants who have come to California during the Gold Rush.",
+    "sourceLabel": "William Rankin, Presbyterian foreign mission history, on William Speer’s San Francisco congregation",
+    "sourceUrl": "https://static1.squarespace.com/static/590be125ff7c502a07752a5b/t/5b0dbf5f70a6ad75ef6e8d0c/1527627620397/Rankin%2C%2BWilliam%2C%2BHandbook%2Band%2BIncidents%2Bof%2BForeign%2BMissions%2Bof%2Bthe%2BPresbyterian%2BChurch%2C%2BU.S.A..pdf#page=57"
   },
   {
     "year": 1854,
@@ -832,12 +864,28 @@
     "sourceUrl": "https://archive.org/details/accountofchurch00jack/page/n103/mode/1up"
   },
   {
+    "year": 1854,
+    "title": "Isaac Mayer Wise launches The Israelite in Cincinnati",
+    "tradition": "Judaism",
+    "summary": "Rabbi Isaac Mayer Wise begins publishing The Israelite, an English-language weekly devoted to Jewish religion, history, and literature. The paper covers American Jewish community life and carries Wise’s arguments for religious reform. It helps a rabbi working in Cincinnati reach readers across the country.",
+    "sourceLabel": "American Jewish Archives, Isaac Mayer Wise’s account of founding The Israelite",
+    "sourceUrl": "https://collections.americanjewisharchives.org/wise/attachment/5307/IMWise_selected_writings.pdf#page=61"
+  },
+  {
     "year": 1855,
     "title": "Anti-Catholic violence erupts on election day in Louisville",
     "tradition": "Catholicism",
     "summary": "On August 6, nativist mobs attack German and Irish immigrant communities in Louisville, Kentucky. The violence comes amid a campaign in which the Know-Nothing movement casts Catholic immigration as a political threat. Catholic churches are threatened during the attacks, which become known locally as Bloody Monday.",
     "sourceLabel": "Kentucky Historical Society, Bloody Monday and the Know-Nothing Party",
     "sourceUrl": "https://history.ky.gov/markers/bloody-monday-and-american-know-nothing-party"
+  },
+  {
+    "year": 1855,
+    "title": "Leo Merzbacher publishes a prayer book for New York’s Temple Emanu-El",
+    "tradition": "Judaism",
+    "summary": "Rabbi Leo Merzbacher publishes a revised order of prayer for Temple Emanu-El. The volume provides a written form for the worship practices evolving at the New York congregation. It is part of a period when American Reform congregations develop prayer books for their own services.",
+    "sourceLabel": "Temple Emanu-El, history of Leo Merzbacher and the 1855 prayer book",
+    "sourceUrl": "https://emanuelnyc.org/about-us/our-history/180-a-living-history/"
   },
   {
     "year": 1856,
@@ -848,12 +896,28 @@
     "sourceUrl": "https://www.churchofjesuschrist.org/study/friend/1989/06/ellsworth-handcart-company?lang=eng"
   },
   {
+    "year": 1856,
+    "title": "Benedictine monks arrive in central Minnesota",
+    "tradition": "Catholicism",
+    "summary": "Four Benedictines come from Saint Vincent Abbey in Pennsylvania to minister in Minnesota Territory at the request of Bishop Joseph Crétin. They serve German-speaking Catholic settlers near St. Cloud and establish a monastic community. Their work develops into Saint John’s Abbey and the educational institutions associated with it.",
+    "sourceLabel": "Saint John’s Abbey, history of the Benedictine mission in Minnesota",
+    "sourceUrl": "https://saintjohnsabbey.org/history"
+  },
+  {
     "year": 1857,
     "title": "The Fulton Street prayer meeting begins",
     "tradition": "Christianity",
     "summary": "Jeremiah Lanphier opens a noon prayer meeting at the North Dutch Church’s consistory building on Fulton Street in New York City on September 23. Talbot Chambers’s contemporary account reports six people at the first meeting and describes how the gathering grew.",
     "sourceLabel": "Talbot Chambers’s 1858 account, p. 43",
     "sourceUrl": "https://static1.squarespace.com/static/5eb38e390317134fef4df566/t/5f8faa4436ebbd41ce09714f/1603250768056/Chambers%2C%2BTalbot%2BWilson%2C%2BThe%2BNoon%2BPrayer%2BMeeting.pdf"
+  },
+  {
+    "year": 1857,
+    "title": "Dutch Reformed congregations form a new denomination in Michigan",
+    "tradition": "Protestant Christianity",
+    "summary": "Dutch immigrant congregations in western Michigan separate from the Reformed Church in America. Their new organization becomes the Christian Reformed Church in North America. The congregations bring traditions from the Dutch Reformed secession movement into their church life and build a denomination that later extends beyond Michigan.",
+    "sourceLabel": "Christian Reformed Church in North America, history of the denomination",
+    "sourceUrl": "https://www.crcna.org/welcome/history"
   },
   {
     "year": 1858,
@@ -864,12 +928,28 @@
     "sourceUrl": "https://www.presbyterianmission.org/sites/default/files/migrate/documents/presbyterian_family_connections_ocr_2mb.pdf#page=1"
   },
   {
+    "year": 1858,
+    "title": "Ellen G. White publishes the first volume of Spiritual Gifts",
+    "tradition": "Protestant Christianity",
+    "summary": "Ellen G. White’s Spiritual Gifts appears in Battle Creek, Michigan. The first volume presents her account of a conflict between Christ and Satan as a framework for understanding Christian history and prophecy. The book gives Sabbathkeeping Adventists a printed account of teachings that continue to shape the movement.",
+    "sourceLabel": "Ellen G. White Estate, 1858 Spiritual Gifts and publication details",
+    "sourceUrl": "https://text.egwwritings.org/read/724.17"
+  },
+  {
     "year": 1859,
     "title": "California charters San Francisco’s Jesuit college",
     "tradition": "Catholicism",
     "summary": "California grants Saint Ignatius College a charter to award degrees on April 30. Jesuit educators had opened the school in San Francisco four years earlier. The charter establishes a Catholic institution of higher education in the growing city. The college later becomes the University of San Francisco.",
     "sourceLabel": "University of San Francisco Archives, institutional history and 1859 charter",
     "sourceUrl": "https://digitalcollections.usfca.edu/digital/api/collection/p15129coll13/id/4377/download#page=5"
+  },
+  {
+    "year": 1859,
+    "title": "A Presbyterian seminary moves to Chicago with Cyrus McCormick’s support",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The Presbyterian Theological Seminary of the Northwest opens in Chicago after industrialist Cyrus H. McCormick offers financial support for a move to the city. The seminary traces its origins to Indiana. Its relocation provides a center for Presbyterian ministerial education in a growing Midwestern city.",
+    "sourceLabel": "1859 inaugural addresses of the Presbyterian Theological Seminary of the Northwest",
+    "sourceUrl": "https://static1.squarespace.com/static/590be125ff7c502a07752a5b/t/5ecc4fd6250a6a0b1abc1963/1590448094064/Inaugural%2BAddresses%2Bat%2Bthe%2BOpening%2Bof%2BMcCormick%2BTheological%2BSeminary.pdf#page=5"
   },
   {
     "year": 1860,
@@ -880,12 +960,28 @@
     "sourceUrl": "https://www2.census.gov/library/publications/decennial/1860/statistics/1860d-18.pdf#page=5"
   },
   {
+    "year": 1860,
+    "title": "Joseph Smith III takes leadership of the reorganized Latter Day Saint church",
+    "tradition": "Latter-day Saints",
+    "summary": "Church members meeting in Amboy, Illinois, ordain Joseph Smith III as president on April 6. The son of Joseph and Emma Smith joins members who have been organizing congregations in the Midwest. Their denomination becomes known as the Reorganized Church of Jesus Christ of Latter Day Saints and later as Community of Christ.",
+    "sourceLabel": "Early Minutes of the Reorganization, April 1860 Amboy conference",
+    "sourceUrl": "https://www.latterdaytruth.org/pdf/100320.pdf#page=56"
+  },
+  {
     "year": 1861,
     "title": "Rabbi Arnold Fischel presses for Jewish military chaplains",
     "tradition": "Judaism",
     "summary": "Rabbi Arnold Fischel meets President Abraham Lincoln in December to challenge Civil War chaplaincy rules that restrict the position to Christian ministers. Lincoln replies that he intends to bring the matter before Congress and seek a broader law.",
     "sourceLabel": "Abraham Lincoln’s December 14, 1861 letter to Arnold Fischel, Dickinson College",
     "sourceUrl": "https://housedivided.dickinson.edu/sites/lincoln/letter-to-arnold-fischel-december-14-1861/"
+  },
+  {
+    "year": 1861,
+    "title": "Southern Presbyterians organize a separate General Assembly",
+    "tradition": "Presbyterian Christianity",
+    "summary": "Ministers and elders meet in Augusta, Georgia, on December 4 and organize the Presbyterian Church in the Confederate States of America. The gathering establishes a separate General Assembly for participating Southern presbyteries. Its creation shows how secession and the Civil War divide national religious institutions.",
+    "sourceLabel": "Digital Library of Georgia, minutes of the December 1861 Presbyterian General Assembly",
+    "sourceUrl": "https://dlg.usg.edu/record/geusc_139x0k6hmb-cor_11615dv7pj-cor"
   },
   {
     "year": 1862,
@@ -896,12 +992,28 @@
     "sourceUrl": "https://sharetngov.tnsosfiles.com/tsla/cwsb/1862-11-Article-93-Page128.pdf"
   },
   {
+    "year": 1862,
+    "title": "Jacob Frankel becomes the first rabbi commissioned as a U.S. Army chaplain",
+    "tradition": "Judaism",
+    "summary": "President Abraham Lincoln appoints Philadelphia rabbi Jacob Frankel as an Army chaplain in September. Congress had revised the chaplaincy law that summer to allow clergy from religious denominations beyond Christianity to qualify. The commission gives Jewish service members an officially recognized representative in the Army chaplaincy.",
+    "sourceLabel": "American Jewish Archives, Bertram W. Korn’s history of Civil War chaplains",
+    "sourceUrl": "https://sites.americanjewisharchives.org/publications/journal/PDF/1948_01_01_00_korn.pdf#page=9"
+  },
+  {
     "year": 1863,
     "title": "Seventh-day Adventists organize",
     "tradition": "Christianity",
     "summary": "Seventh-day Adventists establish a durable denominational structure. Saturday Sabbath observance and expectation of Christ’s return distinguish the movement from many neighboring Protestant churches. Publishing, education, healthcare and missions subsequently become important institutions for sustaining religious community and extending its reach.",
     "sourceLabel": "North American Division of Seventh-day Adventists",
     "sourceUrl": "https://www.nadadventist.org/about/history/"
+  },
+  {
+    "year": 1863,
+    "title": "Abraham Lincoln proclaims a national day of Thanksgiving",
+    "tradition": "Religion and public records",
+    "summary": "In an October 3 proclamation, President Abraham Lincoln calls on Americans to observe the last Thursday of November as a day of thanksgiving and prayer. The proclamation asks them to remember people suffering because of the Civil War. The observance becomes the basis of the annual national holiday.",
+    "sourceLabel": "National Archives, Lincoln’s October 1863 Thanksgiving proclamation",
+    "sourceUrl": "https://visit.archives.gov/whats-on/explore-exhibits/president-abraham-lincolns-thanksgiving-day-proclamation"
   },
   {
     "year": 1864,
@@ -912,12 +1024,28 @@
     "sourceUrl": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1908-pt1-v42/pdf/GPO-CRECB-1908-pt1-v42-15-2.pdf"
   },
   {
+    "year": 1864,
+    "title": "Enslaved Muslim scholar Omar ibn Said dies in North Carolina",
+    "tradition": "Islam",
+    "summary": "Omar ibn Said dies in North Carolina, where he has spent most of his years in American slavery. An Islamic scholar educated in West Africa, he leaves Arabic writings that include an autobiography and passages from the Quran. His work documents Islamic learning among people enslaved in the United States.",
+    "sourceLabel": "North Carolina History Project, biography of Omar ibn Said",
+    "sourceUrl": "https://northcarolinahistory.org/encyclopedia/omar-ibn-said-1770-1864/"
+  },
+  {
     "year": 1865,
     "title": "Charleston’s Emanuel AME congregation reorganizes after emancipation",
     "tradition": "Christianity",
     "summary": "At the end of the Civil War, the African Methodist Episcopal congregation in Charleston reorganizes publicly and adopts the name Emanuel. Its members had met in secret after South Carolina outlawed independent Black churches. The reorganization gives Black worshippers an institution of their own in the postwar city.",
     "sourceLabel": "National Park Service, history of Mother Emanuel AME Church",
     "sourceUrl": "https://www.nps.gov/places/south-carolina-mother-emanuel-ame-church.htm"
+  },
+  {
+    "year": 1865,
+    "title": "A Baptist theology class in Raleigh begins the work of Shaw University",
+    "tradition": "Protestant Christianity",
+    "summary": "American Baptist Home Mission Society missionary Henry Martin Tupper opens a theological class in Raleigh in December. The school serves African Americans after emancipation and begins preparing students for ministry. It develops into Shaw University, a historically Black institution that continues to train clergy alongside other students.",
+    "sourceLabel": "North Carolina Department of Natural and Cultural Resources, history of Shaw University",
+    "sourceUrl": "https://www.dncr.nc.gov/blog/2023/12/21/shaw-university-h-32"
   },
   {
     "year": 1866,
@@ -928,12 +1056,28 @@
     "sourceUrl": "https://archive.org/download/pastoralletterof00cath_1/pastoralletterof00cath_1.pdf"
   },
   {
+    "year": 1866,
+    "title": "Cincinnati’s B’nai Yeshurun dedicates Plum Street Temple",
+    "tradition": "Judaism",
+    "summary": "Rabbi Isaac Mayer Wise’s congregation dedicates its new synagogue at Plum and Eighth Streets in August. Local Jewish congregations and invited civic leaders attend. The distinctive building gives B’nai Yeshurun a permanent home and becomes a prominent site of Reform Jewish worship in Cincinnati.",
+    "sourceLabel": "American Jewish Archives, The Israelite’s 1866 report on the dedication",
+    "sourceUrl": "https://collections.americanjewisharchives.org/wise/attachment/3379/TIS-1866-08-31-001.pdf#page=1"
+  },
+  {
     "year": 1867,
     "title": "Maimonides College opens in Philadelphia",
     "tradition": "Judaism",
     "summary": "Maimonides College opens on October 28 to provide advanced Jewish study and rabbinical education. Isaac Leeser helps organize the college and teaches alongside other instructors. The school is an early American effort to train rabbis locally.",
     "sourceLabel": "Hebrew Education Society of Philadelphia, historical record of Maimonides College",
     "sourceUrl": "https://archive.org/details/fiftyyearsworkof00sulz/page/134/mode/1up"
+  },
+  {
+    "year": 1867,
+    "title": "The Alaska cession treaty protects Orthodox church property",
+    "tradition": "Orthodox Christianity",
+    "summary": "The treaty transferring Alaska from Russia to the United States reserves churches built by the Russian government for resident members of the Orthodox Church. The provision allows communities already worshipping in those churches to retain the buildings after Alaska comes under U.S. rule.",
+    "sourceLabel": "U.S. Statutes at Large, Article II of the 1867 Treaty of Cession",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/STATUTE-15/pdf/STATUTE-15-Pg539.pdf#page=3"
   },
   {
     "year": 1868,
@@ -944,12 +1088,28 @@
     "sourceUrl": "https://www.oca.org/parishes/oca-we-sfohtk"
   },
   {
+    "year": 1868,
+    "title": "The American Missionary Association helps open Hampton Institute",
+    "tradition": "Protestant Christianity",
+    "summary": "Hampton Normal and Agricultural Institute opens in Virginia in April under Samuel Chapman Armstrong. The American Missionary Association supports the school as part of its educational work with African Americans after emancipation. Hampton trains teachers and becomes a lasting center of education for Black students in the South.",
+    "sourceLabel": "Virginia Department of Historic Resources, Little England Chapel nomination and Hampton’s founding",
+    "sourceUrl": "https://www.dhr.virginia.gov/VLR_to_transfer/PDFNoms/114-0040_Little_England_Chapel_1982_Final_Nomination.pdf#page=4"
+  },
+  {
     "year": 1869,
     "title": "Methodist women organize a foreign missionary society",
     "tradition": "Christianity",
     "summary": "On March 23, eight women meet at the Tremont Street Methodist Episcopal Church in Boston to organize the Woman’s Foreign Missionary Society. The society begins its own journal in June under editor Harriet Merrick Warren. Through the society, Methodist women raise funds and direct mission work abroad.",
     "sourceLabel": "First issue of The Heathen Woman’s Friend, Boston University School of Theology Library",
     "sourceUrl": "https://motiveart.omeka.net/items/show/16"
+  },
+  {
+    "year": 1869,
+    "title": "Grant’s administration assigns Quaker agents to Native reservations",
+    "tradition": "Religion and public records",
+    "summary": "The Grant administration recruits members of the Religious Society of Friends to serve as federal agents, including at agencies in Nebraska. The appointments expand the role of religious organizations in federal administration of Native lands. The policy also ties missionary involvement to government efforts to reshape Indigenous communities.",
+    "sourceLabel": "History Nebraska, Quaker report on Indian agencies in Nebraska in 1869",
+    "sourceUrl": "https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1973Quaker_Indian.pdf#page=4"
   },
   {
     "year": 1870,
@@ -960,12 +1120,28 @@
     "sourceUrl": "https://www2.census.gov/library/publications/decennial/1870/compendium/1870e-24.pdf#page=12"
   },
   {
+    "year": 1870,
+    "title": "Black Methodists organize the denomination now known as the C.M.E. Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Black Methodist ministers and lay leaders gather in Jackson, Tennessee, in December to organize the Colored Methodist Episcopal Church. Congregations previously affiliated with the Methodist Episcopal Church, South, gain a denomination with Black bishops and its own governing bodies. The church later adopts the name Christian Methodist Episcopal Church.",
+    "sourceLabel": "National Register of Historic Places, history of the founding of the C.M.E. Church",
+    "sourceUrl": "https://npgallery.nps.gov/GetAsset/87e7546b-a3f1-476b-84ba-70dacaaad67f#page=22"
+  },
+  {
     "year": 1871,
     "title": "The Fisk Jubilee Singers begin their first tour",
     "tradition": "Christianity",
     "summary": "A group of Fisk University students leaves Nashville on October 6 to raise money for the school. The ensemble’s performances bring African American spirituals, including songs passed down from slavery, to wider audiences.",
     "sourceLabel": "Fisk University, Jubilee Singers Archives, 1858–1924",
     "sourceUrl": "https://www.fisk.edu/wp-content/uploads/2020/06/jubilee-singersarchivesoriginal1858-1924.pdf"
+  },
+  {
+    "year": 1871,
+    "title": "Henry Ward Beecher publishes The Life of Jesus, the Christ",
+    "tradition": "Protestant Christianity",
+    "summary": "Brooklyn minister Henry Ward Beecher publishes the first volume of The Life of Jesus, the Christ through J. B. Ford in New York. The book draws together episodes from the Gospels in a narrative account of Jesus’ life. It makes the preacher’s interpretation available to readers outside his own congregation.",
+    "sourceLabel": "Google Books, 1871 J. B. Ford edition of The Life of Jesus, the Christ",
+    "sourceUrl": "https://books.google.com/books/about/The_Life_of_Jesus_the_Christ.html?id=-KEOAAAAIAAJ"
   },
   {
     "year": 1872,
@@ -976,12 +1152,28 @@
     "sourceUrl": "https://blts.edu/wp-content/downloads/LSQ/2019/LSQ-59%2C1%20March%202019.pdf#page=20"
   },
   {
+    "year": 1872,
+    "title": "Biddy Mason helps establish Los Angeles’s First African Methodist Episcopal Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Bridget “Biddy” Mason and other Black residents organize an African Methodist Episcopal congregation in Los Angeles. Mason, who had gained her freedom in a California court, helps make space and resources available for the congregation. It becomes a lasting center of Black worship and community life in the city.",
+    "sourceLabel": "First African Methodist Episcopal Church of Los Angeles, founding history",
+    "sourceUrl": "https://famechurchla.org/our-brief-history/"
+  },
+  {
     "year": 1873,
     "title": "Synagogues establish the Union of American Hebrew Congregations",
     "tradition": "Judaism",
     "summary": "Delegates meeting in Cincinnati organize the Union of American Hebrew Congregations to link synagogues and support shared institutions, including rabbinical education. The union becomes a national congregational organization for Reform Judaism.",
     "sourceLabel": "The Israelite, August 1, 1873 report, American Jewish Archives",
     "sourceUrl": "https://collections.americanjewisharchives.org/wise/attachment/3738/TIS-1873-08-01-001.pdf"
+  },
+  {
+    "year": 1873,
+    "title": "Former Episcopalians organize the Reformed Episcopal Church",
+    "tradition": "Protestant Christianity",
+    "summary": "George David Cummins, formerly an assistant bishop in Kentucky, joins clergy and laypeople in New York on December 2 to organize the Reformed Episcopal Church. The group retains episcopal government while adopting its own principles for church practice and cooperation with other Protestant denominations.",
+    "sourceLabel": "Reformed Episcopal Church, journal of the first General Council",
+    "sourceUrl": "https://trecus.net/downloads/GCREC01.pdf#page=5"
   },
   {
     "year": 1874,
@@ -992,12 +1184,28 @@
     "sourceUrl": "https://case.edu/ech/articles/w/womens-christian-temperance-movement"
   },
   {
+    "year": 1874,
+    "title": "New York Jews organize the Young Men’s Hebrew Association",
+    "tradition": "Judaism",
+    "summary": "On March 22, Jewish professionals and businesspeople sign a charter for the Young Men’s Hebrew Association in New York. They create a place for Jewish young men to gather for educational, cultural, and social activities. The association grows into the institution now known as 92NY.",
+    "sourceLabel": "Dance Research Journal, historical account of the association’s founding charter",
+    "sourceUrl": "https://www.cambridge.org/core/journals/dance-research-journal/article/abs/doris-humphrey-and-the-92nd-street-y-a-dance-center-for-the-people/135604B675E9DB8296B3BA1BA9BD1D6D"
+  },
+  {
     "year": 1875,
     "title": "Hebrew Union College opens",
     "tradition": "Judaism",
     "summary": "Hebrew Union College opens in Cincinnati as part of efforts to build national Reform Jewish institutions. Rabbinic education and congregational organization respond to American conditions while remaining rooted in Jewish debates about tradition. Other Jewish communities develop different answers to modern religious life.",
     "sourceLabel": "Harvard Pluralism Project",
     "sourceUrl": "https://pluralism.org/classical-reform"
+  },
+  {
+    "year": 1875,
+    "title": "The Theosophical Society forms in New York",
+    "tradition": "Other traditions",
+    "summary": "Helena Petrovna Blavatsky, Henry Steel Olcott, and other New York participants organize a society to investigate spiritual and occult subjects. Olcott delivers the inaugural address on November 17. The association becomes a forum for comparing religious and philosophical traditions and develops an international membership.",
+    "sourceLabel": "Henry Steel Olcott, founding account in Old Diary Leaves",
+    "sourceUrl": "https://www.theosophy.world/sites/default/files/ebooks/Old%20Diary%20Leaves%20-%20Olcott%2C%20H/olcott_old_diary_leaves_volume_1.pdf#page=149"
   },
   {
     "year": 1876,
@@ -1008,12 +1216,28 @@
     "sourceUrl": "https://tile.loc.gov/storage-services/master/pnp/habshaer/dc/dc0000/dc0003/data/dc0003data.pdf#page=2"
   },
   {
+    "year": 1876,
+    "title": "Catholic temperance organizers dedicate a fountain at the Centennial",
+    "tradition": "Catholicism",
+    "summary": "The Catholic Total Abstinence Union of America dedicates a fountain in Philadelphia’s Fairmount Park as part of the Centennial celebrations. The monument honors figures such as Irish temperance leader Father Theobald Mathew and Archbishop John Carroll. It gives Catholic reformers a visible part in the national commemoration.",
+    "sourceLabel": "Catholic Historical Research Center, account of the Centennial Fountain dedication",
+    "sourceUrl": "https://chrc-phila.org/the-centennial-fountain/"
+  },
+  {
     "year": 1877,
     "title": "New Hampshire drops Protestant qualifications for state office",
     "tradition": "Religious freedom",
     "summary": "New Hampshire voters approve a constitutional change removing Protestant qualifications for state office. The amendment opens state offices previously restricted by those clauses to Catholics, Jews and other residents who meet the remaining eligibility requirements.",
     "sourceLabel": "U.S. Congressional Record, February 5, 1879, discussing New Hampshire’s 1877 change",
     "sourceUrl": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1879-pt2-v8/pdf/GPO-CRECB-1879-pt2-v8-3.pdf"
+  },
+  {
+    "year": 1877,
+    "title": "Latter-day Saints dedicate their first completed temple in Utah",
+    "tradition": "Latter-day Saints",
+    "summary": "Latter-day Saints gather in St. George for dedicatory services in April. Church president Brigham Young presides, and Daniel H. Wells gives the dedicatory prayer on April 6. The building is the first completed Latter-day Saint temple in Utah and becomes a center for temple ordinances in the territory.",
+    "sourceLabel": "Latter-day Saint Church Newsroom, history of the St. George Utah Temple",
+    "sourceUrl": "https://newsroom.churchofjesuschrist.org/article/st-george-utah-temple"
   },
   {
     "year": 1878,
@@ -1024,12 +1248,28 @@
     "sourceUrl": "https://www.churchofjesuschrist.org/study/history/topics/primary?lang=eng"
   },
   {
+    "year": 1878,
+    "title": "Chautauqua extends its Sunday school education work into home study",
+    "tradition": "Protestant Christianity",
+    "summary": "Methodist minister John Heyl Vincent establishes the Chautauqua Literary and Scientific Circle. Chautauqua began as a summer program for Sunday school teachers. The circle builds on that educational work through a reading course that adults can follow individually or in local study groups.",
+    "sourceLabel": "Chautauqua Institution, history of the Literary and Scientific Circle",
+    "sourceUrl": "https://www.chq.org/wp-content/uploads/2024/06/CLSC_HistoricInformation_web_060524.pdf#page=1"
+  },
+  {
     "year": 1879,
     "title": "Christian Science establishes a church",
     "tradition": "Christianity",
     "summary": "The first Christian Science church gives institutional form to Mary Baker Eddy’s teachings about spiritual healing. Reading rooms, education and publishing help the movement spread. Its theology differs from Catholic, Orthodox and most Protestant teaching, and it is distinct from the later Church of Scientology.",
     "sourceLabel": "The Mary Baker Eddy Library",
     "sourceUrl": "https://www.marybakereddylibrary.org/research/from-the-collections-a-small-book-notes-a-big-story/"
+  },
+  {
+    "year": 1879,
+    "title": "The Supreme Court rules on plural marriage in Reynolds v. United States",
+    "tradition": "Religious freedom",
+    "summary": "On January 6, the Supreme Court rules on the case of George Reynolds, a Latter-day Saint convicted of bigamy in Utah Territory. The justices distinguish religious belief from conduct subject to law and uphold the application of the federal bigamy prohibition, despite Reynolds’s claim of religious duty.",
+    "sourceLabel": "United States Reports, Reynolds v. United States",
+    "sourceUrl": "https://www.govinfo.gov/app/details/USREPORTS-98/USREPORTS-98-145"
   },
   {
     "year": 1880,
@@ -1040,12 +1280,28 @@
     "sourceUrl": "https://www.salvationarmyusa.org/about-us/our-history/"
   },
   {
+    "year": 1880,
+    "title": "Black Baptists form a national foreign mission convention",
+    "tradition": "Black Baptist Christianity",
+    "summary": "Black Baptists from several states convene in Montgomery, Alabama, in November to organize the Foreign Mission Convention. The group lets churches pool resources for missionary work overseas. It becomes one of the organizations that join to create the National Baptist Convention in 1895.",
+    "sourceLabel": "Southern Baptist Historical Library and Archives, National Baptist Convention annuals",
+    "sourceUrl": "https://sbhla.org/digital-resources/national-baptist-annuals/"
+  },
+  {
     "year": 1881,
     "title": "Mary Baker Eddy’s Massachusetts Metaphysical College receives its charter",
     "tradition": "Christian Science",
     "summary": "The Massachusetts Metaphysical College receives its charter on January 31. Mary Baker Eddy serves as president and principal teacher, offering organized instruction in Christian Science. The college gives students a way to study the movement’s teachings through a formal curriculum during the early years of Eddy’s church.",
     "sourceLabel": "Mary Baker Eddy Library, charter and early curriculum of the Massachusetts Metaphysical College",
     "sourceUrl": "https://www.marybakereddylibrary.org/research/a-revised-curriculum-for-the-massachusetts-metaphysical-college/"
+  },
+  {
+    "year": 1881,
+    "title": "An Anglo-American revision of the New Testament reaches readers",
+    "tradition": "Christianity",
+    "summary": "The New Testament of the Revised Version appears after years of work by British scholars and an American committee. The committee authorizes an edition for U.S. readers dated May 20. Its appendix records readings preferred by the American scholars, making their decisions visible alongside the shared translation.",
+    "sourceLabel": "Museum of the Bible, catalog entry for the 1881 Revised New Testament",
+    "sourceUrl": "https://mbbc-assets.s3.amazonaws.com/legacy/uploads/documents/MBBC_KingJames_Fall2023.pdf#page=79"
   },
   {
     "year": 1882,
@@ -1056,12 +1312,28 @@
     "sourceUrl": "https://www.govinfo.gov/content/pkg/STATUTE-22/pdf/STATUTE-22.pdf#page=67"
   },
   {
+    "year": 1882,
+    "title": "The Knights of Columbus incorporate in Connecticut",
+    "tradition": "Catholicism",
+    "summary": "The Knights of Columbus incorporate on March 29 after organizing at St. Mary’s parish in New Haven. Father Michael J. McGivney and local Catholic laymen form the society to build fellowship and provide financial support to members’ families. The Connecticut organization becomes a national Catholic fraternal order.",
+    "sourceLabel": "Catholic Encyclopedia, founding and incorporation of the Knights of Columbus",
+    "sourceUrl": "https://www.newadvent.org/cathen/08670c.htm"
+  },
+  {
     "year": 1883,
     "title": "Federal rules restrict Indigenous ceremonies",
     "tradition": "Indigenous traditions",
     "summary": "The Office of Indian Affairs issues rules for courts at federal Indian agencies. The rules prohibit the Sun Dance and other named ceremonies. The commissioner’s annual report records delays organizing the courts, showing how the policy’s implementation varies across agencies.",
     "sourceLabel": "1883 Report of the Commissioner of Indian Affairs",
     "sourceUrl": "https://www.lib.uidaho.edu/mcbeth/governmentdoc/comagt1883.htm"
+  },
+  {
+    "year": 1883,
+    "title": "Hebrew Union College ordains its first four rabbis",
+    "tradition": "Judaism",
+    "summary": "On July 11, Hebrew Union College holds its first rabbinic ordination in Cincinnati. The graduates are Israel Aaron, Henry Berkowitz, Joseph Krauskopf, and David Philipson. The ceremony takes place as congregational leaders meet in Cincinnati and marks a step toward supplying Reform congregations with clergy trained in the United States.",
+    "sourceLabel": "Hebrew Union College, centennial history of the first ordination",
+    "sourceUrl": "https://huc.edu/wp-content/uploads/Hebrew-Union-College-Jewish-Institute-of-Religion-A-Centennial-History_Meyer-ADA.pdf#page=29"
   },
   {
     "year": 1884,
@@ -1072,12 +1344,28 @@
     "sourceUrl": "https://www.catholicculture.org/culture/library/view.cfm?recnum=518"
   },
   {
+    "year": 1884,
+    "title": "The Watch Tower Tract Society incorporates in Pennsylvania",
+    "tradition": "Christianity",
+    "summary": "Zion’s Watch Tower Tract Society receives a Pennsylvania charter in December. Charles Taze Russell and his associates now have a legal organization for publishing and distributing religious literature. The society becomes an enduring publishing institution for the Bible Students and the movement later known as Jehovah’s Witnesses.",
+    "sourceLabel": "Watchtower Online Library, history of the society’s 1884 incorporation",
+    "sourceUrl": "https://wol.jw.org/en/wol/pc/r1/lp-e/201974082/21/0"
+  },
+  {
     "year": 1885,
     "title": "Reform rabbis adopt the Pittsburgh Platform",
     "tradition": "Judaism",
     "summary": "Reform rabbis meeting in Pittsburgh adopt a declaration of principles that emphasizes ethical obligations and addresses the place of inherited rituals in modern life. The declaration becomes an influential statement of American Reform Judaism.",
     "sourceLabel": "Central Conference of American Rabbis, 1885 Pittsburgh Platform",
     "sourceUrl": "https://www.ccarnet.org/rabbinic-voice/platforms/article-declaration-principles/"
+  },
+  {
+    "year": 1885,
+    "title": "A Catholic mission establishes a home for Irish immigrant women in New York",
+    "tradition": "Catholicism",
+    "summary": "In December, Father John J. Riordan purchases Watson House in lower Manhattan for the Mission of Our Lady of the Rosary. The home offers lodging and assistance to young Irish women arriving in New York. Its location near the Castle Garden immigration station puts the mission close to new arrivals.",
+    "sourceLabel": "Archdiocese of New York, exhibit on the Irish Mission at Watson House",
+    "sourceUrl": "https://www.archny.org/exhibits"
   },
   {
     "year": 1886,
@@ -1088,12 +1376,28 @@
     "sourceUrl": "https://www.moodybible.org/about/d-l-moody"
   },
   {
+    "year": 1886,
+    "title": "Baltimore Archbishop James Gibbons becomes a cardinal",
+    "tradition": "Catholicism",
+    "summary": "Pope Leo XIII makes James Gibbons a cardinal in June. Gibbons, the archbishop of Baltimore, becomes the second American elevated to the College of Cardinals. He had presided over the Third Plenary Council of Baltimore and brings experience leading the U.S. Catholic hierarchy to his new role.",
+    "sourceLabel": "Archdiocese of Baltimore, biography of James Cardinal Gibbons",
+    "sourceUrl": "https://www.archbalt.org/his-eminence-james-cardinal-gibbons/"
+  },
+  {
     "year": 1887,
     "title": "The Jewish Theological Seminary holds its first class",
     "tradition": "Judaism",
     "summary": "Ten students begin classes at New York City’s Spanish and Portuguese Synagogue. The seminary founded by Sabato Morais, H. Pereira Mendes and their supporters seeks to preserve the study and practice of historical Judaism.",
     "sourceLabel": "Jewish Theological Seminary, institutional history",
     "sourceUrl": "https://www.jtsa.edu/history-of-jts/"
+  },
+  {
+    "year": 1887,
+    "title": "Methodists organize a deaconess home in Chicago",
+    "tradition": "Protestant Christianity",
+    "summary": "Lucy Rider Meyer and her husband, Josiah, organize a home for Methodist deaconesses in Chicago in June. Women trained through the affiliated Chicago Training School serve through nursing, home visits, and other work in city neighborhoods. The home helps establish a local ministry for women who will soon gain national denominational recognition.",
+    "sourceLabel": "Garrett-Evangelical Theological Seminary, history of the first Methodist deaconesses",
+    "sourceUrl": "https://guides.garrett.edu/womens-history/first-deaconesses"
   },
   {
     "year": 1888,
@@ -1960,12 +2264,28 @@
     "sourceUrl": "https://bahai.works/Star_of_the_West/Volume_6/Issue_7/Text"
   },
   {
+    "year": 1909,
+    "title": "Black Catholics establish the Knights of Peter Claver in Mobile",
+    "tradition": "Catholicism",
+    "summary": "Black Catholic laymen and Josephite priests organize the Knights of Peter Claver in Mobile, Alabama, on November 7. The order offers Black men a Catholic fraternal community with opportunities for fellowship and service. It grows from its first local group into an organization with councils across the United States.",
+    "sourceLabel": "Knights of Peter Claver, founding history and contemporary Josephite account",
+    "sourceUrl": "https://www.kofpc.org/history.php"
+  },
+  {
     "year": 1910,
     "title": "The Census Bureau publishes its 1906 religion tables",
     "tradition": "Other traditions",
     "summary": "The Census Bureau publishes its report on religious bodies using returns gathered from local religious organizations for 1906. Its tables record houses of worship, organizations and reported members by denomination and place. The publication date is 1910, while the figures describe conditions at the close of 1906.",
     "sourceLabel": "Religious Bodies: 1906, Bureau of the Census original publication",
     "sourceUrl": "https://www.census.gov/library/publications/1910/demo/religious-bodies-1906.html"
+  },
+  {
+    "year": 1910,
+    "title": "John R. Mott chairs the World Missionary Conference in Edinburgh",
+    "tradition": "Interfaith",
+    "summary": "American YMCA leader John R. Mott chairs the World Missionary Conference in Edinburgh in June. Delegates from American Protestant mission boards join colleagues from other countries to discuss education, relations with other faiths, and cooperation. The conference creates a continuing committee to carry forward work among the participating organizations.",
+    "sourceLabel": "World Missionary Conference, published proceedings from Edinburgh",
+    "sourceUrl": "https://missiology.org.uk/pdf/conferences/1910-edinburgh/1910-edinburgh_vol-09_035.pdf#page=46"
   },
   {
     "year": 1911,
@@ -1976,6 +2296,14 @@
     "sourceUrl": "https://wshs-collections.s3.us-west-2.amazonaws.com/Ms%2029%20Finding%20Aid.pdf#page=2"
   },
   {
+    "year": 1911,
+    "title": "Boston hosts a major exhibition on Christian missions",
+    "tradition": "Protestant Christianity",
+    "summary": "Mission organizations present The World in Boston at the city’s Mechanics Building in April and May. Retired missionaries take part in organizing the exhibition, which presents overseas mission work through displays, talks, and staged scenes. The event brings the activities of missionary societies before visitors from Boston and surrounding communities.",
+    "sourceLabel": "Walker Center, historical timeline of The World in Boston mission exhibit",
+    "sourceUrl": "https://www.walkerctr.org/uploads/9/6/6/5/96655712/walker_timeline.pdf#page=7"
+  },
+  {
     "year": 1912,
     "title": "A Sikh gurdwara in Stockton",
     "tradition": "Sikhism",
@@ -1984,12 +2312,28 @@
     "sourceUrl": "https://pluralism.org/first-arrivals"
   },
   {
+    "year": 1912,
+    "title": "ʻAbdu’l-Bahá lays the cornerstone for the Wilmette House of Worship",
+    "tradition": "Bahá’í Faith",
+    "summary": "On May 1, ʻAbdu’l-Bahá joins American Bahá’ís in Wilmette, Illinois, to lay the cornerstone for a House of Worship. Chicago-area believer Nettie Tobin provides the stone used in the ceremony. The gathering marks a public step toward the temple that Bahá’ís will dedicate in 1953.",
+    "sourceLabel": "Bahá’ís of the United States, Tracing a Path Toward Unity, on the Wilmette cornerstone",
+    "sourceUrl": "https://www.bahai.us/wp-content/uploads/2021/03/unity-social-justice/final.pdf#page=59"
+  },
+  {
     "year": 1913,
     "title": "Conservative Jewish congregations organize the United Synagogue of America",
     "tradition": "Judaism",
     "summary": "On February 23, representatives of congregations meet at the Jewish Theological Seminary in New York to form the United Synagogue of America. Seminary president Solomon Schechter helps lead the effort. The organization connects congregations that support the seminary’s approach to Judaism and becomes the congregational arm of the Conservative movement.",
     "sourceLabel": "United Synagogue of America, convention proceedings recalling the 1913 founding",
     "sourceUrl": "https://www.bjpa.org/content/upload/bjpa/proc/PROCEEDINGS%201953%20BIENNIAL%20CONVENTION%20UNITED%20SYNAGOGUE%20OF%20AMERICA%20NOV%2015-19%2C%201953.pdf#page=36"
+  },
+  {
+    "year": 1913,
+    "title": "An Arroyo Seco camp meeting sparks a Pentecostal debate over baptism",
+    "tradition": "Protestant Christianity",
+    "summary": "Pentecostals from several congregations gather at Arroyo Seco near Los Angeles in April. Minister R. E. McAlister’s remarks about baptizing in the name of Jesus prompt further discussion about how churches conduct baptism. The debate becomes one of the early developments in the emergence of Oneness Pentecostalism.",
+    "sourceLabel": "Flower Pentecostal Heritage Center, history of the 1913 Arroyo Seco camp meeting",
+    "sourceUrl": "https://archives.ifphc.org/pdf/Heritage/2005_02_03.pdf#page=20"
   },
   {
     "year": 1914,
