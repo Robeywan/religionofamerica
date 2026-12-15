@@ -832,6 +832,14 @@
     "sourceUrl": "https://archive.org/details/accountofchurch00jack/page/n103/mode/1up"
   },
   {
+    "year": 1855,
+    "title": "Anti-Catholic violence erupts on election day in Louisville",
+    "tradition": "Catholicism",
+    "summary": "On August 6, nativist mobs attack German and Irish immigrant communities in Louisville, Kentucky. The violence comes amid a campaign in which the Know-Nothing movement casts Catholic immigration as a political threat. Catholic churches are threatened during the attacks, which become known locally as Bloody Monday.",
+    "sourceLabel": "Kentucky Historical Society, Bloody Monday and the Know-Nothing Party",
+    "sourceUrl": "https://history.ky.gov/markers/bloody-monday-and-american-know-nothing-party"
+  },
+  {
     "year": 1856,
     "title": "The first Latter-day Saint handcart company starts west",
     "tradition": "Christianity",
@@ -846,6 +854,22 @@
     "summary": "Jeremiah Lanphier opens a noon prayer meeting at the North Dutch Church’s consistory building on Fulton Street in New York City on September 23. Talbot Chambers’s contemporary account reports six people at the first meeting and describes how the gathering grew.",
     "sourceLabel": "Talbot Chambers’s 1858 account, p. 43",
     "sourceUrl": "https://static1.squarespace.com/static/5eb38e390317134fef4df566/t/5f8faa4436ebbd41ce09714f/1603250768056/Chambers%2C%2BTalbot%2BWilson%2C%2BThe%2BNoon%2BPrayer%2BMeeting.pdf"
+  },
+  {
+    "year": 1858,
+    "title": "Two Presbyterian bodies form the United Presbyterian Church of North America",
+    "tradition": "Presbyterian Christianity",
+    "summary": "In May, the Associate and Associate Reformed Presbyterian churches unite in Pittsburgh as the United Presbyterian Church of North America. Both trace their roots to dissenting groups within Scottish Presbyterianism. The merger brings their congregations and ministers into a single denomination with a common governing assembly.",
+    "sourceLabel": "Presbyterian Church (U.S.A.), historical guide to Presbyterian unions",
+    "sourceUrl": "https://www.presbyterianmission.org/sites/default/files/migrate/documents/presbyterian_family_connections_ocr_2mb.pdf#page=1"
+  },
+  {
+    "year": 1859,
+    "title": "California charters San Francisco’s Jesuit college",
+    "tradition": "Catholicism",
+    "summary": "California grants Saint Ignatius College a charter to award degrees on April 30. Jesuit educators had opened the school in San Francisco four years earlier. The charter establishes a Catholic institution of higher education in the growing city. The college later becomes the University of San Francisco.",
+    "sourceLabel": "University of San Francisco Archives, institutional history and 1859 charter",
+    "sourceUrl": "https://digitalcollections.usfca.edu/digital/api/collection/p15129coll13/id/4377/download#page=5"
   },
   {
     "year": 1860,
@@ -886,6 +910,14 @@
     "summary": "Congress authorizes a two-cent coin in April, leaving the design to federal mint and treasury officials. The bronze coin carries the first use of the words In God We Trust on United States coinage during the Civil War.",
     "sourceLabel": "Treasury Department history of the coin inscription, printed in the January 7, 1908 Congressional Record",
     "sourceUrl": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1908-pt1-v42/pdf/GPO-CRECB-1908-pt1-v42-15-2.pdf"
+  },
+  {
+    "year": 1865,
+    "title": "Charleston’s Emanuel AME congregation reorganizes after emancipation",
+    "tradition": "Christianity",
+    "summary": "At the end of the Civil War, the African Methodist Episcopal congregation in Charleston reorganizes publicly and adopts the name Emanuel. Its members had met in secret after South Carolina outlawed independent Black churches. The reorganization gives Black worshippers an institution of their own in the postwar city.",
+    "sourceLabel": "National Park Service, history of Mother Emanuel AME Church",
+    "sourceUrl": "https://www.nps.gov/places/south-carolina-mother-emanuel-ame-church.htm"
   },
   {
     "year": 1866,
@@ -936,6 +968,14 @@
     "sourceUrl": "https://www.fisk.edu/wp-content/uploads/2020/06/jubilee-singersarchivesoriginal1858-1924.pdf"
   },
   {
+    "year": 1872,
+    "title": "Six Lutheran synods form the Synodical Conference",
+    "tradition": "Protestant Christianity",
+    "summary": "Representatives of six Lutheran synods meet at St. John’s Church in Milwaukee in July to establish the Evangelical Lutheran Synodical Conference of North America. The synods retain their own organizations and create a federation where they can discuss doctrine and coordinate work among congregations.",
+    "sourceLabel": "Lutheran Synod Quarterly, account of the first Synodical Conference convention",
+    "sourceUrl": "https://blts.edu/wp-content/downloads/LSQ/2019/LSQ-59%2C1%20March%202019.pdf#page=20"
+  },
+  {
     "year": 1873,
     "title": "Synagogues establish the Union of American Hebrew Congregations",
     "tradition": "Judaism",
@@ -976,6 +1016,14 @@
     "sourceUrl": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1879-pt2-v8/pdf/GPO-CRECB-1879-pt2-v8-3.pdf"
   },
   {
+    "year": 1878,
+    "title": "Aurelia Spencer Rogers organizes the first Latter-day Saint Primary",
+    "tradition": "Latter-day Saints",
+    "summary": "Aurelia Spencer Rogers leads the first Primary meeting at the rock chapel in Farmington, Utah, in August. More than 200 children attend. The program gives children a regular place for religious instruction, and women leaders help other congregations organize Primary groups of their own.",
+    "sourceLabel": "Latter-day Saint Church History Department, history of the Primary organization",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/history/topics/primary?lang=eng"
+  },
+  {
     "year": 1879,
     "title": "Christian Science establishes a church",
     "tradition": "Christianity",
@@ -990,6 +1038,22 @@
     "summary": "In March, George Scott Railton and seven women begin the Salvation Army’s officially commissioned work in the United States. Based in New York, the mission builds on earlier work in Philadelphia and combines Christian evangelism with service to people in need.",
     "sourceLabel": "The Salvation Army, U.S. institutional history",
     "sourceUrl": "https://www.salvationarmyusa.org/about-us/our-history/"
+  },
+  {
+    "year": 1881,
+    "title": "Mary Baker Eddy’s Massachusetts Metaphysical College receives its charter",
+    "tradition": "Christian Science",
+    "summary": "The Massachusetts Metaphysical College receives its charter on January 31. Mary Baker Eddy serves as president and principal teacher, offering organized instruction in Christian Science. The college gives students a way to study the movement’s teachings through a formal curriculum during the early years of Eddy’s church.",
+    "sourceLabel": "Mary Baker Eddy Library, charter and early curriculum of the Massachusetts Metaphysical College",
+    "sourceUrl": "https://www.marybakereddylibrary.org/research/a-revised-curriculum-for-the-massachusetts-metaphysical-college/"
+  },
+  {
+    "year": 1882,
+    "title": "The Edmunds Act changes voting and marriage law in Utah Territory",
+    "tradition": "Religion and public records",
+    "summary": "Congress passes the Edmunds Act in March as part of its effort to end plural marriage among Latter-day Saints. The law penalizes unlawful cohabitation, disqualifies people practicing polygamy or unlawful cohabitation from voting, and creates a federal commission to oversee Utah Territory’s elections.",
+    "sourceLabel": "U.S. Statutes at Large, Edmunds Act of 1882",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/STATUTE-22/pdf/STATUTE-22.pdf#page=67"
   },
   {
     "year": 1883,
@@ -1014,6 +1078,14 @@
     "summary": "Reform rabbis meeting in Pittsburgh adopt a declaration of principles that emphasizes ethical obligations and addresses the place of inherited rituals in modern life. The declaration becomes an influential statement of American Reform Judaism.",
     "sourceLabel": "Central Conference of American Rabbis, 1885 Pittsburgh Platform",
     "sourceUrl": "https://www.ccarnet.org/rabbinic-voice/platforms/article-declaration-principles/"
+  },
+  {
+    "year": 1886,
+    "title": "Emma Dryer and Dwight L. Moody help found the Chicago Evangelization Society",
+    "tradition": "Protestant Christianity",
+    "summary": "Bible teacher Emma Dryer, evangelist Dwight L. Moody, and other Chicago organizers establish the Chicago Evangelization Society. Dryer has been preparing workers to teach the Bible and serve in city missions. The new society provides a permanent organization for that training and later becomes Moody Bible Institute.",
+    "sourceLabel": "Moody Bible Institute, history of the Chicago Evangelization Society’s founding",
+    "sourceUrl": "https://www.moodybible.org/about/d-l-moody"
   },
   {
     "year": 1887,
@@ -1910,6 +1982,14 @@
     "summary": "The first United States gurdwara is established in Stockton, California. It supports early Sikh migrants working in western industries and agriculture amid anti-Asian hostility. Sikhism remains a distinct religion, even when immigration categories and popular descriptions obscure differences among South Asian communities.",
     "sourceLabel": "Harvard Pluralism Project",
     "sourceUrl": "https://pluralism.org/first-arrivals"
+  },
+  {
+    "year": 1913,
+    "title": "Conservative Jewish congregations organize the United Synagogue of America",
+    "tradition": "Judaism",
+    "summary": "On February 23, representatives of congregations meet at the Jewish Theological Seminary in New York to form the United Synagogue of America. Seminary president Solomon Schechter helps lead the effort. The organization connects congregations that support the seminary’s approach to Judaism and becomes the congregational arm of the Conservative movement.",
+    "sourceLabel": "United Synagogue of America, convention proceedings recalling the 1913 founding",
+    "sourceUrl": "https://www.bjpa.org/content/upload/bjpa/proc/PROCEEDINGS%201953%20BIENNIAL%20CONVENTION%20UNITED%20SYNAGOGUE%20OF%20AMERICA%20NOV%2015-19%2C%201953.pdf#page=36"
   },
   {
     "year": 1914,
