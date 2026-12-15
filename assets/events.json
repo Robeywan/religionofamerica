@@ -72,6 +72,14 @@
     "sourceUrl": "https://archive.org/details/bibliotecahistor00tapi/page/n287/mode/1up"
   },
   {
+    "year": 1521,
+    "title": "Leo X authorizes Franciscan preaching in the Americas",
+    "tradition": "Catholicism",
+    "summary": "In the bull Alias felicis recordationis, issued in April, Pope Leo X grants Franciscan friars authority to travel to the Americas and preach. The order’s first planned expedition is postponed, but the bull supplies a precedent for the next papal authorization.",
+    "sourceLabel": "Instituto Nacional de Antropología e Historia, Vocabulario trilingüe",
+    "sourceUrl": "https://mediateca.inah.gob.mx/repositorio/islandora/object/libro%3A485/datastream/OBJ/view#page=51"
+  },
+  {
     "year": 1522,
     "title": "Adrian VI delegates missionary authority to mendicant friars",
     "tradition": "Catholicism",
@@ -110,6 +118,14 @@
     "summary": "The settlement organized by Bartolomé de las Casas fails while he is away seeking assistance. Spanish raids and enslavement had undermined relations with Indigenous communities, a problem Dominican missionaries would face again on the Florida coast.",
     "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=49"
+  },
+  {
+    "year": 1522,
+    "title": "Bartolomé de las Casas enters the Dominican novitiate",
+    "tradition": "Catholicism",
+    "summary": "After returning from the failed Cumaná venture, Las Casas enters the order’s house at Santo Domingo. His years of study there precede his return to public efforts on behalf of Indigenous communities.",
+    "sourceLabel": "Real Academia Española, Bartolomé de las Casas",
+    "sourceUrl": "https://www.rae.es/sites/default/files/Santiago_Munoz_Machado._Brevisima_relacion_de_la_destruicion_de_las_Indias.pdf#page=3"
   },
   {
     "year": 1523,
@@ -168,6 +184,14 @@
     "sourceUrl": "https://archive.org/details/bibliotecahistor00tapi/page/n179/mode/1up"
   },
   {
+    "year": 1523,
+    "title": "Pedro de Gante opens a school for Indigenous pupils at Texcoco",
+    "tradition": "Catholicism",
+    "summary": "After settling at Texcoco, the Franciscan lay brother starts a school where Indigenous children learn Christian doctrine alongside music, literacy, and trades. The school is an early example of education as a means of conversion in New Spain.",
+    "sourceLabel": "Instituto Latinoamericano de la Comunicación Educativa, Estado de México",
+    "sourceUrl": "https://bibliotecadigital.ilce.edu.mx/sites/estados/libros/edomex/html/sec_16.html"
+  },
+  {
     "year": 1524,
     "title": "Verrazzano records early European observations of coastal Native life",
     "tradition": "Indigenous traditions",
@@ -200,6 +224,22 @@
     "sourceUrl": "https://nationalhumanitiescenter.org/pds/amerbegin/contact/text4/verrazzano.pdf#page=8"
   },
   {
+    "year": 1524,
+    "title": "Spain expands the Inquisition’s staff in the Caribbean",
+    "tradition": "Religion and public records",
+    "summary": "A December order provides paid offices for the Caribbean Inquisition. Alonso Manso remains the principal inquisitor and Hernando Marcos de Aguilar joins him, extending formal oversight from San Juan and Hispaniola.",
+    "sourceLabel": "Universidad Autónoma de Madrid, La Inquisición americana",
+    "sourceUrl": "https://repositorio.uam.es/bitstream/handle/10486/1248/17133_D5.pdf?sequence=1#page=11"
+  },
+  {
+    "year": 1524,
+    "title": "Nahua leaders and Franciscan friars discuss religious beliefs",
+    "tradition": "Interfaith",
+    "summary": "Bernardino de Sahagún’s later account places a discussion between Nahua religious authorities and the first Franciscan mission in this year. It preserves arguments attributed to both groups about worship and the traditions handed down to them.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Coloquios y doctrina cristiana",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/224/224_05_01_estudiointroductorio.pdf#page=9"
+  },
+  {
     "year": 1525,
     "title": "Construction proceeds at the Dominican convent in Old San Juan",
     "tradition": "Catholicism",
@@ -230,6 +270,30 @@
     "summary": "The Franciscan returns after taking part in the early missions of New Spain. He later crosses the Atlantic again with the Narváez expedition to Florida.",
     "sourceLabel": "Texas Catholic Historical Society, Juan Juárez",
     "sourceUrl": "https://archive.texashistorytrust.org/view/679170319/55/"
+  },
+  {
+    "year": 1525,
+    "title": "Clement VII authorizes the transfer of the first bishopric of New Spain to Tlaxcala",
+    "tradition": "Catholicism",
+    "summary": "The October papal bull authorizes the relocation of the see formerly assigned to Cozumel. Dominican Julián Garcés will govern the diocese from the mainland.",
+    "sourceLabel": "Diócesis de Tlaxcala, Convocatoria jubilar",
+    "sourceUrl": "https://diocesisdetlaxcala.mx/2025/09/25/convocatoria-jubileo-de-la-diocesis-de-tlaxcala/"
+  },
+  {
+    "year": 1525,
+    "title": "A royal official proposes a school for Indigenous candidates for the priesthood",
+    "tradition": "Religion and public records",
+    "summary": "Rodrigo de Albornoz asks the Crown to establish a college for sons of the Indigenous nobility. His proposal predates the opening of the Franciscan college at Tlatelolco.",
+    "sourceLabel": "Revista Historia de la Educación Latinoamericana, La educación indígena",
+    "sourceUrl": "https://biblat.unam.mx/hevila/Revistahistoriadelaeducacionlatinoamericana/2004/vol6/18.pdf#page=12"
+  },
+  {
+    "year": 1525,
+    "title": "Franciscans establish San Miguel at Huejotzingo",
+    "tradition": "Catholicism",
+    "summary": "The order founds a convent in a Nahua community west of Puebla. The site becomes an early center of Christian instruction as Indigenous builders and artists take part in the work.",
+    "sourceLabel": "Instituto Nacional de Antropología e Historia, Huejotzingo entre tradición indígena y orden franciscano",
+    "sourceUrl": "https://www.inah.gob.mx//foto-del-dia/huejotzingo-entre-tradicion-indigena-y-orden-franciscano"
   },
   {
     "year": 1526,
@@ -272,6 +336,14 @@
     "sourceUrl": "https://www.revistaimagenes.esteticas.unam.mx/node/33"
   },
   {
+    "year": 1526,
+    "title": "The Granada ordinances require clergy on Spanish expeditions",
+    "tradition": "Religion and public records",
+    "summary": "The Crown’s November rules require expedition leaders to take at least two clergy or members of religious orders. The policy makes religious instruction and a measure of clerical oversight part of licensed ventures into Indigenous territories.",
+    "sourceLabel": "Fundación Academia Europea e Iberoamericana de Yuste, Los mundos de Carlos V",
+    "sourceUrl": "https://www.fundacionyuste.org/wp-content/uploads/2024/03/Entre-dos-mundos-9-Los-Mundos-de-Carlos-V_Humanismo-1.pdf#page=271"
+  },
+  {
     "year": 1527,
     "title": "Narváez sails with Franciscan missionaries for Florida",
     "tradition": "Catholicism",
@@ -302,6 +374,22 @@
     "summary": "Albertus de Prato, a priest and canon of St. Paul’s Cathedral in London, sends Henry VIII a letter from St. John’s. His August letter documents a Catholic cleric’s participation in an English Atlantic voyage before England’s break with Rome.",
     "sourceLabel": "Henry P. Biggar, An English Expedition to America in 1527",
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/An_English_expedition_to_America_in_1527_%28IA_anenglishexpedit00biggrich%29.pdf#page=13"
+  },
+  {
+    "year": 1527,
+    "title": "Franciscans open the school of San José de los Naturales in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Pedro de Gante helps establish a school in the capital after teaching at Texcoco. The new school provides instruction in Christian doctrine and practical trades at the Franciscan convent.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, La tradición justinianea en Nueva España",
+    "sourceUrl": "https://www.iifilologicas.unam.mx/ebooks/ijne/ijne/assets/basic-html/page63.html"
+  },
+  {
+    "year": 1527,
+    "title": "Las Casas begins writing his history of the Indies in Puerto Plata",
+    "tradition": "Catholicism",
+    "summary": "Bartolomé de las Casas starts the work while living in a Dominican house on Hispaniola. His history preserves testimony on conquest, Indigenous communities, and the actions of early missionaries in the Caribbean.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=89"
   },
   {
     "year": 1528,
@@ -368,6 +456,14 @@
     "sourceUrl": "https://enciclopediapr.org/content/municipio-de-aguada/"
   },
   {
+    "year": 1528,
+    "title": "A Mexico City inquiry scrutinizes the images used by Indigenous artists",
+    "tradition": "Religion and public records",
+    "summary": "An inquisitorial record concerns a notary accused of encouraging Indigenous artists to substitute animal figures for sacred images. The allegations document the attention church officials paid to images used around religious teaching.",
+    "sourceLabel": "University of New Mexico Libraries, Archivo General de la Nación, Inquisición",
+    "sourceUrl": "https://library.unm.edu/cswr/docs/nmarchives/FindingAids/mss867Inquisicion.pdf#page=12"
+  },
+  {
     "year": 1529,
     "title": "Puerto Rico’s officials report the imprisonment of Blas de Villasante",
     "tradition": "Religion and public records",
@@ -408,6 +504,14 @@
     "sourceUrl": "https://www.colonialsociety.org/node/1982"
   },
   {
+    "year": 1529,
+    "title": "Dominicans seek to organize a province for their American houses",
+    "tradition": "Catholicism",
+    "summary": "Tomás de Berlanga travels to Rome to press for a province independent of the order’s Spanish administration. The appeal precedes the organization of the Province of Santa Cruz, which includes the Dominican community in Puerto Rico.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=89"
+  },
+  {
     "year": 1530,
     "title": "Bishop Manso’s claim for an island tithe reaches civil court records",
     "tradition": "Catholicism",
@@ -436,6 +540,22 @@
     "title": "The Crown sends religious teachers to New Spain",
     "tradition": "Catholicism",
     "summary": "Isabella of Portugal directs the Audiencia to provide houses for six lay religious women sent from Spain. The commission links their work with the education of girls and asks that the houses be placed under diocesan supervision.",
+    "sourceLabel": "Laura María Palacios Méndez, Sebastián Ramírez de Fuenleal",
+    "sourceUrl": "https://www.academia.edu/9080102/_Sebasti%C3%A1n_Ram%C3%ADrez_de_Fuenleal_h_1490_1547_De_la_urbs_a_la_civitas_Empresas_arquitect%C3%B3nicas_en_La_Espa%C3%B1ola_y_Nueva_Espa%C3%B1a_1527_1536_Lope_de_Barrientos_Seminario_de_Cultura_5_2012_Cuenca_pp_103_123"
+  },
+  {
+    "year": 1530,
+    "title": "Clement VII gives Juan de Zumárraga formal charge of Mexico’s diocese",
+    "tradition": "Catholicism",
+    "summary": "The pope issues a bull naming the Franciscan as Mexico’s first diocesan bishop. The appointment begins a new stage in the oversight of Catholic missions that had largely been undertaken by religious orders.",
+    "sourceLabel": "Instituto Nacional de Antropología e Historia, Cronología de los arzobispos en México",
+    "sourceUrl": "https://www.revistas.inah.gob.mx/index.php/historias/article/download/13754/14837#page=3"
+  },
+  {
+    "year": 1530,
+    "title": "The Crown appoints a Caribbean bishop to lead New Spain’s second Audiencia",
+    "tradition": "Religion and public records",
+    "summary": "Isabella of Portugal names Sebastián Ramírez de Fuenleal president of the court. The bishop, consecrated in San Juan the previous year, brings experience overseeing religious instruction and disputes over Indigenous labor.",
     "sourceLabel": "Laura María Palacios Méndez, Sebastián Ramírez de Fuenleal",
     "sourceUrl": "https://www.academia.edu/9080102/_Sebasti%C3%A1n_Ram%C3%ADrez_de_Fuenleal_h_1490_1547_De_la_urbs_a_la_civitas_Empresas_arquitect%C3%B3nicas_en_La_Espa%C3%B1ola_y_Nueva_Espa%C3%B1a_1527_1536_Lope_de_Barrientos_Seminario_de_Cultura_5_2012_Cuenca_pp_103_123"
   },
@@ -470,6 +590,22 @@
     "summary": "Friars travel from Hispaniola to found a monastery in Santiago with donations from local residents. The venture establishes a community of Franciscans in the diocese that will later oversee Spanish Florida.",
     "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=55"
+  },
+  {
+    "year": 1531,
+    "title": "Catholic tradition dates the Guadalupe apparitions to December",
+    "tradition": "Catholicism",
+    "summary": "The tradition identifies Juan Diego as the Indigenous man who reports encountering the Virgin Mary at Tepeyac. The story becomes central to a devotion that spreads from Mexico to Catholic communities across North America.",
+    "sourceLabel": "Library of Congress, Nican mopohua",
+    "sourceUrl": "https://www.loc.gov/item/2021666123/"
+  },
+  {
+    "year": 1531,
+    "title": "Clement VII permits members of religious orders to hold church offices in Cuba",
+    "tradition": "Catholicism",
+    "summary": "The brief Exponi nobis addresses the question to Bishop-elect Miguel Ramírez. The decision allows friars to fill certain offices in the island diocese that will later oversee Spanish Florida.",
+    "sourceLabel": "Diccionario de Historia Cultural de la Iglesia en América Latina, Bulas y breves",
+    "sourceUrl": "https://dhial.org/diccionario/index.php/BULAS_Y_BREVES%3B_Siglos_XV_y_XVI"
   },
   {
     "year": 1532,
@@ -510,6 +646,14 @@
     "summary": "Vasco de Quiroga begins acquiring land for a community that shelters poor and displaced Indigenous people. Its work combines care, catechism, and the teaching of reading alongside communal labor.",
     "sourceLabel": "Laura María Palacios Méndez, Sebastián Ramírez de Fuenleal",
     "sourceUrl": "https://www.academia.edu/9080102/_Sebasti%C3%A1n_Ram%C3%ADrez_de_Fuenleal_h_1490_1547_De_la_urbs_a_la_civitas_Empresas_arquitect%C3%B3nicas_en_La_Espa%C3%B1ola_y_Nueva_Espa%C3%B1a_1527_1536_Lope_de_Barrientos_Seminario_de_Cultura_5_2012_Cuenca_pp_103_123"
+  },
+  {
+    "year": 1532,
+    "title": "Juan de Zumárraga returns to Spain to answer complaints",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan travels from New Spain to Spain during a dispute over his conduct as bishop-elect and protector of Indigenous people. The journey brings the conflicts between the early mission church and colonial officials before the Crown.",
+    "sourceLabel": "Catholic Encyclopedia, Juan de Zumárraga",
+    "sourceUrl": "https://www.newadvent.org/cathen/15767a.htm"
   },
   {
     "year": 1533,
@@ -576,6 +720,14 @@
     "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/252/252_05_02_organizacionmonastica.pdf#page=3"
   },
   {
+    "year": 1533,
+    "title": "Juan de Zumárraga is consecrated bishop in Valladolid",
+    "tradition": "Catholicism",
+    "summary": "Zumárraga is consecrated in April after returning to Spain. He travels back to New Spain with the authority to organize cathedral offices and administer the diocese.",
+    "sourceLabel": "Catholic Encyclopedia, Juan de Zumárraga",
+    "sourceUrl": "https://www.newadvent.org/cathen/15767a.htm"
+  },
+  {
     "year": 1534,
     "title": "Jacques Cartier raises a cross on the Gulf of St. Lawrence",
     "tradition": "Catholicism",
@@ -606,6 +758,22 @@
     "summary": "In July the governor asks the Crown how to proceed with inspections and collections. The request follows complaints from San Juan clergy and records a civil official’s role in the dispute.",
     "sourceLabel": "Biblioteca Histórica de Puerto Rico",
     "sourceUrl": "https://archive.org/details/bibliotecahistor00tapi/page/n308/mode/1up"
+  },
+  {
+    "year": 1534,
+    "title": "Donnacona objects to Cartier’s cross at Gaspé",
+    "tradition": "Interfaith",
+    "summary": "Donnacona challenges the planting of the cross and gestures toward the surrounding country. The French account preserves an Indigenous assertion of authority over the place where Cartier had claimed possession for France.",
+    "sourceLabel": "Dictionary of Canadian Biography, Donnacona",
+    "sourceUrl": "https://www.biographi.ca/en/bio/donnacona_1E.html"
+  },
+  {
+    "year": 1534,
+    "title": "Las Casas leaves Hispaniola for mission work on the mainland",
+    "tradition": "Catholicism",
+    "summary": "Bartolomé de las Casas travels toward Panama after the appointment of the Dominican provincial Tomás de Berlanga as bishop there. His journey takes him from the Caribbean mission network toward the field where he will work with Luis de Cáncer.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=90"
   },
   {
     "year": 1535,
@@ -654,6 +822,14 @@
     "summary": "Hernán Cortés establishes a short-lived settlement at the bay now known as La Paz on the May feast of the Holy Cross. The name carries a Catholic observance into accounts of Spanish exploration of the California peninsula.",
     "sourceLabel": "Biblioteca Estatal de Baja California Sur, Historia del municipio de La Paz",
     "sourceUrl": "https://biblioteca.setuesbcs.gob.mx/administrador/biblioteca/publicaciones/pdf/HistoriaDelMunicipioPaz.pdf#page=25"
+  },
+  {
+    "year": 1535,
+    "title": "Zumárraga receives inquisitorial authority in Mexico",
+    "tradition": "Religion and public records",
+    "summary": "Inquisitor General Alonso Manrique appoints the bishop as apostolic inquisitor in June. The commission gives Zumárraga authority to act on religious charges across his diocese in addition to his ordinary pastoral duties.",
+    "sourceLabel": "José María Vallejo García-Hevia, Estudios de instituciones hispano-indianas",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-DH-2015-79_2.pdf#page=39"
   },
   {
     "year": 1536,
@@ -720,6 +896,14 @@
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Early_English_and_French_voyages_%28IA_earlyenglishfren02burr%29.pdf#page=139"
   },
   {
+    "year": 1536,
+    "title": "Pope Paul III establishes the Diocese of Michoacán",
+    "tradition": "Catholicism",
+    "summary": "A papal bull establishes the diocese in August. Vasco de Quiroga is named its first bishop, two years before his consecration.",
+    "sourceLabel": "Cámara de Diputados de México, Don Vasco de Quiroga, legislador",
+    "sourceUrl": "https://www.diputados.gob.mx/sedia/biblio/virtual/conocer/quiroga/07_intr0.pdf#page=12"
+  },
+  {
     "year": 1537,
     "title": "Sublimis Deus recognizes Indigenous peoples’ liberty and property",
     "tradition": "Indigenous traditions",
@@ -768,6 +952,14 @@
     "sourceUrl": "https://www.psupress.org/books/titles/978-0-271-02937-5.html"
   },
   {
+    "year": 1537,
+    "title": "A woman petitions the Holy Office for the release of her dowry",
+    "tradition": "Religion and public records",
+    "summary": "Catalina de Caxas seeks to recover the portion of confiscated property that she had brought into marriage. The case shows how proceedings against one spouse can put the other spouse’s assets under church jurisdiction.",
+    "sourceLabel": "University of New Mexico Libraries, Archivo General de la Nación, Inquisición",
+    "sourceUrl": "https://library.unm.edu/cswr/docs/nmarchives/FindingAids/mss867Inquisicion.pdf#page=13"
+  },
+  {
     "year": 1538,
     "title": "A raid destroys or plunders religious buildings at San Germán",
     "tradition": "Catholicism",
@@ -806,6 +998,14 @@
     "summary": "The former judge becomes the first bishop of Michoacán. His work organizing parishes and hospitals gives the expanding church in western New Spain a diocesan structure.",
     "sourceLabel": "Instituto Nacional de Antropología e Historia, Vasco de Quiroga",
     "sourceUrl": "https://lugares.inah.gob.mx/en/pagina-de-elemento/2377"
+  },
+  {
+    "year": 1538,
+    "title": "Paul III authorizes the Dominicans in Santo Domingo to confer university degrees",
+    "tradition": "Catholicism",
+    "summary": "The bull In apostolatus culmine grants university privileges to the order’s house of study. It gives the Caribbean province a place to train clergy in theology at an advanced level.",
+    "sourceLabel": "Revista Iberoamericana de Educación Superior, las primeras universidades en América",
+    "sourceUrl": "https://www.ries.universia.unam.mx/index.php/ries/article/download/17/65?inline=1"
   },
   {
     "year": 1539,
@@ -862,6 +1062,14 @@
     "summary": "Antonio de Ciudad Rodrigo provides a written endorsement in August, citing Marcos’s knowledge of theology and his skill in geography and navigation. The certification gives church backing to a friar whose report will influence the next expedition north.",
     "sourceLabel": "George Parker Winship, The Coronado Expedition",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/50448/pg50448-images.html"
+  },
+  {
+    "year": 1539,
+    "title": "The Inquisition condemns Don Carlos of Texcoco",
+    "tradition": "Religion and public records",
+    "summary": "Zumárraga’s tribunal prosecutes the Indigenous nobleman on religious charges and delivers him to secular authorities for execution. The case illustrates the reach of episcopal inquisitorial powers in the first decades of Spanish rule.",
+    "sourceLabel": "Hispanic American Historical Review, The 1539 Inquisition and Trial of Don Carlos of Texcoco",
+    "sourceUrl": "https://doi.org/10.1215/00182168-2008-001"
   },
   {
     "year": 1540,
@@ -936,6 +1144,14 @@
     "sourceUrl": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=559701"
   },
   {
+    "year": 1540,
+    "title": "A baptismal manual for adults is printed in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "The Manual de adultos comes off the press in December. An early example of printing in New Spain, the manual supplies clergy with guidance for administering baptism to adults.",
+    "sourceLabel": "Joaquín García Icazbalceta, Bibliografía mexicana del siglo XVI",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Bibliograf%C3%ADa_mexicana_del_siglo_XVI._Primera_parte_%28IA_58330430R.nlm.nih.gov%29.pdf#page=45"
+  },
+  {
     "year": 1541,
     "title": "Juan de Padilla reaches Quivira with Coronado",
     "tradition": "Catholicism",
@@ -982,6 +1198,14 @@
     "summary": "The king appoints Jean-François de La Roque de Roberval his lieutenant in Canada. The commission puts the venture that will pursue Christian conversion under a new commander.",
     "sourceLabel": "Archives nationales de France, Lettres patentes de François Ier à Roberval",
     "sourceUrl": "https://nouvelle-france.org/fra/item/details?id=41093"
+  },
+  {
+    "year": 1541,
+    "title": "Coronado’s party raises a cross in Quivira",
+    "tradition": "Catholicism",
+    "summary": "The Spanish party raises a cross in Wichita country on the central Plains. Expedition member Juan Jaramillo reports that an inscription cut at its foot records Coronado’s arrival.",
+    "sourceLabel": "National Park Service, Coronado National Memorial Historical Research Project",
+    "sourceUrl": "https://npshistory.com/publications/coro/hrp-research.pdf#page=67"
   },
   {
     "year": 1542,
@@ -1032,6 +1256,14 @@
     "sourceUrl": "https://archive.org/details/bibliotecahistor00tapi/page/n327/mode/1up"
   },
   {
+    "year": 1542,
+    "title": "Las Casas drafts his account of the destruction of the Indies",
+    "tradition": "Religion and public records",
+    "summary": "Bartolomé de las Casas writes an account of colonial violence to put before readers in Spain. The work will circulate in print a decade later and bring his experiences in the Caribbean and on the mainland to a wider audience.",
+    "sourceLabel": "Bartolomé de las Casas, Opúsculos, cartas y memoriales",
+    "sourceUrl": "https://docs.enriquedussel.com/txt/Textos_200_Obras/PyF_siglo_XVI/Opusculos_cartas_memoriales-Bartolome_Casas.pdf#page=8"
+  },
+  {
     "year": 1543,
     "title": "Bastidas appeals for a permanent cathedral in San Juan",
     "tradition": "Catholicism",
@@ -1062,6 +1294,22 @@
     "summary": "Inquisitor General Juan Pardo de Tavera commissions Alonso López Cerrato to review property taken during Alonso Manso’s tenure. The inquiry continues after the former bishop and inquisitor’s death.",
     "sourceLabel": "José María Vallejo García-Hevia, Estudios de instituciones hispano-indianas",
     "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-DH-2015-79_2.pdf#page=194"
+  },
+  {
+    "year": 1543,
+    "title": "Paul III appoints Bartolomé de las Casas bishop of Chiapa",
+    "tradition": "Catholicism",
+    "summary": "The pope appoints Las Casas in December at the Crown’s request. The Dominican will use his office to press for the enforcement of the New Laws and for restitution to Indigenous people who have been enslaved or dispossessed.",
+    "sourceLabel": "Instituto Nacional de Antropología e Historia, Una sociedad de frontera",
+    "sourceUrl": "https://investigacion.inah.gob.mx/_flysystem/fedora/2024-07/md-una-sociedad-de-frontera-configuracion-de-la-vecindad-de-ciudad-real.pdf#page=85"
+  },
+  {
+    "year": 1543,
+    "title": "Francisco Tello de Sandoval receives inquisitorial authority in New Spain",
+    "tradition": "Religion and public records",
+    "summary": "The newly commissioned official receives instructions for exercising inquisitorial duties in New Spain. The commission places religious investigations in Mexico under a different officer from Alonso López Cerrato, who is assigned to the Caribbean.",
+    "sourceLabel": "Universidad Autónoma de Madrid, La Inquisición americana",
+    "sourceUrl": "https://repositorio.uam.es/bitstream/handle/10486/1248/17133_D5.pdf?sequence=1#page=13"
   },
   {
     "year": 1544,
@@ -1096,6 +1344,22 @@
     "sourceUrl": "https://archive.org/details/bibliotecahistor00tapi/page/n333/mode/1up"
   },
   {
+    "year": 1544,
+    "title": "Juan Pablos prints the Tripartito in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Juan de Zumárraga edits a Spanish edition of Jean Gerson’s work on Christian doctrine. The surviving book records how the bishop used New Spain’s early press to publish material for Catholic instruction.",
+    "sourceLabel": "University of Texas Libraries, Tripartito",
+    "sourceUrl": "https://collections.lib.utexas.edu/asset/38441"
+  },
+  {
+    "year": 1544,
+    "title": "San Juan’s new cathedral has a completed sacristy",
+    "tradition": "Catholicism",
+    "summary": "In a March report, Bishop Rodrigo de Bastidas describes the vaulted sacristy as finished and the main chapel as well advanced. His letter gives a record of which parts of the cathedral project were usable.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=41"
+  },
+  {
     "year": 1545,
     "title": "The Council of Trent opens with consequences for American parishes",
     "tradition": "Catholicism",
@@ -1126,6 +1390,22 @@
     "summary": "Printers issue the Brief récit, which describes the French wintering at Sainte-Croix and ceremonies observed by the expedition. The edition brings those early accounts of worship and the St. Lawrence Iroquoians to European readers.",
     "sourceLabel": "Bibliothèque nationale de France, Brief recit… de la navigation faicte es ysles de Canada",
     "sourceUrl": "https://bp16.bnf.fr/ark%3A/12148/cb43985151g/"
+  },
+  {
+    "year": 1545,
+    "title": "Las Casas calls for public wrongdoing to be reported to church authorities",
+    "tradition": "Catholicism",
+    "summary": "In a pastoral letter dated March 20, the bishop invokes church law to require residents to report public offenses. He uses an ecclesiastical procedure to pursue abuse in communities under his jurisdiction in Chiapa.",
+    "sourceLabel": "Revista de Estudios Histórico-Jurídicos, Los indios como personas miserables en Bartolomé de las Casas",
+    "sourceUrl": "https://www.scielo.cl/scielo.php?pid=S0716-54552020000100397&script=sci_arttext"
+  },
+  {
+    "year": 1545,
+    "title": "Inquisitorial records detail proceedings against Don Domingo of Yanhuitlán",
+    "tradition": "Religion and public records",
+    "summary": "An April case record concerns the Holy Office’s proceedings against Don Domingo, a Mixtec leader. The surviving papers document an investigation into Indigenous religious practices that began the previous year.",
+    "sourceLabel": "University of New Mexico Libraries, Archivo General de la Nación, Inquisición",
+    "sourceUrl": "https://library.unm.edu/cswr/docs/nmarchives/FindingAids/mss867Inquisicion.pdf#page=11"
   },
   {
     "year": 1546,
@@ -1160,6 +1440,22 @@
     "sourceUrl": "https://editorial.uaa.mx/docs/pi_defensorias.pdf#page=201"
   },
   {
+    "year": 1546,
+    "title": "Alonso de Molina publishes a brief Christian doctrine in Nahuatl and Spanish",
+    "tradition": "Catholicism",
+    "summary": "Molina includes the Creed among the Christian prayers he renders in Nahuatl. The book provides a model for teaching from corresponding texts in the two languages.",
+    "sourceLabel": "Archivo Ibero-Americano, Dos Credos en náhuatl",
+    "sourceUrl": "https://www.revistasfranciscanas.org/index.php/ArchivoIberoAmericano/article/view/312"
+  },
+  {
+    "year": 1546,
+    "title": "Zumárraga publishes a doctrinal manual for readers with little formal schooling",
+    "tradition": "Catholicism",
+    "summary": "Juan de Zumárraga publishes Doctrina cristiana más cierta y verdadera in Mexico City. The manual uses Spanish to explain Christian teaching in a form intended for people with limited experience of formal study.",
+    "sourceLabel": "Secretaría de Cultura de México, Impresos mexicanos del siglo XVI",
+    "sourceUrl": "https://sic.cultura.gob.mx/documentos/2122.pdf#page=5"
+  },
+  {
     "year": 1547,
     "title": "A priest petitions for a place in San Juan’s cathedral chapter",
     "tradition": "Catholicism",
@@ -1190,6 +1486,22 @@
     "summary": "Sebastián Ramírez de Fuenleal dies in Spain after serving as a bishop in the Caribbean and president of New Spain’s Audiencia. Consecrated in San Juan, he had used his offices to press for the protection and religious instruction of Indigenous people.",
     "sourceLabel": "Laura María Palacios Méndez, Sebastián Ramírez de Fuenleal",
     "sourceUrl": "https://www.academia.edu/9080102/_Sebasti%C3%A1n_Ram%C3%ADrez_de_Fuenleal_h_1490_1547_De_la_urbs_a_la_civitas_Empresas_arquitect%C3%B3nicas_en_La_Espa%C3%B1ola_y_Nueva_Espa%C3%B1a_1527_1536_Lope_de_Barrientos_Seminario_de_Cultura_5_2012_Cuenca_pp_103_123"
+  },
+  {
+    "year": 1547,
+    "title": "Andrés de Olmos completes a grammar of Nahuatl",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan finishes the manuscript at the convent of Hueytlalpan. It documents the structure of Nahuatl for friars who use the language in preaching and instruction.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Arte de la lengua mexicana",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=395"
+  },
+  {
+    "year": 1547,
+    "title": "Bastidas reports that Dominicans have left their San Germán house",
+    "tradition": "Catholicism",
+    "summary": "In January the bishop tells the Crown that the friars have withdrawn from their house in western Puerto Rico. The report documents a loss of residents from the order in a town vulnerable to coastal raids.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=88"
   },
   {
     "year": 1548,
@@ -1232,6 +1544,14 @@
     "sourceUrl": "https://archive.org/details/bibliotecahistor00tapi/page/n337/mode/1up"
   },
   {
+    "year": 1548,
+    "title": "A Dominican doctrine in Spanish and Nahuatl appears in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Dominican friars publish a book of Christian instruction for Nahuatl-speaking communities and their teachers. The text shows how the order adapts explanations of Christian concepts for readers in New Spain.",
+    "sourceLabel": "Religions, Explaining Christian Doctrine to the Nahuas in the 1548 Doctrina Christiana",
+    "sourceUrl": "https://www.mdpi.com/2077-1444/14/12/1487"
+  },
+  {
     "year": 1549,
     "title": "Luis de Cáncer leads a Dominican mission to Florida",
     "tradition": "Catholicism",
@@ -1270,6 +1590,14 @@
     "summary": "A Dominican account describes a meeting on the beach in which members of the party kneel and recite the litanies. The woman’s participation places her in an early recorded ceremony of the expedition.",
     "sourceLabel": "Woodbury Lowery, The Spanish Settlements, 1513–1561",
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Spanish_settlements_within_the_present_limits_of_the_United_States%2C_1513-1561_%28IA_settlementswithin00lowerich%29.pdf#page=438"
+  },
+  {
+    "year": 1549,
+    "title": "Magdalena interprets for the Florida Dominicans",
+    "tradition": "Interfaith",
+    "summary": "An Indigenous Christian woman joins Luis de Cáncer’s party at Havana and serves as an interpreter on the Florida coast. Her role gives the mission a way to attempt communication with the people it encounters.",
+    "sourceLabel": "Diocese of Pensacola–Tallahassee, Luis Cáncer and companions",
+    "sourceUrl": "https://www.martyrsoflafloridamissions.org/martyrs-additional-information/"
   },
   {
     "year": 1550,
@@ -1312,6 +1640,14 @@
     "sourceUrl": "https://www.academia.edu/94665596/Un_camino_dificil_La_instauraci%C3%B3n_del_r%C3%A9gimen_parroquial_en_el_arzobispado_de_M%C3%A9xico_1523_1630"
   },
   {
+    "year": 1550,
+    "title": "Las Casas resigns as bishop of Chiapa",
+    "tradition": "Catholicism",
+    "summary": "A September letter from Charles V informs his ambassador in Rome of the resignation and proposes a successor. Las Casas continues to advocate on behalf of Indigenous people from Spain.",
+    "sourceLabel": "Francis Augustus MacNutt, Bartholomew de Las Casas, His Life, Apostolate, and Writings",
+    "sourceUrl": "https://www.cyberlibrary.org/en/books/bartholomew-de-las-casas-his-life-apostolate-and-writings-23466/chapters/22/"
+  },
+  {
     "year": 1551,
     "title": "A Dominican petitions to transfer Bastidas to Santo Domingo",
     "tradition": "Catholicism",
@@ -1342,6 +1678,22 @@
     "summary": "Alonso de Montúfar, a Dominican, is nominated to succeed Juan de Zumárraga. His appointment puts a member of the Dominican Order in line to lead the province that oversees Catholic missions across much of New Spain.",
     "sourceLabel": "Enrique Dussel, El episcopado hispanoamericano, volume 5",
     "sourceUrl": "https://enriquedussel.com/txt/Textos_Libros/10.Episcopado_hispanoamericano_T5.pdf#page=46"
+  },
+  {
+    "year": 1551,
+    "title": "Dominican leaders approve an advanced school on Hispaniola",
+    "tradition": "Catholicism",
+    "summary": "At their general chapter in Salamanca in May, Dominican leaders approve an Estudio General at their convent in Santo Domingo. The decision gives the convent an institution for advanced study within the order.",
+    "sourceLabel": "Enrique Dussel, Historia general de la Iglesia en América Latina, El Caribe",
+    "sourceUrl": "https://enriquedussel.com/txt/Textos_Libros/H_G_Ig_AL/4-Caribe.pdf#page=90"
+  },
+  {
+    "year": 1551,
+    "title": "The Crown charters the Royal University of Mexico",
+    "tradition": "Religion and public records",
+    "summary": "A September decree authorizes the study of theology and other subjects in Mexico City. The university begins instruction two years later, adding a setting for formal theological education in the viceroyalty.",
+    "sourceLabel": "Archivo General de la Nación, La apertura de la Real y Pontificia Universidad de México",
+    "sourceUrl": "https://www.gob.mx/agn/articulos/agnrecuerda-la-apertura-de-la-real-y-pontificia-universidad-de-mexico?idiom=es"
   },
   {
     "year": 1552,
@@ -1384,6 +1736,14 @@
     "sourceUrl": "https://www.academiamh.com.mx/wp-content/uploads/2025/03/Libro_Bartolome-de-las-Casas_Final_bueno-1.pdf#page=130"
   },
   {
+    "year": 1552,
+    "title": "A Franciscan contingent leaves for New Spain under Juan Bautista",
+    "tradition": "Catholicism",
+    "summary": "The record of missionaries sent to New Spain lists eleven Franciscans with Juan Bautista. Their deployment shows the continued movement of friars from Spain to supply religious communities in the viceroyalty.",
+    "sourceLabel": "Universidad Autónoma Metropolitana, Envíos de misioneros franciscanos a Nueva España",
+    "sourceUrl": "https://bindani.izt.uam.mx/downloads/x346d476m?locale=en#page=74"
+  },
+  {
     "year": 1553,
     "title": "Bastidas lists cathedral chaplaincies maintained by San Juan families",
     "tradition": "Catholicism",
@@ -1414,6 +1774,22 @@
     "summary": "Juan Pablos prints the Franciscan’s Doctrina christiana in Mexico City. The surviving Nahuatl edition documents the use of an Indigenous language for extensive religious instruction.",
     "sourceLabel": "Duke University Press, Empires of Vision, early Mexican religious printing",
     "sourceUrl": "https://api.pageplace.de/preview/DT0400.9780822378976_A35671601/preview-9780822378976_A35671601.pdf#page=67"
+  },
+  {
+    "year": 1553,
+    "title": "Lorenzo de Bienvenido calls for religious work among Arawak communities",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan writes in February about the need for mission work among the Indigenous people of eastern Venezuela. The mainland communities will later fall within the expanding responsibilities of the diocese based in San Juan.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=50"
+  },
+  {
+    "year": 1553,
+    "title": "Alonso de Montúfar is consecrated before departing for Mexico",
+    "tradition": "Catholicism",
+    "summary": "The Dominican receives the formal instruments for his office in July and is consecrated in Spain during the year. He is preparing to take charge of the archdiocese of Mexico after a prolonged vacancy.",
+    "sourceLabel": "Enrique Dussel, El episcopado hispanoamericano, volume 5",
+    "sourceUrl": "https://enriquedussel.com/txt/Textos_Libros/10.Episcopado_hispanoamericano_T5.pdf#page=46"
   },
   {
     "year": 1554,
@@ -1448,6 +1824,22 @@
     "sourceUrl": "https://enriquedussel.com/txt/Textos_Libros/10.Episcopado_hispanoamericano_T5.pdf#page=46"
   },
   {
+    "year": 1554,
+    "title": "Alonso de la Veracruz prints textbooks for the new university in Mexico",
+    "tradition": "Catholicism",
+    "summary": "The Augustinian publishes two works of logic for students of philosophy. The books adapt his teaching to the university where both clergy and lay students receive formal instruction.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Diánoia, Alonso de la Veracruz’s textbooks",
+    "sourceUrl": "https://dianoia.filosoficas.unam.mx/index.php/dianoia/article/download/2217/2193/3617#page=2"
+  },
+  {
+    "year": 1554,
+    "title": "Latin dialogues describe religious and academic life in Mexico City",
+    "tradition": "Religion and public records",
+    "summary": "Juan Pablos prints Francisco Cervantes de Salazar’s dialogues for students learning Latin. They describe the new university and the city’s public buildings, including institutions that support religious instruction.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, México en 1554",
+    "sourceUrl": "https://divulgacion.humanidades.unam.mx/libros/m%C3%A9xico-en-1554-beu-2019"
+  },
+  {
     "year": 1555,
     "title": "The First Provincial Council of Mexico sets mission and parish rules",
     "tradition": "Catholicism",
@@ -1478,6 +1870,22 @@
     "summary": "From Tlaxcala, the Franciscan criticizes Bartolomé de las Casas and defends the methods of the early Franciscan missions. The letter records disagreement among Catholic clergy over the conduct of conversion in New Spain.",
     "sourceLabel": "Universidad Nacional Autónoma de México, Carta de fray Toribio de Motolinía",
     "sourceUrl": "https://historicas.unam.mx/publicaciones/catalogo/ficha?id=128"
+  },
+  {
+    "year": 1555,
+    "title": "Dominicans take responsibility for the parish of Puerto Plata",
+    "tradition": "Catholicism",
+    "summary": "Friars of the Dominican house take on the care of the local parish. The appointment gives the order a continuing role in a Hispaniola port where raids have repeatedly damaged its buildings.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=92"
+  },
+  {
+    "year": 1555,
+    "title": "Alonso de Molina’s first Nahuatl vocabulary appears in print",
+    "tradition": "Catholicism",
+    "summary": "Juan Pablos publishes Molina’s Spanish-to-Nahuatl vocabulary in Mexico City. It supplies missionaries with a printed reference for learning a language they use in sermons and catechesis.",
+    "sourceLabel": "Nueva Revista de Filología Hispánica, El vocabulario de Alonso de Molina",
+    "sourceUrl": "https://www.redalyc.org/pdf/602/60250208.pdf#page=2"
   },
   {
     "year": 1556,
@@ -1512,6 +1920,22 @@
     "sourceUrl": "https://iisue.unam.mx/publicaciones/descargas/el-concierto-imposible-los-concilios-provinciales-en-la-disputa-por-las-parroquias-indigenas-mexico-1555-1647.pdf#page=46"
   },
   {
+    "year": 1556,
+    "title": "The constitutions of the first Mexican provincial council appear in print",
+    "tradition": "Religion and public records",
+    "summary": "The Mexico City press issues the rules adopted by the bishops the previous year. Printing provides clergy with a text for applying the rules on parish administration and Indigenous religious instruction.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Los impresos mexicanos del siglo XVI",
+    "sourceUrl": "https://ru.iibi.unam.mx/jspui/bitstream/IIBI_UNAM/L34/1/impresos_mexicanos.pdf#page=88"
+  },
+  {
+    "year": 1556,
+    "title": "A sermon on Guadalupe prompts an inquiry in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Archbishop Alonso de Montúfar opens an inquiry after Franciscan Francisco de Bustamante questions devotion to the Guadalupe image in his September sermon. The testimony documents a public dispute among Catholic clergy over the developing devotion at Tepeyac.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Testimonios históricos guadalupanos",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/222c/222c_04_02_00_Preambulo.pdf#page=4"
+  },
+  {
     "year": 1557,
     "title": "Philip II directs the viceroy to prepare a settlement expedition for Florida",
     "tradition": "Catholicism",
@@ -1542,6 +1966,22 @@
     "summary": "Philip II directs officials in New Spain to prevent the archbishop and bishops from imposing the disputed tithe on Indigenous people. The order affects how diocesan authorities can finance parish priests.",
     "sourceLabel": "DiVA, study of ecclesiastical tithes in New Spain",
     "sourceUrl": "https://www.diva-portal.org/smash/get/diva2%3A117526/FULLTEXT01.pdf#page=158"
+  },
+  {
+    "year": 1557,
+    "title": "Alonso de la Veracruz publishes a work on natural philosophy",
+    "tradition": "Catholicism",
+    "summary": "The Augustinian’s Physica speculatio appears in Mexico City. Written for the kind of education he helps establish in New Spain, it brings a friar’s teaching on the natural world into the university’s printed curriculum.",
+    "sourceLabel": "Revista Mexicana de Física, La Physica speculatio",
+    "sourceUrl": "https://rmf.smf.mx/ojs/index.php/rmf-e/article/view/4466"
+  },
+  {
+    "year": 1557,
+    "title": "Tampico officials support Olmos’s proposal for missions near the Gulf",
+    "tradition": "Religion and public records",
+    "summary": "Canon Pedro Fernández Canillas and Alcalde Mayor Rodrigo Rangel write in April in support of Andrés de Olmos. They ask for royal help at three rivers associated with his plans for settlement and religious instruction along the Gulf coast.",
+    "sourceLabel": "Academia Mexicana de la Historia, Carta en apoyo de Andrés de Olmos",
+    "sourceUrl": "https://acadmexhistoria.org.mx/pdfs/publicaciones/MemoriasOCR21/MEM_T9_1950EDIT_N4.pdf#page=97"
   },
   {
     "year": 1558,
@@ -1576,6 +2016,22 @@
     "sourceUrl": "https://archive.org/details/adq6885.0001.001.umich.edu/page/n161/mode/1up"
   },
   {
+    "year": 1558,
+    "title": "Gilberti publishes a devotional guide in Purépecha",
+    "tradition": "Catholicism",
+    "summary": "The Thesoro espiritual appears at the press of Juan Pablos. The book gives Purépecha-speaking readers and instructors a text on Christian devotion in their own language.",
+    "sourceLabel": "Princeton Theological Seminary, digitized John Carter Brown Library copy",
+    "sourceUrl": "https://commons.ptsem.edu/id/thesorospiritual00gilb"
+  },
+  {
+    "year": 1558,
+    "title": "Maturino Gilberti publishes a Purépecha grammar",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan’s grammar appears at Juan Pablos’s press in Mexico City. It gives readers a written guide to the language that the friar uses for preaching and religious instruction in Michoacán.",
+    "sourceLabel": "Centro Virtual Cervantes, La terminología cristiana",
+    "sourceUrl": "https://cvc.cervantes.es/lengua/escritor_misionero/vol_02/10_valero.pdf#page=3"
+  },
+  {
     "year": 1559,
     "title": "Dominican friars reach Pensacola Bay with Tristán de Luna",
     "tradition": "Catholicism",
@@ -1606,6 +2062,30 @@
     "summary": "The head Dominican on Luna’s expedition insists that settlers free captives taken while searching for provisions. The viceroy’s correspondence records the friar’s intervention and the disagreement that follows.",
     "sourceLabel": "John Worth, New Insights into Spanish–Native Relations During the Luna Expedition",
     "sourceUrl": "https://pages.uwf.edu/jworth/Worth%202018_FAS.pdf#page=7"
+  },
+  {
+    "year": 1559,
+    "title": "Ponce de León’s remains are moved to San Juan’s Dominican church",
+    "tradition": "Catholicism",
+    "summary": "A grandson of Juan Ponce de León moves the explorer’s remains from Cuba to the Dominican church in San Juan. The burial associates the founding family with the island’s Dominican community.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=91"
+  },
+  {
+    "year": 1559,
+    "title": "The Dominican provincial visits the convent in San Juan",
+    "tradition": "Catholicism",
+    "summary": "Francisco de Montesinos makes a visitation of the house. The visit brings the provincial into discussions over how the friars are governed and how their convent relates to the bishop.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=92"
+  },
+  {
+    "year": 1559,
+    "title": "Gilberti publishes a Christian dialogue in Purépecha",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan prints an extended catechism in the form of a dialogue between a teacher and a pupil. Its wording later becomes the subject of a dispute over religious translation and who has authority to license the book.",
+    "sourceLabel": "Instituto Nacional de Antropología e Historia, Estudio sobre el Diálogo de doctrina christiana",
+    "sourceUrl": "https://revistas.inah.gob.mx/index.php/historias/article/view/15513"
   },
   {
     "year": 1560,
@@ -1640,6 +2120,22 @@
     "sourceUrl": "https://www.scielo.org.mx/pdf/sh/v20n40/1665-4420-sh-20-40-8.pdf#page=8"
   },
   {
+    "year": 1560,
+    "title": "Philip II authorizes more monasteries for religious instruction in New Spain",
+    "tradition": "Religion and public records",
+    "summary": "A January decree permits new foundations where the scarcity of monasteries had limited access to Catholic teaching. It directs officials to consider how the houses will serve Indigenous communities.",
+    "sourceLabel": "Instituto Nacional de Antropología e Historia, Boletín de Monumentos Históricos",
+    "sourceUrl": "https://revistas.inah.gob.mx/index.php/boletinmonumentos/article/download/2017/1946/3526#page=4"
+  },
+  {
+    "year": 1560,
+    "title": "The Dominican provincial directs a reform of San Juan’s convent",
+    "tradition": "Catholicism",
+    "summary": "Francisco de Montesinos orders Alonso Burgalés to apply new rules for the house. The directive follows complaints from Bishop Bastidas and addresses discipline within the religious order.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=92"
+  },
+  {
     "year": 1561,
     "title": "Paquiquineo encounters Spanish voyagers in the Chesapeake",
     "tradition": "Indigenous traditions",
@@ -1670,6 +2166,22 @@
     "summary": "After months of disputes over the future of the Luna colony, the Dominican makes a public appeal for reconciliation. The mission account records the role of Anunciación and Domingo de Salazar in efforts to mediate among the colonists.",
     "sourceLabel": "Woodbury Lowery, The Spanish Settlements, 1513–1561",
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Spanish_settlements_within_the_present_limits_of_the_United_States%2C_1513-1561_%28IA_settlementswithin00lowerich%29.pdf#page=389"
+  },
+  {
+    "year": 1561,
+    "title": "The viceroy gives Franciscans permission to build and finish Yucatán convents",
+    "tradition": "Catholicism",
+    "summary": "Luis de Velasco gives Lorenzo de Bienvenida permission to complete houses in towns including Maní, Calkiní, and Izamal and to begin new ones elsewhere. The agreement expands a network used for religious instruction in Maya communities.",
+    "sourceLabel": "Lino Gómez Canedo, Los franciscanos en la Nueva España",
+    "sourceUrl": "https://www.academia.edu/26466780/1983LOS_FRANCISCANOS_EN_LA_NUEVA_ESPA%C3%91A_pdf"
+  },
+  {
+    "year": 1561,
+    "title": "Francisco de Toral is named bishop of Yucatán",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan receives the appointment in November. The new office gives the Church a diocesan leader for a peninsula where Franciscans have been administering missions.",
+    "sourceLabel": "Catholic-Hierarchy, Francisco de Toral",
+    "sourceUrl": "https://www.catholic-hierarchy.org/bishop/btoral.html"
   },
   {
     "year": 1562,
@@ -1704,6 +2216,22 @@
     "sourceUrl": "https://historicaltextarchive.org/books/65/chapter/3"
   },
   {
+    "year": 1562,
+    "title": "Diego de Landa leads an auto-da-fé at Maní",
+    "tradition": "Religion and public records",
+    "summary": "In July Franciscan authorities in Yucatán punish Maya people accused of maintaining their religious practices. The ceremony includes the destruction of books and ritual objects and becomes the subject of an ecclesiastical inquiry.",
+    "sourceLabel": "Península, estudio sobre los procesos de Maní",
+    "sourceUrl": "https://www.scielo.org.mx/pdf/peni/v3n1/v3n1a3.pdf#page=2"
+  },
+  {
+    "year": 1562,
+    "title": "Bishop Francisco de Toral intervenes in the prosecution of Maya residents",
+    "tradition": "Catholicism",
+    "summary": "After arriving in Mérida in August, the new bishop assumes responsibility for religious cases and reviews the Franciscans’ actions. His intervention limits the use of inquisitorial methods against Maya converts.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Iglesia y conquista",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/8/3720/15.pdf#page=129"
+  },
+  {
     "year": 1563,
     "title": "An English edition of Ribault’s Florida account appears",
     "tradition": "Protestant Christianity",
@@ -1734,6 +2262,22 @@
     "summary": "In July the council adopts a decree calling for bishops to provide places to educate future priests. The decision will guide Catholic dioceses in Spanish America as they plan for a locally trained clergy.",
     "sourceLabel": "Canons and Decrees of the Council of Trent, Session XXIII",
     "sourceUrl": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXIII/Reformation"
+  },
+  {
+    "year": 1563,
+    "title": "Diego de Landa sails to Spain after the Maní proceedings",
+    "tradition": "Religion and public records",
+    "summary": "Landa leaves Yucatán in April as conflict with Bishop Toral intensifies over Franciscan treatment of Maya residents. His departure takes the dispute over religious jurisdiction and punishment to authorities in Spain.",
+    "sourceLabel": "Estudios de Cultura Maya, De la persuasión evangélica a la compulsión inquisitorial",
+    "sourceUrl": "https://www.scielo.org.mx/pdf/ecm/v60/0185-2574-ecm-60-251.pdf#page=31"
+  },
+  {
+    "year": 1563,
+    "title": "Trent sets rules for images and relics used in worship",
+    "tradition": "Catholicism",
+    "summary": "The council’s final session adopts teaching on sacred images, relics, and the veneration of saints. The decrees will influence the use and oversight of devotional objects in colonial Catholic churches.",
+    "sourceLabel": "Council of Trent, Decree on the Invocation and Veneration of Saints and on Relics and Sacred Images",
+    "sourceUrl": "https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXV/Invocation%2C_Veneration%2C_and_on_Relics_of_Saints_and_Sacred_Images"
   },
   {
     "year": 1564,
@@ -1774,6 +2318,14 @@
     "summary": "The king issues a royal order publishing the Council of Trent’s decrees in his dominions. The reforms provide a framework for later Catholic councils and dioceses in New Spain and the Caribbean.",
     "sourceLabel": "Pitts Theology Library, Philip II’s Council of Trent Document",
     "sourceUrl": "https://dia.pitts.emory.edu/collections/digitalcollections/mss143.cfm"
+  },
+  {
+    "year": 1564,
+    "title": "Sahagún and his collaborators compile an account of early Nahua–Franciscan dialogues",
+    "tradition": "Interfaith",
+    "summary": "A bilingual manuscript brings together accounts of exchanges attributed to the 1524 mission. The work preserves some Nahua arguments about worship and religious obligation alongside the friars’ doctrinal responses.",
+    "sourceLabel": "Stanford Humanities Center, Responding to the Requerimiento",
+    "sourceUrl": "https://shc.stanford.edu/arcade/publications/rofl/issues/volume-5-issue-3/responding-requerimiento-imagined-first-encounters"
   },
   {
     "year": 1565,
@@ -1840,6 +2392,14 @@
     "sourceUrl": "https://iump.ucm.es/DialogycaBDDH/BDDH234/doctrina-cristiana-breve-y-compendiosa-por-via-de-dialogo-entre-un-maestro-y-un-discipulo-sacada-en-lengua-castellana-y-mexicana/"
   },
   {
+    "year": 1565,
+    "title": "John Hawkins supplies the French colony at Fort Caroline",
+    "tradition": "Interfaith",
+    "summary": "The English captain helps the struggling French settlement obtain provisions while its colonists consider leaving. John Sparke, who sails with Hawkins, describes their arrival as providential for the settlers.",
+    "sourceLabel": "John Sparke’s account, Voyages of the Elizabethan Seamen to America",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Voyages_of_the_Elizabethan_seamen_to_America%3B_select_narratives_from_the_%22Principal_navigations%22_of_Hakluyt_%28IA_cu31924012849109%29.pdf#page=124"
+  },
+  {
     "year": 1566,
     "title": "Menéndez writes to a Jesuit correspondent from St. Augustine",
     "tradition": "Catholicism",
@@ -1878,6 +2438,14 @@
     "summary": "While the first Jesuit party is preparing to enter Florida, the governor also seeks personnel from the Dominican and Franciscan orders. The recruiting effort reflects the scale of the mission presence envisioned for the colony.",
     "sourceLabel": "Clifford M. Lewis, Tacachale, University Press of Florida",
     "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/06/13/89/00001/AA00061389_00001.pdf#page=43"
+  },
+  {
+    "year": 1566,
+    "title": "Diego de Landa prepares a description of Maya religion and writing",
+    "tradition": "Religion and public records",
+    "summary": "While back in Spain, the Franciscan composes a report on Yucatán that describes its calendar, ceremonies, and system of writing. The account preserves details about traditions he had sought to suppress as a missionary.",
+    "sourceLabel": "Estudios de Cultura Maya, De la persuasión evangélica a la compulsión inquisitorial",
+    "sourceUrl": "https://www.scielo.org.mx/scielo.php?pid=S0185-25742022000200251&script=sci_arttext"
   },
   {
     "year": 1567,
@@ -1928,6 +2496,14 @@
     "sourceUrl": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/sw-10th-street---2021/439891-1-22-02_cultural_resources_assessment_survey_w_shpo_concurrence-2018-1022.pdf#page=46"
   },
   {
+    "year": 1567,
+    "title": "Maya leaders write to Philip II about religious oversight in Yucatán",
+    "tradition": "Interfaith",
+    "summary": "Letters in Spanish and Yucatec Maya bearing Indigenous leaders’ names ask Philip II to send more Franciscan friars. Historians examine how the letters were drafted and signed to understand the friars’ role in the petitions.",
+    "sourceLabel": "Estudios de Cultura Maya, Las cartas de los caciques de Yucatán de 1567",
+    "sourceUrl": "https://www.redalyc.org/journal/2813/281361213008/281361213008.pdf#page=10"
+  },
+  {
     "year": 1568,
     "title": "Francisco Andrés de Carvajal is appointed bishop of Puerto Rico",
     "tradition": "Catholicism",
@@ -1974,6 +2550,14 @@
     "summary": "Writing from Havana in July, Juan Rogel reports the destruction of Spanish garrisons in the Southeast. His account links the fate of the inland outposts to the conduct of soldiers and the prospects for mission work.",
     "sourceLabel": "Fort San Juan and the Limits of Empire, University Press of Florida",
     "sourceUrl": "https://api.pageplace.de/preview/DT0400.9780813055671_A63726555/preview-9780813055671_A63726555.pdf#page=39"
+  },
+  {
+    "year": 1568,
+    "title": "English survivors of San Juan de Ulúa come under scrutiny in New Spain",
+    "tradition": "Religion and public records",
+    "summary": "After the naval encounter at Veracruz, English mariners enter Spanish custody or are left on the coast. Some later face questioning about Protestant beliefs when the formal Inquisition begins operating in Mexico City.",
+    "sourceLabel": "Signos Históricos, Extranjería, protestantismo e Inquisición",
+    "sourceUrl": "https://www.scielo.org.mx/scielo.php?pid=S1665-44202017000200008&script=sci_arttext_plus&tlng=es"
   },
   {
     "year": 1569,
@@ -2024,6 +2608,14 @@
     "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/96/12/00001/AA00079612_00001.pdf#page=41"
   },
   {
+    "year": 1569,
+    "title": "Molina publishes his longer manual for confession in Nahuatl and Spanish",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan’s bilingual Confesionario mayor appears in Mexico City in March. It records how clergy are taught to discuss Christian obligations during confession across a language barrier.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Confesionario mayor",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/202/confesionario-mayor.html"
+  },
+  {
     "year": 1570,
     "title": "Manuel de Mercado succeeds to the bishopric of Puerto Rico",
     "tradition": "Catholicism",
@@ -2072,6 +2664,14 @@
     "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/96/12/00001/AA00079612_00001.pdf#page=43"
   },
   {
+    "year": 1570,
+    "title": "Philip II sets out the jurisdiction of New Spain’s new Inquisition",
+    "tradition": "Religion and public records",
+    "summary": "An August royal order defines authority for the tribunal, following the initial decision to establish it. The personnel leave Spain later that year to set up the Holy Office in Mexico City.",
+    "sourceLabel": "Centro de Investigaciones y Estudios Superiores en Antropología Social, history of the Mexican Inquisition",
+    "sourceUrl": "https://ciesas.repositorioinstitucional.mx/jspui/bitstream/1015/616/1/TE%20G.P.%202016%20Carlos%20Roberto%20Gutierrez%20Peraza.pdf#page=30"
+  },
+  {
     "year": 1571,
     "title": "An Indigenous party destroys the Ajacán mission",
     "tradition": "Indigenous traditions",
@@ -2102,6 +2702,22 @@
     "summary": "Pedro Moya de Contreras presides over the formal opening of the Holy Office in Mexico City. Its reach extends beyond the capital and includes cases involving Protestant foreigners and people accused of practicing Judaism.",
     "sourceLabel": "Revista de Indias, Extranjería, protestantismo e Inquisición",
     "sourceUrl": "https://www.scielo.org.mx/scielo.php?pid=S1665-44202017000200008&script=sci_arttext"
+  },
+  {
+    "year": 1571,
+    "title": "A short bilingual manual for confession appears in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Antonio de Espinosa’s press issues a brief confessional by Alonso de Molina. The manual gives priests and Nahuatl speakers a text for the questions and replies used in the sacrament.",
+    "sourceLabel": "University of Chicago Library, Imprentas en México",
+    "sourceUrl": "https://www.lib.uchicago.edu/mca/mca-28-152.pdf#page=93"
+  },
+  {
+    "year": 1571,
+    "title": "Molina publishes an expanded Nahuatl vocabulary in both directions",
+    "tradition": "Catholicism",
+    "summary": "The new edition lets readers look up terms from Spanish to Nahuatl and from Nahuatl to Spanish. It provides a fuller record of the language used in Catholic instruction and translation.",
+    "sourceLabel": "Instituto Nacional de Lenguas Indígenas, Lectura del náhuatl",
+    "sourceUrl": "https://site.inali.gob.mx/publicaciones/libro_lectura_nahuatl/pdf/lectura_del_nahuatl.pdf#page=41"
   },
   {
     "year": 1572,
@@ -2152,6 +2768,14 @@
     "sourceUrl": "https://www.floridamuseum.ufl.edu/staugustine/timeline/the-church-and-the-missions/"
   },
   {
+    "year": 1572,
+    "title": "Jesuits establish a mission presence in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Pedro Sánchez and other Jesuits reach New Spain in September and proceed to the capital. Their arrival opens a new field for teaching and missions after the order ends its early work in Florida.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Memoria histórica de un escenario popular",
+    "sourceUrl": "https://tesiunamdocumentos.dgb.unam.mx/ppt2002/0324170/0324170.pdf#page=41"
+  },
+  {
     "year": 1573,
     "title": "The Crown directs Seville officials to provision Florida friars",
     "tradition": "Catholicism",
@@ -2200,6 +2824,14 @@
     "sourceUrl": "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/febrero/0666681/0666681_A1.pdf#page=51"
   },
   {
+    "year": 1573,
+    "title": "Diego de Landa returns to Yucatán with episcopal authority",
+    "tradition": "Catholicism",
+    "summary": "The Crown directs Yucatán officials to recognize Landa as bishop. The former Franciscan provincial returns with an ecclesiastical office that gives him authority over the diocese where the Maní proceedings had taken place.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, Fray Diego de Landa, obispo electo de Yucatán",
+    "sourceUrl": "https://revistas-filologicas.unam.mx/estudios-cultura-maya/index.php/ecm/article/download/1165/1773?inline=1"
+  },
+  {
     "year": 1574,
     "title": "The death of Menéndez ends his personal direction of Florida missions",
     "tradition": "Catholicism",
@@ -2240,6 +2872,14 @@
     "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-1998-62_1.pdf#page=52"
   },
   {
+    "year": 1574,
+    "title": "The Crown assigns enslaved workers to San Juan Cathedral’s construction",
+    "tradition": "Religion and public records",
+    "summary": "A March grant adds workers to those previously assigned to the cathedral project. The grants document the role of forced labor in the building of the diocesan church.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=41"
+  },
+  {
     "year": 1575,
     "title": "Fontaneda writes about Indigenous communities in Florida",
     "tradition": "Indigenous traditions",
@@ -2270,6 +2910,22 @@
     "summary": "The new Franciscan commissary reaches New Spain and helps Bernardino de Sahagún continue the project that becomes the Florentine Codex. Its Nahuatl text and illustrations preserve accounts of ceremonies and religious knowledge provided by Indigenous collaborators.",
     "sourceLabel": "Alessandra Russo and colleagues, Colors Between Two Worlds",
     "sourceUrl": "https://www.academia.edu/16972468/_Istoria_della_terra_chiamata_la_nuova_spagna_The_History_and_Reception_of_Sahag%C3%BAn_s_Codex_at_the_Medici_Court_in_Colors_Between_Two_Worlds_The_Florentine_Codex_of_Bernardino_de_Sahag%C3%BAn"
+  },
+  {
+    "year": 1575,
+    "title": "Yucatán’s governor contests Diego de Landa’s treatment of Indigenous defendants",
+    "tradition": "Religion and public records",
+    "summary": "Governor Francisco Velázquez de Gijón challenges the bishop’s use of imprisonment and punishments in proceedings over Maya worship. The dispute tests how far religious authorities can go in cases involving Indigenous subjects of the Crown.",
+    "sourceLabel": "John F. Chuchiak, El regreso de los autos de fe",
+    "sourceUrl": "https://classic.scielo.org.mx/scielo.php?pid=S1870-57662005000100002&script=sci_arttext"
+  },
+  {
+    "year": 1575,
+    "title": "A Franciscan commissary takes charge of a visitation in the Caribbean",
+    "tradition": "Catholicism",
+    "summary": "Francisco de Segura reaches Santo Domingo to survey the Franciscan Province of Santa Cruz. He reports on the condition of its houses and the personnel they require.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=78"
   },
   {
     "year": 1576,
@@ -2312,6 +2968,14 @@
     "sourceUrl": "https://bibliotecadigitalne.org/wp-content/uploads/2023/07/XXX-Aniversario-de-la-creacion-de-la-Diocesis-de-Margarita-Julio-1999.pdf#page=4"
   },
   {
+    "year": 1576,
+    "title": "Franciscans recruit more personnel for their Caribbean and mainland houses",
+    "tradition": "Catholicism",
+    "summary": "A group of fifteen friars recruited in Spain reaches Santo Domingo in April. Their arrival strengthens the provincial network that is staffing houses in the Caribbean and in mainland settlements such as Caracas.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=79"
+  },
+  {
     "year": 1577,
     "title": "A witness describes early parish worship in St. Augustine",
     "tradition": "Catholicism",
@@ -2352,6 +3016,14 @@
     "sourceUrl": "https://storymaps.arcgis.com/stories/1917f1ca01b44769ab5820e337b0eabd"
   },
   {
+    "year": 1577,
+    "title": "Francisco de la Cruz appeals for support for Franciscan houses",
+    "tradition": "Catholicism",
+    "summary": "Writing to the Council of the Indies in January, the Franciscan describes how little money is available to support the order’s foundations. The appeal comes as the Caribbean province is considering how to sustain expansion.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=80"
+  },
+  {
     "year": 1578,
     "title": "Salamanca reports that Puerto Rico’s priests are island-born",
     "tradition": "Catholicism",
@@ -2382,6 +3054,22 @@
     "summary": "The records name Alonso Cabezas and a second friar serving the Spanish colony. The count documents the limited Franciscan staffing that precedes the next recruitment effort from Spain.",
     "sourceLabel": "University of Florida Digital Collections, Early Spanish Missions of Florida",
     "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/96/12/00001/AA00079612_00001.pdf#page=47"
+  },
+  {
+    "year": 1578,
+    "title": "Bishop Salamanca reports a diminished Christian community on Mona Island",
+    "tradition": "Catholicism",
+    "summary": "The bishop describes a small surviving Indigenous population on Mona. His report follows an earlier visitation that recorded families gathering regularly for Christian instruction at the island’s church.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=46"
+  },
+  {
+    "year": 1578,
+    "title": "San Juan begins planning a replacement for its older cathedral building",
+    "tradition": "Catholicism",
+    "summary": "Salamanca reports serious deterioration and the bishop and chapter agree to replace the old portion of the cathedral. The plan calls for joining the new work to what Bishop Bastidas had already built.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=41"
   },
   {
     "year": 1579,
@@ -2416,6 +3104,22 @@
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Early_English_and_French_voyages_%28IA_earlyenglishfren02burr%29.pdf#page=193"
   },
   {
+    "year": 1579,
+    "title": "A Coast Miwok delegation honors Drake in a ceremony on the California coast",
+    "tradition": "Interfaith",
+    "summary": "An account of the voyage describes a delegation singing, dancing, and placing a feathered ornament on the English captain. The English interpretation of the ceremony reflects their views of sovereignty and worship.",
+    "sourceLabel": "Journal of California and Great Basin Anthropology, Culture Contact in Protohistoric California",
+    "sourceUrl": "https://escholarship.org/content/qt0935d5zx/qt0935d5zx.pdf#page=16"
+  },
+  {
+    "year": 1579,
+    "title": "Hernando Gil takes up a parish assignment in Cumaná",
+    "tradition": "Catholicism",
+    "summary": "The priest is posted to Cumaná, which is part of the San Juan diocese. The appointment makes regular Catholic ministry possible in a town whose bishop is based across the Caribbean.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=50"
+  },
+  {
     "year": 1580,
     "title": "Salamanca makes a pastoral visit to Cumaná",
     "tradition": "Catholicism",
@@ -2448,6 +3152,22 @@
     "sourceUrl": "https://www.cyberlibrary.org/en/books/english-seamen-in-the-sixteenth-century-lectures-delivered-at-o-ca124197/chapters/7/"
   },
   {
+    "year": 1580,
+    "title": "Members of the Carvajal family settle in northern New Spain",
+    "tradition": "Judaism",
+    "summary": "Relatives of the new governor travel from Iberia to New Spain and settle first around Pánuco. Some later testify about keeping Jewish observances privately while taking part in public Catholic rites.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, La familia Carvajal y la Inquisición de México",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6575/47.pdf#page=32"
+  },
+  {
+    "year": 1580,
+    "title": "Richard Hakluyt enters the Church of England priesthood",
+    "tradition": "Protestant Christianity",
+    "summary": "Hakluyt is ordained by the end of the year. He later brings his clerical work and arguments for Protestant expansion together in writing about English settlement in North America.",
+    "sourceLabel": "Oxford Dictionary of National Biography, Richard Hakluyt",
+    "sourceUrl": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580542856"
+  },
+  {
     "year": 1581,
     "title": "The Rodríguez and Chamuscado expedition enters the Pueblo region",
     "tradition": "Catholicism",
@@ -2478,6 +3198,22 @@
     "summary": "Bishop Diego de Salamanca reports that the origin of most of the city’s small chapels is no longer known. The ecclesiastical chapter appoints one of its members each year to oversee them.",
     "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=44"
+  },
+  {
+    "year": 1581,
+    "title": "Juan de Santa María leaves the Rodríguez expedition to report on Pueblo country",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan sets out in September to report to authorities in New Spain. Expedition accounts report that he is killed on the journey, leaving the other two friars to decide whether to remain in the region.",
+    "sourceLabel": "National Park Service, Kiva, Cross, and Crown",
+    "sourceUrl": "https://npshistory.com/publications/kessell/kiva-cross-crown/chap2.htm"
+  },
+  {
+    "year": 1581,
+    "title": "The Rodríguez expedition makes Puaray a base for exchanges with Pueblo communities",
+    "tradition": "Interfaith",
+    "summary": "The party establishes a camp in the Tiwa province and works outward from Puaray. Its accounts document meetings in which the friars encounter Pueblo religious practice and consider where they might stay.",
+    "sourceLabel": "Hubert Howe Bancroft, History of Arizona and New Mexico",
+    "sourceUrl": "https://digicoll.lib.berkeley.edu/record/282006/files/worksofhubertho17banc.pdf#page=127"
   },
   {
     "year": 1582,
@@ -2518,6 +3254,14 @@
     "summary": "Alonso de Contreras reports in April that he has served in the island’s principal town for more than thirty years. The testimony documents continuity of parish service in an outlying part of the San Juan diocese.",
     "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=48"
+  },
+  {
+    "year": 1582,
+    "title": "Survivors of the Rodríguez expedition give evidence in Mexico City",
+    "tradition": "Religion and public records",
+    "summary": "Hernán Gallegos and other members of the company report on the expedition in May. Their testimony records where Franciscans had stayed and gives the viceroy information later used in considering a search for them.",
+    "sourceLabel": "Wisconsin Historical Society, The Rodríguez Expedition",
+    "sourceUrl": "https://www.americanjourneys.org/AJ_PDF/AJ-004.pdf#page=5"
   },
   {
     "year": 1583,
@@ -2568,6 +3312,14 @@
     "sourceUrl": "https://sourcebooks.fordham.edu/Mod/1585haies-gilbert.asp"
   },
   {
+    "year": 1583,
+    "title": "Hopi leaders mark the trail to welcome Espejo’s party",
+    "tradition": "Indigenous traditions",
+    "summary": "An account of the Spanish expedition describes Hopi hosts scattering maize along the approach to a pueblo. The Smithsonian’s historical study identifies the gesture as a ceremonial opening of the trail to visitors.",
+    "sourceLabel": "Smithsonian Bureau of American Ethnology, Archaeological Expedition to Arizona in 1895",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/23691/pg23691-images.html"
+  },
+  {
     "year": 1584,
     "title": "A Dominican vicar describes San Juan and its church institutions",
     "tradition": "Catholicism",
@@ -2616,6 +3368,14 @@
     "sourceUrl": "https://digital.lib.ecu.edu/roanokecolonies/Home/Characters"
   },
   {
+    "year": 1584,
+    "title": "Manteo and Wanchese begin teaching Thomas Harriot about Algonquian life",
+    "tradition": "Interfaith",
+    "summary": "The two men travel to England from the Roanoke region and share knowledge of their language and culture with Harriot in London. These exchanges help make Harriot’s later descriptions of coastal Carolina religious life possible.",
+    "sourceLabel": "National Park Service, Manteo",
+    "sourceUrl": "https://home.nps.gov/people/manteo.htm"
+  },
+  {
     "year": 1585,
     "title": "Thomas Harriot visits Algonquian-speaking communities near Roanoke",
     "tradition": "Indigenous traditions",
@@ -2648,6 +3408,22 @@
     "sourceUrl": "https://digitalcommons.unl.edu/etas/20/"
   },
   {
+    "year": 1585,
+    "title": "The Mexican provincial council regulates parish priests’ sources of support",
+    "tradition": "Religion and public records",
+    "summary": "The bishops specify what resources parish clergy may use for their support. The decrees address how religious services in Indigenous communities can be funded where a large share of tithe revenue goes to cathedrals.",
+    "sourceLabel": "Estudios de Historia Novohispana, El tercer concilio mexicano frente al sustento del clero parroquial",
+    "sourceUrl": "https://www.scielo.org.mx/scielo.php?pid=S0185-25232014000200002&script=sci_arttext"
+  },
+  {
+    "year": 1585,
+    "title": "John White observes a ceremonial dance at Secotan",
+    "tradition": "Indigenous traditions",
+    "summary": "A watercolor records dancers assembled in a circle near a fire in the coastal Carolina town. The ceremony takes place during White’s July visit and may be connected with the corn harvest.",
+    "sourceLabel": "Encyclopedia Virginia, John White’s A Festive Dance",
+    "sourceUrl": "https://encyclopediavirginia.org/1663-9dadb0c31c73827/"
+  },
+  {
     "year": 1586,
     "title": "Drake’s fleet destroys the Spanish settlement at St. Augustine",
     "tradition": "Catholicism",
@@ -2678,6 +3454,22 @@
     "summary": "The scene of the May raid preserves the location of a church in the Spanish settlement. The map, later published by Baptista Boazio, gives historians evidence of the layout of the town before rebuilding.",
     "sourceLabel": "University of Florida Libraries, Boazio’s View of St. Augustine",
     "sourceUrl": "https://exhibits.uflib.ufl.edu/govhousestories/boazio.html"
+  },
+  {
+    "year": 1586,
+    "title": "Drake’s occupation damages religious institutions in Santo Domingo",
+    "tradition": "Religion and public records",
+    "summary": "The English occupy the metropolitan seat before continuing toward Florida. Accounts describe damage to a religious image at the hospital of San Lázaro, where the city cares for people affected by leprosy.",
+    "sourceLabel": "El Día, El corsario Sir Francis Drake y el saqueo de Santo Domingo",
+    "sourceUrl": "https://eldia.com.do/el-corsario-sir-francis-drake-y-el-saqueo-de-santo-domingo/"
+  },
+  {
+    "year": 1586,
+    "title": "Richard Hakluyt receives a prebend at Bristol Cathedral",
+    "tradition": "Protestant Christianity",
+    "summary": "Hakluyt receives a cathedral office while working with the English embassy in Paris. He continues his church duties alongside the work that circulates accounts of French and English Protestant ventures in North America.",
+    "sourceLabel": "Oxford Dictionary of National Biography, Richard Hakluyt",
+    "sourceUrl": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580542856"
   },
   {
     "year": 1587,
@@ -2728,6 +3520,14 @@
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Early_English_and_French_voyages_%28IA_earlyenglishfren02burr%29.pdf#page=28"
   },
   {
+    "year": 1587,
+    "title": "A new party of Franciscan friars receives permission to sail to Florida",
+    "tradition": "Catholicism",
+    "summary": "In July a party of twelve Franciscan friars led by Alonso de Reinoso receives permission to sail. Among them is Pedro de Corpa, who will serve in the Guale mission province on the Georgia coast.",
+    "sourceLabel": "Georgia Martyrs, documentation on Pedro de Corpa",
+    "sourceUrl": "https://www.thegeorgiamartyrs.org/the-martyrs/pedro-de-corpa"
+  },
+  {
     "year": 1588,
     "title": "Franciscan Nicolás de Ramos becomes bishop of San Juan",
     "tradition": "Catholicism",
@@ -2768,6 +3568,14 @@
     "sourceUrl": "https://www.floridamuseum.ufl.edu/histarch/collections/st-augustine/collections/#:~:text=Franciscan%20monastery%20was%20constructed"
   },
   {
+    "year": 1588,
+    "title": "The bishop of Cuba appeals a restriction on his authority in Jamaica",
+    "tradition": "Religion and public records",
+    "summary": "Antonio Díaz de Salcedo learns of an order limiting his ability to visit Jamaica and takes the matter to the Council of the Indies. The dispute concerns the extent of the Cuban bishop’s authority, which also reaches Spanish Florida.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=68"
+  },
+  {
     "year": 1589,
     "title": "Hakluyt collects English North American voyage accounts in print",
     "tradition": "Protestant Christianity",
@@ -2798,6 +3606,22 @@
     "summary": "Inquisitors in New Spain arrest Carvajal and members of his family on charges of practicing Judaism. The investigation reaches a network of families whose lives span Mexico City and the northern frontier.",
     "sourceLabel": "New York Historical, Autobiography of a Crypto-Jew",
     "sourceUrl": "https://curriculum.nyhistory.org/primary-source/autobiography-of-a-crypto-jew/"
+  },
+  {
+    "year": 1589,
+    "title": "A new edition circulates José de Acosta’s treatise on evangelization",
+    "tradition": "Catholicism",
+    "summary": "A Salamanca edition brings together his account of the Americas and a work on how missionaries should teach. Acosta calls attention to local languages and institutions in arguing for religious education suited to the people missionaries encounter.",
+    "sourceLabel": "Biblioteca Virtual Miguel de Cervantes, José de Acosta’s De natura Novi Orbis",
+    "sourceUrl": "https://www.cervantesvirtual.com/portales/manuscritos_america_colecciones_reales/obra/de-natura-novi-orbis-libri-duo-et-de-promulgatione-evangelii-apud-barbaros-sive-de-procuranda-indorum-salute-libri-sex/"
+  },
+  {
+    "year": 1589,
+    "title": "The governor of Nuevo León is arrested in a dispute that reaches the Inquisition",
+    "tradition": "Religion and public records",
+    "summary": "Luis de Carvajal the elder is taken into custody following a dispute with the viceroy. Proceedings about conduct in office also bring allegations that he concealed Jewish observance among relatives into public record.",
+    "sourceLabel": "Universidad Nacional Autónoma de México, La familia Carvajal y la Inquisición de México",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6575/47.pdf#page=50"
   },
   {
     "year": 1590,
@@ -2832,6 +3656,22 @@
     "sourceUrl": "https://www.cambridge.org/core/journals/ajs-review/article/abs/luis-de-carvajal-and-his-people/616C99506525E5A2E6B4E5E1F4BFE4EC"
   },
   {
+    "year": 1590,
+    "title": "John White looks for the agreed cross at the deserted Roanoke settlement",
+    "tradition": "Religion and public records",
+    "summary": "Returning in August, White finds an inscription naming Croatoan and reports that the cross agreed upon as a signal of distress is absent. His account records how the colonists planned to signal each other if they left Roanoke.",
+    "sourceLabel": "National Humanities Center, John White’s account of the 1590 rescue voyage",
+    "sourceUrl": "https://nationalhumanitiescenter.org/pds/amerbegin/exploration/text6/white.pdf#page=3"
+  },
+  {
+    "year": 1590,
+    "title": "Philip II asks Santo Domingo to consider merging two cathedral chapters",
+    "tradition": "Catholicism",
+    "summary": "After petitions about war damage and church finances, the Crown asks the audiencia to plan a transfer of offices from La Vega to the metropolitan cathedral. The proposal concerns the archdiocese that includes Puerto Rico among its dependent sees.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=35"
+  },
+  {
     "year": 1591,
     "title": "Castaño’s unauthorized expedition records Pueblo sites and Spanish ceremonies",
     "tradition": "Catholicism",
@@ -2862,6 +3702,22 @@
     "summary": "The order founds Nuestra Señora de los Ángeles in eastern Cuba. Its establishment expands the Franciscan presence in the Cuban diocese that has jurisdiction over the Florida settlement.",
     "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=81"
+  },
+  {
+    "year": 1591,
+    "title": "The Jesuits begin adapting instruction to Indigenous languages in Sinaloa",
+    "tradition": "Catholicism",
+    "summary": "Martín Pérez and Gonzalo de Tapia begin ministering among communities of the Petatlán and Mocorito regions. Accounts of their work describe the need to learn local languages for teaching in a mission field with several distinct peoples.",
+    "sourceLabel": "El Colegio de México, historia de la educación en el México colonial",
+    "sourceUrl": "https://repositorio.colmex.mx/downloads/r207tq13d?locale=en#page=178"
+  },
+  {
+    "year": 1591,
+    "title": "The death of Alonso López de Ávila leaves Santo Domingo’s metropolitan see vacant",
+    "tradition": "Religion and public records",
+    "summary": "The archbishop dies in Santo Domingo in December after his appointment to Bogotá. The vacancy affects an ecclesiastical province that includes the diocese of San Juan and precedes the transfer of Nicolás de Ramos.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=35"
   },
   {
     "year": 1592,
@@ -2896,6 +3752,22 @@
     "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/96/12/00001/AA00079612_00001.pdf#page=57"
   },
   {
+    "year": 1592,
+    "title": "Gonzalo de Tapia writes to the Jesuit superior general from Sinaloa",
+    "tradition": "Catholicism",
+    "summary": "A letter sent in August gives Claudio Acquaviva a direct report on the new mission. The correspondence connects missionaries on the northern frontier of New Spain with their order’s leadership in Rome.",
+    "sourceLabel": "Universidad Autónoma de Baja California, correspondencia jesuita de Sinaloa",
+    "sourceUrl": "https://repositorioinstitucional.uabc.mx/server/api/core/bitstreams/31883663-3a6e-44ca-ad27-dfdb3d2d504f/content#page=116"
+  },
+  {
+    "year": 1592,
+    "title": "Franciscan friars join the founding of San José de Oruña in Trinidad",
+    "tradition": "Catholicism",
+    "summary": "A founding party establishes the Spanish town that becomes the center of administration for Trinidad. Franciscan participation gives the new settlement a religious presence in territory later served from the Puerto Rico diocese.",
+    "sourceLabel": "Fundación Empresas Polar, Cronología de historia de Venezuela",
+    "sourceUrl": "https://bibliofep.fundacionempresaspolar.org/_custom/static/cronologia_hv/zoom/s16/1592-2.html"
+  },
+  {
     "year": 1593,
     "title": "The Crown appoints Antonio Calderón to the bishopric of Puerto Rico",
     "tradition": "Catholicism",
@@ -2926,6 +3798,22 @@
     "summary": "The council gives permission for twelve Franciscans to enter Spanish Florida. The decision sets up a new recruitment effort as the order seeks to extend mission work along the Georgia coast.",
     "sourceLabel": "Georgia Historical Quarterly, The Destruction of the Georgia Missions",
     "sourceUrl": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/United_States/Georgia/_Texts/GaHQ/7/Yamassee_Revolt_of_1597%2A.html"
+  },
+  {
+    "year": 1593,
+    "title": "New Spain’s Inquisition records a case against a suspected Lutheran",
+    "tradition": "Religion and public records",
+    "summary": "The tribunal records proceedings concerning Miguel Redelique on suspicion of Lutheran belief. Its register marks him as reconciled to the Catholic Church, documenting enforcement of religious conformity in New Spain.",
+    "sourceLabel": "El Colegio de México, Causas de fe, 1591–1600",
+    "sourceUrl": "https://causasdefe.colmex.mx/causas-1591-1600/#:~:text=Miguel%20Redelique"
+  },
+  {
+    "year": 1593,
+    "title": "The Inquisition questions a Jesuit lay brother about hearing confession",
+    "tradition": "Religion and public records",
+    "summary": "New Spain’s tribunal records a case against Marcos García for taking part in the sacrament of penance. The charge illustrates the importance church authorities attach to the boundary between ordained clergy and other members of religious orders.",
+    "sourceLabel": "El Colegio de México, Causas de fe, 1591–1600",
+    "sourceUrl": "https://causasdefe.colmex.mx/causas-1591-1600/#:~:text=Marcos%20Garc%C3%ADa"
   },
   {
     "year": 1594,
@@ -2966,6 +3854,14 @@
     "summary": "The newly appointed bishop of San Juan makes arrangements for a church serving Indigenous inhabitants of Margarita during his visit. The appointment is recorded in his June correspondence and documents one of his first pastoral decisions for the dispersed diocese.",
     "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=48"
+  },
+  {
+    "year": 1594,
+    "title": "Bayamo’s Franciscan guardian petitions for funds",
+    "tradition": "Catholicism",
+    "summary": "Francisco Armado asks the Crown for help supporting the new convent at Bayamo. The appeal shows the limits of local donations for a recently founded house in the Cuban diocese.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=81"
   },
   {
     "year": 1595,
@@ -3016,6 +3912,14 @@
     "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/96/12/00001/AA00079612_00001.pdf#page=53"
   },
   {
+    "year": 1595,
+    "title": "Luis de Carvajal records his Jewish faith and life in a manuscript",
+    "tradition": "Judaism",
+    "summary": "Around this year Carvajal writes about his family, religious study, and commitment to Judaism. The manuscript and his devotional writings preserve his own account of a faith that colonial courts sought to suppress.",
+    "sourceLabel": "New York Historical, Autobiography of a Crypto-Jew",
+    "sourceUrl": "https://curriculum.nyhistory.org/primary-source/autobiography-of-a-crypto-jew/"
+  },
+  {
     "year": 1596,
     "title": "Marrón reports on new Franciscan missionaries and their assignments",
     "tradition": "Catholicism",
@@ -3054,6 +3958,14 @@
     "summary": "After a second prosecution, the Inquisition condemns members of the family for practicing Judaism. Their case and Carvajal’s surviving manuscripts give a record of Jewish religious life under persecution in New Spain.",
     "sourceLabel": "New York Historical, Autobiography of a Crypto-Jew",
     "sourceUrl": "https://curriculum.nyhistory.org/primary-source/autobiography-of-a-crypto-jew/"
+  },
+  {
+    "year": 1596,
+    "title": "The Council of the Indies considers support for the Franciscan convent in Havana",
+    "tradition": "Religion and public records",
+    "summary": "The council proposes a subsidy to complete living quarters and other essential rooms. Its review records friars sleeping in the sacristy at a house in the Cuban diocese that also ministers to Spanish Florida.",
+    "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
+    "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=81"
   },
   {
     "year": 1597,
@@ -3112,6 +4024,14 @@
     "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/96/12/00001/AA00079612_00001.pdf#page=61"
   },
   {
+    "year": 1597,
+    "title": "A Guale leader tries to protect friars at Santa Catalina",
+    "tradition": "Indigenous traditions",
+    "summary": "According to the Franciscan chronicler Luis Jerónimo de Oré, the leader on present-day St. Catherines Island warns Antonio de Badajoz of an impending attack and offers a way for him and his fellow friar to escape. The account records disagreement among Guale leaders over the uprising.",
+    "sourceLabel": "American Museum of Natural History, Murder and Martyrdom in Spanish Florida",
+    "sourceUrl": "https://files.core.ac.uk/download/pdf/18228437.pdf#page=54"
+  },
+  {
     "year": 1598,
     "title": "Franciscan missions and Spanish New Mexico",
     "tradition": "Christianity",
@@ -3166,6 +4086,14 @@
     "summary": "The Franciscan is found alive and released after months in captivity. Negotiations involving an interpreter secure his return to St. Augustine.",
     "sourceLabel": "University of Florida Digital Collections, Early Spanish Missions of Florida",
     "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/07/96/12/00001/AA00079612_00001.pdf#page=63"
+  },
+  {
+    "year": 1598,
+    "title": "The Edict of Nantes gives French Protestants limited legal protection",
+    "tradition": "Religious freedom",
+    "summary": "Henry IV recognizes the legal existence of the Reformed church in France and permits Protestant worship under specified conditions. The edict forms part of the French religious context in which Huguenots participate in early ventures on the St. Lawrence.",
+    "sourceLabel": "City of Nantes, Nantes Patrimonia, Édit de Nantes",
+    "sourceUrl": "https://patrimonia.nantes.fr/fiches-encyclopediques/edit-de-nantes-1598/"
   },
   {
     "year": 1599,
@@ -3230,6 +4158,14 @@
     "summary": "Alonso Martínez and a fellow Franciscan named Salazar accompany Oñate’s appeal for support to Mexico City. Their departure leaves Francisco de San Miguel temporarily responsible for the mission enterprise at the colonial settlement.",
     "sourceLabel": "John L. Kessell, Kiva, Cross, and Crown, National Park Service",
     "sourceUrl": "https://www.npshistory.com/publications/kessell/kiva-cross-crown/chap3.htm"
+  },
+  {
+    "year": 1599,
+    "title": "Henry IV grants Pierre Chauvin a fur-trade monopoly in New France",
+    "tradition": "Protestant Christianity",
+    "summary": "The king grants the Huguenot captain a ten-year monopoly, tied to plans to establish a colony. The patent places a French Protestant in a position to help shape the crown-backed enterprise on the St. Lawrence.",
+    "sourceLabel": "Cole Harris, The Reluctant Land, UBC Press",
+    "sourceUrl": "https://www.ubcpress.ca/asset/9280/1/9780774814492.pdf#page=43"
   },
   {
     "year": 1600,
@@ -3304,6 +4240,14 @@
     "sourceUrl": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=24425&methode=consulter&type=pge"
   },
   {
+    "year": 1600,
+    "title": "Philip III directs the viceroy to support the New Mexico colony",
+    "tradition": "Religion and public records",
+    "summary": "A royal order of May 31 calls for the viceroy of New Spain to support the settlement. The directive bears on the future of the colony where Franciscans depend on reinforcements and provisions from New Spain.",
+    "sourceLabel": "Hubert Howe Bancroft, History of Arizona and New Mexico",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/The_works_of_Hubert_Howe_Bancroft_%28IA_cu31924092213143%29.pdf#page=191"
+  },
+  {
     "year": 1601,
     "title": "Fray Juan de Escalona reports on the condition of the New Mexico missions",
     "tradition": "Catholicism",
@@ -3374,6 +4318,14 @@
     "summary": "An official inquiry takes evidence from people who have returned to New Spain by July. Their testimony gives authorities reports on Franciscan personnel and conditions in the Rio Grande communities during the first years of settlement.",
     "sourceLabel": "University of California, Cíbola Project, Testimony on the Return of Settlers from New Mexico",
     "sourceUrl": "https://escholarship.org/uc/item/452289m6"
+  },
+  {
+    "year": 1601,
+    "title": "Francisco de San Miguel and four friars testify at San Gabriel",
+    "tradition": "Catholicism",
+    "summary": "The five Franciscans describe hunger and insecurity at the New Mexico settlement to Lieutenant Governor Francisco de Sosa Peñalosa. Their testimony also records abuses against Pueblo people by soldiers trying to seize stored maize.",
+    "sourceLabel": "National Park Service, Kiva, Cross, and Crown",
+    "sourceUrl": "https://www.npshistory.com/publications/kessell/kiva-cross-crown/chap3.htm"
   },
   {
     "year": 1602,
