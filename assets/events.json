@@ -1960,6 +1960,14 @@
     "sourceUrl": "https://belurmath.org/holy-lives/swami-trigunatitananda/"
   },
   {
+    "year": 1914,
+    "title": "Japanese American Buddhists establish their mission headquarters in San Francisco",
+    "tradition": "Buddhism",
+    "summary": "The Buddhist Mission of North America formalizes its organization with headquarters in San Francisco. Its base at the Buddhist Church of San Francisco on Pine Street helps coordinate Jōdo Shinshū ministers and congregations across the mainland, connecting local communities formed by Japanese immigrants.",
+    "sourceLabel": "San Francisco Planning, Japantown Historic Context Statement",
+    "sourceUrl": "https://sfplanning.s3.amazonaws.com/archives/documents/1696-Japantown_Context_Statement_REVISED_5-11.pdf#page=37"
+  },
+  {
     "year": 1915,
     "title": "A mob lynches Leo Frank in Georgia",
     "tradition": "Judaism",
@@ -2006,6 +2014,14 @@
     "summary": "In November, American relief committees consolidate as the American Committee for Armenian and Syrian Relief. Missionary leader James L. Barton and philanthropist Cleveland H. Dodge help organize aid after U.S. ambassador Henry Morgenthau appeals for help for Armenians facing persecution in the Ottoman Empire.",
     "sourceLabel": "Columbia University Libraries, Near East Relief records",
     "sourceUrl": "https://library.columbia.edu/content/dam/libraryweb/locations/burke/fa/mrl/ldpd_10126110.pdf#page=2"
+  },
+  {
+    "year": 1915,
+    "title": "A former Methodist minister revives the Ku Klux Klan in Georgia",
+    "tradition": "Religion and public records",
+    "summary": "In November, William J. Simmons organizes a new Ku Klux Klan at Stone Mountain, Georgia. The white supremacist organization promotes an idea of American identity centered on white Protestantism and goes on to target Black Americans, Catholics, Jews, and immigrants.",
+    "sourceLabel": "Digital Library of Georgia, New Georgia Encyclopedia on the twentieth-century Klan",
+    "sourceUrl": "https://dlg.usg.edu/record/nge_ngen_ku-klux-klan-in-the-twentieth-century"
   },
   {
     "year": 1916,
@@ -2056,6 +2072,14 @@
     "sourceUrl": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080123.html"
   },
   {
+    "year": 1916,
+    "title": "Christian Scientists establish the Benevolent Association",
+    "tradition": "Christian Science",
+    "summary": "The Christian Science Board of Directors announces the establishment of the Christian Science Benevolent Association near Boston. The association prepares a facility for members who seek care in a setting organized around prayer and Christian Science practice. Its Chestnut Hill facility begins receiving guests in 1919.",
+    "sourceLabel": "Chestnut Hill Benevolent Association, founding history",
+    "sourceUrl": "https://www.chbenevolent.org/about-us"
+  },
+  {
     "year": 1917,
     "title": "The Jewish Publication Society publishes its English Bible",
     "tradition": "Judaism",
@@ -2102,6 +2126,14 @@
     "summary": "The Selective Service Act exempts members of recognized religious groups from combatant duty if their beliefs and the group’s teachings oppose participation in war. The law allows them to be assigned noncombatant duties and ties this protection to membership in an eligible religious group.",
     "sourceLabel": "U.S. Statutes at Large, Selective Service Act of 1917, section 4",
     "sourceUrl": "https://www.govinfo.gov/content/pkg/STATUTE-40/pdf/STATUTE-40-Pg76.pdf#page=3"
+  },
+  {
+    "year": 1917,
+    "title": "Walter Rauschenbusch publishes A Theology for the Social Gospel",
+    "tradition": "Protestant Christianity",
+    "summary": "Baptist theologian Walter Rauschenbusch publishes A Theology for the Social Gospel. He examines how injustice can be sustained by institutions as well as by individual decisions. The book gives American Protestant reformers a theological argument for addressing social and economic conditions as part of Christian life.",
+    "sourceLabel": "Macmillan, 1917 edition of A Theology for the Social Gospel",
+    "sourceUrl": "https://books.google.com/books/about/A_Theology_for_the_Social_Gospel.html?id=DHEAAAAAMAAJ"
   },
   {
     "year": 1918,
@@ -2152,6 +2184,14 @@
     "sourceUrl": "https://exhibits.episcopalarchives.org/s/church-awakens/page/demby"
   },
   {
+    "year": 1918,
+    "title": "Two Hutterite conscientious objectors die in military custody",
+    "tradition": "Religious freedom",
+    "summary": "Joseph and Michael Hofer, Hutterite brothers from South Dakota, are imprisoned after refusing military orders on religious grounds. Both die after being transferred to Fort Leavenworth, Kansas. Their deaths draw attention to the treatment of conscientious objectors from historic peace churches during World War I.",
+    "sourceLabel": "International Encyclopedia of the First World War, ethnic minorities in the United States",
+    "sourceUrl": "https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-ethnic_minorities_at_war_usa-2014-10-08.pdf#page=8"
+  },
+  {
     "year": 1919,
     "title": "Latter-day Saints dedicate the Lā‘ie Hawai‘i Temple",
     "tradition": "Christianity",
@@ -2198,6 +2238,14 @@
     "summary": "Delegates to an April convention at New York’s Hotel McAlpin hear the fourteen Tablets of the Divine Plan read aloud. Written by ‘Abdu’l-Bahá during World War I, the tablets urge Bahá’ís in the United States and Canada to share their faith around the world.",
     "sourceLabel": "Bahá’í Library Online, April 1919 chronology",
     "sourceUrl": "https://bahai-library.com/chronology/1919-04"
+  },
+  {
+    "year": 1919,
+    "title": "Robert C. Lawson founds a Black Pentecostal denomination in Harlem",
+    "tradition": "Christianity",
+    "summary": "Robert Clarence Lawson establishes the Church of Our Lord Jesus Christ of the Apostolic Faith in Harlem. The New York congregation becomes the center of a denomination rooted in Oneness Pentecostalism, which emphasizes the oneness of God and baptism in the name of Jesus Christ.",
+    "sourceLabel": "New York Public Library, Alexander and Shirlene Stewart Pentecostal collection",
+    "sourceUrl": "https://archives.nypl.org/scm/20818"
   },
   {
     "year": 1920,
@@ -2248,6 +2296,14 @@
     "sourceUrl": "https://www.nationalshrine.org/blog/on-this-day-in-history-the-laying-of-the-basilicas-foundation-stone/"
   },
   {
+    "year": 1920,
+    "title": "Protestant investigators release a report on the steel strike",
+    "tradition": "Protestant Christianity",
+    "summary": "A commission of the Interchurch World Movement publishes its investigation of the 1919 steel strike. The Protestant inquiry documents long workdays and examines why workers were calling for collective bargaining. It brings church leaders into a national debate over working conditions in the steel industry.",
+    "sourceLabel": "Interchurch World Movement, Report on the Steel Strike of 1919",
+    "sourceUrl": "https://archive.org/details/reportonsteelstr00inte"
+  },
+  {
     "year": 1921,
     "title": "The Moslem Sunrise begins publication",
     "tradition": "Islam",
@@ -2294,6 +2350,14 @@
     "summary": "At the urging of ‘Abdu’l-Bahá, Agnes Parsons helps organize a May convention in Washington, D.C., that brings Black and white speakers together. Bahá’í and other participants discuss racial prejudice and cooperation, putting the Bahá’í teaching of human unity into practice through public dialogue.",
     "sourceLabel": "Star of the West, report on the race amity convention",
     "sourceUrl": "https://file.bahai.media/f/f6/The_American_Bah%C3%A1%E2%80%99%C3%AD_Vol12_No5.pdf#page=14"
+  },
+  {
+    "year": 1921,
+    "title": "Maryknoll Sisters begin overseas mission work in China",
+    "tradition": "Catholicism",
+    "summary": "The first group of Maryknoll Sisters assigned overseas reaches Hong Kong in November. The congregation, organized in New York, gives American Catholic women a direct role in foreign mission work. Its first assignment establishes a base from which the sisters later serve communities in southern China.",
+    "sourceLabel": "Maryknoll Magazine, centennial account of the first overseas mission",
+    "sourceUrl": "https://www.maryknollmagazine.org/2021/09/maryknoll-sisters-centennial-china-bound-and-beyond/"
   },
   {
     "year": 1922,
@@ -2344,6 +2408,14 @@
     "sourceUrl": "https://www.ksl.com/article/50399617/how-the-birth-of-kzn--now-ksl--changed-utah-news-100-years-ago"
   },
   {
+    "year": 1922,
+    "title": "Reform rabbis affirm women’s eligibility for ordination",
+    "tradition": "Judaism",
+    "summary": "The Central Conference of American Rabbis adopts a resolution affirming that women are eligible for ordination. The vote follows a debate prompted by Hebrew Union College student Martha Neumark’s pursuit of the rabbinate. It puts Reform rabbis on record decades before an American Reform seminary ordains its first woman rabbi.",
+    "sourceLabel": "Central Conference of American Rabbis, 1922 resolution on women in Judaism",
+    "sourceUrl": "https://www.ccarnet.org/ccar-resolutions/women-in-judaism-1889-1972/"
+  },
+  {
     "year": 1923,
     "title": "Aimee Semple McPherson dedicates Angelus Temple",
     "tradition": "Christianity",
@@ -2390,6 +2462,14 @@
     "summary": "The Society of the Divine Word opens its seminary campus in Bay St. Louis, Mississippi, to educate Black men for the Catholic priesthood. At a time when many seminaries exclude Black candidates, St. Augustine creates a route to ordination and trains a generation of Black Catholic clergy.",
     "sourceLabel": "Society of the Divine Word, history of St. Augustine Seminary",
     "sourceUrl": "https://www.divineword.org/history/"
+  },
+  {
+    "year": 1923,
+    "title": "Catholics organize a national conference on rural life",
+    "tradition": "Catholicism",
+    "summary": "Edwin V. O’Hara and other Catholic leaders gather in St. Louis to establish the National Catholic Rural Life Conference. They focus on the needs of Catholics living far from established parishes and link access to religious life with questions about farming, family life, and rural livelihoods.",
+    "sourceLabel": "Catholic Rural Life, history of the national conference",
+    "sourceUrl": "https://www.catholicrurallife.org/history"
   },
   {
     "year": 1924,
@@ -2440,6 +2520,14 @@
     "sourceUrl": "https://gcah.org/history/timelines/#:~:text=ordination%20of%20women%20in%20the%20Methodist%20Episcopal%20Church"
   },
   {
+    "year": 1924,
+    "title": "Gurdjieff introduces his sacred dances to American audiences",
+    "tradition": "Other traditions",
+    "summary": "George Ivanovitch Gurdjieff and a group of students travel to the United States and present their movements in New York and other cities. The public demonstrations introduce Americans to a spiritual teaching that uses dance and disciplined attention as part of a practice of self-observation.",
+    "sourceLabel": "Gurdjieff International Review, chronology of the first American trip",
+    "sourceUrl": "https://www.gurdjieff.org/chronology.htm"
+  },
+  {
     "year": 1925,
     "title": "The Scopes trial",
     "tradition": "Christianity",
@@ -2486,6 +2574,14 @@
     "summary": "Noble Drew Ali relocates to Chicago, which becomes the center of the Moorish Science Temple’s work. He teaches Black Americans to identify with a Moorish and Islamic heritage. The movement takes root in a city where the Great Migration is expanding Black religious and civic life.",
     "sourceLabel": "Chicago History Museum, American Medina curriculum",
     "sourceUrl": "https://www.chicagohistory.org/app/uploads/2020/11/American-Medina-Curriculum-Final.pdf#page=11"
+  },
+  {
+    "year": 1925,
+    "title": "Bruce Barton publishes The Man Nobody Knows",
+    "tradition": "Christianity",
+    "summary": "Advertising executive Bruce Barton publishes The Man Nobody Knows. He presents Jesus as an energetic leader who recruits followers and communicates effectively, borrowing language from American business. The bestseller brings a business-minded reading of the Gospels into popular religious discussion during the 1920s.",
+    "sourceLabel": "National Humanities Center, excerpts from Bruce Barton’s 1925 book",
+    "sourceUrl": "https://americainclass.org/sources/becomingmodern/prosperity/text2/mannobodyknows.pdf#page=1"
   },
   {
     "year": 1926,
@@ -2536,6 +2632,14 @@
     "sourceUrl": "https://www.museumofthenewsouth.org/digital/historic-brooklyn/united-house-of-prayer/"
   },
   {
+    "year": 1926,
+    "title": "The Knights of Columbus organize a campaign over religious restrictions in Mexico",
+    "tradition": "Catholicism",
+    "summary": "At their August convention in Philadelphia, the Knights of Columbus condemn the Mexican government’s restrictions on Catholic religious life. Delegates authorize a campaign to inform the American public and urge the U.S. government to act. The effort brings a conflict over religious liberty in Mexico into American Catholic public life.",
+    "sourceLabel": "University of Wisconsin–Madison Libraries, history of the American response to the Cristero conflict",
+    "sourceUrl": "https://asset.library.wisc.edu/1711.dl/EQCVIK4JSVUPN85/R/file-4927c.pdf#page=40"
+  },
+  {
     "year": 1927,
     "title": "The Moorish Science Temple publishes its Holy Koran",
     "tradition": "Islam",
@@ -2582,6 +2686,14 @@
     "summary": "John and Louise Bosch host a summer school at their ranch in Geyserville, California, beginning on August 1. The gathering gives western Bahá’ís a place to study their faith and prepare to teach it closer to home, while the established Green Acre program continues in Maine.",
     "sourceLabel": "The Bahá’í World, Geyserville Summer School history",
     "sourceUrl": "https://bahairesearch.com/english/Baha%27i/Baha%27i_Studies/Baha%27i_World_Volumes/Volume__7.aspx"
+  },
+  {
+    "year": 1927,
+    "title": "The Jazz Singer brings the Kol Nidre prayer to early sound film",
+    "tradition": "Judaism",
+    "summary": "The Jazz Singer premieres in New York in October. Its story follows a cantor’s son drawn to the stage who returns to his synagogue to sing Kol Nidre on the eve of Yom Kippur. The film brings Jewish liturgical music into a widely seen early sound picture.",
+    "sourceLabel": "Library of Congress National Film Registry, The Jazz Singer",
+    "sourceUrl": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/jazz_singer.pdf#page=2"
   },
   {
     "year": 1928,
@@ -2632,6 +2744,14 @@
     "sourceUrl": "https://iapsop.com/archive/materials/theosophic_messenger_all/theosophical_messenger_v16_n2_jul_1928.pdf#page=1"
   },
   {
+    "year": 1928,
+    "title": "NBC features S. Parkes Cadman on the National Radio Pulpit",
+    "tradition": "Protestant Christianity",
+    "summary": "In the fall, NBC features Brooklyn Congregational minister S. Parkes Cadman on its National Radio Pulpit. Building on broadcasts of his earlier talks, the network carries his Protestant sermons to listeners well beyond his local congregation and gives regular worship programming a national audience.",
+    "sourceLabel": "Georgia Tech repository, study of religion in early national broadcasting",
+    "sourceUrl": "https://repository.gatech.edu/server/api/core/bitstreams/b05f44d2-c532-47a0-94a7-3921d28075e3/content#page=81"
+  },
+  {
     "year": 1929,
     "title": "Seattle inaugurates its Nichiren Buddhist Church building",
     "tradition": "Buddhism",
@@ -2678,6 +2798,14 @@
     "summary": "In United States v. Schwimmer, the Supreme Court denies naturalization to Rosika Schwimmer, a Hungarian-born pacifist unwilling to take up arms. Justice Oliver Wendell Holmes Jr. dissents on grounds of freedom of thought. The case tests how far the government can require citizenship applicants to set aside convictions of conscience.",
     "sourceLabel": "Library of Congress, United States v. Schwimmer",
     "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep279/usrep279644/usrep279644.pdf#page=1"
+  },
+  {
+    "year": 1929,
+    "title": "Charles Francis Potter founds the First Humanist Society of New York",
+    "tradition": "Other traditions",
+    "summary": "Former Unitarian minister Charles Francis Potter starts the First Humanist Society of New York. The society offers a congregational setting for people who ground their ethics in human experience and inquiry. Its formation gives organized religious humanism a public presence in New York.",
+    "sourceLabel": "Dictionary of Unitarian and Universalist Biography, Charles Francis Potter",
+    "sourceUrl": "https://www.uudb.org/potter-charles-francis/"
   },
   {
     "year": 1930,
@@ -2728,6 +2856,14 @@
     "sourceUrl": "https://digital.library.duq.edu/digital/api/collection/pc4/id/3003/download#page=9"
   },
   {
+    "year": 1930,
+    "title": "Quakers open the Pendle Hill study center",
+    "tradition": "Protestant Christianity",
+    "summary": "Quakers open Pendle Hill in Wallingford, Pennsylvania, as a residential school for religious study. The first faculty includes the Quaker scholars Rufus Jones and Henry Cadbury. Students study the Bible, mysticism, and social questions while sharing a daily life shaped by Quaker practice.",
+    "sourceLabel": "Pendle Hill, origins and history",
+    "sourceUrl": "https://pendlehill.org/about/history/"
+  },
+  {
     "year": 1931,
     "title": "The Supreme Court rules on religious conscience and citizenship",
     "tradition": "Religious freedom",
@@ -2774,6 +2910,14 @@
     "summary": "Japanese Buddhist teacher Nyogen Senzaki moves his meditation group to Los Angeles and opens a small zendo, or practice hall. He draws on his training in the Rinzai tradition to teach Zen to local students, carrying on work he began in San Francisco.",
     "sourceLabel": "Zen Center’s Wind Bell, Senzaki’s account of his floating zendo",
     "sourceUrl": "https://www.cuke.com/pdf-2013/wind-bell/69-01-02.pdf#page=34"
+  },
+  {
+    "year": 1931,
+    "title": "A Protestant council committee issues a statement on birth control",
+    "tradition": "Protestant Christianity",
+    "summary": "A committee of the Federal Council of Churches issues a statement accepting the use of birth control in some marriages. It urges married couples to weigh the decision as a moral responsibility. The statement draws public attention to disagreement among American churches over family life and contraception.",
+    "sourceLabel": "Historical Newspapers of South Carolina, March 1931 coverage of the committee report",
+    "sourceUrl": "https://historicnewspapers.sc.edu/lccn/sn86063785/1931-03-27/ed-1/seq-1/ocr/"
   },
   {
     "year": 1932,
@@ -2824,6 +2968,14 @@
     "sourceUrl": "https://www.chipublib.org/fa-ebenezer-missionary-baptist-church-archives/"
   },
   {
+    "year": 1932,
+    "title": "The Daughters of St. Paul begin their U.S. publishing mission",
+    "tradition": "Catholicism",
+    "summary": "Paula Cordero and another member of the Daughters of St. Paul arrive in New York from Italy in June. The sisters begin sharing Catholic books and devotional materials. Their work lays the foundation for a publishing and bookselling ministry run by women religious in the United States.",
+    "sourceLabel": "Daughters of St. Paul, history of the North American mission",
+    "sourceUrl": "https://daughtersofstpaul.com/history-and-tradition/"
+  },
+  {
     "year": 1933,
     "title": "The Catholic Worker begins",
     "tradition": "Christianity",
@@ -2870,6 +3022,14 @@
     "summary": "Rabbi Morris Lazaron, Catholic priest John Elliott Ross, and Protestant minister Everett Clinchy travel as the first Tolerance Trio of the National Conference of Christians and Jews. They speak together before community groups across the country, giving audiences a public example of cooperation across religious differences.",
     "sourceLabel": "Jewish Museum of Maryland, Rabbi Morris Lazaron and the Problem of Quotas",
     "sourceUrl": "https://jewishmuseummd.org/rabbi-morris-lazaron-and-the-problem-of-quotas/"
+  },
+  {
+    "year": 1933,
+    "title": "Paul Tillich begins teaching at Union Theological Seminary",
+    "tradition": "Protestant Christianity",
+    "summary": "After losing his teaching position in Nazi Germany, theologian Paul Tillich comes to New York and joins Union Theological Seminary. His appointment brings a German Protestant voice to American theological education. Over the following decades he develops an audience for writing that connects religious faith with philosophy and modern culture.",
+    "sourceLabel": "Columbia University Burke Library, Paul Tillich papers",
+    "sourceUrl": "https://library.columbia.edu/content/dam/libraryweb/locations/burke/fa/uts/ldpd_4492503.pdf#page=2"
   },
   {
     "year": 1934,
@@ -2920,6 +3080,14 @@
     "sourceUrl": "https://theologicalstudies.net/wp-content/uploads/2022/08/18.3.3.pdf#page=9"
   },
   {
+    "year": 1934,
+    "title": "Manly P. Hall founds the Philosophical Research Society",
+    "tradition": "Other traditions",
+    "summary": "Manly P. Hall establishes the Philosophical Research Society in Los Angeles to make religious and philosophical traditions available for comparative study. Its library, publications, and talks give readers a place to explore subjects such as symbolism, mysticism, and religious traditions from different parts of the world.",
+    "sourceLabel": "Philosophical Research Society, founding history",
+    "sourceUrl": "https://www.prs.org/about-prs.html"
+  },
+  {
     "year": 1935,
     "title": "Alcoholics Anonymous begins in Akron",
     "tradition": "Other traditions",
@@ -2966,6 +3134,14 @@
     "summary": "Rabbis trained at the Rabbi Isaac Elchanan Theological Seminary organize the Rabbinical Council of America. It gives American Orthodox rabbis a professional association and a way to work together on shared concerns as they serve congregations in English-speaking communities.",
     "sourceLabel": "Rabbinical Council of America, organizational history",
     "sourceUrl": "https://rabbis.org/about-us/history-of-the-rca/"
+  },
+  {
+    "year": 1935,
+    "title": "A Jehovah’s Witness student refuses a school flag salute in Massachusetts",
+    "tradition": "Religious freedom",
+    "summary": "Carleton Nichols, a student in Lynn, Massachusetts, refuses to salute the flag because of his beliefs as a Jehovah’s Witness. The case draws press attention, and Watch Tower president Joseph Rutherford explains the group’s position in an October radio broadcast. The dispute brings school ceremonies and religious conscience into national discussion.",
+    "sourceLabel": "Jehovah’s Witnesses, historical account of Carleton Nichols and the flag salute",
+    "sourceUrl": "https://www.jw.org/en/library/books/1975-Yearbook-of-Jehovahs-Witnesses/Part-2-United-States-of-America/"
   },
   {
     "year": 1936,
@@ -3016,6 +3192,14 @@
     "sourceUrl": "https://guides.lib.cua.edu/c.php?g=1411268&p=10455601"
   },
   {
+    "year": 1936,
+    "title": "Howard Thurman’s delegation meets with Gandhi",
+    "tradition": "Black Baptist Christianity",
+    "summary": "In February, the delegation that includes Baptist minister Howard Thurman and his wife, Sue Bailey Thurman, meets Mohandas Gandhi in India. They discuss racial injustice in the United States and the practice of nonviolence. The encounter informs Thurman’s work on religion and interracial understanding after he returns home.",
+    "sourceLabel": "Boston University, Howard Thurman chronology",
+    "sourceUrl": "https://www.bu.edu/htpp/howard-thurman-chronology/"
+  },
+  {
     "year": 1937,
     "title": "Reform rabbis adopt the Columbus Platform",
     "tradition": "Judaism",
@@ -3062,6 +3246,14 @@
     "summary": "Jesse Irvin Overholtzer establishes Child Evangelism Fellowship to teach children about the Bible. The evangelical organization trains adults to lead lessons and develops clubs that meet in homes and other community spaces, making children’s religious instruction a focus of organized outreach.",
     "sourceLabel": "Child Evangelism Fellowship, organizational history",
     "sourceUrl": "https://www.cefonline.com/about/history/"
+  },
+  {
+    "year": 1937,
+    "title": "American church delegates attend the Oxford Conference on Church, Community, and State",
+    "tradition": "Christianity",
+    "summary": "American delegates join other Christian representatives in Oxford, England, in July to consider churches’ responsibilities amid economic hardship and rising authoritarianism. The conference brings Protestants and Orthodox Christians together across national boundaries and helps prepare the way for permanent structures of ecumenical cooperation.",
+    "sourceLabel": "Cornell University Press, For God and Globe",
+    "sourceUrl": "https://www.jstor.org/stable/10.7591/j.ctt15hvs8t"
   },
   {
     "year": 1938,
@@ -3112,6 +3304,14 @@
     "sourceUrl": "https://encyclopedia.ushmm.org/content/en/article/the-evian-conference"
   },
   {
+    "year": 1938,
+    "title": "St. Vladimir’s Orthodox Theological Seminary opens in New York",
+    "tradition": "Orthodox Christianity",
+    "summary": "St. Vladimir’s Orthodox Theological Seminary begins teaching in New York City. Its founders want to train clergy for Orthodox parishes in North America. The school gives students a place to study Orthodox theology and prepare for ministry within the religious and cultural setting of the United States.",
+    "sourceLabel": "Orthodox Church in America, founding of St. Vladimir’s Seminary",
+    "sourceUrl": "https://www.oca.org/news/headline-news/st.-vladimirs-seminary-founded-75-years-ago-today"
+  },
+  {
     "year": 1939,
     "title": "Three Methodist denominations unite while retaining racial segregation",
     "tradition": "Protestant Christianity",
@@ -3158,6 +3358,14 @@
     "summary": "On April 2, Japanese American Buddhists hold a Hanamatsuri service at the Golden Gate International Exposition on Treasure Island. A procession with Buddhist clergy accompanies the public celebration of the Buddha’s birthday, held during a national Buddhist convention in San Francisco.",
     "sourceLabel": "California State University Japanese American Digitization Project, Buddhist Day photograph",
     "sourceUrl": "https://cdm16855.contentdm.oclc.org/digital/collection/p16855coll4/id/5434"
+  },
+  {
+    "year": 1939,
+    "title": "Catholics establish the Tekakwitha Conference in Fargo",
+    "tradition": "Catholicism",
+    "summary": "Catholic missionaries meeting in Fargo, North Dakota, organize a conference on ministry in Native American communities. Named for Kateri Tekakwitha, the organization initially serves missionaries working in the region. It later becomes a national gathering where Indigenous Catholic participants address church life and cultural identity.",
+    "sourceLabel": "Marquette University Archives, history of the Tekakwitha Conference",
+    "sourceUrl": "https://www.marquette.edu/library/archives/Mss/TC/TC-sc.php"
   },
   {
     "year": 1940,
@@ -3208,6 +3416,14 @@
     "sourceUrl": "https://www.jstor.org/stable/j.ctt13x091f"
   },
   {
+    "year": 1940,
+    "title": "Methodist women organize the Woman’s Society of Christian Service",
+    "tradition": "Protestant Christianity",
+    "summary": "The newly united Methodist Church brings women’s home and foreign missionary societies together in the Woman’s Society of Christian Service. The national organization gives laywomen a way to raise funds for missions, study social issues, and coordinate work among congregations that had belonged to separate Methodist denominations.",
+    "sourceLabel": "First United Methodist Church of Charlotte, history of women’s organizations",
+    "sourceUrl": "https://static1.squarespace.com/static/643f394c55dcfa74f6978453/t/644694f40886775d3888f734/1682347257948/FUMC%2BHistory%2BDoc.pdf#page=29"
+  },
+  {
     "year": 1941,
     "title": "A Civilian Public Service camp opens for conscientious objectors",
     "tradition": "Religious freedom",
@@ -3254,6 +3470,14 @@
     "summary": "President Franklin D. Roosevelt and British Prime Minister Winston Churchill attend Sunday worship aboard HMS Prince of Wales on August 10 during the Atlantic Conference. The service in Newfoundland brings the two leaders and their delegations together to pray and sing hymns before the Atlantic Charter is issued.",
     "sourceLabel": "Library of Congress, photograph of religious services at Placentia Bay",
     "sourceUrl": "https://www.loc.gov/exhibits/churchill/interactive/_html/wc0130.html"
+  },
+  {
+    "year": 1941,
+    "title": "Sergeant York dramatizes a soldier’s religious objections to war",
+    "tradition": "Christianity",
+    "summary": "The film Sergeant York opens in New York in July. It presents Alvin C. York as a Tennessee Christian who struggles to reconcile his objections to killing with army service during World War I. The film reaches American audiences while the country is debating its role in another world war.",
+    "sourceLabel": "Library of Congress National Film Registry, Sergeant York",
+    "sourceUrl": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/sergeant_york.pdf#page=1"
   },
   {
     "year": 1942,
@@ -3304,6 +3528,14 @@
     "sourceUrl": "https://www.wycliffe.org/our-story"
   },
   {
+    "year": 1942,
+    "title": "Jewish organizations rally Americans against Nazi atrocities",
+    "tradition": "Judaism",
+    "summary": "On July 21, the American Jewish Congress, B’nai B’rith, and the Jewish Labor Committee convene a mass meeting at Madison Square Garden. Rabbi Stephen S. Wise presides, and Methodist bishop Francis J. McConnell joins other speakers in condemning Nazi atrocities. A message from President Franklin D. Roosevelt is read to the gathering.",
+    "sourceLabel": "American Jewish Year Book, account of the July 1942 protest",
+    "sourceUrl": "https://www.bjpa.org/content/upload/bjpa/1943/1943_1944%20US.pdf#page=58"
+  },
+  {
     "year": 1943,
     "title": "Four Army chaplains minister to passengers aboard the Dorchester",
     "tradition": "Interfaith",
@@ -3350,6 +3582,14 @@
     "summary": "During World War II, members of the Religious Society of Friends from fifteen regional meetings gather to consider how they can influence federal policy on war and peace. They organize the Friends Committee on National Legislation, giving Quakers a permanent way to bring their concerns to Congress.",
     "sourceLabel": "Friends Committee on National Legislation, organizational history",
     "sourceUrl": "https://www.fcnl.org/about/history"
+  },
+  {
+    "year": 1943,
+    "title": "The Supreme Court rejects a license tax on religious canvassing",
+    "tradition": "Religious freedom",
+    "summary": "In Murdock v. Pennsylvania, the Supreme Court strikes down a flat municipal license tax as applied to Jehovah’s Witnesses distributing religious literature door to door. The ruling protects canvassing that includes selling religious publications for small sums and treats the practice as a form of religious expression.",
+    "sourceLabel": "U.S. Reports, Murdock v. Pennsylvania",
+    "sourceUrl": "https://www.govinfo.gov/app/details/USREPORTS-319/USREPORTS-319-105"
   },
   {
     "year": 1944,
@@ -3400,6 +3640,14 @@
     "sourceUrl": "https://www.govinfo.gov/app/details/USREPORTS-321/USREPORTS-321-158"
   },
   {
+    "year": 1944,
+    "title": "Rabbi Joseph B. Soloveitchik publishes Halakhic Man in Hebrew",
+    "tradition": "Judaism",
+    "summary": "Rabbi Joseph B. Soloveitchik publishes an essay in the Hebrew journal Talpiot in New York. Known in English as Halakhic Man, it describes a religious life shaped by Jewish law and its application to everyday experience. The essay becomes an important work of twentieth-century Orthodox Jewish thought.",
+    "sourceLabel": "Jewish Publication Society, Halakhic Man publication history",
+    "sourceUrl": "https://api.pageplace.de/preview/DT0400.9780827619111_A49503386/preview-9780827619111_A49503386.pdf#page=12"
+  },
+  {
     "year": 1945,
     "title": "Billy Graham becomes Youth for Christ’s first full-time evangelist",
     "tradition": "Protestant Christianity",
@@ -3446,6 +3694,14 @@
     "summary": "The Church of God in Christ dedicates Mason Temple in Memphis during its December convocation. Completed after wartime delays, the building gives the Black Pentecostal denomination a national gathering place for worship and assemblies. It bears the name of the church’s founder, Bishop Charles Harrison Mason.",
     "sourceLabel": "Memphis Heritage, Mason Temple history",
     "sourceUrl": "https://www.memphisheritage.org/historic-properties/mason-temple-church-god-christ/"
+  },
+  {
+    "year": 1945,
+    "title": "American Jewish and Christian groups press for human rights in the UN Charter",
+    "tradition": "Interfaith",
+    "summary": "At the San Francisco conference that founds the United Nations, the American Jewish Committee and other American religious and civic groups urge delegates to include human rights in the charter. The final charter commits the new organization to promoting rights without distinction based on religion, race, sex, or language.",
+    "sourceLabel": "American Jewish Committee, historical account of its United Nations Charter advocacy",
+    "sourceUrl": "https://www.ajc.org/sites/default/files/pdf/2020-06/Making%20a%20Difference-AJC%20Advocacy%20for%20Human%20Rights%20in%20the%20United%20Nations%20Charter.pdf#page=2"
   },
   {
     "year": 1946,
@@ -3496,6 +3752,14 @@
     "sourceUrl": "https://ohp.parks.ca.gov/pages/1067/files/Asian%20Americans%20and%20Pacific%20Islanders%20in%20California_MPDF_2019-08-30.pdf#page=77"
   },
   {
+    "year": 1946,
+    "title": "North American Bahá’ís begin their second Seven Year Plan",
+    "tradition": "Bahá’í Faith",
+    "summary": "Shoghi Effendi sets out a second Seven Year Plan for Bahá’ís in the United States and Canada. It calls for strengthening communities in the Americas and sending teachers to Europe after World War II. The plan puts North American Bahá’ís in charge of a new stage of international expansion.",
+    "sourceLabel": "Bahá’í Reference Library, Shoghi Effendi’s message to the 1946 convention",
+    "sourceUrl": "https://reference.bahai.org/en/t/se/MA/ma-110.html"
+  },
+  {
     "year": 1947,
     "title": "The Supreme Court rules on school transportation and religious schools",
     "tradition": "Religious freedom",
@@ -3542,6 +3806,14 @@
     "summary": "Gordon and Mary Cosby and seven other founding members establish the Church of the Saviour in Washington, D.C. The ecumenical congregation grows from meetings in borrowed spaces. Its members pair a disciplined life of prayer with service in the city, an approach that later shapes other congregations.",
     "sourceLabel": "Seekers Church, history of the Church of the Saviour",
     "sourceUrl": "https://www.seekerschurch.org/who-do-we-say-we-are/"
+  },
+  {
+    "year": 1947,
+    "title": "Latter-day Saints mark the pioneer centennial at a new Utah monument",
+    "tradition": "Latter-day Saints",
+    "summary": "On July 24, Church of Jesus Christ of Latter-day Saints president George Albert Smith dedicates the This Is the Place Monument near Salt Lake City. The ceremony marks a century since Latter-day Saint pioneers reached the Salt Lake Valley and gives the anniversary a permanent public site.",
+    "sourceLabel": "Utah Historical Society, This Is the Place Monument",
+    "sourceUrl": "https://historytogo.utah.gov/post/place-monument/"
   },
   {
     "year": 1948,
@@ -3592,6 +3864,14 @@
     "sourceUrl": "https://www.oikoumene.org/about-the-wcc/organizational-structure/assembly"
   },
   {
+    "year": 1948,
+    "title": "An American scholar photographs early Dead Sea Scrolls in Jerusalem",
+    "tradition": "Judaism",
+    "summary": "John C. Trever, working at the American School of Oriental Research in Jerusalem, photographs several newly discovered Dead Sea Scrolls in February. He sends images to American biblical scholar William F. Albright. Trever’s photographs help researchers identify and study manuscripts that preserve ancient Jewish scripture and community writings.",
+    "sourceLabel": "Museum of the Bible, John Trever and William F. Albright’s correspondence",
+    "sourceUrl": "https://www.museumofthebible.org/magazine/collections/reading-albrights-mail-a-dead-sea-scrolls-story"
+  },
+  {
     "year": 1949,
     "title": "Billy Graham’s Los Angeles campaign",
     "tradition": "Christianity",
@@ -3638,6 +3918,14 @@
     "summary": "Catholic lay groups gather in Illinois and organize the Christian Family Movement nationally. Pat and Patty Crowley help lead the effort. Through small groups, married couples examine issues affecting family and community life and decide how to respond in light of Catholic social teaching.",
     "sourceLabel": "University of Notre Dame Archives, Christian Family Movement records",
     "sourceUrl": "https://archivesspace.library.nd.edu/repositories/2/resources/199"
+  },
+  {
+    "year": 1949,
+    "title": "Latter-day Saint leaders reaffirm racial restrictions on priesthood ordination",
+    "tradition": "Latter-day Saints",
+    "summary": "A First Presidency statement of the Church of Jesus Christ of Latter-day Saints reaffirms its refusal to ordain Black men of African descent to the priesthood. The statement records the leadership’s religious defense of a restriction that limits the roles available to Black church members.",
+    "sourceLabel": "B. H. Roberts Foundation, archival copy of the 1949 First Presidency statement",
+    "sourceUrl": "https://bhroberts.org/records/0wm3ut-0aK73Q/1949_first_presidency_provides_a_statement_on_the_priesthood_and_temple_restriction_for_black_saints_to_an_anonymous_correspondent"
   },
   {
     "year": 1950,
@@ -3688,6 +3976,14 @@
     "sourceUrl": "https://www.efca.org/our-history"
   },
   {
+    "year": 1950,
+    "title": "Seventh-day Adventists launch Faith for Today on television",
+    "tradition": "Protestant Christianity",
+    "summary": "William and Virginia Fagal help launch Faith for Today on New York’s WABC-TV on May 21. The program brings Seventh-day Adventist teaching to television audiences. Its weekly broadcasts and follow-up Bible lessons give the denomination new ways to reach viewers outside its congregations.",
+    "sourceLabel": "Andrews University Center for Adventist Research, Faith for Today records",
+    "sourceUrl": "https://centerforadventistresearch.org/wp-content/uploads/2023/03/Faith-for-Today-Register-2025.pdf#page=2"
+  },
+  {
     "year": 1951,
     "title": "Menachem Mendel Schneerson assumes leadership of Chabad-Lubavitch",
     "tradition": "Judaism",
@@ -3734,6 +4030,14 @@
     "summary": "On February 3, President Harry S. Truman dedicates the Chapel of the Four Chaplains in Philadelphia. The chapel honors two Protestant ministers, a Catholic priest, and a rabbi who died after helping fellow passengers aboard the Dorchester in 1943. It gives their memory a public interfaith setting.",
     "sourceLabel": "The American Presidency Project, Truman’s chapel dedication address",
     "sourceUrl": "https://www.presidency.ucsb.edu/documents/address-philadelphia-the-dedication-the-chapel-the-four-chaplains"
+  },
+  {
+    "year": 1951,
+    "title": "The Supreme Court protects Jehovah’s Witnesses’ access to a city park",
+    "tradition": "Religious freedom",
+    "summary": "In Niemotko v. Maryland, the Supreme Court overturns convictions arising from Bible talks in a public park in Havre de Grace. Local officials deny the Jehovah’s Witnesses a permit and grant access to other religious groups. The Court finds the Witnesses’ exclusion discriminatory.",
+    "sourceLabel": "U.S. Reports, Niemotko v. Maryland",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-340/pdf/USREPORTS-340-268.pdf#page=1"
   },
   {
     "year": 1952,
@@ -3784,6 +4088,14 @@
     "sourceUrl": "https://www.jstor.org/stable/10.7312/suzu19286.1"
   },
   {
+    "year": 1952,
+    "title": "The Supreme Court limits state control over an Orthodox cathedral dispute",
+    "tradition": "Religious freedom",
+    "summary": "In Kedroff v. St. Nicholas Cathedral, the Supreme Court invalidates a New York law that transfers control of Russian Orthodox churches from the Moscow hierarchy to North American church authorities. The ruling protects a church’s choice of leadership from state interference in a dispute involving a Manhattan cathedral.",
+    "sourceLabel": "Library of Congress, Kedroff v. St. Nicholas Cathedral",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep344/usrep344094/usrep344094.pdf#page=1"
+  },
+  {
     "year": 1953,
     "title": "President Dwight D. Eisenhower joins a Presbyterian congregation",
     "tradition": "Protestant Christianity",
@@ -3830,6 +4142,14 @@
     "summary": "The Robe premieres in New York on September 16 as the first film released in CinemaScope. The Hollywood adaptation of Lloyd C. Douglas’s novel follows a Roman officer whose encounter with the crucifixion leads him to Christianity. The biblical epic helps introduce audiences to a new widescreen format.",
     "sourceLabel": "Routledge film history, the introduction of CinemaScope",
     "sourceUrl": "https://api.pageplace.de/preview/DT0400.9781317929154_A23907667/preview-9781317929154_A23907667.pdf#page=41"
+  },
+  {
+    "year": 1953,
+    "title": "Arizona authorities remove children from a Mormon fundamentalist community",
+    "tradition": "Religious freedom",
+    "summary": "On July 26, Arizona authorities intervene in Short Creek, a Mormon fundamentalist settlement that practices plural marriage. Officials arrest adults and remove children from their families. Public criticism of the separations turns a state enforcement action into a national debate over religious practice and government authority.",
+    "sourceLabel": "University of Utah, historical study of the 1953 Short Creek raid",
+    "sourceUrl": "https://collections.lib.utah.edu/dl_files/a4/ec/a4ecb42efa6a9f6e0b0936729f4316d9b9edc547.pdf#page=22"
   },
   {
     "year": 1954,
@@ -3880,6 +4200,14 @@
     "sourceUrl": "https://www.presidency.ucsb.edu/documents/address-the-american-jewish-tercentenary-dinner-new-york-city"
   },
   {
+    "year": 1954,
+    "title": "Congress adds a campaign restriction for tax-exempt churches and charities",
+    "tradition": "Religion and public records",
+    "summary": "Congress adopts a provision sponsored by Senator Lyndon B. Johnson as part of the 1954 Internal Revenue Code. It bars organizations covered by section 501(c)(3), including churches and other charities, from taking part in political campaigns on behalf of a candidate for public office.",
+    "sourceLabel": "Internal Revenue Service, legislative history of the campaign restriction",
+    "sourceUrl": "https://www.irs.gov/pub/irs-tege/eotopicn93.pdf#page=2"
+  },
+  {
     "year": 1955,
     "title": "Black ministers and community leaders organize the Montgomery bus boycott",
     "tradition": "Black Baptist Christianity",
@@ -3926,6 +4254,14 @@
     "summary": "The Church of Jesus Christ of Latter-day Saints dedicates a temple in the Bern area of Switzerland in September. Church president David O. McKay leads the dedication. The temple gives European members a place closer to home to take part in religious ordinances long centered in North America.",
     "sourceLabel": "The Church of Jesus Christ of Latter-day Saints, history in Switzerland",
     "sourceUrl": "https://www.churchofjesuschrist.org/learn/facts-statistics/switzerland?lang=eng"
+  },
+  {
+    "year": 1955,
+    "title": "Abraham Joshua Heschel publishes God in Search of Man",
+    "tradition": "Judaism",
+    "summary": "Rabbi and theologian Abraham Joshua Heschel publishes God in Search of Man, a book on the philosophy of Judaism. He explores religious wonder, revelation, and the place of observance in everyday life. The book takes up how human beings respond to a God who calls on them to act.",
+    "sourceLabel": "Farrar, Straus and Cudahy, 1955 edition of God in Search of Man",
+    "sourceUrl": "https://books.google.com/books/about/God_in_Search_of_Man.html?id=M80LAQAAIAAJ"
   },
   {
     "year": 1956,
@@ -3976,6 +4312,14 @@
     "sourceUrl": "https://www.cecilbdemille.com/portfolio-item/the-ten-commandments-1956/"
   },
   {
+    "year": 1956,
+    "title": "Archbishop Joseph Rummel condemns racial segregation in a pastoral letter",
+    "tradition": "Catholicism",
+    "summary": "In February, New Orleans archbishop Joseph Francis Rummel issues The Morality of Racial Segregation. He argues that racial segregation conflicts with Catholic teaching about the dignity of every person. The letter brings that position to parishes across the archdiocese and precedes his order to desegregate Catholic schools.",
+    "sourceLabel": "Archdiocese of New Orleans, The Morality of Racial Segregation",
+    "sourceUrl": "https://files.ecatholic.com/16596/documents/2026/5/The%20Morality%20of%20Racial%20Segregation%20Pastoral%20letter%20from%20Archbishop%20Rummel%2011%20February%201956.PDF?t=1779912724000"
+  },
+  {
     "year": 1957,
     "title": "Southern clergy form the organization that becomes the SCLC",
     "tradition": "Black Baptist Christianity",
@@ -4022,6 +4366,14 @@
     "summary": "A new translation of the Apocrypha appears as a companion to the Revised Standard Version of the Bible. The Episcopal Church requested the work in 1952, and the National Council of Churches assembled the translation committee. The edition provides a common English translation of books whose status varies among Christian traditions.",
     "sourceLabel": "1957 Apocrypha preface to the Revised Standard Version",
     "sourceUrl": "https://bibleversion.org/bible/versions/modern-english/revised-standard-version-rsv/revised-standard-version-apocrypha-preface-1957/"
+  },
+  {
+    "year": 1957,
+    "title": "Dalip Singh Saund takes his seat as the first Sikh member of Congress",
+    "tradition": "Sikhism",
+    "summary": "Dalip Singh Saund begins representing a Southern California district in the U.S. House of Representatives in January. A Sikh immigrant from Punjab, he earlier helped campaign for people from India to become eligible for U.S. citizenship. His election brings a Sikh American voice into Congress for the first time.",
+    "sourceLabel": "U.S. House of Representatives History, Art & Archives, Dalip Singh Saund",
+    "sourceUrl": "https://history.house.gov/People/Detail/21228"
   },
   {
     "year": 1958,
@@ -4072,6 +4424,14 @@
     "sourceUrl": "https://catalog.byuh.edu/sites/catalog.byuh.edu/files/2014_2015_Online_Catalog_Compiled.pdf#page=8"
   },
   {
+    "year": 1958,
+    "title": "The Supreme Court reverses rulings against churches that refuse a loyalty oath",
+    "tradition": "Religious freedom",
+    "summary": "Two Unitarian congregations in California challenge the loss of a property-tax exemption after they decline to sign a state loyalty oath. The Supreme Court reverses the judgments against the churches, holding that the state’s process for conditioning the exemption on such a declaration violates due process.",
+    "sourceLabel": "U.S. Reports, First Unitarian Church of Los Angeles v. County of Los Angeles",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-357/pdf/USREPORTS-357-545.pdf#page=1"
+  },
+  {
     "year": 1959,
     "title": "Catholics dedicate the upper church of the National Shrine",
     "tradition": "Catholicism",
@@ -4118,6 +4478,14 @@
     "summary": "Martin Luther King Jr., Coretta Scott King, and historian Lawrence Reddick leave for a five-week trip to India in February. King meets members of Gandhi’s family and talks with people who practiced nonviolent resistance. The trip strengthens his commitment to nonviolence in the American civil rights movement.",
     "sourceLabel": "Stanford King Institute, India Trip",
     "sourceUrl": "https://kinginstitute.stanford.edu/india-trip"
+  },
+  {
+    "year": 1959,
+    "title": "Billy Graham takes his evangelistic campaign to Australia",
+    "tradition": "Protestant Christianity",
+    "summary": "American evangelist Billy Graham leads a series of meetings in Australia with support from local churches. The campaign begins in Melbourne in February and later reaches Sydney. The gatherings extend the reach of Graham’s U.S.-based ministry and show how it works with churches overseas to organize large public preaching events.",
+    "sourceLabel": "Billy Graham Library, history of the 1959 Southern Cross Crusade",
+    "sourceUrl": "https://billygrahamlibrary.org/blog-then-and-now-taking-the-gospel-message-to-australia/"
   },
   {
     "year": 1960,
@@ -4168,6 +4536,14 @@
     "sourceUrl": "https://www.oca.org/history-archives/orthodox-christians-na/chapter-9"
   },
   {
+    "year": 1960,
+    "title": "Catholic organizers establish a national conference for interracial justice",
+    "tradition": "Catholicism",
+    "summary": "Catholic organizers found the National Catholic Conference for Interracial Justice, with Mathew Ahmann as its first executive director. The organization coordinates work against discrimination and segregation among Catholic groups. Based in Chicago, it provides a national structure for Catholic participation in the civil rights movement.",
+    "sourceLabel": "Marquette University Archives, National Catholic Conference for Interracial Justice records",
+    "sourceUrl": "https://www.marquette.edu/library/archives/Mss/NCCIJ/NCCIJ-sc.php"
+  },
+  {
     "year": 1961,
     "title": "Unitarian and Universalist institutions unite",
     "tradition": "Unitarian Universalism",
@@ -4214,6 +4590,14 @@
     "summary": "On October 1, the Christian Broadcasting Network makes its first television broadcast from Portsmouth, Virginia. Pat Robertson’s organization begins at a low-powered UHF station, WYAH-TV. The broadcast puts locally produced evangelical programming on television and begins the expansion of a national religious broadcaster.",
     "sourceLabel": "Christian Broadcasting Network, organizational history",
     "sourceUrl": "https://cbn.com/lp/our-history"
+  },
+  {
+    "year": 1961,
+    "title": "A Montgomery church hosts a mass meeting in support of the Freedom Riders",
+    "tradition": "Black Baptist Christianity",
+    "summary": "On May 21, supporters gather at First Baptist Church in Montgomery, Alabama, where Ralph Abernathy is pastor. Martin Luther King Jr. speaks in support of the Freedom Riders and their challenge to segregated interstate travel. The meeting shows how Black congregations provide space and leadership for the movement.",
+    "sourceLabel": "Stanford King Institute, address at the First Baptist Church rally",
+    "sourceUrl": "https://kinginstitute.stanford.edu/king-papers/documents/address-freedom-riders-rally-first-baptist-church-0"
   },
   {
     "year": 1962,
@@ -4264,6 +4648,14 @@
     "sourceUrl": "https://books.google.com/books/about/The_Prophets.html?id=Q7GOAAAAMAAJ"
   },
   {
+    "year": 1962,
+    "title": "Michael Murphy and Richard Price open the Esalen Institute",
+    "tradition": "Other traditions",
+    "summary": "Michael Murphy and Richard Price establish Esalen in Big Sur, California. Their program brings psychology and spiritual practice into the same setting, drawing on Asian religious traditions and American experiments in adult education. Its early seminars help build an audience for the emerging human potential movement.",
+    "sourceLabel": "Esalen Institute, founding history",
+    "sourceUrl": "https://www.esalen.org/about"
+  },
+  {
     "year": 1963,
     "title": "Letter from Birmingham Jail",
     "tradition": "Christianity",
@@ -4312,6 +4704,14 @@
     "sourceUrl": "https://kinginstitute.stanford.edu/national-conference-religion-and-race"
   },
   {
+    "year": 1963,
+    "title": "A Catholic funeral Mass is held for President John F. Kennedy",
+    "tradition": "Catholicism",
+    "summary": "On November 25, Cardinal Richard Cushing celebrates the funeral Mass for John F. Kennedy at St. Matthew’s Cathedral in Washington, D.C. The service for the country’s first Catholic president is part of a state funeral carried live on television, bringing the Catholic rite to a national audience.",
+    "sourceLabel": "White House Historical Association, Kennedy funeral",
+    "sourceUrl": "https://www.whitehousehistory.org/john-f-kennedy-funeral"
+  },
+  {
     "year": 1964,
     "title": "The Civil Rights Act bars religious discrimination in covered settings",
     "tradition": "Religion and public records",
@@ -4358,6 +4758,14 @@
     "summary": "After winning the heavyweight title in February, the boxer then known as Cassius Clay publicly confirms his affiliation with the Nation of Islam. In March, its leader Elijah Muhammad gives him the name Muhammad Ali. The announcement brings the religious commitments of one of the country’s best-known athletes into public view.",
     "sourceLabel": "Muhammad Ali Center, timeline of Ali’s life and legacy",
     "sourceUrl": "https://alicenter.org/the-timeline/"
+  },
+  {
+    "year": 1964,
+    "title": "Thomas Merton and D. T. Suzuki meet in New York",
+    "tradition": "Interfaith",
+    "summary": "Thomas Merton, a Trappist monk living in Kentucky, visits Japanese Zen scholar Daisetz Teitarō Suzuki at Columbia University in June. The meeting follows years of letters about Zen and the writings of early Christian monks. Their correspondence links American Catholic monasticism with Suzuki’s work teaching Zen to Western audiences.",
+    "sourceLabel": "Thomas Merton Center, correspondence with Daisetz T. Suzuki",
+    "sourceUrl": "https://merton.org/Research/Correspondence/y-print.aspx?id=1947"
   },
   {
     "year": 1965,
