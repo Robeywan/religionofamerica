@@ -51736,6 +51736,70 @@
     "sourceUrl": "https://cdn.carleton.edu/uploads/sites/190/2021/01/2015_16_Carleton_College_Catalog.pdf#page=1"
   },
   {
+    "year": 1866,
+    "title": "Methodists open a freedpeople’s school in Holly Springs",
+    "tradition": "Protestant Christianity",
+    "summary": "Classes start at Asbury Methodist Episcopal Church with backing from the Freedmen’s Aid Society. The school becomes Rust College.",
+    "sourceLabel": "Rust College",
+    "sourceUrl": "https://rustcollege.edu/history/rust-timeline/"
+  },
+  {
+    "year": 1866,
+    "title": "Akron organizes its first Black congregation",
+    "tradition": "Protestant Christianity",
+    "summary": "The African Methodist Episcopal Zion congregation later known as Wesley Temple establishes an independent center for Black worship.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/11-77-wesley-temple-african-methodist-episcopal-zion-church/"
+  },
+  {
+    "year": 1866,
+    "title": "Black Primitive Baptists form the Big Harpeth Association",
+    "tradition": "Black Baptist Christianity",
+    "summary": "Tennessee churches establish a regional association, adding an institutional base for Black Primitive Baptist ministers and congregations.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=147"
+  },
+  {
+    "year": 1866,
+    "title": "Murfreesboro Jews establish Bene Israel",
+    "tradition": "Judaism",
+    "summary": "The Tennessee congregation forms under president Sam Landsberger and vice president Emanuel Rosenfeld, an early attempt to establish lasting Jewish institutions in the town.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/tennessee-murfreesboro-encyclopedia.html"
+  },
+  {
+    "year": 1866,
+    "title": "David Einhorn becomes rabbi of New York’s Adas Jeshurun",
+    "tradition": "Judaism",
+    "summary": "The newly organized Reform congregation calls Einhorn, who had left Baltimore during the Civil War after speaking against slavery.",
+    "sourceLabel": "The Jewish Encyclopedia, New York",
+    "sourceUrl": "https://www.jewishencyclopedia.com/articles/11501-new-york"
+  },
+  {
+    "year": 1866,
+    "title": "Keneseth Israel calls Samuel Hirsch to Philadelphia",
+    "tradition": "Judaism",
+    "summary": "The congregation recruits Hirsch from Europe. His pulpit becomes one of the leading centers of radical Jewish Reform in the United States.",
+    "sourceLabel": "American Jewish Archives, Keneseth Israel Records",
+    "sourceUrl": "https://collections.americanjewisharchives.org/ms/ms0551/ms0551.html"
+  },
+  {
+    "year": 1866,
+    "title": "Latter-day Saints bring the Deseret Telegraph into service",
+    "tradition": "Latter-day Saints",
+    "summary": "The church-backed line connects settlements across Utah Territory and speeds communication among their civic and ecclesiastical leaders.",
+    "sourceLabel": "Church History in the Fulness of Times",
+    "sourceUrl": "https://www.churchofjesuschrist.org/bc/content/shared/content/english/pdf/language-materials/32502_eng.pdf?lang=eng#page=393"
+  },
+  {
+    "year": 1866,
+    "title": "Edward Kelly begins Catholic ministry in Salt Lake City",
+    "tradition": "Catholicism",
+    "summary": "A priest from California takes up work among the territory’s Catholics, an early effort to establish a regular Catholic presence in the city.",
+    "sourceLabel": "Diocese of Salt Lake City",
+    "sourceUrl": "https://www.dioslc.org/history"
+  },
+  {
     "year": 1867,
     "title": "Maimonides College opens in Philadelphia",
     "tradition": "Judaism",
@@ -51814,6 +51878,70 @@
     "summary": "Young asks local wards to reestablish Relief Societies. Women in roughly a dozen wards respond within a few months.",
     "sourceLabel": "Church Historian’s Press",
     "sourceUrl": "https://www.churchhistorianspress.org/at-the-pulpit/events?lang=eng&pubDomain=at-the-pulpit"
+  },
+  {
+    "year": 1867,
+    "title": "Freewill Baptists open classes at Storer College",
+    "tradition": "Protestant Christianity",
+    "summary": "Nineteen students begin work at the Lockwood House in Harpers Ferry as the Baptist mission school develops into a college for Black students.",
+    "sourceLabel": "National Park Service, Storer College Cultural Landscape",
+    "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2250289?filename=HFR00857.pdf#page=61"
+  },
+  {
+    "year": 1867,
+    "title": "Episcopal missionaries establish a Utah presence",
+    "tradition": "Protestant Christianity",
+    "summary": "Daniel Tuttle and his colleagues take up work in Salt Lake City, bringing Episcopal worship and education to Utah Territory.",
+    "sourceLabel": "State of Utah, History to Go",
+    "sourceUrl": "https://historytogo.utah.gov/post/episcopal-church/"
+  },
+  {
+    "year": 1867,
+    "title": "Finnish Lutherans organize a congregation in Hancock",
+    "tradition": "Protestant Christianity",
+    "summary": "Finnish immigrants and other Scandinavian worshippers establish a Lutheran congregation in Michigan’s Copper Country.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=401"
+  },
+  {
+    "year": 1867,
+    "title": "Black Baptists organize a North Carolina state association",
+    "tradition": "Black Baptist Christianity",
+    "summary": "Delegates meet at First African Baptist Church in Goldsboro and create a statewide body that supports religious education and church cooperation.",
+    "sourceLabel": "General Baptist State Convention of North Carolina",
+    "sourceUrl": "https://www.gbsconline.org/history-of-the-convention/"
+  },
+  {
+    "year": 1867,
+    "title": "Wilmington Jews consecrate North Carolina’s first synagogue",
+    "tradition": "Judaism",
+    "summary": "A congregation organized with encouragement from Isaac Leeser publicly dedicates a house of worship. A later congregation renews Jewish worship in the city.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/north-carolina-wilmington-encyclopedia.html"
+  },
+  {
+    "year": 1867,
+    "title": "Queen Emma helps establish St. Andrew’s Priory",
+    "tradition": "Protestant Christianity",
+    "summary": "The Hawaiian royal patron supports an Anglican school for girls in Honolulu, extending the church’s educational work in the kingdom.",
+    "sourceLabel": "Episcopal Cathedral of St. Andrew, Honolulu",
+    "sourceUrl": "https://www.cathedralhawaii.org/our-alii-heritage.html"
+  },
+  {
+    "year": 1867,
+    "title": "Henry Griffin is ordained a Primitive Baptist elder in Georgia",
+    "tradition": "Black Baptist Christianity",
+    "summary": "Griffin’s ordination precedes organization of the state’s first Black Primitive Baptist association and helps extend its independent leadership.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=147"
+  },
+  {
+    "year": 1867,
+    "title": "Vicksburg Jews organize a B’nai B’rith lodge",
+    "tradition": "Judaism",
+    "summary": "The local chapter gives Jewish residents a fraternal institution alongside their congregation and benevolent society.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/mississippi-vicksburg-encyclopedia.html"
   },
   {
     "year": 1868,
@@ -51896,6 +52024,70 @@
     "sourceUrl": "https://npgallery.nps.gov/GetAsset/87e7546b-a3f1-476b-84ba-70dacaaad67f#page=44"
   },
   {
+    "year": 1868,
+    "title": "Memphis Jews establish a United Hebrew Relief Association",
+    "tradition": "Judaism",
+    "summary": "The new association gives the city’s Jewish community another means of providing organized assistance to people in need.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/tennessee-memphis-encyclopedia.html"
+  },
+  {
+    "year": 1868,
+    "title": "Annie Wittenmyer organizes a women’s Christian relief union",
+    "tradition": "Protestant Christianity",
+    "summary": "The former wartime relief worker establishes the Ladies and Pastors Christian Union, continuing faith-based reform work after the war.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1868,
+    "title": "Adventist evangelists hold a tent meeting in Petaluma",
+    "tradition": "Protestant Christianity",
+    "summary": "The California meeting begins a sustained Adventist missionary effort on the Pacific Coast.",
+    "sourceLabel": "Adventist Heritage",
+    "sourceUrl": "https://documents.adventistarchives.org/ScholarlyJournals/AH/AH19870101-V12-01.pdf#page=13"
+  },
+  {
+    "year": 1868,
+    "title": "Pius IX establishes the Diocese of Green Bay",
+    "tradition": "Catholicism",
+    "summary": "The new diocese gives northeast Wisconsin a local Catholic jurisdiction serving about forty thousand people.",
+    "sourceLabel": "Diocese of Green Bay",
+    "sourceUrl": "https://www.gbdioc.org/history/"
+  },
+  {
+    "year": 1868,
+    "title": "Seven Black Baptists establish Bethlehem Church in Barnwell",
+    "tradition": "Black Baptist Christianity",
+    "summary": "After obtaining letters of dismissal from the existing Baptist church, members formally organize a separate congregation at a site already used for worship.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/06-10-bethlehem-baptist-church.html"
+  },
+  {
+    "year": 1868,
+    "title": "German Catholics dedicate St. Mary’s Church in Columbus",
+    "tradition": "Catholicism",
+    "summary": "The parish provides a place of worship to a growing German-speaking Catholic community on the Ohio city’s South Side.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/28-25-st-mary-church/"
+  },
+  {
+    "year": 1868,
+    "title": "Eliza R. Snow is commissioned to help rebuild local Relief Societies",
+    "tradition": "Latter-day Saints",
+    "summary": "Snow travels and writes to guide women organizing Relief Societies in local wards after their earlier work was interrupted.",
+    "sourceLabel": "Church Historian’s Press",
+    "sourceUrl": "https://www.churchhistorianspress.org/at-the-pulpit/events?lang=eng&pubDomain=at-the-pulpit"
+  },
+  {
+    "year": 1868,
+    "title": "Dutch Reformed readers gain the newspaper De Wachter",
+    "tradition": "Protestant Christianity",
+    "summary": "An early denominational leader begins the Dutch-language biweekly, giving immigrant congregations a shared forum for religious life.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=635"
+  },
+  {
     "year": 1869,
     "title": "Methodist women organize a foreign missionary society",
     "tradition": "Christianity",
@@ -51974,6 +52166,70 @@
     "summary": "Universalists create a divinity school at Tufts College to prepare ministers and give the denomination a stable home for theological education.",
     "sourceLabel": "American Eras via Encyclopedia.com",
     "sourceUrl": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/1850-1877-religion-chronology"
+  },
+  {
+    "year": 1869,
+    "title": "Black Baptists found Shiloh Church in Columbus",
+    "tradition": "Black Baptist Christianity",
+    "summary": "The Ohio congregation grows out of Second Baptist Church and becomes one of the city’s oldest Black churches.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/100-25-shiloh-baptist-church/"
+  },
+  {
+    "year": 1869,
+    "title": "Shaaray Tefillah dedicates a new synagogue in Manhattan",
+    "tradition": "Judaism",
+    "summary": "The congregation opens its West 44th Street synagogue as Jewish residents build new houses of worship farther uptown.",
+    "sourceLabel": "The Jewish Encyclopedia, New York",
+    "sourceUrl": "https://www.jewishencyclopedia.com/articles/11501-new-york"
+  },
+  {
+    "year": 1869,
+    "title": "Isabella Thoburn and Clara Swain depart for India",
+    "tradition": "Protestant Christianity",
+    "summary": "The Methodist women’s missionary society sends an educator and a physician, putting its newly organized support into practice.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1869,
+    "title": "James Howell helps organize the Reformed Zion Union Apostolic Church",
+    "tradition": "Protestant Christianity",
+    "summary": "An AME Zion minister meets with Black worshippers at Boydton, Virginia, helping them form their own Methodist body during Reconstruction.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=517"
+  },
+  {
+    "year": 1869,
+    "title": "Relief Society women dedicate their first independent hall",
+    "tradition": "Latter-day Saints",
+    "summary": "The Salt Lake City Fifteenth Ward society gains a building it can use for its own meetings, worship, and relief work.",
+    "sourceLabel": "Church Historian’s Press",
+    "sourceUrl": "https://www.churchhistorianspress.org/at-the-pulpit/events?lang=eng&pubDomain=at-the-pulpit"
+  },
+  {
+    "year": 1869,
+    "title": "Georgia’s Black Primitive Baptists form the Antioch Association",
+    "tradition": "Black Baptist Christianity",
+    "summary": "The association gives congregations a Black-led regional body two years after Henry Griffin’s ordination.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=147"
+  },
+  {
+    "year": 1869,
+    "title": "Emil Tamm takes up religious leadership in Brownsville",
+    "tradition": "Judaism",
+    "summary": "After the death of lay reader Isaac Levi, the Bavaria-trained Tamm becomes the congregation’s religious leader.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/tennessee-brownsville-encyclopedia.html"
+  },
+  {
+    "year": 1869,
+    "title": "A Freewill Baptist chapel opens at Storer College",
+    "tradition": "Protestant Christianity",
+    "summary": "Anthony Hall gives Black students at Harpers Ferry and members of the surrounding community a regular place for worship.",
+    "sourceLabel": "National Park Service, Rural African American Experience",
+    "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2290140?filename=508_NCR+Rural.Final.508.pdf#page=135"
   },
   {
     "year": 1870,
@@ -52056,6 +52312,70 @@
     "sourceUrl": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/1850-1877-religion-chronology"
   },
   {
+    "year": 1870,
+    "title": "Charlottesville’s Hebrew society gains cemetery land",
+    "tradition": "Judaism",
+    "summary": "Isaac Leterman and Bernard Oberdorfer purchase land and deed it to the Hebrew Benevolent Society, giving the community its own burial ground.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/virginia-charlottesville-encyclopedia.html"
+  },
+  {
+    "year": 1870,
+    "title": "The Methodists open a Chinese mission house in San Francisco",
+    "tradition": "Protestant Christianity",
+    "summary": "The building gives the Methodist Episcopal Church a base for work with Chinese residents that includes religious services and education.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1870,
+    "title": "Sisters of St. Joseph reach Tucson",
+    "tradition": "Catholicism",
+    "summary": "The sisters arrive in Arizona Territory and begin schooling under the sponsorship of the Catholic mission.",
+    "sourceLabel": "Diocese of Tucson, History of Catholic Education",
+    "sourceUrl": "https://ec-prod-site-cache.s3.amazonaws.com/static1/diocesetucson.org/documents/2025/6/DOT32Handbook32of32School32Policies32and32Procedures322025452026.pdf#page=6"
+  },
+  {
+    "year": 1870,
+    "title": "Universalists adopt a plan of national organization",
+    "tradition": "Unitarian Universalism",
+    "summary": "Their centennial convention adopts a framework and handbook of administration for the denomination’s national work.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=709"
+  },
+  {
+    "year": 1870,
+    "title": "La Crosse dedicates its first Catholic cathedral",
+    "tradition": "Catholicism",
+    "summary": "The Church of St. Joseph becomes the mother church of the new Wisconsin diocese and is dedicated while Bishop Michael Heiss attends Vatican Council I.",
+    "sourceLabel": "Diocese of La Crosse",
+    "sourceUrl": "https://diolc.org/communications/our-bishops-2/bishop-heiss/"
+  },
+  {
+    "year": 1870,
+    "title": "Norwegian and Danish Lutherans organize a conference",
+    "tradition": "Protestant Christianity",
+    "summary": "Immigrant congregations form a regional church body that later takes part in a wider Norwegian Lutheran union.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=378"
+  },
+  {
+    "year": 1870,
+    "title": "A Russian Orthodox diocese takes shape for Alaska and the Aleutians",
+    "tradition": "Orthodox Christianity",
+    "summary": "The church assigns Bishop John to a new jurisdiction in North America after the sale of Alaska to the United States.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/orthodox-christians-na/chapter-2"
+  },
+  {
+    "year": 1870,
+    "title": "Mount Vernon’s Black Methodists establish Wayman Chapel",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation becomes the first Black church in Knox County, Ohio, and establishes an independent local institution.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/17-42-wayman-chapel-ame-church/"
+  },
+  {
     "year": 1871,
     "title": "The Fisk Jubilee Singers begin their first tour",
     "tradition": "Christianity",
@@ -52134,6 +52454,70 @@
     "summary": "Jews in the New Jersey port form a congregation, creating an organized place for worship in a growing immigrant city.",
     "sourceLabel": "Hebrew Union College Library",
     "sourceUrl": "https://library.huc.edu/pdf/theses/Lelyveld_Arthur_J-CN-Rab-1934_rdf.pdf#page=69"
+  },
+  {
+    "year": 1871,
+    "title": "Mill Hill missionaries begin ministry with Black Catholics in Baltimore",
+    "tradition": "Catholicism",
+    "summary": "The priests come from England to serve African Americans after emancipation. Their American mission later becomes the Josephites.",
+    "sourceLabel": "The Josephites, Our History",
+    "sourceUrl": "https://josephites.org/our-history/"
+  },
+  {
+    "year": 1871,
+    "title": "Jewish men form a benevolent association in Vicksburg",
+    "tradition": "Judaism",
+    "summary": "The group serves the Mississippi city’s Jewish community and later becomes known as the B’nai B’rith Literary Association.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/mississippi-vicksburg-encyclopedia.html"
+  },
+  {
+    "year": 1871,
+    "title": "A Hebrew weekly begins publication in America",
+    "tradition": "Judaism",
+    "summary": "Hazofeh B’eretz Hahadashah adds a Hebrew-language weekly to a Jewish press otherwise publishing largely in other languages.",
+    "sourceLabel": "American Jewish Archives",
+    "sourceUrl": "https://www.americanjewisharchives.org/educational-resources/timeline/"
+  },
+  {
+    "year": 1871,
+    "title": "Salt Lake City dedicates an early Catholic church",
+    "tradition": "Catholicism",
+    "summary": "The Church of St. Mary Magdalene gives local Catholics a permanent place of worship in the heavily Latter-day Saint territory.",
+    "sourceLabel": "Diocese of Salt Lake City",
+    "sourceUrl": "https://www.dioslc.org/history"
+  },
+  {
+    "year": 1871,
+    "title": "Black Cumberland Presbyterians organize the Tennessee Synod",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The synod is the first to form from Black presbyteries set apart during Reconstruction. It later participates in a separate general assembly.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=576"
+  },
+  {
+    "year": 1871,
+    "title": "Women organize a benevolent society at Bethel Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Women of the Fairfield County congregation create an organized body for charitable work in their South Carolina community.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/20-19-bethel-church.html"
+  },
+  {
+    "year": 1871,
+    "title": "Construction begins on the St. George Temple",
+    "tradition": "Latter-day Saints",
+    "summary": "Work on the southern Utah temple begins before the Salt Lake Temple is complete, giving Latter-day Saints another building project for temple worship.",
+    "sourceLabel": "Church History in the Fulness of Times",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/manual/church-history-in-the-fulness-of-times/chapter-thirty-two?lang=eng"
+  },
+  {
+    "year": 1871,
+    "title": "Quaker agents confront a crisis in the federal Peace Policy",
+    "tradition": "Indigenous traditions",
+    "summary": "A conflict involving Kiowa men and an overland wagon train brings Quaker reservation administration into tension with Army authority and federal policy.",
+    "sourceLabel": "Religion and American Culture, The Peace Policy with American Indians",
+    "sourceUrl": "https://www.cambridge.org/core/journals/religion-and-american-culture/article/abs/if-a-war-it-may-be-called-the-peace-policy-with-american-indians/DAA3E2CEE2F369992350AF7AD3B6E275"
   },
   {
     "year": 1872,
@@ -52216,6 +52600,70 @@
     "sourceUrl": "https://www.govinfo.gov/app/details/USREPORTS-80/USREPORTS-80-434/context"
   },
   {
+    "year": 1872,
+    "title": "The Orthodox diocesan seat moves from Sitka to San Francisco",
+    "tradition": "Orthodox Christianity",
+    "summary": "The move puts the bishop’s headquarters in the continental United States while parishes in Alaska remain within his jurisdiction.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/150th-anniversary-diocese-san-francisco"
+  },
+  {
+    "year": 1872,
+    "title": "Jews in Hot Springs begin regular prayer services",
+    "tradition": "Judaism",
+    "summary": "Residents rent a room to worship together several years before formally organizing a congregation in the Arkansas resort town.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/arkansas-hot-springs-encyclopedia.html"
+  },
+  {
+    "year": 1872,
+    "title": "Ahawath Chesed consecrates a synagogue on Lexington Avenue",
+    "tradition": "Judaism",
+    "summary": "The congregation opens a synagogue at 55th Street under Rabbi Adolph Huebsch. The building later becomes Central Synagogue.",
+    "sourceLabel": "The Jewish Encyclopedia, New York",
+    "sourceUrl": "https://www.jewishencyclopedia.com/articles/11501-new-york"
+  },
+  {
+    "year": 1872,
+    "title": "Beaufort’s Grace Chapel AME congregation acquires a meetinghouse",
+    "tradition": "Protestant Christianity",
+    "summary": "The Black Methodist congregation gains a dedicated wooden building after the start of AME missionary work among local freedpeople during the war.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/07-76-grace-chapel-a-m-e-church.html"
+  },
+  {
+    "year": 1872,
+    "title": "Federal support expands Methodist schooling for Native children",
+    "tradition": "Indigenous traditions",
+    "summary": "Methodist churches receive the largest denominational share of federal funding for schools in their assigned mission fields, extending church involvement in federal assimilation policy.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1872,
+    "title": "The Mississippi Synod joins a Southern Lutheran body",
+    "tradition": "Protestant Christianity",
+    "summary": "The church union brings the Mississippi Synod into a regional organization begun by Southern Lutheran synods during the Civil War.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=356"
+  },
+  {
+    "year": 1872,
+    "title": "Episcopalians help found St. Mark’s Hospital in Salt Lake City",
+    "tradition": "Protestant Christianity",
+    "summary": "The hospital opens with support from Bishop Daniel Tuttle’s church and a subscription program serving local miners.",
+    "sourceLabel": "St. Mark’s Cathedral, History of the Diocese",
+    "sourceUrl": "https://www.stmarksdeansearch.org/"
+  },
+  {
+    "year": 1872,
+    "title": "Harmony Presbytery organizes Fair Hope Church",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The presbytery forms a new congregation in Darlington County, South Carolina, extending Presbyterian worship during Reconstruction.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/16-44-fair-hope-presbyterian-church.html"
+  },
+  {
     "year": 1873,
     "title": "Synagogues establish the Union of American Hebrew Congregations",
     "tradition": "Judaism",
@@ -52294,6 +52742,70 @@
     "summary": "A Hebrew Ladies’ Society takes shape two years after the port’s Adas Emuno congregation forms, expanding the community’s charitable work.",
     "sourceLabel": "Hebrew Union College Library",
     "sourceUrl": "https://library.huc.edu/pdf/theses/Lelyveld_Arthur_J-CN-Rab-1934_rdf.pdf#page=69"
+  },
+  {
+    "year": 1873,
+    "title": "Seventh-day Adventists form their California Conference",
+    "tradition": "Protestant Christianity",
+    "summary": "The organization connects the groups formed through Pacific Coast evangelism and gives them a regional church structure.",
+    "sourceLabel": "Encyclopedia of Seventh-day Adventists",
+    "sourceUrl": "https://encyclopedia.adventist.org/article?id=C92J"
+  },
+  {
+    "year": 1873,
+    "title": "Ministers establish the African American Methodist Episcopal Church",
+    "tradition": "Protestant Christianity",
+    "summary": "A group of ministers from other Methodist bodies organizes a distinct denomination in Baltimore.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=519"
+  },
+  {
+    "year": 1873,
+    "title": "Lawrence Scanlan begins Catholic ministry in Utah",
+    "tradition": "Catholicism",
+    "summary": "Scanlan arrives to serve a parish spread across mining and railroad settlements, beginning decades of work building Catholic institutions in the territory.",
+    "sourceLabel": "State of Utah, History to Go",
+    "sourceUrl": "https://historytogo.utah.gov/post/lawrence-scanlan/"
+  },
+  {
+    "year": 1873,
+    "title": "Woodville’s Hebrew association hires a teacher and religious leader",
+    "tradition": "Judaism",
+    "summary": "Emanuel Rosenfelder teaches both Jewish and non-Jewish pupils while supplying religious leadership to the Mississippi community.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/mississippi-woodville-encyclopedia.html"
+  },
+  {
+    "year": 1873,
+    "title": "Brownsville Jewish women organize a sisterhood",
+    "tradition": "Judaism",
+    "summary": "The women create a formal congregation-based association as the Tennessee community develops its worship and educational institutions.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/tennessee-brownsville-encyclopedia.html"
+  },
+  {
+    "year": 1873,
+    "title": "The Evangelical Association founds Union Biblical Institute",
+    "tradition": "Protestant Christianity",
+    "summary": "The institute trains ministers and later becomes part of the seminary tradition now represented by Garrett-Evangelical Theological Seminary.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1873,
+    "title": "United Brethren open their Dayton seminary to women",
+    "tradition": "Protestant Christianity",
+    "summary": "The theological school founded two years earlier becomes coeducational, extending access to training for religious work.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/40-57-fout-hall-bonebrake-theological-seminary-an-olmstead-brothers-design/"
+  },
+  {
+    "year": 1873,
+    "title": "Fire destroys a Chinese house of worship in Weaverville",
+    "tradition": "Other traditions",
+    "summary": "Chinese residents replace the lost temple with a new Taoist place of worship that opens the following year.",
+    "sourceLabel": "California Office of Historic Preservation",
+    "sourceUrl": "https://www.parks.ca.gov/ListedResources/Detail/709"
   },
   {
     "year": 1874,
