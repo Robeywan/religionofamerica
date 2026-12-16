@@ -136,6 +136,14 @@
     "sourceUrl": "https://museeprotestant.org/notice/le-cenacle-de-meaux-1521-1525/"
   },
   {
+    "year": 1521,
+    "title": "Henry VIII receives the title Defender of the Faith",
+    "tradition": "Catholicism",
+    "summary": "Leo X awards the title after the king’s defense of the sacraments. English sovereigns will later retain the title even after the development of a separate Church of England.",
+    "sourceLabel": "Royal Household, Guide to the Royal Library, Henry VIII’s treatise",
+    "sourceUrl": "https://www.royal.uk/sites/default/files/media/rlra_a_guide_to_collections2019_5.pdf#page=27"
+  },
+  {
     "year": 1522,
     "title": "Adrian VI delegates missionary authority to mendicant friars",
     "tradition": "Catholicism",
@@ -238,6 +246,46 @@
     "summary": "After leaving the Wartburg, Luther preached a series on how the community should carry out religious reform during disputes over worship.",
     "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
     "sourceUrl": "https://lutheranreformation.org/history/reformation-timeline/"
+  },
+  {
+    "year": 1522,
+    "title": "Cortés’s second letter brings a description of Tenochtitlan into print",
+    "tradition": "Indigenous traditions",
+    "summary": "The first Spanish edition presents European readers with the conqueror’s description of the city, its sacred precinct, and his claims about encounters with its priests.",
+    "sourceLabel": "E. D. Church collection, bibliography of early American works",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/A_catalogue_of_books_relating_to_the_discovery_and_early_history_of_North_and_South_America_forming_a_part_of_the_library_of_E._D._Church_%28IA_catalogueofbooks01churrich%29.pdf#page=127"
+  },
+  {
+    "year": 1522,
+    "title": "The printed Complutensian Polyglot Bible enters circulation",
+    "tradition": "Catholicism",
+    "summary": "The edition from Alcalá places original-language texts alongside Latin, expanding the scholarly tools available to Catholic and Protestant readers of scripture.",
+    "sourceLabel": "Library of Congress, Complutensian Polyglot Bible",
+    "sourceUrl": "https://www.loc.gov/exhibits/bibles/interactives/more/other9.html"
+  },
+  {
+    "year": 1522,
+    "title": "An expedition reports baptisms in the Nicoya region",
+    "tradition": "Indigenous traditions",
+    "summary": "Gil González Dávila’s expedition of 1522–23 records conversion ceremonies during its encounters with Indigenous communities on the Pacific coast of Central America.",
+    "sourceLabel": "Eco Católico, Historia Eclesiástica de Costa Rica",
+    "sourceUrl": "https://www.ecocatolico.org/formacion-y-espiritualidad/hacia-el-centenario/item/209-primera-vocacion-a-la-fe-de-los-gentiles-de-costa-rica-y-nicaragua-art-18"
+  },
+  {
+    "year": 1522,
+    "title": "Wittenberg’s council adopts a Reformation church ordinance",
+    "tradition": "Protestant Christianity",
+    "summary": "The January ordinance regulates worship and parish life in one of the early attempts by a civic government to put evangelical reform into practice.",
+    "sourceLabel": "Leucorea Foundation, University of Wittenberg",
+    "sourceUrl": "https://www.uni-wittenberg.de/newsticker/wittenberg-erlaesst-reformatorische-ordnung/"
+  },
+  {
+    "year": 1522,
+    "title": "Karlstadt publishes a call to remove images from churches",
+    "tradition": "Protestant Christianity",
+    "summary": "His intervention presses the Wittenberg council on religious images and becomes part of a debate that later divides other Protestant movements over sacred art.",
+    "sourceLabel": "Goshen College, study of Karlstadt and image reform",
+    "sourceUrl": "https://archive.goshen.edu/news/july-2001-moger/"
   },
   {
     "year": 1523,
@@ -360,6 +408,30 @@
     "sourceUrl": "https://museeprotestant.org/notice/le-cenacle-de-meaux-1521-1525/"
   },
   {
+    "year": 1523,
+    "title": "Cuba receives a specific order on tithes from brick and tile",
+    "tradition": "Catholicism",
+    "summary": "The governor and treasury officials are instructed to collect a tithe on building materials as in Hispaniola, making an existing rule more specific to Cuba.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 96",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=96"
+  },
+  {
+    "year": 1523,
+    "title": "Royal officers review tithes on New Spain’s cochineal",
+    "tradition": "Catholicism",
+    "summary": "A royal directive tells colonial officials to determine how to collect church tithes on the valuable dye and other products.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 96",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=96"
+  },
+  {
+    "year": 1523,
+    "title": "Adrian VI confirms Spanish patronage of churches in the Indies",
+    "tradition": "Catholicism",
+    "summary": "The papal document preserved in the Archivo General de Indias renews the framework that allows the Spanish Crown to present candidates and support overseas churches.",
+    "sourceLabel": "Portal de Archivos Españoles, papal document on royal patronage",
+    "sourceUrl": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/12653115"
+  },
+  {
     "year": 1524,
     "title": "Verrazzano records early European observations of coastal Native life",
     "tradition": "Indigenous traditions",
@@ -462,6 +534,46 @@
     "summary": "The chorale repertory put German hymns into use alongside reformed worship. Collections of Lutheran hymns eventually traveled with German-speaking migrants.",
     "sourceLabel": "Lutheran Church–Missouri Synod, Reformation Timeline",
     "sourceUrl": "https://www.lcms.org/resources/post/a-reformation-timeline"
+  },
+  {
+    "year": 1524,
+    "title": "A chaplain celebrates Mass at the founding of Santiago de Guatemala",
+    "tradition": "Catholicism",
+    "summary": "Juan Godínez conducts worship on the feast of Saint James, when the Spanish settlement that bears the saint’s name is organized.",
+    "sourceLabel": "Universidad de San Carlos de Guatemala, thesis on early religious history",
+    "sourceUrl": "https://biblioteca.usac.edu.gt/tesis/07/07_1428.pdf#page=25"
+  },
+  {
+    "year": 1524,
+    "title": "Erasmus publishes a defense of free choice in salvation",
+    "tradition": "Protestant Christianity",
+    "summary": "The book challenges a central claim of Lutheran reform and starts a printed dispute over divine grace and human will.",
+    "sourceLabel": "Theologia Reformata, primary documents of the Reformation",
+    "sourceUrl": "https://theologia-reformata.ch/en/bibliographie/index.html"
+  },
+  {
+    "year": 1524,
+    "title": "A printed map introduces European readers to Tenochtitlan’s sacred center",
+    "tradition": "Indigenous traditions",
+    "summary": "The Nuremberg edition of Cortés’s letter shows the island city with its temple precinct, helping shape early European images of Mexica religion.",
+    "sourceLabel": "Library of Congress, Latin edition of the second letter of Hernán Cortés",
+    "sourceUrl": "https://www.loc.gov/item/2021667098/"
+  },
+  {
+    "year": 1524,
+    "title": "Tlaxcalan leaders give Franciscan friars a place to worship",
+    "tradition": "Catholicism",
+    "summary": "The first Franciscan establishment uses part of the residence of an Indigenous ruler while the friars seek a permanent site.",
+    "sourceLabel": "Cámara de Diputados de México, documentary account of the Tlaxcala convent",
+    "sourceUrl": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2025/08/asun_4916190_20250806_1754493781.pdf#page=7"
+  },
+  {
+    "year": 1524,
+    "title": "Thomas Müntzer preaches on civil authority at Allstedt",
+    "tradition": "Protestant Christianity",
+    "summary": "His sermon to Saxon princes sets out a radical view of the duties of rulers and becomes a point of conflict within the German Reformation.",
+    "sourceLabel": "Müntzer-Gesellschaft, Thomas Müntzer’s life",
+    "sourceUrl": "https://www.thomasmuentzer.de/vita/en-thomas-muentzer/"
   },
   {
     "year": 1525,
@@ -592,6 +704,22 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bfigl.html"
   },
   {
+    "year": 1525,
+    "title": "Franciscans establish an early house at Atlihuetzia",
+    "tradition": "Catholicism",
+    "summary": "The comparative chronology dates the beginning of the devotion and mission site dedicated to the Conception of Mary in Tlaxcala.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
+  },
+  {
+    "year": 1525,
+    "title": "Swabian peasants publish the Twelve Articles",
+    "tradition": "Protestant Christianity",
+    "summary": "The widely circulated articles connect complaints about local churches and labor obligations to a view of Christian liberty, during the crisis of the early Reformation.",
+    "sourceLabel": "University of Oregon, Documents on the Peasants’ War",
+    "sourceUrl": "https://pages.uoregon.edu/dluebke/Reformations441/Bauernkrieg.html"
+  },
+  {
     "year": 1526,
     "title": "San Miguel de Gualdape",
     "tradition": "Christianity",
@@ -696,6 +824,46 @@
     "sourceUrl": "https://pages.uoregon.edu/dluebke/Reformations441/441ImperialChronology.html"
   },
   {
+    "year": 1526,
+    "title": "Tlaxcala’s Franciscans establish a second mission site",
+    "tradition": "Catholicism",
+    "summary": "The friars develop a more permanent base at San Francisco Cuitlixco after their early residence in rooms provided in Ocotelulco.",
+    "sourceLabel": "Cámara de Diputados de México, documentary account of the Tlaxcala convent",
+    "sourceUrl": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2025/08/asun_4916190_20250806_1754493781.pdf#page=7"
+  },
+  {
+    "year": 1526,
+    "title": "Franciscans arrive at Tzintzuntzan in Michoacán",
+    "tradition": "Catholicism",
+    "summary": "The arrival places Franciscan ministers in the political and religious center of the former Purépecha kingdom.",
+    "sourceLabel": "INAH, study of the Vocabulario trilingüe and early Franciscan houses",
+    "sourceUrl": "https://mediateca.inah.gob.mx/repositorio/islandora/object/libro%3A485/datastream/OBJ/view#page=55"
+  },
+  {
+    "year": 1526,
+    "title": "Hispaniola’s officials receive instructions on clergy and excise",
+    "tradition": "Religion and public records",
+    "summary": "The Crown limits which goods may be taxed when the owners belong to the clergy, clarifying exemptions in island finance.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 98",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=98"
+  },
+  {
+    "year": 1526,
+    "title": "Royal justices receive instructions on abuse of church sanctuary",
+    "tradition": "Religion and public records",
+    "summary": "The Crown tells church officials that secular officers may retrieve people seeking sanctuary after taking property belonging to others.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 97",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=97"
+  },
+  {
+    "year": 1526,
+    "title": "English bishops move to suppress Tyndale’s printed New Testament",
+    "tradition": "Protestant Christianity",
+    "summary": "Imported copies are condemned and burned, illustrating the contested place of an English vernacular Bible before later authorized translations.",
+    "sourceLabel": "Yale University Library, Reformation Bibles",
+    "sourceUrl": "https://guides.library.yale.edu/history_bible/reformation-bibles"
+  },
+  {
     "year": 1527,
     "title": "Narváez sails with Franciscan missionaries for Florida",
     "tradition": "Catholicism",
@@ -790,6 +958,54 @@
     "summary": "The Hessian institution trained students in a setting shaped by religious reform, an early example of territorial support for Protestant scholarship.",
     "sourceLabel": "Christian History Institute, Martin Luther’s Later Years",
     "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/martin-luther-later-years-timeline"
+  },
+  {
+    "year": 1527,
+    "title": "Cortés takes a dispute with a Dominican to the bishop of Osma",
+    "tradition": "Catholicism",
+    "summary": "The January letter both invokes the bishop’s authority over Tomás Ortiz and records the role of Franciscans in seeking to mediate the underlying political dispute.",
+    "sourceLabel": "Archivo de Indias Veracruz, letter from Cortés to the bishop of Osma",
+    "sourceUrl": "https://documentos.archivodeindiasveracruz.com/detalle/5678"
+  },
+  {
+    "year": 1527,
+    "title": "The Dominican convent of Santo Domingo takes shape in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "The foundation becomes a center for the order’s teaching, prayer, and administration after the first Dominicans arrive in New Spain.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
+  },
+  {
+    "year": 1527,
+    "title": "Garcés’s arrival changes the Franciscan arrangements at Tlaxcala",
+    "tradition": "Catholicism",
+    "summary": "The resident bishop’s arrival prompts the mendicants to adapt the relationship between their own worship and the new diocesan jurisdiction.",
+    "sourceLabel": "Universidad Autónoma del Estado de México, El urbanismo en los pueblos novohispanos",
+    "sourceUrl": "https://ri.uaemex.mx/repositorio/bitstream/handle/20.500.11799/68816/El%20urbanismo%20en%20los%20pueblos%20novohispanos.pdf?isAllowed=y&sequence=1#page=173"
+  },
+  {
+    "year": 1527,
+    "title": "Zürich executes Anabaptist Felix Manz",
+    "tradition": "Religious freedom",
+    "summary": "The death of one of the founders of the Swiss Brethren shows how civic authorities enforce religious conformity against reformers beyond the established Protestant movement.",
+    "sourceLabel": "Eastern Mennonite University, Felix Manz",
+    "sourceUrl": "https://emu.contentdm.oclc.org/digital/api/collection/p16154coll1/id/1161/download#page=1"
+  },
+  {
+    "year": 1527,
+    "title": "Bremen’s parishes come under Protestant ministers",
+    "tradition": "Protestant Christianity",
+    "summary": "The shift places city churches under pastors of the Reformation before later divisions between Lutheran and Reformed congregations.",
+    "sourceLabel": "Philip Schaff, History of the Christian Church, German Reformation",
+    "sourceUrl": "https://ccel.org/ccel/schaff/history/7_ch06.htm"
+  },
+  {
+    "year": 1527,
+    "title": "Erasmus revises his Greek and Latin New Testament",
+    "tradition": "Catholicism",
+    "summary": "The fourth edition incorporates readings from the Spanish Polyglot, part of the scholarly transmission of printed scripture used by translators across confessions.",
+    "sourceLabel": "Catholic Encyclopedia, Polyglot Bibles",
+    "sourceUrl": "https://www.newadvent.org/cathen/12222a.htm"
   },
   {
     "year": 1528,
@@ -904,6 +1120,38 @@
     "sourceUrl": "https://dhial.org/diccionario/index.php?title=TLAXCALTECAS"
   },
   {
+    "year": 1528,
+    "title": "Franciscans begin the Tepeapulco convent",
+    "tradition": "Catholicism",
+    "summary": "The early foundation extends the order’s work into the region between Texcoco and the Mezquital valley.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
+  },
+  {
+    "year": 1528,
+    "title": "Dominicans open a base at San Juan Bautista in Coyoacán",
+    "tradition": "Catholicism",
+    "summary": "The house becomes one of the order’s early institutions for ministry near the capital.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
+  },
+  {
+    "year": 1528,
+    "title": "The Crown gives religious superiors a role in the protection of Indigenous communities",
+    "tradition": "Religion and public records",
+    "summary": "A provision identifies Franciscan and other superiors as potential substitutes when the designated bishop is unable to act as protector in New Spain.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 102",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=102"
+  },
+  {
+    "year": 1528,
+    "title": "Bugenhagen helps organize Lutheran church life in Braunschweig",
+    "tradition": "Protestant Christianity",
+    "summary": "The church order illustrates how a city can use Reformation teaching to organize worship, education, and poor relief.",
+    "sourceLabel": "Philip Schaff, History of the Christian Church, German Reformation",
+    "sourceUrl": "https://ccel.org/ccel/schaff/history/7_ch06.htm"
+  },
+  {
     "year": 1529,
     "title": "Puerto Rico’s officials report the imprisonment of Blas de Villasante",
     "tradition": "Religion and public records",
@@ -990,6 +1238,62 @@
     "summary": "The short handbook taught the Ten Commandments, Creed, Lord’s Prayer, and sacraments. It became a standard text for family and parish instruction in Lutheran communities.",
     "sourceLabel": "Lutheran Church–Missouri Synod, Reformation Timeline",
     "sourceUrl": "https://www.lcms.org/resources/post/a-reformation-timeline"
+  },
+  {
+    "year": 1529,
+    "title": "Bernardino de Sahagún reaches New Spain",
+    "tradition": "Catholicism",
+    "summary": "The young Franciscan begins the career that leads him to work with Nahua scholars and preserve a detailed record of preconquest religious life.",
+    "sourceLabel": "INAH, study of the Vocabulario trilingüe and early Franciscan houses",
+    "sourceUrl": "https://mediateca.inah.gob.mx/repositorio/islandora/object/libro%3A485/datastream/OBJ/view#page=55"
+  },
+  {
+    "year": 1529,
+    "title": "San Pedro Tláhuac begins building a church at a ceremonial site",
+    "tradition": "Catholicism",
+    "summary": "The start of the church of Saint Peter marks a change in the religious use of the site after Spanish conquest.",
+    "sourceLabel": "Mexico City, historical timeline of the colonial period",
+    "sourceUrl": "https://mexicocity.cdmx.gob.mx/historical-timeline-of-mexico-city/new-spain-the-colonial-period/"
+  },
+  {
+    "year": 1529,
+    "title": "Franciscans have a small church and residence at Tlatelolco",
+    "tradition": "Catholicism",
+    "summary": "Several friars live in cells at a site that precedes the larger Santiago convent and the later Franciscan college.",
+    "sourceLabel": "National Security Archive, historic study of the Tlatelolco site",
+    "sourceUrl": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB201/Document13_final.pdf#page=15"
+  },
+  {
+    "year": 1529,
+    "title": "Dominicans begin their San Pablo house in Oaxaca",
+    "tradition": "Catholicism",
+    "summary": "The foundation forms one of the earliest institutional bases for Dominican work in the region later served by the bishopric of Antequera.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
+  },
+  {
+    "year": 1529,
+    "title": "Franciscans establish a mission at Tulancingo",
+    "tradition": "Catholicism",
+    "summary": "The founding extends the Franciscan network eastward from already established houses in central New Spain.",
+    "sourceLabel": "El Colegio de México, map of early Franciscan foundations",
+    "sourceUrl": "https://repositorio.colmex.mx/downloads/fb494864p?locale=es#page=139"
+  },
+  {
+    "year": 1529,
+    "title": "Basel officially adopts the Reformation",
+    "tradition": "Protestant Christianity",
+    "summary": "The city’s change places congregations under Reformed leadership and contributes to the rise of Basel as a center of Protestant printing and education.",
+    "sourceLabel": "Christian History Institute, Anabaptist and Reformation chronology",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/anabaptists-timeline/"
+  },
+  {
+    "year": 1529,
+    "title": "The Diet of Speyer orders penalties against Anabaptists",
+    "tradition": "Religious freedom",
+    "summary": "Imperial authorities target adults who accept another baptism, intensifying pressure on the religious communities from which several later migrant traditions emerge.",
+    "sourceLabel": "Philip Schaff, History of the Christian Church, Swiss Reformation",
+    "sourceUrl": "https://ccel.org/ccel/s/hcc8/cache/hcc8.pdf#page=96"
   },
   {
     "year": 1530,
@@ -1118,6 +1422,22 @@
     "summary": "The Dominican received his appointment on November 7. The diocesan register lists his death in 1534.",
     "sourceLabel": "Catholic-Hierarchy, Santiago de Cuba episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/brasa.html"
+  },
+  {
+    "year": 1530,
+    "title": "Franciscans establish the convent of the Assumption at Tochimilco",
+    "tradition": "Catholicism",
+    "summary": "The convent creates a mission center on the Puebla side of the Popocatépetl region.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
+  },
+  {
+    "year": 1530,
+    "title": "Dominican work takes root at Cuilápam",
+    "tradition": "Catholicism",
+    "summary": "The establishment at Cuilápam becomes a base for ministry serving Indigenous communities in the Valley of Oaxaca.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
   },
   {
     "year": 1531,
@@ -1256,6 +1576,14 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/btalaa.html"
   },
   {
+    "year": 1531,
+    "title": "Lutheran rulers form the Schmalkaldic League",
+    "tradition": "Protestant Christianity",
+    "summary": "The pact brings together territories prepared to defend the exercise of Lutheran religion after the Diet of Augsburg.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
+    "sourceUrl": "https://www.lcms.org/resources/post/a-reformation-timeline"
+  },
+  {
     "year": 1532,
     "title": "San Juan Dominicans begin the stone church later called San José",
     "tradition": "Catholicism",
@@ -1374,6 +1702,30 @@
     "summary": "The Submission of the Clergy limited the clergy's independent lawmaking, a step toward the system of English ecclesiastical government inherited by the colonies.",
     "sourceLabel": "Gerald Bray, Documents of the English Reformation, The Submission of the Clergy",
     "sourceUrl": "https://biblia.com/api/plugins/embeddedpreview?historybuttons=false&layout=minimal&navigationbox=false&resourceName=LLS%3A9780227906897&sharebutton=false"
+  },
+  {
+    "year": 1532,
+    "title": "The Spanish Inquisition imprisons María de Cazalla",
+    "tradition": "Religious freedom",
+    "summary": "The proceedings scrutinize a woman linked to the Alumbrado movement and debates over interior prayer, an episode of Spanish religious oversight in the generation establishing churches in the Indies.",
+    "sourceLabel": "Medieval Studies, Spanish National Research Council, converso women and religious identity",
+    "sourceUrl": "https://estudiosmedievales.revistas.csic.es/index.php/estudiosmedievales/article/download/420/429/427#page=8"
+  },
+  {
+    "year": 1532,
+    "title": "The Waldensian synod at Chanforan affiliates with the Reformation",
+    "tradition": "Religious freedom",
+    "summary": "The assembly marks a change in the Waldensians’ church organization and endorses providing a new Bible translation.",
+    "sourceLabel": "Musée protestant, The Waldensians",
+    "sourceUrl": "https://museeprotestant.org/en/notice/the-waldensians/"
+  },
+  {
+    "year": 1532,
+    "title": "A Dominican friar addresses Atahualpa at Cajamarca",
+    "tradition": "Interfaith",
+    "summary": "Accounts of Vicente de Valverde’s encounter with the Inca ruler describe a dispute over a Christian book. Their differing versions make the episode a record of how conquest brought incompatible religious and political claims together.",
+    "sourceLabel": "Lydia Fossa, Intermediación y colonización, study of colonial interpretation",
+    "sourceUrl": "https://www.academia.edu/117370924/Intermediacio_n_y_colonizacio_n_La_traduccio_n_en_el_siglo_XVI_Lydia_Fossa"
   },
   {
     "year": 1533,
@@ -1654,6 +2006,14 @@
     "summary": "Posters attacking the Catholic Mass appeared in France, setting off a crackdown on religious dissent among the communities from which the Huguenots emerged.",
     "sourceLabel": "Musée protestant, Rise of French Protestantism",
     "sourceUrl": "https://museeprotestant.org/notice/essor-du-protestantisme-1520-1562/"
+  },
+  {
+    "year": 1534,
+    "title": "Franciscans establish an enduring house at San José de Tula",
+    "tradition": "Catholicism",
+    "summary": "A new convent becomes a center of mission work along the network of towns northwest of the colonial capital.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
   },
   {
     "year": 1535,
@@ -2102,6 +2462,14 @@
     "summary": "Rogers combined Tyndale's translations with other English biblical material in an edition licensed by Henry VIII. It contributed to the English Bible tradition inherited by colonists.",
     "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
     "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
+    "year": 1537,
+    "title": "Mercedarians establish a foundation in Chiapas",
+    "tradition": "Catholicism",
+    "summary": "A house at present-day San Cristóbal de las Casas extends the Order of Mercy’s work into the region.",
+    "sourceLabel": "UNESCO nomination dossier, comparative chronology of early monasteries",
+    "sourceUrl": "https://whc.unesco.org/document/181054#page=156"
   },
   {
     "year": 1538,
@@ -2840,6 +3208,30 @@
     "sourceUrl": "https://www.biographi.ca/en/bio/la_rocque_de_roberval_jean_francois_de_1E.html"
   },
   {
+    "year": 1542,
+    "title": "The De Soto expedition reports its leader’s final preparations for death",
+    "tradition": "Catholicism",
+    "summary": "Accounts of the expedition record De Soto preparing for death after falling ill. His companions conceal his death and change the place of burial as they try to maintain their position among the people of the Mississippi valley.",
+    "sourceLabel": "Catholic Encyclopedia, Hernando de Soto",
+    "sourceUrl": "https://www.newadvent.org/cathen/04753a.htm"
+  },
+  {
+    "year": 1542,
+    "title": "Geneva issues a Reformed service book with metrical psalms",
+    "tradition": "Protestant Christianity",
+    "summary": "The Genevan edition of the Forme des prières sets out worship, sacraments, and marriage in French, providing forms that influence later French-speaking Reformed churches.",
+    "sourceLabel": "Archives d’État de Genève, Calvin and education",
+    "sourceUrl": "https://archives-etat-ge.ch/page_de_base/5-1541-1556-retour-de-calvin/"
+  },
+  {
+    "year": 1542,
+    "title": "A Geneva consistory hearing links catechism to admission to Communion",
+    "tradition": "Protestant Christianity",
+    "summary": "A December hearing tells Jehan de Carro to attend instruction before receiving Communion, showing how one early Reformed church enforced lay religious education.",
+    "sourceLabel": "Christian History Institute, Order in the Church",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/order-in-the-church"
+  },
+  {
     "year": 1543,
     "title": "Bastidas appeals for a permanent cathedral in San Juan",
     "tradition": "Catholicism",
@@ -3288,6 +3680,14 @@
     "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_Annotated_Book_of_Common_Prayer%3B_being_an_Historical%2C_Ritual_and_Theological_commentary_on_the_Devotional_System_of_the_Church_of_England_%28IA_dli.granth.73117%29.pdf#page=19"
   },
   {
+    "year": 1545,
+    "title": "A revised French Reformed psalter appears at Strasbourg",
+    "tradition": "Protestant Christianity",
+    "summary": "The enlarged Strasbourg edition carries service forms and psalm settings that helped shape congregational singing in Reformed churches.",
+    "sourceLabel": "Philip Schaff, History of the Christian Church, Swiss Reformation",
+    "sourceUrl": "https://www.ccel.org/ccel/schaff/hcc8.iv.xi.iii.html?scrBook=Ps&scrCh=25&scrV=0"
+  },
+  {
     "year": 1546,
     "title": "Mexico City becomes a metropolitan see",
     "tradition": "Catholicism",
@@ -3422,6 +3822,14 @@
     "summary": "The Protestant preacher's death became a formative event for John Knox and for the Scottish Reformation remembered by later Presbyterian settlers.",
     "sourceLabel": "Christian History Institute, John Knox Timeline",
     "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/john-knox-timeline"
+  },
+  {
+    "year": 1546,
+    "title": "Ciudad Real grants land for a Dominican convent",
+    "tradition": "Catholicism",
+    "summary": "The town council provides a site for the convent of Santo Domingo after Dominicans arrive in Chiapas, giving the order a permanent base in the provincial capital.",
+    "sourceLabel": "INAH, history of the temple of Santo Domingo in San Cristóbal de las Casas",
+    "sourceUrl": "https://www.inah.gob.mx/index.php/foto-del-dia/templo-de-santo-domingo-la-exuberancia-del-barroco-en-chiapas"
   },
   {
     "year": 1547,
@@ -4488,6 +4896,14 @@
     "sourceUrl": "https://grolierclub.omeka.net/exhibits/show/hispanic-society/hispanic-society-american"
   },
   {
+    "year": 1553,
+    "title": "The Crown recognizes Navarre clergy as eligible for Castilian benefices",
+    "tradition": "Catholicism",
+    "summary": "A royal order treats priests from Navarre as natives of Castile for church appointments, illustrating how the Crown used place of origin in administering ecclesiastical offices.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 164",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=164"
+  },
+  {
     "year": 1554,
     "title": "A friar survives the wreck of a Spanish fleet off Texas",
     "tradition": "Catholicism",
@@ -4616,6 +5032,22 @@
     "sourceUrl": "https://justus.anglican.org/resources/timeline/06reformation.html"
   },
   {
+    "year": 1554,
+    "title": "John Knox publishes A Faithful Admonition in exile",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed address to English Protestants calls on readers to preserve their religious convictions under Mary’s Catholic restoration.",
+    "sourceLabel": "Morgan Library & Museum, 1554 edition of A Faythfull Admonition",
+    "sourceUrl": "https://www.themorgan.org/printed-books/171090"
+  },
+  {
+    "year": 1554,
+    "title": "Calvin publishes his defense of Geneva’s judgment against Servetus",
+    "tradition": "Protestant Christianity",
+    "summary": "The book argues in favor of civil punishment for heresy. It puts the Genevan dispute over toleration before a readership beyond the city.",
+    "sourceLabel": "Philip Schaff, History of the Christian Church, Servetus and toleration",
+    "sourceUrl": "https://ccel.org/ccel/schaff/history/8_ch16.htm"
+  },
+  {
     "year": 1555,
     "title": "The First Provincial Council of Mexico sets mission and parish rules",
     "tradition": "Catholicism",
@@ -4742,6 +5174,22 @@
     "summary": "The Franciscan received his appointment on December 18. The diocesan register lists his death in 1569.",
     "sourceLabel": "Catholic-Hierarchy, Guadalajara episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bdeayala.html"
+  },
+  {
+    "year": 1555,
+    "title": "John Rogers becomes the first Protestant executed under Mary I",
+    "tradition": "Religious freedom",
+    "summary": "The editor of the Matthew Bible dies at Smithfield after questioning by church officials, an early case under the restored English heresy laws.",
+    "sourceLabel": "Essex Institute Historical Collections, John Rogers",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Essex_Institute_Historical_Collections_%28Historical_Collections_of_the_Essex_Institute%29_%28IA_essexinstitutehi74esse%29.pdf#page=103"
+  },
+  {
+    "year": 1555,
+    "title": "John Knox leaves Frankfurt after a dispute among English exiles",
+    "tradition": "Protestant Christianity",
+    "summary": "The city council orders Knox to depart during the congregation’s conflict over forms of worship. The dispute carries over into the liturgical choices of later English-speaking Reformed churches.",
+    "sourceLabel": "Religions, John Knox and the Formation of Diaspora Worship in Geneva",
+    "sourceUrl": "https://www.mdpi.com/2077-1444/17/6/628"
   },
   {
     "year": 1556,
@@ -4880,6 +5328,14 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bdcov.html"
   },
   {
+    "year": 1556,
+    "title": "Reginald Pole is consecrated as archbishop of Canterbury",
+    "tradition": "Catholicism",
+    "summary": "Pole’s episcopal consecration places one of the leaders of England’s return to Roman communion at the head of the English church.",
+    "sourceLabel": "Lambeth Palace Library, research guide to Reginald Pole",
+    "sourceUrl": "https://www.lambethpalacelibrary.info/wp-content/uploads/2022/04/Research-Guide-Reginald-Pole-1.pdf"
+  },
+  {
     "year": 1557,
     "title": "Philip II directs the viceroy to prepare a settlement expedition for Florida",
     "tradition": "Catholicism",
@@ -5016,6 +5472,14 @@
     "sourceUrl": "https://www.nls.uk/exhibitions/treasures/john-knox/"
   },
   {
+    "year": 1557,
+    "title": "William Whittingham publishes an English New Testament at Geneva",
+    "tradition": "Protestant Christianity",
+    "summary": "The exile edition precedes the complete Geneva Bible, which becomes widely used by English-speaking Protestants, including later colonists.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
     "year": 1558,
     "title": "Pedro de Feria writes about the planned Florida expedition",
     "tradition": "Catholicism",
@@ -5134,6 +5598,30 @@
     "summary": "Bugenhagen's church ordinances linked local worship, education, and poor relief. They helped organize the Lutheran churches carried abroad by later migrants.",
     "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
     "sourceUrl": "https://lutheranreformation.org/history/reformation-timeline/"
+  },
+  {
+    "year": 1558,
+    "title": "Inquisitors bring a case against Pedro de Cazalla at Valladolid",
+    "tradition": "Religious freedom",
+    "summary": "The surviving proceedings record the investigation of a priest associated with Castilian Protestant circles, part of the same culture of religious oversight that Spain extends across the Atlantic.",
+    "sourceLabel": "CaGeWeB, Procesos de protestantes españoles en el siglo XVI",
+    "sourceUrl": "https://www.cageweb.be/catalog/cgw01%3A000224079"
+  },
+  {
+    "year": 1558,
+    "title": "Knox publishes The First Blast of the Trumpet",
+    "tradition": "Protestant Christianity",
+    "summary": "The tract attacks female rule and applies arguments about religion and legitimate government to the Catholic queens then governing England and Scotland.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
+    "year": 1558,
+    "title": "Church and civil authorities review fees for Indigenous weddings and burials in Peru",
+    "tradition": "Catholicism",
+    "summary": "Royal instructions ask the Audiencia and archbishop at Lima to examine what priests collect for marriages and funerals, bringing parish fees under joint scrutiny.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 177",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=177"
   },
   {
     "year": 1559,
@@ -6040,6 +6528,22 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bvilb.html"
   },
   {
+    "year": 1564,
+    "title": "Theodore Beza succeeds Calvin in Geneva",
+    "tradition": "Protestant Christianity",
+    "summary": "Beza assumes a leading role in the Genevan Reformed church, which ministers and churches across Europe look to for theological training.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
+    "year": 1564,
+    "title": "Quito’s Audiencia receives instructions on monasteries and catechesis",
+    "tradition": "Catholicism",
+    "summary": "The Crown includes oversight of monastery construction and religious instruction for Indigenous residents in its instructions for the colonial court at Quito.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 210",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=210"
+  },
+  {
     "year": 1565,
     "title": "St. Augustine and the destruction of Fort Caroline",
     "tradition": "Christianity",
@@ -6624,6 +7128,14 @@
     "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/729/729_05_03_tepeyacac.pdf#page=4"
   },
   {
+    "year": 1568,
+    "title": "The Bishops’ Bible appears in print in England",
+    "tradition": "Protestant Christianity",
+    "summary": "The church-sponsored revision provides a Bible for public worship and later serves as the base text specified for the King James translators.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
     "year": 1569,
     "title": "Rogel sends a report from the mission at Orista",
     "tradition": "Catholicism",
@@ -6894,6 +7406,22 @@
     "summary": "Accounts of the epidemics of 1569 and 1570 describe local people holding the missionaries responsible, an important part of deteriorating relations on the Georgia coast.",
     "sourceLabel": "Digital Library of Georgia, Archaeology and Geology of the Georgia Coast",
     "sourceUrl": "https://dlg.usg.edu/record/dlg_ggpd_s-ga-bn200-pg3-bs1-bg8-bno-p-b20"
+  },
+  {
+    "year": 1570,
+    "title": "The Edict of Saint-Germain grants Huguenots limited worship rights",
+    "tradition": "Religious freedom",
+    "summary": "The settlement makes some public worship possible and gives French Protestants four fortified towns, part of the legal history behind later Huguenot migration.",
+    "sourceLabel": "Musée protestant, history of Protestant places of refuge",
+    "sourceUrl": "https://museeprotestant.org/notice/les-places-de-surete-protestantes-2/"
+  },
+  {
+    "year": 1570,
+    "title": "Pius V creates the diocese of Tucumán",
+    "tradition": "Catholicism",
+    "summary": "The new diocese places churches in the region of Santiago del Estero under a local bishop in the ecclesiastical province of Lima.",
+    "sourceLabel": "Academia Nacional de la Historia de Argentina, history of the diocese of Tucumán",
+    "sourceUrl": "https://repositorio.anh.org.ar/bitstream/anh/405/1/BaANH49275%20Investigaciones%20y%20ensayos%2010%20-%20Academia%20Nacional%20de%20la%20Historia.pdf#page=118"
   },
   {
     "year": 1571,
@@ -7920,6 +8448,14 @@
     "sourceUrl": "https://www.loc.gov/item/80513766/"
   },
   {
+    "year": 1577,
+    "title": "Mexico’s Holy Office announces a limit on confessors’ authority over heresy",
+    "tradition": "Catholicism",
+    "summary": "The tribunal publishes Gregory XIII’s instruction reserving absolution for heresy outside the ordinary powers of confessors.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 12",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/5.pdf#page=12"
+  },
+  {
     "year": 1578,
     "title": "Salamanca reports that Puerto Rico’s priests are island-born",
     "tradition": "Catholicism",
@@ -8208,6 +8744,14 @@
     "sourceUrl": "https://bibliotecamexico-fondoreservado.cultura.gob.mx/wp-content/uploads/2025/05/MX-SC-DGB-BM-IBER-13024_2.pdf#page=120"
   },
   {
+    "year": 1579,
+    "title": "Rome attaches the new diocese of Manila to Mexico’s church province",
+    "tradition": "Catholicism",
+    "summary": "Gregory XIII places Manila under the archbishop of Mexico, documenting how New Spain’s church administration reached across the Pacific.",
+    "sourceLabel": "Archdiocese of Manila, diocesan history",
+    "sourceUrl": "https://rcam.org.ph/history/"
+  },
+  {
     "year": 1580,
     "title": "Salamanca makes a pastoral visit to Cumaná",
     "tradition": "Catholicism",
@@ -8342,6 +8886,14 @@
     "summary": "Alfonso López de Avila received his appointment on March 14. He was later appointed archbishop of Santafé en Nueva Granada in 1591.",
     "sourceLabel": "Catholic-Hierarchy, Santo Domingo episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bloda.html"
+  },
+  {
+    "year": 1580,
+    "title": "Robert Browne takes his Separatist work to Norwich",
+    "tradition": "Protestant Christianity",
+    "summary": "Browne joins Robert Harrison in Norwich around this year. Their movement gives English congregations a model for separating from the established church and ordering their own worship.",
+    "sourceLabel": "Schaff–Herzog Encyclopedia of Religious Knowledge, Robert Browne",
+    "sourceUrl": "https://ccel.org/ccel/schaff/encyc/encyc02/htm/iv.v.ccclxxvi.htm"
   },
   {
     "year": 1581,
@@ -8760,6 +9312,22 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bdled.html"
   },
   {
+    "year": 1583,
+    "title": "Jesuits report a new charitable confraternity for prisoners in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "An annual letter describes local men organizing a confraternity of mercy to assist people in jail through an undertaking supported by the order.",
+    "sourceLabel": "Monumenta Mexicana, vol. II, edited by Félix Zubillaga, PDF p. 219",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento888/MonMexII.pdf#page=219"
+  },
+  {
+    "year": 1583,
+    "title": "Quiroga announces a new index of prohibited books",
+    "tradition": "Catholicism",
+    "summary": "The inquisitor general’s May edict issues rules on publishing, possessing, and reading books in the index. Mexico’s own tribunal later implements the rule locally.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 8",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/13.pdf#page=8"
+  },
+  {
     "year": 1584,
     "title": "A Dominican vicar describes San Juan and its church institutions",
     "tradition": "Catholicism",
@@ -8888,6 +9456,22 @@
     "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/252/252_06b_apendices.pdf#page=19"
   },
   {
+    "year": 1584,
+    "title": "The Jesuit college in Mexico City reports a Corpus Christi drama",
+    "tradition": "Catholicism",
+    "summary": "A provincial letter describes a play for the feast, showing how drama became part of the college’s public religious life.",
+    "sourceLabel": "Monumenta Mexicana, vol. II, edited by Félix Zubillaga, PDF p. 422",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento888/MonMexII.pdf#page=422"
+  },
+  {
+    "year": 1584,
+    "title": "A Jesuit in Puebla asks to work among Indigenous communities",
+    "tradition": "Catholicism",
+    "summary": "A letter preserved alongside the Puebla annual report requests permission to learn local languages and serve communities the writer says need more attention.",
+    "sourceLabel": "Monumenta Mexicana, vol. II, edited by Félix Zubillaga, PDF p. 495",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento888/MonMexII.pdf#page=495"
+  },
+  {
     "year": 1585,
     "title": "Thomas Harriot visits Algonquian-speaking communities near Roanoke",
     "tradition": "Indigenous traditions",
@@ -9000,6 +9584,38 @@
     "sourceUrl": "https://www.iisue.unam.mx/publicaciones/descargas/educacion-y-prebenda-investigaciones-sobre-la-formacion-y-las-carreras-del-alto-clero-novohispano.pdf#page=154"
   },
   {
+    "year": 1585,
+    "title": "Veracruz Jesuits report ministry at San Juan de Ulúa",
+    "tradition": "Catholicism",
+    "summary": "An annual report describes one priest working from the island at the harbor and records catechism teaching as part of the wider Veracruz mission.",
+    "sourceLabel": "Monumenta Mexicana, vol. II, edited by Félix Zubillaga, PDF p. 540",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento888/MonMexII.pdf#page=540"
+  },
+  {
+    "year": 1585,
+    "title": "Tepotzotlán’s Indigenous college sets out its rules",
+    "tradition": "Catholicism",
+    "summary": "The surviving rules describe whom the college can admit and set expectations for language, religious instruction, and conduct.",
+    "sourceLabel": "Monumenta Mexicana, vol. II, edited by Félix Zubillaga, PDF p. 746",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento888/MonMexII.pdf#page=746"
+  },
+  {
+    "year": 1585,
+    "title": "New Spain’s Jesuits record church burials granted to benefactors",
+    "tradition": "Catholicism",
+    "summary": "A register names donors given permission to be buried in Jesuit churches, tying burial privileges to the financing of houses in Mexico City and Puebla.",
+    "sourceLabel": "Monumenta Mexicana, vol. II, edited by Félix Zubillaga, PDF p. 749",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento888/MonMexII.pdf#page=749"
+  },
+  {
+    "year": 1585,
+    "title": "The Jesuit provincial congregation reviews the government of its boarding colleges",
+    "tradition": "Catholicism",
+    "summary": "The assembly’s paperwork lists four colleges for secular students and weighs whether Jesuits should administer them directly.",
+    "sourceLabel": "Monumenta Mexicana, vol. II, edited by Félix Zubillaga, PDF p. 750",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento888/MonMexII.pdf#page=750"
+  },
+  {
     "year": 1586,
     "title": "Drake’s fleet destroys the Spanish settlement at St. Augustine",
     "tradition": "Catholicism",
@@ -9094,6 +9710,62 @@
     "summary": "The new Guadalajara work began the sequence of foundations there that eventually produced the Colegio de Santo Tomás.",
     "sourceLabel": "El modelo educativo de la Compañía de Jesús, PDF p. 49",
     "sourceUrl": "https://pedagogiaignaciana.com/biblioteca-digital/biblioteca-general?catid=8&filename=Varios+2013+Modelo+Educativo+SJ+Colonia+en+Mxico.pdf&id=829%3Ael-modelo-educativo-de-la-compania-de-jesus-durante-la-colonia-en-mexico&view=file#page=49"
+  },
+  {
+    "year": 1586,
+    "title": "Discalced Carmelites take possession of San Sebastián in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin records the friars arriving in procession from Santo Domingo and taking up residence at the church of San Sebastián.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 4",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=4"
+  },
+  {
+    "year": 1586,
+    "title": "Pátzcuaro reports four Jesuit priests who speak Purépecha",
+    "tradition": "Catholicism",
+    "summary": "The annual letter names Gonzalo de Tapia among the missionaries and explains that a lack of fluent priests still limits service in Michoacán.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 132",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=132"
+  },
+  {
+    "year": 1586,
+    "title": "Mexico City’s Jesuit college expands preparation for Nahuatl ministry",
+    "tradition": "Catholicism",
+    "summary": "The provincial reports progress in a Nahuatl class and describes assigning two priests to serve Nahuatl-speaking residents of the city.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 160",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=160"
+  },
+  {
+    "year": 1586,
+    "title": "A Jesuit report records a language barrier at an Orizaba sugar estate",
+    "tradition": "Catholicism",
+    "summary": "The missionaries describe preaching to workers. They record Indigenous residents asking for confession in a language the visiting priests could not use.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 172",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=172"
+  },
+  {
+    "year": 1586,
+    "title": "The Mexican Jesuit province weighs permanent houses against itinerant missions",
+    "tradition": "Catholicism",
+    "summary": "The provincial explains to Rome that increasing the number of resident houses would divert scarce priests from journeys to outlying communities.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 155",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=155"
+  },
+  {
+    "year": 1586,
+    "title": "Mexico City Jesuits report separate Sunday catechism groups",
+    "tradition": "Catholicism",
+    "summary": "The report lists classes for Spanish children, African-descended residents, and Indigenous people, reflecting the social divisions carried into public instruction.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 158",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=158"
+  },
+  {
+    "year": 1586,
+    "title": "Chinese religious learners from Manila receive instruction in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "The provincial’s letter describes the men seeking a place to study Christianity, the archbishop placing them with the Jesuits, and their preparation for baptism.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 174",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=174"
   },
   {
     "year": 1587,
@@ -9216,6 +9888,30 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bdang.html"
   },
   {
+    "year": 1587,
+    "title": "Covarrubias formalizes his endowment of the Jesuit college at Puebla",
+    "tradition": "Catholicism",
+    "summary": "The April deed settles obligations to the founder and calls for a solemn Mass on the feast of Mary Magdalene.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 290",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=290"
+  },
+  {
+    "year": 1587,
+    "title": "Guadalajara’s cathedral chapter helps finance a Jesuit college",
+    "tradition": "Catholicism",
+    "summary": "The bishop and chapter commit ten thousand pesos toward the college and set terms for supporting its teaching and preparation for sacred orders.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 303",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=303"
+  },
+  {
+    "year": 1587,
+    "title": "Rome clarifies who represents the Mexican Jesuits in Seville",
+    "tradition": "Catholicism",
+    "summary": "Claudio Acquaviva says the agent based in Seville should defer to a procurator chosen and sent by the Mexican province on matters concerning that province.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 352",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=352"
+  },
+  {
     "year": 1588,
     "title": "Franciscan Nicolás de Ramos becomes bishop of San Juan",
     "tradition": "Catholicism",
@@ -9326,6 +10022,38 @@
     "summary": "The Observant Franciscan received his appointment on June 13. The diocesan register lists his death in 1602.",
     "sourceLabel": "Catholic-Hierarchy, Yucatán episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bizquj.html"
+  },
+  {
+    "year": 1588,
+    "title": "Juan de Tovar asks the Jesuits to give more attention to Indigenous ministry",
+    "tradition": "Catholicism",
+    "summary": "The Tepotzotlán memorial argues that service among Indigenous people has been undervalued and presses his order to improve the work.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 407",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=407"
+  },
+  {
+    "year": 1588,
+    "title": "A Jesuit annual report records a team assigned to Nueva Galicia",
+    "tradition": "Catholicism",
+    "summary": "The provincial report counts six members sent into the region and places that deployment in the context of staffing the houses from Michoacán to Manila.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 385",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=385"
+  },
+  {
+    "year": 1588,
+    "title": "William Morgan’s complete Welsh Bible appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "The translation gives Welsh-speaking worshippers a complete Bible in their own language, a resource that also serves Welsh-speaking religious communities overseas.",
+    "sourceLabel": "National Library of Wales, the 1588 Welsh Bible",
+    "sourceUrl": "https://www.library.wales/discover-learn/digital-exhibitions/printed-material/1588-welsh-bible"
+  },
+  {
+    "year": 1588,
+    "title": "Jesuits report a chapel serving Black worshippers in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "The annual letter treats the chapel as part of the Mexican college’s ministry to city residents, alongside the college’s teaching and charitable work.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 384",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=384"
   },
   {
     "year": 1589,
@@ -9456,6 +10184,30 @@
     "sourceUrl": "https://museeprotestant.org/en/notice/henri-iv-1553-1610/"
   },
   {
+    "year": 1589,
+    "title": "San Juan and Santa María are assigned to the Franciscans in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin dates the transfer to November and records the names of the order’s superiors when the two churches came under its authority.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 5",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=5"
+  },
+  {
+    "year": 1589,
+    "title": "A Jesuit annual letter describes lay religious work at San Gregorio",
+    "tradition": "Catholicism",
+    "summary": "The letter records the activity of men associated with the congregation at San Gregorio, offering a view of Catholic practice organized by its members.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 429",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=429"
+  },
+  {
+    "year": 1589,
+    "title": "Acquaviva responds to Juan de Tovar’s proposals on Indigenous ministry",
+    "tradition": "Catholicism",
+    "summary": "Writing from Rome, the superior acknowledges the account brought from Mexico and encourages Tovar to continue the work.",
+    "sourceLabel": "Monumenta Mexicana, vol. III, edited by Félix Zubillaga, PDF p. 450",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento889/MonMexIII.pdf#page=450"
+  },
+  {
     "year": 1590,
     "title": "De Bry publishes the illustrated edition of Harriot’s Roanoke account",
     "tradition": "Indigenous traditions",
@@ -9574,6 +10326,30 @@
     "summary": "A Protestant king’s victory over the League strengthens his claim to the French throne amid a dispute over whether a Protestant can rule France.",
     "sourceLabel": "Encyclopaedia Britannica, Battle of Ivry",
     "sourceUrl": "https://www.britannica.com/event/Battle-of-Ivry"
+  },
+  {
+    "year": 1590,
+    "title": "Mexico City blesses the foundations of a new San Francisco church",
+    "tradition": "Catholicism",
+    "summary": "Viceroy Luis de Velasco attends the blessing as work starts on the replacement building serving the Franciscan convent.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 5",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=5"
+  },
+  {
+    "year": 1590,
+    "title": "Tlatelolco leaders attend Bernardino de Sahagún’s funeral",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin records leaders from Tlatelolco attending the burial of the Franciscan whose collaborators had compiled a major account of Nahua religion and society.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 5",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=5"
+  },
+  {
+    "year": 1590,
+    "title": "Mexico Cathedral receives the body of canon Juan Gonzalo",
+    "tradition": "Catholicism",
+    "summary": "The diary records that Gonzalo had spent time at the church of the Visitation in Ahuehuetlan before his death, and that his remains were placed in the cathedral.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 5",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=5"
   },
   {
     "year": 1591,
@@ -9710,6 +10486,14 @@
     "summary": "The Augustinian received his appointment in 1591.",
     "sourceLabel": "Catholic-Hierarchy, Guadalajara episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bsuarezde.html"
+  },
+  {
+    "year": 1591,
+    "title": "Xoloco holds its first Eucharistic procession at San Antonio Abad",
+    "tradition": "Catholicism",
+    "summary": "A local chaplain and patron petition the archbishop’s deputy to hold the procession, an example of parishioners and clergy securing permission for a public devotion.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 6",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=6"
   },
   {
     "year": 1592,
@@ -10128,6 +10912,22 @@
     "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
   },
   {
+    "year": 1594,
+    "title": "Veracruz officials are required to turn over Inquisition correspondence",
+    "tradition": "Catholicism",
+    "summary": "Bartolomé Lobo Guerrero directs royal officers at the port to deliver the tribunal’s dispatches to its local commissioner, Diego de Bobadilla.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 7",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/17.pdf#page=7"
+  },
+  {
+    "year": 1594,
+    "title": "Conceptionist nuns move into the new Encarnación convent",
+    "tradition": "Catholicism",
+    "summary": "The diary records the women moving from La Concepción to a new house adjoining Jesuit property in Mexico City.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 10",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=10"
+  },
+  {
     "year": 1595,
     "title": "Francisco Pareja arrives to work among Florida’s Timucua speakers",
     "tradition": "Catholicism",
@@ -10264,6 +11064,14 @@
     "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=362"
   },
   {
+    "year": 1595,
+    "title": "A year-end procession asks for relief from an epidemic in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin describes Indigenous and Spanish participants walking from San Sebastián to the district of San Lázaro to ask for the epidemic to abate.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 13",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=13"
+  },
+  {
     "year": 1596,
     "title": "Marrón reports on new Franciscan missionaries and their assignments",
     "tradition": "Catholicism",
@@ -10374,6 +11182,38 @@
     "summary": "A printed prayer prescribes common worship for the success of Elizabeth I’s forces and navy, illustrating the established church’s place in national mobilization.",
     "sourceLabel": "British Library, Additional MS 38139",
     "sourceUrl": "https://searcharchives.bl.uk/catalog/040-002057353"
+  },
+  {
+    "year": 1596,
+    "title": "San José adds a bell tower topped by a cross",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin dates the completion of the tower for the Franciscan chapel that served Indigenous worshippers beside San Francisco in Mexico City.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 13",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=13"
+  },
+  {
+    "year": 1596,
+    "title": "A new confraternity organizes at San José chapel",
+    "tradition": "Catholicism",
+    "summary": "The diary records papal permission arriving from Rome and a Holy Week procession associated with the new confraternity in Mexico City.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 13",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=13"
+  },
+  {
+    "year": 1596,
+    "title": "The hermit Gregorio López dies and is buried at Santa Fe",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin includes a Spanish notice recording the death of the longtime religious recluse and his burial near the church’s main altar.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 14",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=14"
+  },
+  {
+    "year": 1596,
+    "title": "Mexico City churches hold processions for Spaniards lost at sea",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin describes prayers at the cathedral and religious houses on Saint Michael’s Day, reflecting how maritime conflict entered public worship.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 14",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=14"
   },
   {
     "year": 1597,
@@ -10504,6 +11344,22 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bdlpl.html"
   },
   {
+    "year": 1597,
+    "title": "Mexico City holds a procession in honor of Saint Hyacinth",
+    "tradition": "Catholicism",
+    "summary": "An image of the Dominican saint is carried from the cathedral to Santo Domingo in a procession Chimalpahin records as the first of its kind there.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 15",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=15"
+  },
+  {
+    "year": 1597,
+    "title": "Our Lady of Remedies is brought from Totoltepec to Mexico Cathedral",
+    "tradition": "Catholicism",
+    "summary": "People carry candles out to meet the image, which the diary records as staying for ten days in the city.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 15",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=15"
+  },
+  {
     "year": 1598,
     "title": "Franciscan missions and Spanish New Mexico",
     "tradition": "Christianity",
@@ -10630,6 +11486,22 @@
     "summary": "Alfonso de la Mota y Escobar received his appointment on March 11. He was later appointed bishop of Tlaxcala in 1607.",
     "sourceLabel": "Catholic-Hierarchy, Guadalajara episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bdelamota.html"
+  },
+  {
+    "year": 1598,
+    "title": "Mexico City congregations dispute priority in Good Friday processions",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin records complaints among residents of San Juan Moyotlan, San Pablo, and San Sebastián, and says San Sebastián receives permission to continue its annual procession.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 16",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=16"
+  },
+  {
+    "year": 1598,
+    "title": "Relics of Franciscans killed in Japan reach Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Friars gather at San Diego and images at San José chapel depict the deaths, reflecting the place of the Pacific mission in public devotion in New Spain.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 16",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/1506/files/2023_000_01_011l_shinohara.pdf#page=16"
   },
   {
     "year": 1599,
@@ -11504,6 +12376,14 @@
     "sourceUrl": "https://www.cervantesvirtual.com/obra/grandeza-mexicana--0/"
   },
   {
+    "year": 1604,
+    "title": "Indigenous and Spanish confraternities unite in a Mexico City flood procession",
+    "tradition": "Catholicism",
+    "summary": "The two groups gather at separate churches and join in the street, then proceed together past convents and to the cathedral.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 7",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/2000055/files/07%E3%83%81%E3%83%9E%E3%83%AB%E3%83%91%E3%82%A4%E3%83%B3%E3%80%8E%E6%97%A5%E8%A8%98%E3%80%8F%E3%81%AE%E8%A9%A6%E8%A8%B3%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%92%EF%BC%9A1600%20%EF%BD%9E%201607%20%E5%B9%B4%EF%BC%89_%E7%AF%A0%E5%8E%9F%E6%84%9B%E4%BA%BA%E6%B0%8F.pdf#page=7"
+  },
+  {
     "year": 1605,
     "title": "Weymouth’s expedition erects a cross on the Maine coast",
     "tradition": "Protestant Christianity",
@@ -11640,6 +12520,14 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bduranl.html"
   },
   {
+    "year": 1605,
+    "title": "Mexico City churches ring their bells on news of the birth of Philip’s heir",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin describes the bells and public festivities marking the arrival of news from Spain, as local religious institutions take part in a dynastic celebration.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 8",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/2000055/files/07%E3%83%81%E3%83%9E%E3%83%AB%E3%83%91%E3%82%A4%E3%83%B3%E3%80%8E%E6%97%A5%E8%A8%98%E3%80%8F%E3%81%AE%E8%A9%A6%E8%A8%B3%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%92%EF%BC%9A1600%20%EF%BD%9E%201607%20%E5%B9%B4%EF%BC%89_%E7%AF%A0%E5%8E%9F%E6%84%9B%E4%BA%BA%E6%B0%8F.pdf#page=8"
+  },
+  {
     "year": 1606,
     "title": "Virginia’s first charter names conversion as a colonial goal",
     "tradition": "Religion and public records",
@@ -11750,6 +12638,38 @@
     "summary": "The Dominican received his appointment on September 25.",
     "sourceLabel": "Catholic-Hierarchy, Santo Domingo episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bvace.html"
+  },
+  {
+    "year": 1606,
+    "title": "The Holy Office sentences a man accused of performing priestly duties without ordination",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin records the February execution and says the man had conducted baptisms, marriages, and other rites in communities served by secular priests.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 9",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/2000055/files/07%E3%83%81%E3%83%9E%E3%83%AB%E3%83%91%E3%82%A4%E3%83%B3%E3%80%8E%E6%97%A5%E8%A8%98%E3%80%8F%E3%81%AE%E8%A9%A6%E8%A8%B3%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%92%EF%BC%9A1600%20%EF%BD%9E%201607%20%E5%B9%B4%EF%BC%89_%E7%AF%A0%E5%8E%9F%E6%84%9B%E4%BA%BA%E6%B0%8F.pdf#page=9"
+  },
+  {
+    "year": 1606,
+    "title": "The confraternity of the Blood of Christ holds its first Holy Thursday procession",
+    "tradition": "Catholicism",
+    "summary": "The women’s church of Santa Catalina is associated with a new public procession in the Holy Week observances Chimalpahin records.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 10",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/2000055/files/07%E3%83%81%E3%83%9E%E3%83%AB%E3%83%91%E3%82%A4%E3%83%B3%E3%80%8E%E6%97%A5%E8%A8%98%E3%80%8F%E3%81%AE%E8%A9%A6%E8%A8%B3%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%92%EF%BC%9A1600%20%EF%BD%9E%201607%20%E5%B9%B4%EF%BC%89_%E7%AF%A0%E5%8E%9F%E6%84%9B%E4%BA%BA%E6%B0%8F.pdf#page=10"
+  },
+  {
+    "year": 1606,
+    "title": "Floodwater enters the churches at Cuitláhuac and Míxquic",
+    "tradition": "Catholicism",
+    "summary": "The diary records damage to the churches during an effort to relieve flooding near Mexico City, documenting the disruption outside the capital.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 10",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/2000055/files/07%E3%83%81%E3%83%9E%E3%83%AB%E3%83%91%E3%82%A4%E3%83%B3%E3%80%8E%E6%97%A5%E8%A8%98%E3%80%8F%E3%81%AE%E8%A9%A6%E8%A8%B3%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%92%EF%BC%9A1600%20%EF%BD%9E%201607%20%E5%B9%B4%EF%BC%89_%E7%AF%A0%E5%8E%9F%E6%84%9B%E4%BA%BA%E6%B0%8F.pdf#page=10"
+  },
+  {
+    "year": 1606,
+    "title": "Diego Romano dies after a long episcopate in Tlaxcala",
+    "tradition": "Catholicism",
+    "summary": "Chimalpahin records the May death of the bishop whose diocese included Puebla and whose tenure stretched back to the 1570s.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 10",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/2000055/files/07%E3%83%81%E3%83%9E%E3%83%AB%E3%83%91%E3%82%A4%E3%83%B3%E3%80%8E%E6%97%A5%E8%A8%98%E3%80%8F%E3%81%AE%E8%A9%A6%E8%A8%B3%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%92%EF%BC%9A1600%20%EF%BD%9E%201607%20%E5%B9%B4%EF%BC%89_%E7%AF%A0%E5%8E%9F%E6%84%9B%E4%BA%BA%E6%B0%8F.pdf#page=10"
   },
   {
     "year": 1607,
@@ -11886,6 +12806,14 @@
     "summary": "The Benedictine received his appointment on March 19. His resignation is recorded in 1617.",
     "sourceLabel": "Catholic-Hierarchy, Guadalajara episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bdeovalle.html"
+  },
+  {
+    "year": 1607,
+    "title": "Santo Domingo resumes Mass inside the church after the flood",
+    "tradition": "Catholicism",
+    "summary": "The Mexico City Dominicans repair their church after weeks of high water, returning worship to the sanctuary on Saint Matthew’s Day.",
+    "sourceLabel": "Domingo Chimalpahin, Diary, scholarly translation, Setsunan University, PDF p. 14",
+    "sourceUrl": "https://setsunan.repo.nii.ac.jp/record/2000055/files/07%E3%83%81%E3%83%9E%E3%83%AB%E3%83%91%E3%82%A4%E3%83%B3%E3%80%8E%E6%97%A5%E8%A8%98%E3%80%8F%E3%81%AE%E8%A9%A6%E8%A8%B3%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%92%EF%BC%9A1600%20%EF%BD%9E%201607%20%E5%B9%B4%EF%BC%89_%E7%AF%A0%E5%8E%9F%E6%84%9B%E4%BA%BA%E6%B0%8F.pdf#page=14"
   },
   {
     "year": 1608,
@@ -12712,6 +13640,14 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bzapatay.html"
   },
   {
+    "year": 1613,
+    "title": "Mexico’s Holy Office circulates instructions on prohibited books",
+    "tradition": "Catholicism",
+    "summary": "The tribunal issues an October edict explaining how readers and officials are to handle books subject to censorship.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 33",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/13.pdf#page=33"
+  },
+  {
     "year": 1614,
     "title": "Pedro de Peralta secures release after his dispute with Ordóñez",
     "tradition": "Religion and public records",
@@ -12952,6 +13888,14 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bvalp.html"
   },
   {
+    "year": 1615,
+    "title": "An edict applies the 1613 expurgatory index in New Spain",
+    "tradition": "Catholicism",
+    "summary": "The July order names the earlier index as the basis for restrictions, making the continuing enforcement of book censorship visible in local records.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 34",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/13.pdf#page=34"
+  },
+  {
     "year": 1616,
     "title": "Pocahontas travels to England as Rebecca Rolfe",
     "tradition": "Indigenous traditions",
@@ -13062,6 +14006,14 @@
     "summary": "A Powhatan religious specialist travels with the group that includes Pocahontas. His observations of England provide an Indigenous counterpart to English accounts of Virginia.",
     "sourceLabel": "Encyclopedia Virginia, Pocahontas",
     "sourceUrl": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/"
+  },
+  {
+    "year": 1616,
+    "title": "The Holy Office issues an edict against judicial astrology",
+    "tradition": "Catholicism",
+    "summary": "The order condemns predictions based on the stars and related practices treated by the tribunal as superstition.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 8",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/6.pdf#page=8"
   },
   {
     "year": 1617,
@@ -13576,6 +14528,22 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bhhg.html"
   },
   {
+    "year": 1620,
+    "title": "Mexico’s Holy Office prohibits religious and divinatory uses of peyote",
+    "tradition": "Indigenous traditions",
+    "summary": "The edict records the tribunal’s opposition to Indigenous ritual practices it considered illicit.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 14",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/6.pdf#page=14"
+  },
+  {
+    "year": 1620,
+    "title": "The Holy Office requires inventories of books entering its district",
+    "tradition": "Catholicism",
+    "summary": "The July edict directs people bringing books into towns and cities to present lists to tribunal officials.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 41",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/13.pdf#page=41"
+  },
+  {
     "year": 1621,
     "title": "The Virginia Company directs Governor Wyatt to maintain Anglican worship",
     "tradition": "Religion and public records",
@@ -13968,6 +14936,14 @@
     "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_04.html"
   },
   {
+    "year": 1623,
+    "title": "Mexico’s Holy Office republishes an order on the conception of Mary",
+    "tradition": "Catholicism",
+    "summary": "The edict makes Gregory XV’s ruling available in the vernacular and identifies propositions on the subject the tribunal treats as heretical.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 16",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/6.pdf#page=16"
+  },
+  {
     "year": 1624,
     "title": "Virginia’s assembly sets rules for church support and worship",
     "tradition": "Religion and public records",
@@ -14094,6 +15070,14 @@
     "summary": "The Mercedarian received his appointment on April 15. The diocesan register lists his death in 1628.",
     "sourceLabel": "Catholic-Hierarchy, Michoacán episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/benrta.html"
+  },
+  {
+    "year": 1624,
+    "title": "New Spain’s inquisitor reissues rules against sexual solicitation in confession",
+    "tradition": "Catholicism",
+    "summary": "The edict cites papal decrees against misconduct by confessors, putting the use of the sacrament under formal disciplinary scrutiny.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 18",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/6.pdf#page=18"
   },
   {
     "year": 1625,
@@ -14614,6 +15598,14 @@
     "summary": "The Augustinian received his appointment on November 13.",
     "sourceLabel": "Catholic-Hierarchy, Santo Domingo episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bverz.html"
+  },
+  {
+    "year": 1628,
+    "title": "Urban VIII allocates cathedral income to Inquisition tribunals in the Indies",
+    "tradition": "Catholicism",
+    "summary": "The papal brief directs that the income from one canonry in each diocese be used to help maintain the inquisitors.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 3",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/7.pdf#page=3"
   },
   {
     "year": 1629,
@@ -15360,6 +16352,14 @@
     "sourceUrl": "https://congregationallibrary.org/nehh-church-records"
   },
   {
+    "year": 1634,
+    "title": "An updated index of forbidden books is read at Durango",
+    "tradition": "Catholicism",
+    "summary": "The Mexican tribunal publishes Antonio Zapata’s new index, and a certificate documents the reading in the cathedral city of Nueva Vizcaya in March.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 42",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/13.pdf#page=42"
+  },
+  {
     "year": 1635,
     "title": "The first large church at Las Humanas comes into use",
     "tradition": "Catholicism",
@@ -15734,6 +16734,14 @@
     "summary": "The early church is associated with William Hooke and the group of migrants among whom Elizabeth Poole takes a leading part.",
     "sourceLabel": "Joseph S. Clark, A Historical Sketch of the Congregational Churches in Massachusetts, scan 35",
     "sourceUrl": "https://archive.org/details/ahistoricalsket00publgoog/page/n34/mode/1up"
+  },
+  {
+    "year": 1637,
+    "title": "The tribunal bans devotional objects associated with Luisa de la Ascensión",
+    "tradition": "Catholicism",
+    "summary": "Mexico’s inquisitors order the surrender of images, writings, and relics connected with the Spanish Poor Clare nun.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 4",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/9.pdf#page=4"
   },
   {
     "year": 1638,
@@ -16984,6 +17992,14 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bruizco.html"
   },
   {
+    "year": 1646,
+    "title": "The Holy Office restricts the Estolario devotion and its confraternities",
+    "tradition": "Catholicism",
+    "summary": "An edict preserved in Mexico bars the associated prayers and societies, showing how the authorities distinguished between approved and disputed Marian devotions.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 6",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/10.pdf#page=6"
+  },
+  {
     "year": 1647,
     "title": "Connecticut executes Alse Young on a witchcraft accusation",
     "tradition": "Religion and public records",
@@ -17118,6 +18134,14 @@
     "summary": "The Mercedarian received his appointment in 1647. His resignation is recorded in 1648.",
     "sourceLabel": "Catholic-Hierarchy, Santo Domingo episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bvalderas.html"
+  },
+  {
+    "year": 1647,
+    "title": "Mexican inquisitors order penalties for removing posted edicts",
+    "tradition": "Catholicism",
+    "summary": "The May decree describes people pulling down notices and directs local officials to enforce the Holy Office’s authority over their publication.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 2",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/11.pdf#page=2"
   },
   {
     "year": 1648,
@@ -17520,6 +18544,14 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bmerdlf.html"
   },
   {
+    "year": 1650,
+    "title": "Mexico’s Holy Office issues an edict seeking Guillén Lombardo and Diego Pinto Bravo",
+    "tradition": "Catholicism",
+    "summary": "The order follows their escape from custody on Christmas Day and extends to people accused of assisting them.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 10",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/17.pdf#page=10"
+  },
+  {
     "year": 1651,
     "title": "Stratford’s Goodwife Bassett is executed for alleged witchcraft",
     "tradition": "Religion and public records",
@@ -17910,6 +18942,14 @@
     "summary": "The General Court records concern from inhabitants about restrictions on unauthorized preaching as it decides how the order will be applied.",
     "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part I, scan 167",
     "sourceUrl": "https://archive.org/details/recordsofgoverno41mass/page/n166/mode/1up"
+  },
+  {
+    "year": 1653,
+    "title": "The Holy Office prohibits portraits of Bishop Juan de Palafox",
+    "tradition": "Catholicism",
+    "summary": "The July edict orders confiscation of images of the former Puebla bishop, bringing disputes over ecclesiastical authority into the circulation of religious portraits.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 5",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/9.pdf#page=5"
   },
   {
     "year": 1654,
@@ -18424,6 +19464,14 @@
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bderivera.html"
   },
   {
+    "year": 1657,
+    "title": "The Mexican tribunal standardizes publication of the general edict of faith",
+    "tradition": "Catholicism",
+    "summary": "Detailed instructions tell local commissioners how to present a general edict that calls for reporting offenses to the Inquisition.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 8",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/7.pdf#page=8"
+  },
+  {
     "year": 1658,
     "title": "Massachusetts allows dissenting Hartford church members to resettle",
     "tradition": "Religious freedom",
@@ -18678,6 +19726,14 @@
     "summary": "Juan Aguirre y Gorozpe received his appointment on November 17. The diocesan register lists his death in 1671.",
     "sourceLabel": "Catholic-Hierarchy, Durango episcopal register",
     "sourceUrl": "https://www.catholic-hierarchy.org/bishop/bagugor.html"
+  },
+  {
+    "year": 1659,
+    "title": "Alexander VII addresses absolution for heresy during jubilees",
+    "tradition": "Catholicism",
+    "summary": "A decree preserved in the Mexican records clarifies the scope of confessors’ authority during a jubilee.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 14",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/5.pdf#page=14"
   },
   {
     "year": 1660,
