@@ -14,6 +14,13 @@ let pollsByYear = null;
 let renderedPollYear = null;
 let events=[],snapshots=[],shapes=[],labels=[],researchLeads=[],modernCatalog={records:[]},modernCatalogPage=0;
 let researchRequest;
+const RESEARCH_FILES = [
+  'religion-data.json', 'us-states.json', 'us-state-labels.json', 'historical-religion-data.json',
+  'state-year-research.json', 'historical-gss-state-model.json', 'state-records-1975-2000.json',
+  'national-religion-data.json', 'modern-state-records.json', 'modern-source-catalog.json',
+  'survey-source-guide.json', 'census-expanded-state-records.json',
+];
+const POLL_FILE = 'yearly-religion-polls.json';
 const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const external = url => /^https:\/\//.test(url) ? esc(url) : '#';
 const traditionName = t => t === 'Other traditions' ? 'Religious landscape' : t;
@@ -600,12 +607,12 @@ function restoreSnapshotStrings(value, strings) {
   }
   return value;
 }
-async function loadSnapshotParts(recordSet, fileStem){
+async function loadSnapshotParts(recordSet, fileStem, read){
   if(!recordSet.snapshotFiles?.length)return;
   const partName=new RegExp('^'+fileStem+'-part-\\d+\\.json$');
   const extraParts=await Promise.all(recordSet.snapshotFiles.map(async file=>{
     if(!partName.test(file))throw new Error('Invalid state-record data part');
-    let part = await fetchData(file);
+    let part = await read(file);
     if (part?.encoding === 'snapshot-strings-v1') {
       if (!Array.isArray(part.strings)) throw new Error('Invalid state-record string table');
       part = restoreSnapshotStrings(part.data, part.strings);
@@ -617,24 +624,40 @@ async function loadSnapshotParts(recordSet, fileStem){
   if(completeSnapshots.length!==recordSet.snapshotCount)throw new Error('Incomplete state-record data');
   recordSet.snapshots=completeSnapshots;
 }
-async function fetchData(file) {
-  const response = await fetch('assets/' + file, {cache: 'no-cache'});
+async function fetchData(file, signal) {
+  const response = await fetch('assets/' + file, {cache: 'no-cache', signal});
   if (!response.ok) throw new Error('Unable to load ' + file);
   return response.json();
 }
 
-async function loadResearchData() {
-  const files = ['religion-data.json','us-states.json','us-state-labels.json','historical-religion-data.json','state-year-research.json','historical-gss-state-model.json','state-records-1975-2000.json','national-religion-data.json','modern-state-records.json','modern-source-catalog.json','survey-source-guide.json','census-expanded-state-records.json'];
-  const pollsRequest = fetchData('yearly-religion-polls.json').catch(() => null);
-  const [modernData,shapeData,labelData,historicalData,yearResearch,historicalModel,lateCenturyRecords,nationalData,modernRecords,catalog,guide,expandedCensusRecords] = await Promise.all(files.map(fetchData));
+async function loadResearchData(read) {
+  const pollsRequest = read(POLL_FILE).catch(() => null);
+  const [modernData,shapeData,labelData,historicalData,yearResearch,historicalModel,lateCenturyRecords,nationalData,modernRecords,catalog,guide,expandedCensusRecords] = await Promise.all(
+    RESEARCH_FILES.map(read)
+  );
   await Promise.all([
-    loadSnapshotParts(yearResearch, 'state-year-research'),
-    loadSnapshotParts(modernRecords, 'modern-state-records'),
+    loadSnapshotParts(yearResearch, 'state-year-research', read),
+    loadSnapshotParts(modernRecords, 'modern-state-records', read),
   ]);
   pollsByYear = (await pollsRequest)?.years || null;
   snapshots=[...modernData.snapshots,...historicalData.snapshots,...yearResearch.snapshots,...expandedCensusRecords.snapshots,...historicalModel.snapshots,...lateCenturyRecords.snapshots,...modernRecords.snapshots];modernCatalog=catalog;surveyGuide=guide;researchLeads=yearResearch.researchLeads;shapes=shapeData;labels=labelData;
   snapshots.forEach(s=>{s.national=nationalData.sources[s.id]||s.national;s.year??=Number(s.id);s.coverageYears??=s.id==='2024'?[2023,2024]:[s.year];if(!isOld(s))s.provider??='Pew Research Center';s.seriesId??=mapKind(s)==='adherents'?'religion-census-adherents':s.provider||s.sourceLabel;});
   initializeResearchBrowser();
+}
+
+async function loadAvailableResearchData() {
+  const saved = typeof offlineResearch === 'undefined' ? null : await offlineResearch.openSaved().catch(() => null);
+  const readSaved = file => offlineResearch.readJSON(saved, file);
+  if (saved && navigator.onLine === false) return loadResearchData(readSaved);
+
+  const request = new AbortController();
+  try {
+    await loadResearchData(file => fetchData(file, request.signal));
+  } catch (error) {
+    request.abort();
+    if (!saved) throw error;
+    await loadResearchData(readSaved);
+  }
 }
 
 function ensureResearchData() {
@@ -643,7 +666,7 @@ function ensureResearchData() {
   const sourcesStatus = $('sources-load-status');
   mapStatus.textContent = 'Loading the state map…';
   sourcesStatus.textContent = 'Loading the research index…';
-  researchRequest = loadResearchData().then(() => {
+  researchRequest = loadAvailableResearchData().then(() => {
     mapStatus.hidden = true;
     sourcesStatus.hidden = true;
     $('map-content').hidden = false;
@@ -651,8 +674,8 @@ function ensureResearchData() {
     return true;
   }).catch(error => {
     console.error(error);
-    mapStatus.textContent = 'The state map could not load. Reopen Religion by State when you’re online.';
-    sourcesStatus.textContent = 'The research index could not load. Reopen Source Index when you’re online.';
+    mapStatus.textContent = 'The state map could not load. Go online to load it and save it for offline use.';
+    sourcesStatus.textContent = 'The Source Index could not load. Go online to load it and save it for offline use.';
     researchRequest = undefined;
     return false;
   });
@@ -667,6 +690,87 @@ async function showResearchView() {
     renderMap();
   }
   return true;
+}
+
+async function setupOfflineResearch() {
+  if (typeof offlineResearch === 'undefined' || !offlineResearch.supported) return;
+  const controls = [...document.querySelectorAll('[data-offline-research]')].map(panel => ({
+    panel, button: panel.querySelector('button'), status: panel.querySelector('[role="status"]'),
+  }));
+  if (!controls.length) return;
+
+  let saved = Boolean(await offlineResearch.openSaved().catch(() => null));
+  let saving = false;
+  let message = '';
+
+  function render() {
+    const online = navigator.onLine !== false;
+    const statusText = message || (saved
+      ? 'The state map and Source Index are available offline on this device.'
+      : online ? 'Save the state map and Source Index together on this device.'
+        : 'Connect to the internet to save the state map and Source Index.');
+    for (const control of controls) {
+      control.panel.hidden = false;
+      control.button.disabled = saving || !online;
+      control.button.textContent = saved ? 'Update offline data' : 'Save for offline';
+      control.status.textContent = statusText;
+    }
+  }
+
+  async function save() {
+    if (saving) return;
+    saving = true;
+    message = 'Preparing offline data…';
+    render();
+    try {
+      await offlineResearch.save([...RESEARCH_FILES, POLL_FILE], (completed, total) => {
+        message = `Saving offline data · ${completed} of ${total} files`;
+        render();
+      });
+      saved = true;
+      message = '';
+      void showResearchView();
+    } catch (error) {
+      console.warn('Could not save offline research.', error);
+      message = error.name === 'QuotaExceededError'
+        ? 'Free up device storage and try again.'
+        : 'The download could not finish. Try again when you’re online.';
+      if (saved) message += ' Your previous download is available offline.';
+    } finally {
+      saving = false;
+      render();
+    }
+  }
+
+  async function download(event) {
+    if (!saved || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const name = event.currentTarget.download;
+    try {
+      const blob = await offlineResearch.exportBlob(name);
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = name;
+      link.hidden = true;
+      document.body.append(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 30000);
+    } catch (error) {
+      console.warn('Could not open the research download.', error);
+      message = 'The file could not be downloaded. Go online to update the offline data, then try again.';
+      render();
+    }
+  }
+
+  for (const {button} of controls) button.addEventListener('click', save);
+  for (const link of document.querySelectorAll('a[download]')) {
+    if (offlineResearch.exportFiles.includes(link.download)) link.addEventListener('click', download);
+  }
+  window.addEventListener('online', render);
+  window.addEventListener('offline', render);
+  render();
 }
 
 async function init(){
@@ -766,6 +870,7 @@ window.addEventListener('online', showResearchView);
 
 setupAppInstall();
 restoreLocation(location.hash);
+void setupOfflineResearch();
 init();
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(error => console.warn('Offline setup could not complete.', error));

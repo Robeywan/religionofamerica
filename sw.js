@@ -1,7 +1,7 @@
 'use strict';
 
 const shellPrefix = 'religion-of-america-shell-';
-const shellCache = shellPrefix + 'v1';
+const shellCache = shellPrefix + 'v2';
 const indexCache = 'religion-of-america-yearly-index';
 const scope = self.registration.scope;
 const resource = path => new URL(path, scope).href;
@@ -10,6 +10,7 @@ const pages = new Set([home, resource('index.html')]);
 const indexData = resource('assets/events.json');
 const shell = new Set([
   resource('app.js'),
+  resource('offline-research.js'),
   resource('styles.css'),
   resource('theme.css'),
   resource('manifest.webmanifest'),
@@ -25,6 +26,7 @@ self.addEventListener('install', event => {
     await application.addAll([home, ...shell].map(url => new Request(url, {cache: 'reload'})));
     const index = await caches.open(indexCache);
     await index.add(new Request(indexData, {cache: 'reload'}));
+    await self.skipWaiting();
   })());
 });
 
@@ -56,6 +58,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || request.headers.has('range')) return;
   const url = new URL(request.url);
   url.search = '';
+  url.hash = '';
   const address = url.href;
 
   if (request.mode === 'navigate' && pages.has(address)) {

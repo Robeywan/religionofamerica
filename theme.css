@@ -116,6 +116,7 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
   gap: 10px;
 }
 .site-header nav :is(a.nav-link, .install-app-button), .install-app-help button,
+.offline-research-control button,
 .era-sidebar .era-button, .year-grid .year-cell,
 .reporting-region-grid button,
 .survey-map-button, .modern-pagination button, .modern-research th button.text-button,
@@ -164,6 +165,15 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
 .install-app-help dd { margin: 0 0 10px; color: var(--muted); }
 .install-app-help form { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
 .install-app-help button { min-height: 44px; }
+.offline-research-control {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-bottom: 14px;
+}
+.offline-research-control button { min-height: 44px; }
+.offline-research-control p { color: var(--muted); font-size: .875rem; }
 .site-header nav a.active::after { content: none; }
 .site-header nav svg {
   width: 1.25rem;
