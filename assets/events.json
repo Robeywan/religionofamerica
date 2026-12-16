@@ -16281,9 +16281,9 @@
   },
   {
     "year": 1641,
-    "title": "The Jesuits record the death of missionary Vicente in Sinaloa",
+    "title": "Sinaloa’s Jesuits lose Vicente del Águila",
     "tradition": "Catholicism",
-    "summary": "The provincial history remembers his settlement visits and the effect of losing one of the order’s experienced northern ministers.",
+    "summary": "The missionary’s death ends thirty-three years of service in the Jesuit missions of Sinaloa.",
     "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 55",
     "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=55"
   },
@@ -16977,14 +16977,6 @@
   },
   {
     "year": 1646,
-    "title": "The Spanish Crown receives another petition on Franciscan work in New Mexico",
-    "tradition": "Catholicism",
-    "summary": "The records of New Mexico’s Franciscan custody preserve reports from clergy in a period of renewed disputes over supply and jurisdiction.",
-    "sourceLabel": "New Mexico State Records Center and Archives, Spanish Archives of New Mexico",
-    "sourceUrl": "https://library.unm.edu/cswr/docs/nmarchives/"
-  },
-  {
-    "year": 1646,
     "title": "Juan Ruiz de Colmenero is appointed as bishop of Guadalajara",
     "tradition": "Catholicism",
     "summary": "Juan Ruiz de Colmenero received his appointment on June 25. The diocesan register lists his death in 1663.",
@@ -17457,6 +17449,70 @@
   },
   {
     "year": 1650,
+    "title": "The Amsterdam Classis corresponds with Megapolensis after his transfer to Manhattan",
+    "tradition": "Protestant Christianity",
+    "summary": "The letter shows the Classis continuing to supervise the colony’s ministers and their arrangements after moving between Dutch congregations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 264",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/264/mode/1up"
+  },
+  {
+    "year": 1650,
+    "title": "Dutch authorities consider Willem Vestens for a colonial school",
+    "tradition": "Protestant Christianity",
+    "summary": "The appointment illustrates the connection between education and Reformed ministry in plans to supply New Netherland’s settlements with teachers.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 271",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/271/mode/1up"
+  },
+  {
+    "year": 1650,
+    "title": "Massachusetts resolves a question about the late pastor’s estate at Cambridge",
+    "tradition": "Protestant Christianity",
+    "summary": "The court authorizes action on Thomas Shepard’s property, demonstrating how the colony deals with the economic responsibilities left by a settled minister.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part I, scan 27",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno41mass/page/n26/mode/1up"
+  },
+  {
+    "year": 1650,
+    "title": "Jesuits begin regular Sunday Mass at Beauport",
+    "tradition": "Catholicism",
+    "summary": "The community can support frequent worship after the road improves and more priests are available to serve settlements outside Quebec.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 35",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_35.html"
+  },
+  {
+    "year": 1650,
+    "title": "Quebec hospital sisters seek aid for displaced Wendat families",
+    "tradition": "Catholicism",
+    "summary": "Marie de Saint-Bonaventure describes families encamped near the hospital, whose members come for food and Mass.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 36",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_36.html"
+  },
+  {
+    "year": 1650,
+    "title": "Yaqui leader Bayacegui receives ministrations late in life",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit narrative preserves the leader’s request for a priest and describes the authority he exercised in his Christian community on the Yaqui River.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 235",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=235"
+  },
+  {
+    "year": 1650,
+    "title": "A fourteenth Jesuit provincial congregation meets in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Delegates address the needs of the province as missionary work in Tarahumara and the colleges continues.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 245",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=245"
+  },
+  {
+    "year": 1650,
+    "title": "The New Spain Inquisition orders public denunciations of religious offenses",
+    "tradition": "Religion and public records",
+    "summary": "Inquisitors send a letter to parish clergy requiring public reading and the reporting of people suspected of forbidden beliefs or practices.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, 1650",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/4.pdf#page=10"
+  },
+  {
+    "year": 1650,
     "title": "Juan Merlo de la Fuente is appointed as bishop of Comayagua",
     "tradition": "Catholicism",
     "summary": "Juan Merlo de la Fuente received his appointment on May 30. The diocesan register lists his death in 1665.",
@@ -17526,6 +17582,62 @@
     "summary": "The correspondence included in the mission tracts describes early efforts to establish houses and worship in Indigenous communities.",
     "sourceLabel": "Colonial Society of Massachusetts, Early New England Indian missionary publications",
     "sourceUrl": "https://www.colonialsociety.org/node/1028"
+  },
+  {
+    "year": 1651,
+    "title": "Amsterdam answers the Reformed congregation at Manhattan",
+    "tradition": "Protestant Christianity",
+    "summary": "The Classis addresses the colony’s consistory as part of the regular exchange on ministry and oversight in New Netherland.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 293",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/293/mode/1up"
+  },
+  {
+    "year": 1651,
+    "title": "Quebec’s Ursulines elect Marie de l’Incarnation as superior",
+    "tradition": "Catholicism",
+    "summary": "The community also elects an assistant and a procurator, providing a record of leadership roles in the convent and school.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 36",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_36.html"
+  },
+  {
+    "year": 1651,
+    "title": "The Company of New France asks Rome for a resident bishop",
+    "tradition": "Catholicism",
+    "summary": "The company tells the Jesuit general that the queen supports a bishop for the colony and recommends a candidate with experience in Canada.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 36",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_36.html"
+  },
+  {
+    "year": 1651,
+    "title": "The Jesuits negotiate land for a Wendat settlement on Île d’Orléans",
+    "tradition": "Indigenous traditions",
+    "summary": "The agreement with the landowner enables refugees and missionaries to establish a more secure community near Quebec.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 36",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_36.html"
+  },
+  {
+    "year": 1651,
+    "title": "Pierre Chaumonot makes his final Jesuit vows in Quebec’s parish church",
+    "tradition": "Catholicism",
+    "summary": "The ceremony marks the formal commitment of a priest who had served in Wendat country and continues working among the survivors near Quebec.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 36",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_36.html"
+  },
+  {
+    "year": 1651,
+    "title": "Earthquakes disrupt churches and houses in Guatemala",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit province records successive shocks in the city and the effect of the disaster on its religious communities.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 253",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=253"
+  },
+  {
+    "year": 1651,
+    "title": "San Ignacio loses its missionary Diego de Vandersippe",
+    "tradition": "Catholicism",
+    "summary": "The missionary’s death removes a long-serving Jesuit from the Nebome district of northern New Spain.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 257",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=257"
   },
   {
     "year": 1651,
@@ -17617,6 +17729,70 @@
   },
   {
     "year": 1652,
+    "title": "Massachusetts remits part of the penalties in the Malden case",
+    "tradition": "Protestant Christianity",
+    "summary": "The General Court reduces fines after the church petitions, following proceedings against it and its minister, Marmaduke Mathewes.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part I, scan 129",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno41mass/page/n128/mode/1up"
+  },
+  {
+    "year": 1652,
+    "title": "Richard Mather publishes sermons on justification",
+    "tradition": "Protestant Christianity",
+    "summary": "The Cambridge imprint argues from Genesis for the Congregational minister’s account of justification by faith.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00013.xml"
+  },
+  {
+    "year": 1652,
+    "title": "Quebec’s Ursulines bury their assistant superior",
+    "tradition": "Catholicism",
+    "summary": "Mother Marie de Saint-Joseph’s funeral brings religious from the convent and the Jesuit mission together in April.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 37",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_37.html"
+  },
+  {
+    "year": 1652,
+    "title": "Jacques Buteux dies on his way to the Atikamekw mission",
+    "tradition": "Catholicism",
+    "summary": "His death interrupts a return visit that he had undertaken with Wendat and French companions from Trois-Rivières.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 37",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_37.html"
+  },
+  {
+    "year": 1652,
+    "title": "A child born during an escape from captivity is baptized at Montreal",
+    "tradition": "Indigenous traditions",
+    "summary": "The June entry records the child and his mother’s arrival with another Algonquin woman, and identifies the governor as the infant’s godfather.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 37",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_37.html"
+  },
+  {
+    "year": 1652,
+    "title": "Tepotzotlán residents testify in the dispute over their parish",
+    "tradition": "Catholicism",
+    "summary": "Evidence presented in the case records the services Indigenous parishioners had received and the competing claims of secular and Jesuit clergy.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 261",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=261"
+  },
+  {
+    "year": 1652,
+    "title": "Jesuit missions of Nueva Vizcaya appeal to the Audiencia",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit superior asks the Guadalajara court to review the bishop of Durango’s proposed transfer of mission districts to diocesan clergy.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 265",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=265"
+  },
+  {
+    "year": 1652,
+    "title": "Saltillo residents request a Jesuit college",
+    "tradition": "Catholicism",
+    "summary": "Local officials and residents urge the order to establish a permanent school after visits by two Jesuit missionaries.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 277",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=277"
+  },
+  {
+    "year": 1652,
     "title": "Marcelo Lopez de Azcona is confirmed as archbishop of Mexico City",
     "tradition": "Catholicism",
     "summary": "Marcelo Lopez de Azcona received his confirmation on April 29. The diocesan register lists his death in 1653.",
@@ -17696,6 +17872,46 @@
     "sourceUrl": "https://www.colonialsociety.org/node/1028"
   },
   {
+    "year": 1653,
+    "title": "New Amsterdam’s burgomasters and director dispute ministers’ pay",
+    "tradition": "Protestant Christianity",
+    "summary": "The city and colony exchange letters about which treasury should maintain the Dutch Reformed clergy.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 329",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/329/mode/1up"
+  },
+  {
+    "year": 1653,
+    "title": "Francesco Bressani publishes an Italian account of the Canadian missions",
+    "tradition": "Catholicism",
+    "summary": "The former missionary describes the work, the destruction of the Wendat mission field, and the experience of captivity.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 38",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_38.html"
+  },
+  {
+    "year": 1653,
+    "title": "The Tepotzotlán parish dispute goes before the Council of the Indies",
+    "tradition": "Catholicism",
+    "summary": "The Crown’s council considers the contested right to appoint clergy for the Indigenous parish.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 281",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=281"
+  },
+  {
+    "year": 1653,
+    "title": "The Jesuit province requests distinct representation for its overseas affairs",
+    "tradition": "Catholicism",
+    "summary": "The provincial congregation considers how the Spanish American provinces should bring their concerns to the order’s general government in Rome.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 287",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=287"
+  },
+  {
+    "year": 1653,
+    "title": "Massachusetts weighs objections to its new preaching rule",
+    "tradition": "Protestant Christianity",
+    "summary": "The General Court records concern from inhabitants about restrictions on unauthorized preaching as it decides how the order will be applied.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part I, scan 167",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno41mass/page/n166/mode/1up"
+  },
+  {
     "year": 1654,
     "title": "Jewish refugees reach New Amsterdam",
     "tradition": "Judaism",
@@ -17768,6 +17984,54 @@
     "sourceUrl": "https://library.huc.edu/pdf/theses/Grollman_Earl_Alan-CN-Rab-1950%20rdf.pdf#page=9"
   },
   {
+    "year": 1654,
+    "title": "A church and parsonage are planned at Midwout",
+    "tradition": "Protestant Christianity",
+    "summary": "Dutch authorities direct that the settlement on Long Island receive buildings for worship and a resident minister.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 332",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/332/mode/1up"
+  },
+  {
+    "year": 1654,
+    "title": "Massachusetts replenishes Harvard’s board of overseers",
+    "tradition": "Religion and public records",
+    "summary": "The court names replacements after clergy and other overseers die or return to England, maintaining the college’s supervisory structure.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part I, scan 220",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno41mass/page/n219/mode/1up"
+  },
+  {
+    "year": 1654,
+    "title": "Thomas Shepard’s catechism for a household appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "The posthumous imprint circulates questions and answers originally prepared for religious instruction within the Cambridge minister’s family.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N29414.xml"
+  },
+  {
+    "year": 1654,
+    "title": "An Onondaga delegation meets with Jesuits and Wendat representatives near Quebec",
+    "tradition": "Catholicism",
+    "summary": "At a series of winter councils, the delegates exchange speeches and gifts as they seek a new arrangement with refugees and French authorities.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 41",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_41.html"
+  },
+  {
+    "year": 1654,
+    "title": "Mérida observes a jubilee with preaching and services",
+    "tradition": "Catholicism",
+    "summary": "A solemn edict opens observances like those held in the capital, extending the jubilee to the Yucatán diocese.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 288",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=288"
+  },
+  {
+    "year": 1654,
+    "title": "The Mexican Jesuit province changes its superior",
+    "tradition": "Catholicism",
+    "summary": "The July transfer follows Diego de Molina’s interim administration and affects the coordination of colleges and missions in New Spain.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 289",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=289"
+  },
+  {
     "year": 1655,
     "title": "Settlers at Oyster River build a meetinghouse",
     "tradition": "Protestant Christianity",
@@ -17838,6 +18102,46 @@
     "summary": "The minister describes local work to construct a Dutch church in present-day Flatbush, where settlers have sought regular public worship.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 1",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/n27/mode/1up"
+  },
+  {
+    "year": 1655,
+    "title": "Dutch authorities excuse Jewish residents from bearing arms",
+    "tradition": "Judaism",
+    "summary": "The exemption places Jewish residents under a separate arrangement for militia duty even as they seek the ordinary rights of inhabitants.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 340",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/340/mode/1up"
+  },
+  {
+    "year": 1655,
+    "title": "Dutch authorities order Swedish clergy away after taking the Delaware settlements",
+    "tradition": "Protestant Christianity",
+    "summary": "The conquest prompts an order affecting Lutheran ministers and leaves Swedish congregations negotiating worship under Dutch rule.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 340",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/340/mode/1up"
+  },
+  {
+    "year": 1655,
+    "title": "Charles Chauncy publishes a sermon connecting schools to future clergy",
+    "tradition": "Protestant Christianity",
+    "summary": "The Harvard president argues for sustained learning so New England churches can continue to obtain trained ministers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200501/N00015.xml"
+  },
+  {
+    "year": 1655,
+    "title": "Jesuits record the death of their brother Jean Liégeois",
+    "tradition": "Catholicism",
+    "summary": "The brother dies near the St. Lawrence during a period when Montreal and Trois-Rivières were exposed to attacks on travel and settlement.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 42",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_42.html"
+  },
+  {
+    "year": 1655,
+    "title": "Jesuits abandon plans for the proposed Tehuacán college",
+    "tradition": "Catholicism",
+    "summary": "New foundation documents are prepared, but financial and administrative obstacles end the effort to establish the college.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 291",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=291"
   },
   {
     "year": 1655,
@@ -17937,6 +18241,38 @@
   },
   {
     "year": 1656,
+    "title": "The Jesuits receive a grant for their Tadoussac chapel",
+    "tradition": "Catholicism",
+    "summary": "A July grant recognizes a chapel and residence already built by the missionaries serving Indigenous visitors and the trading post.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 47",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_47.html"
+  },
+  {
+    "year": 1656,
+    "title": "Quebec blesses a cemetery for the hospital sisters",
+    "tradition": "Catholicism",
+    "summary": "The first burials in the new ground accompany the dedication of a burial place attached to an institution administered by women religious.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 42",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_42.html"
+  },
+  {
+    "year": 1656,
+    "title": "Brooklyn petitions for more regular preaching by Johannes Polhemus",
+    "tradition": "Protestant Christianity",
+    "summary": "Long Island residents ask that the minister’s duties be arranged to give their settlement more consistent access to Reformed worship.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 346",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/346/mode/1up"
+  },
+  {
+    "year": 1656,
+    "title": "Midwout petitions for help paying its minister",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation asks for public assistance with the salary of a minister whose work is shared with neighboring Dutch towns.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 346",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/346/mode/1up"
+  },
+  {
+    "year": 1656,
     "title": "Juan Francisco Arnaldo Isasi is appointed as bishop of San Juan",
     "tradition": "Catholicism",
     "summary": "Juan Francisco Arnaldo Isasi received his appointment on May 29. The diocesan register lists his death in 1661.",
@@ -18033,6 +18369,54 @@
   },
   {
     "year": 1657,
+    "title": "Richard Mather publishes a farewell address to Dorchester",
+    "tradition": "Protestant Christianity",
+    "summary": "The address circulated under the pastor’s name exhorts the congregation to preserve its practices and serves readers outside the town as well.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00021.xml"
+  },
+  {
+    "year": 1657,
+    "title": "Jacob Cohen Hendricks is refused a bread-selling permit",
+    "tradition": "Judaism",
+    "summary": "New Amsterdam’s municipal court denies a Jewish baker the permission he requests and refers him to the director and council.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 375",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/375/mode/1up"
+  },
+  {
+    "year": 1657,
+    "title": "New Amsterdam ministers report Quaker activity and mission work to Amsterdam",
+    "tradition": "Religious freedom",
+    "summary": "The correspondence describes Indigenous converts and schools as well as the arrival of Quakers, documenting the Reformed officers’ response to the changing city.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 393",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/393/mode/1up"
+  },
+  {
+    "year": 1657,
+    "title": "Jesuits preach and hear confessions in Havana",
+    "tradition": "Catholicism",
+    "summary": "The visit combines Catholic mission work with negotiations for a permanent presence on the island.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 295",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=295"
+  },
+  {
+    "year": 1657,
+    "title": "Friends from the Woodhouse reach New Netherland and New England",
+    "tradition": "Religious freedom",
+    "summary": "The voyage carries Quaker missionaries to places where restrictions on public worship and visitors soon lead to arrests and protests.",
+    "sourceLabel": "Allen C. Thomas and Richard H. Thomas, A History of the Friends in America",
+    "sourceUrl": "https://archive.org/details/historyoffriends00thom"
+  },
+  {
+    "year": 1657,
+    "title": "Jean de Quen reports on the missions and political negotiations of New France",
+    "tradition": "Catholicism",
+    "summary": "The annual Jesuit reports tie the survival of mission settlements to fluctuating peace with neighboring Haudenosaunee nations.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 44",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_44.html"
+  },
+  {
+    "year": 1657,
     "title": "Payo Afán Enríquez de Ribera Manrique de Lara is appointed as bishop of Guatemala",
     "tradition": "Catholicism",
     "summary": "The Augustinian received his appointment on July 9. He was later appointed bishop of Michoacán in 1668.",
@@ -18102,6 +18486,54 @@
     "summary": "Selections translated for Native Christian readers are in use at Natick before completion of the later Massachusett Bible.",
     "sourceLabel": "Connecticut General Assembly Library, Genealogy of the Descendants of John Eliot",
     "sourceUrl": "https://www.cga.ct.gov/hco/books/Genealogy_of_the_Descendants_of_John_Eliot.pdf#page=256"
+  },
+  {
+    "year": 1658,
+    "title": "Dutch authorities sentence people who refuse to support their minister",
+    "tradition": "Protestant Christianity",
+    "summary": "The case tests whether the colonial government will enforce Reformed ministers’ salaries against unwilling residents.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 420",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/420/mode/1up"
+  },
+  {
+    "year": 1658,
+    "title": "Johannes Polhemus writes to Amsterdam about his Long Island ministry",
+    "tradition": "Protestant Christianity",
+    "summary": "The letter maintains formal oversight of the congregations served by Polhemus across several Dutch settlements.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 424",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/424/mode/1up"
+  },
+  {
+    "year": 1658,
+    "title": "John Wilson writes memorial verses for Joseph Brisco",
+    "tradition": "Protestant Christianity",
+    "summary": "The broadside records the Boston First Church pastor’s response to Brisco’s sudden death at the beginning of the year.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00022.xml"
+  },
+  {
+    "year": 1658,
+    "title": "French authorities register an earlier land concession intended for Indigenous residents",
+    "tradition": "Catholicism",
+    "summary": "The registered grant gives legal continuity to plans involving Catholic mission settlements and the lands intended to support them.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 47",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_47.html"
+  },
+  {
+    "year": 1658,
+    "title": "Mexico City organizes a sodality of Francis Xavier",
+    "tradition": "Catholicism",
+    "summary": "The new devotional congregation draws patronage from the viceregal household and helps sustain public observances in honor of the Jesuit saint.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 297",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=297"
+  },
+  {
+    "year": 1658,
+    "title": "Epidemic illness spreads through the northern Jesuit missions",
+    "tradition": "Catholicism",
+    "summary": "The missionary chronicle connects the epidemic to hardship in settlements where the order provides much of the standing religious ministry.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 300",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=300"
   },
   {
     "year": 1658,
@@ -18182,6 +18614,54 @@
     "summary": "The congregation on the Delaware River appeals to its supervising Dutch church authority, recording the religious needs of a settlement near the former New Sweden.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 1",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/n32/mode/1up"
+  },
+  {
+    "year": 1659,
+    "title": "The directors provide for a Latin school in New Amsterdam",
+    "tradition": "Protestant Christianity",
+    "summary": "The city seeks a Latin teacher, and Alexander Curtius brings a curriculum associated with training for learned professions, including the ministry.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 442",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/442/mode/1up"
+  },
+  {
+    "year": 1659,
+    "title": "Midwout’s congregation asks for materials to finish its church",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dutch settlers petition the authorities for paint and other supplies for a building intended for settled Reformed worship.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 461",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/461/mode/1up"
+  },
+  {
+    "year": 1659,
+    "title": "François de Laval reaches Quebec as apostolic vicar",
+    "tradition": "Catholicism",
+    "summary": "His arrival brings a resident bishop and introduces new forms of episcopal oversight for the Canadian missions.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 45",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_45.html"
+  },
+  {
+    "year": 1659,
+    "title": "A letter describes three priests working in Acadia",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit correspondence records efforts in Acadia after changes in colonial rule, including work by Jacques Frémin and other missionaries.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 45",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_45.html"
+  },
+  {
+    "year": 1659,
+    "title": "The Mérida Jesuit college warns of financial difficulties",
+    "tradition": "Catholicism",
+    "summary": "College leaders report that a lack of resources threatens education and ministerial work in Yucatán.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 303",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=303"
+  },
+  {
+    "year": 1659,
+    "title": "Mary Dyer is reprieved after attending the Boston executions",
+    "tradition": "Religious freedom",
+    "summary": "Authorities spare the Quaker prisoner after two fellow Friends are executed. Her return to Massachusetts in 1660 has a different outcome.",
+    "sourceLabel": "Teaching American History, Dyer to General Court and testimony",
+    "sourceUrl": "https://teachingamericanhistory.org/document/letter-to-the-general-court-and-testimony/"
   },
   {
     "year": 1659,
@@ -18272,6 +18752,54 @@
     "sourceUrl": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR0006.xml"
   },
   {
+    "year": 1660,
+    "title": "Johannes Polhemus reports to the Amsterdam Classis",
+    "tradition": "Protestant Christianity",
+    "summary": "The minister writes about his Long Island work as the new Brooklyn appointment changes the organization of nearby congregations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 484",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/484/mode/1up"
+  },
+  {
+    "year": 1660,
+    "title": "Midwout receives help with its church expenses",
+    "tradition": "Protestant Christianity",
+    "summary": "The account records the cost of a church used by Dutch settlers and the outside assistance to the congregation.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 484",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/484/mode/1up"
+  },
+  {
+    "year": 1660,
+    "title": "The West India Company reassesses ministry for its English villages",
+    "tradition": "Protestant Christianity",
+    "summary": "The directors consider how to supply English-speaking communities in New Netherland with clergy while maintaining oversight of the colony’s churches.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 494",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/494/mode/1up"
+  },
+  {
+    "year": 1660,
+    "title": "Laval presides at the consecration of oils at Quebec",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit diary records the bishop’s role in Holy Week rites, an example of local episcopal authority after his arrival the previous year.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 45",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_45.html"
+  },
+  {
+    "year": 1660,
+    "title": "Joseph Rowlandson takes up the settled pastorate at Lancaster",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation installs its minister, several years after its first organization, securing a regular ministry on the Massachusetts frontier.",
+    "sourceLabel": "Joseph S. Clark, A Historical Sketch of the Congregational Churches in Massachusetts, scan 63",
+    "sourceUrl": "https://archive.org/details/ahistoricalsket00publgoog/page/n62/mode/1up"
+  },
+  {
+    "year": 1660,
+    "title": "A Norwich congregation organizes by moving from Saybrook",
+    "tradition": "Protestant Christianity",
+    "summary": "James Fitch and families move inland to form the church at Norwich, among the colonies’ early Congregational foundations along the Thames and Connecticut waterways.",
+    "sourceLabel": "Library of Congress, The History of the Eastern Churches",
+    "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/historyofeastern01chur/historyofeastern01chur.pdf#page=25"
+  },
+  {
     "year": 1661,
     "title": "The New Testament appears in the Massachusett language",
     "tradition": "Christianity",
@@ -18342,6 +18870,62 @@
     "summary": "Diego de Peñalosa replaces López. A case against the former governor grows out of accusations concerning his personal conduct and his interference in the missions.",
     "sourceLabel": "National Park Service, Kiva, Cross, and Crown",
     "sourceUrl": "https://www.npshistory.com/publications/kessell/kiva-cross-crown/chap5.htm"
+  },
+  {
+    "year": 1661,
+    "title": "Newtown asks to turn a minister’s house into a school",
+    "tradition": "Protestant Christianity",
+    "summary": "A Long Island petition records practical cooperation between a town’s educational and church institutions.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 500",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/500/mode/1up"
+  },
+  {
+    "year": 1661,
+    "title": "The Amsterdam Classis considers baptismal language for the West Indies",
+    "tradition": "Protestant Christianity",
+    "summary": "Church correspondence addresses how local circumstances should affect the administration of baptism in colonial congregations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 505",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/505/mode/1up"
+  },
+  {
+    "year": 1661,
+    "title": "Massachusetts orders a synod to review unsettled questions of discipline",
+    "tradition": "Protestant Christianity",
+    "summary": "The court requests messengers from churches to address problems that will lead to the following year’s recommendations on baptism and membership.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part II, scan 54",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno42mass/page/n53/mode/1up"
+  },
+  {
+    "year": 1661,
+    "title": "Hernando Cavero arrives to inspect New Spain’s Jesuit province",
+    "tradition": "Catholicism",
+    "summary": "His formal visit gives the order an opportunity to review the governance of its houses and the conduct of their missions.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 313",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=313"
+  },
+  {
+    "year": 1661,
+    "title": "Ménard sends word from his Lake Superior mission to the Jesuit superior",
+    "tradition": "Catholicism",
+    "summary": "The June letter from Notre-Dame de Bon Secours describes his circumstances at Keweenaw Bay shortly before he disappears on another journey.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 46",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_46.html"
+  },
+  {
+    "year": 1661,
+    "title": "A procession dispute interrupts public worship in Quebec",
+    "tradition": "Religion and public records",
+    "summary": "The bishop and governor disagree over precedence for churchwardens and civil officials, and the conflict leads to a temporary restriction on processions.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 46",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_46.html"
+  },
+  {
+    "year": 1661,
+    "title": "Chaumonot records the return of French captives by Onondaga representatives",
+    "tradition": "Indigenous traditions",
+    "summary": "His letter reports the return of nine prisoners, evidence of diplomacy on which the Jesuits’ prospective return to Haudenosaunee communities depends.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 46",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_46.html"
   },
   {
     "year": 1661,
@@ -18425,6 +19009,62 @@
   },
   {
     "year": 1662,
+    "title": "New Amsterdam records the need to repair its Reformed church",
+    "tradition": "Protestant Christianity",
+    "summary": "Colonial authorities consider the condition of the congregation’s worship building in the last years of Dutch rule.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 521",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/521/mode/1up"
+  },
+  {
+    "year": 1662,
+    "title": "Polhemus reports again on his Long Island churches",
+    "tradition": "Protestant Christianity",
+    "summary": "The letter describes matters affecting settled ministry as congregations across the island ask for support and more regular preaching.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 525",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/525/mode/1up"
+  },
+  {
+    "year": 1662,
+    "title": "Horacio Carochi dies after decades of linguistic work",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit’s death at Tepotzotlán closes a career that included an influential grammar of Nahuatl for students and missionaries.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 317",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=317"
+  },
+  {
+    "year": 1662,
+    "title": "Mexico City’s Jesuits expand public catechism for children",
+    "tradition": "Catholicism",
+    "summary": "A jubilee renews the practice of singing the Christian doctrine in streets and squares with groups of children.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 314",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=314"
+  },
+  {
+    "year": 1662,
+    "title": "Laval carries out an episcopal visit at Beaupré",
+    "tradition": "Catholicism",
+    "summary": "The diary records the bishop inspecting settlements east of Quebec as he establishes regular oversight outside the colonial capital.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 47",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_47.html"
+  },
+  {
+    "year": 1662,
+    "title": "Viol music accompanies the Forty Hours devotion in Quebec",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit journal dates the use of a group of four viols at a school ceremony and then during the extended Eucharistic observance.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 47",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_47.html"
+  },
+  {
+    "year": 1662,
+    "title": "England’s Act of Uniformity requires conformity from parish clergy",
+    "tradition": "Religious freedom",
+    "summary": "Ministers unable to accept its requirements lose their livings, a development that reshapes English dissenting churches and their connections to New England.",
+    "sourceLabel": "UK Parliament, The Restoration and the Church of England",
+    "sourceUrl": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/overview/"
+  },
+  {
+    "year": 1662,
     "title": "Francisco de la Cueva Maldonado is appointed as archbishop of Santo Domingo",
     "tradition": "Catholicism",
     "summary": "Francisco de la Cueva Maldonado received his appointment on August 21. The diocesan register lists his death in 1667.",
@@ -18502,6 +19142,62 @@
     "summary": "Norton’s death ends his service as Boston’s senior teacher during a period when Massachusetts faces royal demands concerning toleration.",
     "sourceLabel": "Colonial Society of Massachusetts, Records of the First Church in Boston",
     "sourceUrl": "https://www.colonialsociety.org/node/1061"
+  },
+  {
+    "year": 1663,
+    "title": "John Davenport publishes an argument against the synod’s baptism policy",
+    "tradition": "Protestant Christianity",
+    "summary": "The New Haven minister responds to the compromise over the baptism of children and the obligations of churches to one another.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00041.xml"
+  },
+  {
+    "year": 1663,
+    "title": "John Cotton’s plan for civil rule in a religious settlement is published",
+    "tradition": "Protestant Christianity",
+    "summary": "The posthumous imprint circulates Cotton’s design for government in a new colony established for religious ends.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00042.xml"
+  },
+  {
+    "year": 1663,
+    "title": "John Higginson publishes a defense of New England’s religious purpose",
+    "tradition": "Protestant Christianity",
+    "summary": "His election sermon connects the institutions of the colony to the purposes its founders professed when emigrating.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00043.xml"
+  },
+  {
+    "year": 1663,
+    "title": "Thomas Shepard’s argument for children’s church membership is published",
+    "tradition": "Protestant Christianity",
+    "summary": "The posthumous treatise considers how baptism and membership can extend through generations of a congregation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200702/N00045.xml"
+  },
+  {
+    "year": 1663,
+    "title": "Lalemant reports on the establishment of a new government in Canada",
+    "tradition": "Catholicism",
+    "summary": "In his letter to Rome he accounts for the arrival of a new governor and changes in the institutions with which the missionaries and bishop deal.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 47",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_47.html"
+  },
+  {
+    "year": 1663,
+    "title": "Illness disrupts mission work at San Andrés and Topia",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit history records priests continuing visits to communities during an epidemic in the mountain districts.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 323",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=323"
+  },
+  {
+    "year": 1663,
+    "title": "Samuel Whiting becomes the first minister of Billerica",
+    "tradition": "Protestant Christianity",
+    "summary": "The church’s establishment and ordination secure a distinct congregation for the town after an earlier local congregation moves to Chelmsford.",
+    "sourceLabel": "Joseph S. Clark, A Historical Sketch of the Congregational Churches in Massachusetts, scan 79",
+    "sourceUrl": "https://archive.org/details/ahistoricalsket00publgoog/page/n78/mode/1up"
   },
   {
     "year": 1664,
@@ -18582,6 +19278,62 @@
     "summary": "Selyns seeks release from his New Netherland ministry and returns to Holland. Letters record efforts to provide for the communities he served.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 1",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/n36/mode/1up"
+  },
+  {
+    "year": 1664,
+    "title": "John Allin publishes a reply to dissenting ministers on baptism",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dedham minister answers a printed challenge to the Boston synod’s conclusions and defends its approach to the children of church members.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00046.xml"
+  },
+  {
+    "year": 1664,
+    "title": "Three sermons by John Norton appear after his death",
+    "tradition": "Protestant Christianity",
+    "summary": "A Cambridge imprint makes the Boston minister’s preaching on restoration, preparation for heaven, and Christ’s ministry available in print.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00051.xml"
+  },
+  {
+    "year": 1664,
+    "title": "Duxbury members form a separate church at Bridgewater",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation gathers in February under James Keith, providing a settled ministry across the Bridgewater settlements.",
+    "sourceLabel": "Joseph S. Clark, A Historical Sketch of the Congregational Churches in Massachusetts, scan 79",
+    "sourceUrl": "https://archive.org/details/ahistoricalsket00publgoog/page/n78/mode/1up"
+  },
+  {
+    "year": 1664,
+    "title": "Groton organizes a Congregational church under Samuel Willard",
+    "tradition": "Protestant Christianity",
+    "summary": "The July gathering and ordination establish a regular pastoral presence in a relatively new inland town.",
+    "sourceLabel": "Joseph S. Clark, A Historical Sketch of the Congregational Churches in Massachusetts, scan 79",
+    "sourceUrl": "https://archive.org/details/ahistoricalsket00publgoog/page/n78/mode/1up"
+  },
+  {
+    "year": 1664,
+    "title": "Bernal de Piñadero leads a new venture toward California",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit history records the expedition as part of the continuing effort to establish a Spanish presence and possible mission on the peninsula.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 332",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=332"
+  },
+  {
+    "year": 1664,
+    "title": "Mexico City renews a jubilee for Indigenous congregations",
+    "tradition": "Catholicism",
+    "summary": "The Jesuits conduct a public observance for the districts they serve after a previous schedule conflicts with Holy Week.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 329",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=329"
+  },
+  {
+    "year": 1664,
+    "title": "Laval protests the reorganization of Quebec’s council without him",
+    "tradition": "Religion and public records",
+    "summary": "Governor de Mézy establishes a council without episcopal participation, prompting a written objection and a publication at the parish church.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 48",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_48.html"
   },
   {
     "year": 1664,
@@ -18673,6 +19425,62 @@
   },
   {
     "year": 1665,
+    "title": "Samuel Danforth prints an account of the comet seen over New England",
+    "tradition": "Protestant Christianity",
+    "summary": "The minister relates observation of the comet to Providence, showing how an astronomically informed account can also be a religious interpretation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200410/N00059.xml"
+  },
+  {
+    "year": 1665,
+    "title": "John Higginson prints guidance for public professions of faith",
+    "tradition": "Protestant Christianity",
+    "summary": "The Salem minister describes how prospective members may confess their faith before the congregation after examination by its elders.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00060.xml"
+  },
+  {
+    "year": 1665,
+    "title": "Amsterdam asks Samuel Drisius to stay in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "The Classis discusses retaining the Dutch minister after the English takeover, preserving continuity as the church adjusts to a change of sovereignty.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 574",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/574/mode/1up"
+  },
+  {
+    "year": 1665,
+    "title": "The Veracruz Jesuit college withstands a severe storm",
+    "tradition": "Catholicism",
+    "summary": "The chronicle of the college describes a coastal flood that puts a religious house and its neighborhood at risk.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 335",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=335"
+  },
+  {
+    "year": 1665,
+    "title": "Puebla’s Jesuit college extends a sodality for enslaved Black residents",
+    "tradition": "Catholicism",
+    "summary": "The recorded organization gives enslaved worshipers a devotional institution associated with the College of Espíritu Santo.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 336",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=336"
+  },
+  {
+    "year": 1665,
+    "title": "Quebec Hospital Sisters report on their work caring for French troops",
+    "tradition": "Catholicism",
+    "summary": "The superior writes to France about demands on the hospital, which provides care in a year of military arrivals.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 49",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_49.html"
+  },
+  {
+    "year": 1665,
+    "title": "French officials restore the earlier Quebec council",
+    "tradition": "Religion and public records",
+    "summary": "The replacement of the council created by Governor de Mézy revises an arrangement to which the bishop had objected the previous year.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 49",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_49.html"
+  },
+  {
+    "year": 1665,
     "title": "Francisco Verdín y Molina is appointed as bishop of Guadalajara",
     "tradition": "Catholicism",
     "summary": "Francisco Verdín y Molina received his appointment on July 6. He was later appointed bishop of Michoacán in 1673.",
@@ -18742,6 +19550,62 @@
     "summary": "The authorities treat the church’s gathering outside established authority as an offense and continue legal pressure against its members.",
     "sourceLabel": "Cambridge University Press, A Pretended Church in Charlestown and Boston",
     "sourceUrl": "https://www.cambridge.org/core/books/abs/quakers-and-baptists-in-colonial-massachusetts/pretended-church-in-charlestown-and-boston/176F7488DEC36566A7F23F3A96D7A54A"
+  },
+  {
+    "year": 1666,
+    "title": "Setauket arranges support for its minister",
+    "tradition": "Protestant Christianity",
+    "summary": "The records show the terms by which a Long Island town maintains a settled ministry under its new English government.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 578",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/578/mode/1up"
+  },
+  {
+    "year": 1666,
+    "title": "Megapolensis explains New York’s religious situation to Amsterdam",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dutch minister reports after the English conquest and defends his part in advising the colony to surrender.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 579",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/579/mode/1up"
+  },
+  {
+    "year": 1666,
+    "title": "The West India Company rejects Megapolensis’s defense of surrender",
+    "tradition": "Protestant Christianity",
+    "summary": "Company officials rebuke the minister for his advice to the former Dutch government, drawing church officials into the aftermath of the takeover.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 584",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/584/mode/1up"
+  },
+  {
+    "year": 1666,
+    "title": "A Quebec procession transfers relics of Flavian and Felicitas",
+    "tradition": "Catholicism",
+    "summary": "Priests, civil authorities, and the Ursulines take part. The crowd becomes heavy enough to damage the floor of the convent church.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 50",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_50.html"
+  },
+  {
+    "year": 1666,
+    "title": "Quebec celebrates news of the French expedition with a Te Deum",
+    "tradition": "Catholicism",
+    "summary": "Clergy sing a hymn of thanksgiving and conduct a procession in the cathedral, linking public worship to reports from the Mohawk country.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 50",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_50.html"
+  },
+  {
+    "year": 1666,
+    "title": "The Puebla Jesuit college loses Jerónimo Soriano",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit historian records the departure of a veteran of the college and its ministries during a period of losses to the province.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 339",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=339"
+  },
+  {
+    "year": 1666,
+    "title": "Massachusetts conditions Amesbury’s town privileges on a settled ministry",
+    "tradition": "Religion and public records",
+    "summary": "The new township is approved as part of an agreement that it find a minister acceptable under the colony’s system of church oversight.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part II, scan 316",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno42mass/page/n315/mode/1up"
   },
   {
     "year": 1666,
@@ -18816,6 +19680,46 @@
     "sourceUrl": "https://www.colonialsociety.org/node/1061"
   },
   {
+    "year": 1667,
+    "title": "New York orders payment of ministerial salary arrears",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dutch congregations’ pay disputes come before the English government as local supporters try to sustain their older churches.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 588",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/588/mode/1up"
+  },
+  {
+    "year": 1667,
+    "title": "A Dutch ecclesiastical synod receives further news of churches in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "After the surrender, church deputies continue to consider requests about clergy and the relationship of colonial churches to the Classis.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 589",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/589/mode/1up"
+  },
+  {
+    "year": 1667,
+    "title": "Quebec’s council regulates the liquor trade after missionary complaints",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit diary records a January ordinance prompted by disorder around liquor sales, an issue on which civil officials and clergy repeatedly disagree.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 50",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_50.html"
+  },
+  {
+    "year": 1667,
+    "title": "The Jesuits report attacks on Tarahumara mission settlements",
+    "tradition": "Catholicism",
+    "summary": "Accounts of Toboso incursions reveal how insecurity interferes with the residence and movement of missionaries in the northern districts.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 343",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=343"
+  },
+  {
+    "year": 1667,
+    "title": "Mexico’s Inquisition issues a warrant naming Lorenzo de Otalora Carvajal",
+    "tradition": "Religion and public records",
+    "summary": "The order records the pursuit of an enslaved man identified as of mixed African descent, showing how religious jurisdiction reaches across legal status.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 11",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/17.pdf#page=11"
+  },
+  {
     "year": 1668,
     "title": "Friends organize monthly business meetings at Shrewsbury",
     "tradition": "Protestant Christianity",
@@ -18886,6 +19790,70 @@
     "summary": "The minister’s departure leaves Dutch ecclesiastical authorities considering how to maintain services for the congregation in Kingston.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 1",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/n38/mode/1up"
+  },
+  {
+    "year": 1668,
+    "title": "Edward Reyner’s manual gives New England readers daily devotional advice",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed work directs readers in prayer, self-examination, and other duties of Christian practice.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00073.xml"
+  },
+  {
+    "year": 1668,
+    "title": "Thomas Shepard’s election sermon appears in a new imprint",
+    "tradition": "Protestant Christianity",
+    "summary": "The Cambridge minister’s warnings against spiritual complacency circulate after his death in a text drawn from the preaching occasion.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00081.xml"
+  },
+  {
+    "year": 1668,
+    "title": "Thomas Vincent interprets London’s plague and fire in a colonial imprint",
+    "tradition": "Protestant Christianity",
+    "summary": "The published account brings a minister’s religious response to English disasters into the transatlantic market for devotional reading.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00083.xml"
+  },
+  {
+    "year": 1668,
+    "title": "Bruyas writes from the Oneida mission of Saint-François-Xavier",
+    "tradition": "Catholicism",
+    "summary": "The January letter provides a firsthand record from the mission that the previous year’s reports had described in its early stages.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 51",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_51.html"
+  },
+  {
+    "year": 1668,
+    "title": "A Quebec hospital sister dies after long service",
+    "tradition": "Catholicism",
+    "summary": "Catherine de Saint-Augustin’s death prompts the preservation of records about her work and spiritual life among the hospital sisters.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 52",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_52.html"
+  },
+  {
+    "year": 1668,
+    "title": "Two Franciscan priests travel to California with Francisco de Lucenilla",
+    "tradition": "Catholicism",
+    "summary": "Juan Caballero Carranco and Juan Bautista Ramírez join the expedition after a dispute over which religious order should supply the clergy.",
+    "sourceLabel": "Newberry Library, Colonial Spanish Sources for Indian Ethnohistory",
+    "sourceUrl": "https://www.newberry.org/uploads/files/ColonialSpanishSourcesforIndianEthnohistory.pdf#page=170"
+  },
+  {
+    "year": 1668,
+    "title": "New Spain’s Jesuits hold a seventeenth provincial congregation",
+    "tradition": "Catholicism",
+    "summary": "The leadership assembles after a change of provincial to coordinate mission, education, and representative business.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 350",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=350"
+  },
+  {
+    "year": 1668,
+    "title": "The Inquisition publicizes limits on confessors’ power to absolve heresy",
+    "tradition": "Religion and public records",
+    "summary": "The edict directs clergy and parishioners to the jurisdiction of the tribunal by reciting a papal decision.",
+    "sourceLabel": "UNAM, Edictos de la Inquisición de México, PDF p. 4",
+    "sourceUrl": "https://archivos.juridicas.unam.mx/www/bjv/libros/14/6851/12.pdf#page=4"
   },
   {
     "year": 1668,
@@ -18976,6 +19944,62 @@
     "sourceUrl": "https://quod.lib.umich.edu/e/evans/N00093.0001.001"
   },
   {
+    "year": 1669,
+    "title": "John Davenport publishes sermons urging a congregational return to God",
+    "tradition": "Protestant Christianity",
+    "summary": "The speaker addresses New England readers during a period of conflict over the Boston church’s leadership.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00085.xml"
+  },
+  {
+    "year": 1669,
+    "title": "Increase Mather publishes a work on the future of Israel",
+    "tradition": "Protestant Christianity",
+    "summary": "Mather considers biblical prophecy and the anticipated conversion of the Jewish people, recording a theological outlook among English and colonial Protestants.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200410/N00091.xml"
+  },
+  {
+    "year": 1669,
+    "title": "Megapolensis reports on Dutch worship under English rule",
+    "tradition": "Protestant Christianity",
+    "summary": "The letter asks about salary arrears and describes relations with other churches, including Lutherans.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 601",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/601/mode/1up"
+  },
+  {
+    "year": 1669,
+    "title": "New York records unequal resources for its two Dutch ministers",
+    "tradition": "Protestant Christianity",
+    "summary": "The authorities consider the salaries of Megapolensis and Drisius as the old Reformed congregation works under English government.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 604",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/604/mode/1up"
+  },
+  {
+    "year": 1669,
+    "title": "Payo Enríquez de Rivera leaves Guatemala for the see of Mexico",
+    "tradition": "Catholicism",
+    "summary": "The Augustinian bishop moves between two major jurisdictions in Spanish America before going on to serve in the viceregal government.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 352",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=352"
+  },
+  {
+    "year": 1669,
+    "title": "Residents in northern New Spain seek Francis Xavier’s protection during an epidemic",
+    "tradition": "Catholicism",
+    "summary": "The mission history preserves testimony about appeals to the saint during widespread illness and the development of regional devotion.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 353",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=353"
+  },
+  {
+    "year": 1669,
+    "title": "Allouez writes from Sault Ste. Marie about plans beyond Lake Superior",
+    "tradition": "Indigenous traditions",
+    "summary": "The June letter points toward mission contacts with Indigenous nations farther west and south, before the next stage of his journey.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 52",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_52.html"
+  },
+  {
     "year": 1670,
     "title": "William Penn faces trial for preaching at a Quaker gathering",
     "tradition": "Religious freedom",
@@ -19054,6 +20078,62 @@
     "summary": "Published documents carry news of the New England congregation’s prosecution to other Baptists on both sides of the Atlantic.",
     "sourceLabel": "Cambridge University Press, A Pretended Church in Charlestown and Boston",
     "sourceUrl": "https://www.cambridge.org/core/books/abs/quakers-and-baptists-in-colonial-massachusetts/pretended-church-in-charlestown-and-boston/176F7488DEC36566A7F23F3A96D7A54A"
+  },
+  {
+    "year": 1670,
+    "title": "John Oxenbridge prints an exhortation on answering a divine call",
+    "tradition": "Protestant Christianity",
+    "summary": "The tract carries the Boston minister’s pastoral appeal into print and records his emphasis on prompt religious commitment.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00099.xml"
+  },
+  {
+    "year": 1670,
+    "title": "William Stoughton publishes New England’s True Interest",
+    "tradition": "Protestant Christianity",
+    "summary": "His election sermon describes obligations under a religious covenant and calls on magistrates and congregations to act accordingly.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00102.xml"
+  },
+  {
+    "year": 1670,
+    "title": "John Davenport’s last Boston election sermon reaches print",
+    "tradition": "Protestant Christianity",
+    "summary": "The sermon preached in 1669 circulates in an edition published near the end of Davenport’s ministry.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-2/N29423.xml"
+  },
+  {
+    "year": 1670,
+    "title": "Thomas Thacher enters the pastorate of Boston’s Third Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Thacher’s installation follows the congregation’s separation from First Church over church membership and baptism.",
+    "sourceLabel": "Joseph S. Clark, A Historical Sketch of the Congregational Churches in Massachusetts, scan 80",
+    "sourceUrl": "https://archive.org/details/ahistoricalsket00publgoog/page/n79/mode/1up"
+  },
+  {
+    "year": 1670,
+    "title": "Elders at Sault Ste. Marie request instruction and baptism",
+    "tradition": "Indigenous traditions",
+    "summary": "The Jesuit report records elders publicly affirming a place for Christianity at the Sault, where leaders and families control the mission’s reception.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 55",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_55.html"
+  },
+  {
+    "year": 1670,
+    "title": "Tepotzotlán begins a church dedicated to Francis Xavier",
+    "tradition": "Catholicism",
+    "summary": "Viceregal permission allows work to begin on an additional church at the Jesuit college.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 356",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=356"
+  },
+  {
+    "year": 1670,
+    "title": "A public Lenten procession continues in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit account describes a procession with a crucifix introduced by Diego Luis de San Vitores and kept up by the sodality of Francis Xavier.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 355",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=355"
   },
   {
     "year": 1670,
@@ -19145,6 +20225,62 @@
   },
   {
     "year": 1671,
+    "title": "The Cambridge Platform is reprinted for another generation",
+    "tradition": "Protestant Christianity",
+    "summary": "The new imprint puts the Congregational churches’ earlier rules of governance back in circulation during renewed disagreements about discipline.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00105.xml"
+  },
+  {
+    "year": 1671,
+    "title": "John Eliot publishes dialogues for Indigenous Christian teachers",
+    "tradition": "Indigenous traditions",
+    "summary": "The book presents dialogues for readers who will discuss Christianity with their families and neighboring communities.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00107.xml"
+  },
+  {
+    "year": 1671,
+    "title": "Eleazar Mather’s exhortation to the next generation appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "The posthumous sermons urge New England communities to renew religious commitments established by the first generation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00108.xml"
+  },
+  {
+    "year": 1671,
+    "title": "A sermon on Nehemiah is published after Jonathan Mitchel’s death",
+    "tradition": "Protestant Christianity",
+    "summary": "The Cambridge minister’s use of a biblical governor provides a printed statement on the obligations of Massachusetts leaders.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00109.xml"
+  },
+  {
+    "year": 1671,
+    "title": "Fire destroys the Jesuit mission chapel at Sault Ste. Marie",
+    "tradition": "Catholicism",
+    "summary": "The account dates the loss to January and records the damage before the French ceremony later in the year.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 55",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_55.html"
+  },
+  {
+    "year": 1671,
+    "title": "Jesuits report contacts among Chicura and Ahomé communities",
+    "tradition": "Catholicism",
+    "summary": "Álvaro Flores de Sierra describes the choices faced by the mission as communities maintain connections across the Yaqui and Mayo districts.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 359",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=359"
+  },
+  {
+    "year": 1671,
+    "title": "Massachusetts asks other churches to assist a congregation in dispute",
+    "tradition": "Protestant Christianity",
+    "summary": "The court commissions messengers through its system of communion among churches, applying Congregational procedures to local conflict.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part II, scan 503",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno42mass/page/n502/mode/1up"
+  },
+  {
+    "year": 1671,
     "title": "Gabriel Díaz Vara y Calderón is appointed as bishop of Santiago de Cuba",
     "tradition": "Catholicism",
     "summary": "Gabriel Díaz Vara y Calderón received his appointment on December 14. The diocesan register lists his death in 1676.",
@@ -19217,6 +20353,62 @@
   },
   {
     "year": 1672,
+    "title": "Samuel Mather’s sermons attack what he calls idolatry and superstition",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed discourses use Hezekiah’s actions to defend religious reform, reflecting New England Congregational teaching about worship.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00098.xml"
+  },
+  {
+    "year": 1672,
+    "title": "John Allin’s sermon on Christ’s afflicted church appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed sermon preserves the Dedham pastor’s interpretation of suffering and divine aid for a congregation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00111.xml"
+  },
+  {
+    "year": 1672,
+    "title": "James Fitch publishes a funeral sermon",
+    "tradition": "Protestant Christianity",
+    "summary": "The Norwich minister gives an account of peace at the end of a faithful life, preserving his pastoral practice in a colonial imprint.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00113.xml"
+  },
+  {
+    "year": 1672,
+    "title": "Charles Albanel reaches the Hudson Bay watershed with Indigenous guides",
+    "tradition": "Catholicism",
+    "summary": "The Jesuit travel account describes the role of Mistassini guides in extending Canadian mission and diplomatic contacts toward the northern posts.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 56",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_56.html"
+  },
+  {
+    "year": 1672,
+    "title": "Patrons again seek to establish a Jesuit college in Chiapas",
+    "tradition": "Catholicism",
+    "summary": "A benefactress and church authorities consider ways to use her estate to provide education after earlier negotiations had stalled.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 363",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=363"
+  },
+  {
+    "year": 1672,
+    "title": "Andrés de Tapia endows Santa Ana with income from Zacatlán",
+    "tradition": "Catholicism",
+    "summary": "The endowment supports building a religious house and its church, extending privately funded infrastructure for the Jesuit province.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 365",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=365"
+  },
+  {
+    "year": 1672,
+    "title": "A council proposes a ruling elder to help govern Newbury’s church",
+    "tradition": "Protestant Christianity",
+    "summary": "Messengers advise the congregation to secure more assistance with discipline as its aging minister Thomas Parker is less able to carry the work.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. IV, part II, scan 538",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno42mass/page/n537/mode/1up"
+  },
+  {
+    "year": 1672,
     "title": "Martín de Espinosa y Monzón is appointed as bishop of Comayagua",
     "tradition": "Catholicism",
     "summary": "Martín de Espinosa y Monzón received his appointment on September 12. The diocesan register lists his death in 1676.",
@@ -19286,6 +20478,62 @@
     "summary": "Correspondence to supporters in England names organized Native congregations and records how many communities are served by Indigenous preachers.",
     "sourceLabel": "Colonial Society of Massachusetts, Early Indian Churches and Mission Texts",
     "sourceUrl": "https://www.colonialsociety.org/node/1028"
+  },
+  {
+    "year": 1673,
+    "title": "Urian Oakes publishes a plea for peace in New England",
+    "tradition": "Protestant Christianity",
+    "summary": "The Cambridge minister addresses duties of religious unity and reform as churches disagree on discipline.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00125.xml"
+  },
+  {
+    "year": 1673,
+    "title": "John Oxenbridge tells Massachusetts freemen to consider faith in elections",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed election sermon urges voters and public officers to judge political choices in light of congregational obligations.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00126.xml"
+  },
+  {
+    "year": 1673,
+    "title": "Thomas Shepard of Charlestown publishes a warning to the churches",
+    "tradition": "Protestant Christianity",
+    "summary": "The sermon uses the biblical image of eye salve to urge congregations to recognize faults in their public and private religious lives.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00127.xml"
+  },
+  {
+    "year": 1673,
+    "title": "Samuel Wakeman publishes a sermon on John Tappin’s death",
+    "tradition": "Protestant Christianity",
+    "summary": "The Fairfield minister addresses mortality and religious preparation in an imprint explicitly directed to younger readers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00128.xml"
+  },
+  {
+    "year": 1673,
+    "title": "Wendat families move from the mission at Notre-Dame-de-Foy to Lorette",
+    "tradition": "Indigenous traditions",
+    "summary": "The December move secures space for a Catholic Wendat community closer to land they can use, before the construction of a permanent chapel.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 58",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_58.html"
+  },
+  {
+    "year": 1673,
+    "title": "New Spain officials and missionaries agree on a policy for Tarahumara missions",
+    "tradition": "Catholicism",
+    "summary": "The governor and Jesuits discuss terms under which settlements can receive permanent ministers, with Indigenous leaders taking part in related negotiations.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 369",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=369"
+  },
+  {
+    "year": 1673,
+    "title": "Durango’s cathedral dean claims a right to inspect mission records",
+    "tradition": "Catholicism",
+    "summary": "The dean’s order demands the books needed for a visitation, bringing the mission districts’ relation to the bishop into dispute again.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 373",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=373"
   },
   {
     "year": 1673,
@@ -19366,6 +20614,62 @@
     "summary": "The sermons call New England congregations to interpret public danger in covenantal terms, an outlook that also shapes responses to the war beginning the next year.",
     "sourceLabel": "University of Michigan Library, Evans Early American Imprints",
     "sourceUrl": "https://quod.lib.umich.edu/e/evans/N00137.0001.001"
+  },
+  {
+    "year": 1674,
+    "title": "Samuel Arnold publishes a sermon on serving one’s generation",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed treatment of King David presents public service as a duty rooted in Christian faith.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00130.xml"
+  },
+  {
+    "year": 1674,
+    "title": "James Fitch publishes a sermon on divine protection",
+    "tradition": "Protestant Christianity",
+    "summary": "The Connecticut minister brings a preaching text on communal danger and protection to New England readers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00132.xml"
+  },
+  {
+    "year": 1674,
+    "title": "Joshua Moodey publishes a sermon on spiritual soldiering",
+    "tradition": "Protestant Christianity",
+    "summary": "The Portsmouth minister applies biblical language of warfare to the duties of a Christian congregation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00138.xml"
+  },
+  {
+    "year": 1674,
+    "title": "Samuel Torrey circulates an exhortation to religious reform",
+    "tradition": "Protestant Christianity",
+    "summary": "The minister’s published discourse describes what he regards as the practical steps of reform in the New England churches.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00141.xml"
+  },
+  {
+    "year": 1674,
+    "title": "Lorette’s new Wendat chapel opens for worship",
+    "tradition": "Indigenous traditions",
+    "summary": "The Jesuit superior lays the first stone in July. The chapel is blessed in November after the community’s removal to Lorette the previous year.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 60",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_60.html"
+  },
+  {
+    "year": 1674,
+    "title": "Dablon sends a regional survey of the Jesuit missions to France",
+    "tradition": "Catholicism",
+    "summary": "The October letter records how priests are distributed from the St. Lawrence to the Great Lakes and what work they report.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 59",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_59.html"
+  },
+  {
+    "year": 1674,
+    "title": "The Jesuit province gathers its eighteenth provincial congregation",
+    "tradition": "Catholicism",
+    "summary": "The assembly appoints representatives and takes up the work of recently established missions after changes in provincial leadership.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 379",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=379"
   },
   {
     "year": 1674,
@@ -19465,6 +20769,62 @@
   },
   {
     "year": 1675,
+    "title": "Increase Mather publishes a sermon on bereavement and Providence",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed Boston lecture takes a death in the town as an occasion to discuss human dependence on God.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00151.xml"
+  },
+  {
+    "year": 1675,
+    "title": "Increase Mather’s lecture on judgment reaches print",
+    "tradition": "Protestant Christianity",
+    "summary": "The treatise circulates an earlier sermon, an example of how Boston’s regular lecture becomes a source for published religious instruction.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200501/N00152.xml"
+  },
+  {
+    "year": 1675,
+    "title": "Massachusetts calls for fasting as war begins",
+    "tradition": "Religion and public records",
+    "summary": "A council declaration interprets the crisis in religious terms and directs a response of public prayer and humiliation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N29430.xml"
+  },
+  {
+    "year": 1675,
+    "title": "Massachusetts appoints James Allin to license printing",
+    "tradition": "Protestant Christianity",
+    "summary": "The General Court fills a vacancy with the teacher of Boston’s First Church, giving a minister a formal role in regulating the press.",
+    "sourceLabel": "Records of the Governor and Company of the Massachusetts Bay, vol. V, scan 50",
+    "sourceUrl": "https://archive.org/details/recordsofgoverno05mass/page/n49/mode/1up"
+  },
+  {
+    "year": 1675,
+    "title": "Tomás de Guadalajara joins the mission of the upper Tarahumara",
+    "tradition": "Indigenous traditions",
+    "summary": "The Jesuit arrives as missionaries begin work among settlements around Papigochi, whose residents determine how they will receive the new effort.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 381",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=381"
+  },
+  {
+    "year": 1675,
+    "title": "Missionaries report new work at Guerucarichi and Napabechi",
+    "tradition": "Indigenous traditions",
+    "summary": "Accounts of these settlements record a movement of the Jesuit mission beyond the district where priests were already present.",
+    "sourceLabel": "Francisco Javier Alegre, Historia de la Provincia de la Compañía de Jesús de Nueva España, vol. III, PDF p. 383",
+    "sourceUrl": "https://www.fondazioneintorcetta.info/pdf/biblioteca-virtuale/documento1038/NuevaEspa3.pdf#page=383"
+  },
+  {
+    "year": 1675,
+    "title": "Wallingford’s Congregational church formally gathers",
+    "tradition": "Protestant Christianity",
+    "summary": "The church becomes a distinct body after the earlier arrival of Samuel Street, whose salary the town pays by taxation.",
+    "sourceLabel": "First Congregational Church of Wallingford, History",
+    "sourceUrl": "https://firstcongchurchwlfd.org/about/history/"
+  },
+  {
+    "year": 1675,
     "title": "Juan de Ortega Cano Montañez y Patiño is appointed as bishop of Guatemala",
     "tradition": "Catholicism",
     "summary": "Juan de Ortega Cano Montañez y Patiño received his appointment on September 9. He was later appointed bishop of Michoacán in 1682.",
@@ -19534,6 +20894,62 @@
     "summary": "Residents seek a regular pastor after Blom’s departure. The ecclesiastical records associate the petition with Peter Tesschenmaker.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 1",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/n42/mode/1up"
+  },
+  {
+    "year": 1676,
+    "title": "William Hubbard prints a sermon on rulers and congregations",
+    "tradition": "Protestant Christianity",
+    "summary": "The address sets out a religious account of rulers’ duties and believers’ public obligations during a period of wartime strain.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200501/N00155.xml"
+  },
+  {
+    "year": 1676,
+    "title": "Thomas Wheeler publishes an account of providence at Brookfield",
+    "tradition": "Protestant Christianity",
+    "summary": "A survivor’s account of the siege interprets escape and relief in religious terms for an audience still living through the war.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00167.xml"
+  },
+  {
+    "year": 1676,
+    "title": "Samuel Willard publishes The Heart Garrisoned",
+    "tradition": "Protestant Christianity",
+    "summary": "The sermon draws on military imagery to teach self-examination and spiritual discipline in a year of war.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00168.xml"
+  },
+  {
+    "year": 1676,
+    "title": "Massachusetts calls for a colony-wide day of prayer during the war",
+    "tradition": "Religion and public records",
+    "summary": "The February order connects military reverses and public suffering to a collective search for religious reform.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N29432.xml"
+  },
+  {
+    "year": 1676,
+    "title": "Pierre Milet reports growth at the Oneida mission",
+    "tradition": "Catholicism",
+    "summary": "His June letter describes expanding religious services and greater participation among the people of the mission.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 60",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_60.html"
+  },
+  {
+    "year": 1676,
+    "title": "A Jesuit report records Christian households among the Mascouten",
+    "tradition": "Indigenous traditions",
+    "summary": "The mission report distinguishes adult converts from children, describing the effects of visits by Allouez and his colleagues.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 60",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_60.html"
+  },
+  {
+    "year": 1676,
+    "title": "Enjalran reaches Sillery after a long Atlantic crossing",
+    "tradition": "Catholicism",
+    "summary": "The newly arrived Jesuit gives an October account of the voyage and the work awaiting him in the Canadian province.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 60",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_60.html"
   },
   {
     "year": 1676,
@@ -19633,6 +21049,62 @@
   },
   {
     "year": 1677,
+    "title": "Samuel Hooker publishes a call for righteousness",
+    "tradition": "Protestant Christianity",
+    "summary": "The Farmington minister encourages his audience to respond to hardship through changed practice, preserving Connecticut preaching in a colonial imprint.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00170.xml"
+  },
+  {
+    "year": 1677,
+    "title": "Increase Mather publishes a sermon urging churches to renew their covenants",
+    "tradition": "Protestant Christianity",
+    "summary": "The sermon links the religious condition of congregations to the public crises of the preceding years.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00180.xml"
+  },
+  {
+    "year": 1677,
+    "title": "Urian Oakes publishes a memorial for Thomas Shepard of Charlestown",
+    "tradition": "Protestant Christianity",
+    "summary": "The elegy marks the death of the Charlestown minister and describes the value placed on the teaching office.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00181.xml"
+  },
+  {
+    "year": 1677,
+    "title": "The Bishop of London submits a memorial on colonial churches",
+    "tradition": "Protestant Christianity",
+    "summary": "The memorial asks for a clearer institutional relationship between the English Church and its congregations in overseas plantations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 693",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/693/mode/1up"
+  },
+  {
+    "year": 1677,
+    "title": "Kingston, Marbletown, and Hurley ask permission to call a preacher",
+    "tradition": "Protestant Christianity",
+    "summary": "The three communities present a joint request to Governor Andros, illustrating the difficulty of hiring clergy in rural New York.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 697",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/697/mode/1up"
+  },
+  {
+    "year": 1677,
+    "title": "Cholenec describes the Catholic community at Sault-Saint-Louis",
+    "tradition": "Catholicism",
+    "summary": "A January letter reports worship and devotion in the new Mohawk Catholic community before the arrival of Kateri Tekakwitha.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 60",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_60.html"
+  },
+  {
+    "year": 1677,
+    "title": "Huntington petitions Governor Andros about Quaker meetings",
+    "tradition": "Protestant Christianity",
+    "summary": "The petition from the Long Island town brings an objection to Quaker worship before the New York government.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 691",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/691/mode/1up"
+  },
+  {
+    "year": 1677,
     "title": "Marcos de Sobremonte is appointed as bishop of San Juan",
     "tradition": "Catholicism",
     "summary": "Marcos de Sobremonte received his appointment on September 13. The diocesan register lists his death in 1681.",
@@ -19721,6 +21193,46 @@
   },
   {
     "year": 1678,
+    "title": "Samuel Nowell publishes Abraham in Arms",
+    "tradition": "Protestant Christianity",
+    "summary": "The preacher’s sermon uses the biblical patriarch to consider how a colonial soldier is expected to prepare for war.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00197.xml"
+  },
+  {
+    "year": 1678,
+    "title": "Thomas Thacher prints a treatise on fasting",
+    "tradition": "Protestant Christianity",
+    "summary": "The book sets out the Boston pastor’s account of fasting as a form of repentance and care for others.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00198.xml"
+  },
+  {
+    "year": 1678,
+    "title": "New York records arrangements for services of the Church of England",
+    "tradition": "Protestant Christianity",
+    "summary": "English worship appears alongside the Dutch churches in records compiled under Governor Andros.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 711",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/711/mode/1up"
+  },
+  {
+    "year": 1678,
+    "title": "Charles Wooley comes to New York as the governor’s chaplain",
+    "tradition": "Protestant Christianity",
+    "summary": "His arrival adds an English minister attached to the colonial government while most of the city’s clergy still serve older Dutch congregations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 720",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/720/mode/1up"
+  },
+  {
+    "year": 1678,
+    "title": "A Jesuit letter gives an account of the upper St. Lawrence missions",
+    "tradition": "Catholicism",
+    "summary": "The January correspondence reports recent travel and work in districts that connect Montreal and routes toward the Great Lakes.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 61",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_61.html"
+  },
+  {
+    "year": 1678,
     "title": "Nicolás Ortiz del Puerto y Colmenares Salgado is appointed as bishop of Antequera",
     "tradition": "Catholicism",
     "summary": "Nicolás Ortiz del Puerto y Colmenares Salgado received his appointment on October 3. The diocesan register lists his death in 1681.",
@@ -19798,6 +21310,62 @@
     "summary": "After a prolonged search, the Esopus congregations obtain a minister from the Netherlands, restoring regular Reformed worship in the settlement.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 1",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy"
+  },
+  {
+    "year": 1679,
+    "title": "Dutch Reformed ministers ordain Peter Tesschenmaker in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "The locally conducted ordination is recorded in correspondence with Amsterdam, a significant change from the colony’s reliance on clergy ordained in Europe.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 726",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/726/mode/1up"
+  },
+  {
+    "year": 1679,
+    "title": "Schenectady commissions merchants to help recruit a minister",
+    "tradition": "Protestant Christianity",
+    "summary": "Commissioners use commercial connections in Amsterdam to find a preacher willing to cross the Atlantic for their congregation.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 735",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/735/mode/1up"
+  },
+  {
+    "year": 1679,
+    "title": "William Adams asks how New England can restore its churches",
+    "tradition": "Protestant Christianity",
+    "summary": "His printed sermon addresses religious renewal and the dangers he sees in the colony’s public life during the Reforming Synod period.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N00199.xml"
+  },
+  {
+    "year": 1679,
+    "title": "James Allin publishes an election sermon on New England’s religious welfare",
+    "tradition": "Protestant Christianity",
+    "summary": "Allin describes the welfare he thinks the colony should seek and places responsibility on its churches and public officials.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N00200.xml"
+  },
+  {
+    "year": 1679,
+    "title": "Eliot replies to John Norcot on infant baptism",
+    "tradition": "Protestant Christianity",
+    "summary": "His published response defends the practice used by New England’s Congregational churches against a Baptist argument.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00206.xml"
+  },
+  {
+    "year": 1679,
+    "title": "James Fitch publishes a guide to Christian doctrine",
+    "tradition": "Protestant Christianity",
+    "summary": "The Connecticut pastor distinguishes basic catechetical instruction from reading intended for people already familiar with the scriptures.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00207.xml"
+  },
+  {
+    "year": 1679,
+    "title": "Dutch synod delegates discuss Labadists and other ministerial changes",
+    "tradition": "Protestant Christianity",
+    "summary": "Concern about the Dutch separatist group appears in the same records as appointments and disputes that affect churches connected to Amsterdam.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 723",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/723/mode/1up"
   },
   {
     "year": 1680,
