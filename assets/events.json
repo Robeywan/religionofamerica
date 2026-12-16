@@ -49613,7 +49613,7 @@
     "tradition": "Judaism",
     "summary": "The city gains a congregation shaped by French Jewish immigration alongside its older Sephardic and German communities.",
     "sourceLabel": "The Jewish Encyclopedia, New York",
-    "sourceUrl": "https://sefaria.jewishencyclopedia.com/articles/11501-new-york"
+    "sourceUrl": "https://www.jewishencyclopedia.com/articles/11501-new-york"
   },
   {
     "year": 1851,
@@ -50617,9 +50617,9 @@
   },
   {
     "year": 1858,
-    "title": "Bohemian Protestant families organize in Wisconsin",
+    "title": "Bohemian Protestant families organize in Iowa",
     "tradition": "Protestant Christianity",
-    "summary": "Six immigrant families formerly associated with the Reformed Church of Bohemia gather under Francis Pokorny, establishing a congregation in the tradition of the Bohemian and Moravian Brethren.",
+    "summary": "Six immigrant families formerly associated with the Reformed Church of Bohemia gather under Francis Pokorny in Linn County and establish a Bohemian and Moravian Brethren congregation.",
     "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
     "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=528"
   },
@@ -51172,8 +51172,8 @@
     "title": "Sisters of the Holy Cross nurse aboard the Red Rover",
     "tradition": "Catholicism",
     "summary": "The hospital ship carries religious sisters among its medical staff, a pioneering instance of women serving as nurses aboard a U.S. naval vessel.",
-    "sourceLabel": "U.S. Naval History and Heritage Command",
-    "sourceUrl": "https://www.history.navy.mil/research/histories/ship-histories/danfs/r/red-rover.html"
+    "sourceLabel": "Naval Historical Center, USS Red Rover",
+    "sourceUrl": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-r/rd-rovr.htm"
   },
   {
     "year": 1862,
@@ -55545,11 +55545,11 @@
   },
   {
     "year": 1892,
-    "title": "Chicago’s Greek and Russian Orthodox communities organize parishes",
+    "title": "Greek Orthodox worshippers organize Annunciation in Chicago",
     "tradition": "Orthodox Christianity",
-    "summary": "Separate institutions begin serving Greek and Russian Orthodox Christians as immigration increases the demand for regular worship in the city.",
-    "sourceLabel": "Encyclopedia of Chicago History",
-    "sourceUrl": "https://www.encyclopedia.chicagohistory.org/pages/407.html"
+    "summary": "Father Panagiotis Phiambolis leads the city’s first Greek Orthodox church, which initially meets in a rented space.",
+    "sourceLabel": "Orthodox History",
+    "sourceUrl": "https://www.orthodoxhistory.org/2011/03/28/what-is-a-parish/"
   },
   {
     "year": 1892,
@@ -56580,8 +56580,8 @@
     "title": "Christian traveling salesmen organize the Gideons",
     "tradition": "Protestant Christianity",
     "summary": "The Wisconsin group begins as a fellowship that later becomes known for distributing Bibles in hotels and other public settings.",
-    "sourceLabel": "Wisconsin Historical Society",
-    "sourceUrl": "https://legacy.wisconsinhistory.org/Records/Article/CS297"
+    "sourceLabel": "Gideons International",
+    "sourceUrl": "https://www.gideons.org/about"
   },
   {
     "year": 1899,
@@ -57560,6 +57560,86 @@
     "sourceUrl": "https://www.ajc.org/news/ajc-marks-110th-anniversary"
   },
   {
+    "year": 1906,
+    "title": "Azusa Street begins publishing The Apostolic Faith",
+    "tradition": "Protestant Christianity",
+    "summary": "The Los Angeles mission’s newspaper carries testimonies and accounts of the revival to readers far beyond the original congregation.",
+    "sourceLabel": "Flower Pentecostal Heritage Center, The Apostolic Faith",
+    "sourceUrl": "https://archives.ifphc.org/index.cfm?fuseaction=publicationsGuide.apostolicfaithazusa"
+  },
+  {
+    "year": 1906,
+    "title": "Methodist deaconess Martha Drummer departs for Angola",
+    "tradition": "Protestant Christianity",
+    "summary": "The African American nurse and deaconess begins missionary work abroad, combining practical care with her church’s religious and educational work.",
+    "sourceLabel": "United Methodist Church, Martha Drummer",
+    "sourceUrl": "https://www.umc.org/en/content/drummer-martha"
+  },
+  {
+    "year": 1906,
+    "title": "Presbyterians publish their Book of Common Worship",
+    "tradition": "Presbyterian Christianity",
+    "summary": "A denominational committee led by Henry van Dyke prepares a resource for ministers and congregations to use voluntarily in worship.",
+    "sourceLabel": "Presbyterian Historical Society, Committee on Forms and Services",
+    "sourceUrl": "https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-65"
+  },
+  {
+    "year": 1906,
+    "title": "Bosnian Muslims organize a benevolent society in Chicago",
+    "tradition": "Islam",
+    "summary": "Immigrants form Džemijetul Hajrije to provide mutual aid and preserve community life as they settle in the United States.",
+    "sourceLabel": "Bosnian-Herzegovinian American Community Center, Chicago",
+    "sourceUrl": "https://bs.bhaccchicago.org/history"
+  },
+  {
+    "year": 1906,
+    "title": "Latter-day Saint records note Liliʻuokalani’s baptism",
+    "tradition": "Latter-day Saints",
+    "summary": "Church records date a baptism involving Hawaiʻi’s last queen to July. The event forms part of the monarch’s wider engagement with different religious communities.",
+    "sourceLabel": "Church of Jesus Christ of Latter-day Saints, Hawaiʻi Chronology",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/hi-chronology?lang=eng"
+  },
+  {
+    "year": 1906,
+    "title": "First African Baptist Church erects a new building in Philadelphia",
+    "tradition": "Black Baptist Christianity",
+    "summary": "The historic Black Baptist congregation builds at a later site after more than a century of separate religious life in the city.",
+    "sourceLabel": "Pennsylvania Historical & Museum Commission",
+    "sourceUrl": "https://data.pa.gov/resource/xt8f-pzzz.json?id=1992HM00028"
+  },
+  {
+    "year": 1906,
+    "title": "Charleston organizes a Council of Jewish Women chapter",
+    "tradition": "Judaism",
+    "summary": "Members support education and services for immigrants as well as health and welfare work in the wider city.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/south-carolina-charleston-encyclopedia.html"
+  },
+  {
+    "year": 1906,
+    "title": "Covington Jews establish a congregation",
+    "tradition": "Judaism",
+    "summary": "Jewish residents form an institution for organized worship in northern Kentucky during a period of Jewish migration to cities along the Ohio River.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/kentucky-encyclopedia.html"
+  },
+  {
+    "year": 1906,
+    "title": "Mobile Jews lay a cornerstone for the new Sha’arai Shomayim temple",
+    "tradition": "Judaism",
+    "summary": "The congregation begins construction on Government Street to provide room for its growing membership.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/alabama-mobile-encyclopedia.html"
+  },
+  {
+    "year": 1906,
+    "title": "Methodist Protestants open a missionary field in India",
+    "tradition": "Protestant Christianity",
+    "summary": "The American denomination begins its own mission work in India, expanding the institutions supported by Methodist Protestant congregations.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
     "year": 1907,
     "title": "A mob drives South Asian workers out of Bellingham",
     "tradition": "Sikhism",
@@ -57638,6 +57718,70 @@
     "summary": "Immigrants in the Mississippi Delta establish a group that becomes Ahavath Rayim, creating a home for Orthodox worship alongside the city’s Reform congregation.",
     "sourceLabel": "Institute of Southern Jewish Life",
     "sourceUrl": "https://www.encyclopediasjc.org/mississippi-greenwood-encyclopedia.html"
+  },
+  {
+    "year": 1907,
+    "title": "Orthodox clergy and lay delegates hold a national council",
+    "tradition": "Orthodox Christianity",
+    "summary": "Representatives convene at Mayfield, Pennsylvania, to address the administration and practical needs of Orthodox churches in North America.",
+    "sourceLabel": "Orthodox Church in America, First All-American Sobor",
+    "sourceUrl": "https://www.oca.org/history-archives/aacs/the-1st-all-american-sobor"
+  },
+  {
+    "year": 1907,
+    "title": "Lenora Evans Berry founds St. Augustine Episcopal Chapel",
+    "tradition": "Protestant Christianity",
+    "summary": "Berry organizes the Youngstown, Ohio, congregation and creates a place of Episcopal worship for African Americans.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/26-50-st-augustine-episcopal-chapel/"
+  },
+  {
+    "year": 1907,
+    "title": "Muslim Tatar immigrants organize in Brooklyn",
+    "tradition": "Islam",
+    "summary": "Immigrants from Eastern Europe form an early Muslim congregation that meets in homes and rented rooms before securing a mosque.",
+    "sourceLabel": "Center for Brooklyn History, Muslims in Brooklyn Chronology",
+    "sourceUrl": "https://muslims.brooklynhistory.org/wp-content/uploads/sites/9/2019/11/Timeline-Copy-Image-Citations.pdf#page=1"
+  },
+  {
+    "year": 1907,
+    "title": "Battle Creek Adventists remove John Harvey Kellogg from membership",
+    "tradition": "Protestant Christianity",
+    "summary": "The decision follows a long dispute about denominational authority and the theology Kellogg included in his health writings.",
+    "sourceLabel": "Encyclopedia of Seventh-day Adventists",
+    "sourceUrl": "https://encyclopedia.adventist.org/article?id=89LQ"
+  },
+  {
+    "year": 1907,
+    "title": "Key West Jews organize a Young Men’s Hebrew Association",
+    "tradition": "Judaism",
+    "summary": "Perry Weinberg helps found a fraternal, educational, and social organization for the island’s growing Jewish community.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/florida-key-west-encyclopedia.html"
+  },
+  {
+    "year": 1907,
+    "title": "Presbyterian and Reformed churches organize a joint council",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The council brings churches with Presbyterian forms of government into cooperation while allowing each denomination to retain its own governing bodies.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=553"
+  },
+  {
+    "year": 1907,
+    "title": "Stephen Wise establishes the Free Synagogue in New York",
+    "tradition": "Judaism",
+    "summary": "The Reform rabbi creates a congregation committed to an independent pulpit and public engagement with social issues.",
+    "sourceLabel": "American Jewish Archives, Stephen S. Wise Papers",
+    "sourceUrl": "https://collections.americanjewisharchives.org/ms/ms0049/ms0049.html"
+  },
+  {
+    "year": 1907,
+    "title": "Jōdo-shū Buddhists establish a Honolulu mission",
+    "tradition": "Buddhism",
+    "summary": "A temple in Kakaʻako gives Japanese immigrants on Oʻahu a home for Pure Land worship in the Jōdo-shū tradition.",
+    "sourceLabel": "Jōdo Mission of Hawaiʻi",
+    "sourceUrl": "https://www.jodo.us/about-5"
   },
   {
     "year": 1908,
@@ -57720,6 +57864,70 @@
     "sourceUrl": "https://www.encyclopediasjc.org/florida-key-west-encyclopedia.html"
   },
   {
+    "year": 1908,
+    "title": "Lake Charles’s Temple Sinai joins the national Reform union",
+    "tradition": "Judaism",
+    "summary": "The synagogue affiliates with the Union of American Hebrew Congregations as it develops English-language worship and religious education.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/louisiana-lake-charles-encyclopedia.html"
+  },
+  {
+    "year": 1908,
+    "title": "Beaufort Jews dedicate the Beth Israel synagogue",
+    "tradition": "Judaism",
+    "summary": "Members construct the frame synagogue and bring in rabbis for its dedication, three years after formally organizing the congregation.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/07-44-beth-israel-synagogue.html"
+  },
+  {
+    "year": 1908,
+    "title": "Two El Paso congregations cooperate on Jewish relief",
+    "tradition": "Judaism",
+    "summary": "Members of the city’s Reform and Orthodox communities organize the Jewish Relief Society to assist residents in need.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/texas-el-paso-encyclopedia.html"
+  },
+  {
+    "year": 1908,
+    "title": "Black Methodist deaconesses gain a bureau supervisor",
+    "tradition": "Protestant Christianity",
+    "summary": "The Methodist Episcopal Church appoints Mrs. M. C. B. Mason to supervise a bureau for Black deaconesses, organizing their service within a segregated church structure.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1908,
+    "title": "Fan Noli celebrates an Albanian-language Orthodox liturgy in Boston",
+    "tradition": "Orthodox Christianity",
+    "summary": "The service gives Albanian immigrant Christians a setting to worship in their own language and helps lay the groundwork for Albanian Orthodox institutions.",
+    "sourceLabel": "Albanian Orthodox Archdiocese in America",
+    "sourceUrl": "https://albanianarchdiocese.org/history1"
+  },
+  {
+    "year": 1908,
+    "title": "The Gideons begin placing Bibles in hotel rooms",
+    "tradition": "Protestant Christianity",
+    "summary": "The Christian fellowship of traveling men places Bibles at a Montana hotel, beginning the distribution program for which it becomes widely known.",
+    "sourceLabel": "Gideons International",
+    "sourceUrl": "https://gideons.org/about"
+  },
+  {
+    "year": 1908,
+    "title": "Oberlin organizes the Shansi Memorial Association",
+    "tradition": "Christianity",
+    "summary": "The association renews Oberlin’s educational ties with Shanxi while commemorating missionaries killed there in 1900.",
+    "sourceLabel": "Oberlin College Archives, Shansi Memorial Association Records",
+    "sourceUrl": "https://oberlin.libraryhost.com/repositories/2/resources/668"
+  },
+  {
+    "year": 1908,
+    "title": "Estill Methodists build a church after years of meeting in a home",
+    "tradition": "Protestant Christianity",
+    "summary": "A permanent building replaces the gatherings held in Janie Boyd Rhodes’s house in the South Carolina town.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/25-20-estill-methodist-church.html"
+  },
+  {
     "year": 1909,
     "title": "Bahá’í delegates establish Temple Unity",
     "tradition": "Other traditions",
@@ -57798,6 +58006,70 @@
     "summary": "The Portsmouth congregation employs Harry Miller to teach children and perform kosher slaughter, supporting two parts of Jewish community life with a full-time appointment.",
     "sourceLabel": "Institute of Southern Jewish Life",
     "sourceUrl": "https://www.encyclopediasjc.org/virginia-portsmouth-encyclopedia.html"
+  },
+  {
+    "year": 1909,
+    "title": "Betty Heyman donates land for Temple Beth El",
+    "tradition": "Judaism",
+    "summary": "Heyman provides part of her vegetable garden for a congregation serving Jewish families near the Alabama–Georgia line.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/alabama-lanett-encyclopedia.html"
+  },
+  {
+    "year": 1909,
+    "title": "United Brethren organize a national men’s fellowship",
+    "tradition": "Protestant Christianity",
+    "summary": "The Brotherhood creates a place for men to participate in religious study and service through a denominational organization.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1909,
+    "title": "Methodist Episcopalians organize an Italian mission",
+    "tradition": "Protestant Christianity",
+    "summary": "The denomination gives its Italian-speaking work an institutional base as the number of Italian immigrants rises.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1909,
+    "title": "Estill Presbyterians build their first permanent church",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The congregation opens a frame church on land donated by Sumpter Mills Clarke, establishing a local home for Presbyterian worship.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/25-19-estill-presbyterian-church.html"
+  },
+  {
+    "year": 1909,
+    "title": "Louis Gregory becomes a Bahá’í",
+    "tradition": "Bahá’í Faith",
+    "summary": "The Black Washington attorney joins the faith and later makes racial equality a central part of his teaching and public work.",
+    "sourceLabel": "Green Acre, Early History",
+    "sourceUrl": "https://www.greenacre.org/about/early-history/"
+  },
+  {
+    "year": 1909,
+    "title": "San Francisco’s Vedanta Society begins publishing Voice of Freedom",
+    "tradition": "Hinduism",
+    "summary": "Swami Trigunatita starts a monthly magazine that circulates Vedanta teachings beyond the society’s local temple.",
+    "sourceLabel": "Prabuddha Bharata, Advaita Ashrama",
+    "sourceUrl": "https://advaitaashrama.org/pb/2024/APB010_0824.pdf#page=4"
+  },
+  {
+    "year": 1909,
+    "title": "Unitarian minister John Haynes Holmes helps organize the NAACP",
+    "tradition": "Unitarian Universalism",
+    "summary": "Holmes joins other civil rights organizers, bringing a prominent religious voice to the new interracial association’s work.",
+    "sourceLabel": "Dictionary of Unitarian and Universalist Biography",
+    "sourceUrl": "https://www.uudb.org/holmes-john-haynes/"
+  },
+  {
+    "year": 1909,
+    "title": "Good Hope Presbyterians move to Iva",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The South Carolina congregation leaves its older church site and builds a brick sanctuary nearer the town where many members now live.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/04-32-good-hope-presbyterian-church-cemetery.html"
   },
   {
     "year": 1910,
@@ -57880,6 +58152,70 @@
     "sourceUrl": "https://www.marybakereddylibrary.org/mary-baker-eddy/mary-baker-eddy-quick-read/"
   },
   {
+    "year": 1910,
+    "title": "Southern Methodist women unite their mission societies",
+    "tradition": "Protestant Christianity",
+    "summary": "The new Women’s Missionary Council brings home and foreign mission work under joint leadership in the Methodist Episcopal Church, South.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1910,
+    "title": "Adventists commit to a full medical program at Loma Linda",
+    "tradition": "Protestant Christianity",
+    "summary": "Ellen White calls for a high standard of professional training, and church leaders commit support to the College of Medical Evangelists.",
+    "sourceLabel": "Loma Linda University School of Medicine",
+    "sourceUrl": "https://medicine.llu.edu/about/history-llu-school-medicine"
+  },
+  {
+    "year": 1910,
+    "title": "El Paso’s B’nai Zion buys land for a synagogue",
+    "tradition": "Judaism",
+    "summary": "The Orthodox congregation acquires a permanent site after years of worshipping in rented rooms and private homes.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/texas-el-paso-encyclopedia.html"
+  },
+  {
+    "year": 1910,
+    "title": "Bethlehem becomes the center of a Methodist circuit",
+    "tradition": "Protestant Christianity",
+    "summary": "The South Carolina congregation becomes the main church of a circuit that coordinates pastoral work for several communities.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/16-69-bethlehem-methodist-church.html"
+  },
+  {
+    "year": 1910,
+    "title": "William Durham promotes the Finished Work teaching",
+    "tradition": "Protestant Christianity",
+    "summary": "At Chicago meetings, Durham advances a Pentecostal account of sanctification that challenges an established Holiness understanding and spreads through his publishing.",
+    "sourceLabel": "Flower Pentecostal Heritage Center, The Pentecostal Testimony",
+    "sourceUrl": "https://archives.ifphc.org/index.cfm?fuseaction=publicationsGuide.pentecostaltestimony"
+  },
+  {
+    "year": 1910,
+    "title": "The Bible Institute of Los Angeles starts The King’s Business",
+    "tradition": "Protestant Christianity",
+    "summary": "The periodical circulates Bible instruction and evangelical teaching from the young Southern California school.",
+    "sourceLabel": "Biola University Archives and Special Collections",
+    "sourceUrl": "https://www.biola.edu/library/about/archives-and-special-collections"
+  },
+  {
+    "year": 1910,
+    "title": "Washington hosts an international Sunday school convention",
+    "tradition": "Interfaith",
+    "summary": "Delegates and educators meet in the U.S. capital to discuss teaching, publications, and organization across national and denominational lines.",
+    "sourceLabel": "World’s Sixth Sunday-School Convention Proceedings",
+    "sourceUrl": "https://openlibrary.org/works/OL13703496W/World-wide_Sunday-school_work?edition=worldwidesundays00worl"
+  },
+  {
+    "year": 1910,
+    "title": "Lafayette Baptists finish eight years of worship in a synagogue",
+    "tradition": "Interfaith",
+    "summary": "The congregation’s final year using Rodeph Sholom for weekly Sunday services closes a period of shared religious space in the Louisiana city.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/louisiana-lafayette-encyclopedia.html"
+  },
+  {
     "year": 1911,
     "title": "The Indian Shaker Church elects Peter Heck as bishop",
     "tradition": "Indigenous traditions",
@@ -57958,6 +58294,70 @@
     "summary": "A Catholic church serving Black parishioners is completed near the parish school. It becomes part of a complex used by Black Catholics in the Lincolnville neighborhood.",
     "sourceLabel": "Florida Division of Historical Resources",
     "sourceUrl": "https://apps.flheritage.com/markers/markerDetail.cfm?city=&county=&id=222&keyword="
+  },
+  {
+    "year": 1911,
+    "title": "Savannah organizes Federated Hebrew Charities",
+    "tradition": "Judaism",
+    "summary": "Rabbi Solomon and other local leaders form an umbrella organization for Jewish relief that develops into a citywide council.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/georgia-savannah-encyclopedia.html"
+  },
+  {
+    "year": 1911,
+    "title": "Asheville Jews establish a Talmud Torah school",
+    "tradition": "Judaism",
+    "summary": "The school on Central Avenue gives children a dedicated setting for Hebrew and traditional Jewish instruction.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/north-carolina-asheville-encyclopedia.html"
+  },
+  {
+    "year": 1911,
+    "title": "Eudora Jews establish Bene Israel",
+    "tradition": "Judaism",
+    "summary": "The southern Arkansas community organizes a congregation whose first religious leader is the layman Jacob Rexinger.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/arkansas-eudora-encyclopedia.html"
+  },
+  {
+    "year": 1911,
+    "title": "Comanche leader Quanah Parker dies at his Oklahoma home",
+    "tradition": "Indigenous traditions",
+    "summary": "His death ends a period of leadership that included defending Native peyote worship and helping spread it among reservation communities.",
+    "sourceLabel": "Oklahoma Historical Society, Quanah Parker",
+    "sourceUrl": "https://www.okhistory.org/publications/enc/entry?entry=PA014"
+  },
+  {
+    "year": 1911,
+    "title": "Louis Gregory makes a Bahá’í pilgrimage to the Holy Land",
+    "tradition": "Bahá’í Faith",
+    "summary": "Gregory meets ʻAbdu’l-Bahá and returns to American religious work focused on racial equality.",
+    "sourceLabel": "Green Acre, Early History",
+    "sourceUrl": "https://www.greenacre.org/about/early-history/"
+  },
+  {
+    "year": 1911,
+    "title": "Latter-day Saint leaders develop a scouting program in Utah",
+    "tradition": "Latter-day Saints",
+    "summary": "The church’s young men’s organization adapts Boy Scout activities for its wards before formally affiliating with national Scouting.",
+    "sourceLabel": "Church of Jesus Christ of Latter-day Saints, Young Men Organizations",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/history/topics/young-men-organizations?lang=eng"
+  },
+  {
+    "year": 1911,
+    "title": "Pittsburgh’s Holy Ghost College becomes Duquesne University",
+    "tradition": "Catholicism",
+    "summary": "The Spiritan college receives university status, broadening an educational mission begun for Catholic immigrant families.",
+    "sourceLabel": "Duquesne University, University History",
+    "sourceUrl": "https://duq.edu/about/history/index.php"
+  },
+  {
+    "year": 1911,
+    "title": "St. Philip’s Episcopal congregation moves into a Harlem church",
+    "tradition": "Protestant Christianity",
+    "summary": "The historically Black congregation establishes a permanent presence in Harlem in a church designed by Black architects Vertner Tandy and George Washington Foster.",
+    "sourceLabel": "New York City Landmarks Preservation Commission",
+    "sourceUrl": "https://s-media.nyc.gov/agencies/lpc/lp/1846.pdf#page=5"
   },
   {
     "year": 1912,
@@ -58040,6 +58440,70 @@
     "sourceUrl": "https://archive.org/details/religiousbodies00blisgoog/page/n294/mode/1up"
   },
   {
+    "year": 1912,
+    "title": "Louis Gregory and Louisa Mathew marry in New York",
+    "tradition": "Bahá’í Faith",
+    "summary": "The interracial marriage puts their shared Bahá’í commitment to racial equality into practice at a time of widespread legal and social discrimination.",
+    "sourceLabel": "Bahá’í National Center, Brilliant Star",
+    "sourceUrl": "https://file.bahai.media/8/8b/Brilliant_Star_Vol51_Issue3.pdf#page=21"
+  },
+  {
+    "year": 1912,
+    "title": "Florence Jews organize Congregation Beth Israel",
+    "tradition": "Judaism",
+    "summary": "The congregation begins in the Orthodox tradition as Jewish residents establish permanent institutions in the South Carolina town.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/21-50-beth-israel-congregation.html"
+  },
+  {
+    "year": 1912,
+    "title": "Lexington’s Orthodox Jews organize their own congregation",
+    "tradition": "Judaism",
+    "summary": "Worshippers who have been gathering in prayer groups establish a formal Orthodox congregation in the Kentucky city.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/kentucky-encyclopedia.html"
+  },
+  {
+    "year": 1912,
+    "title": "A separate Orthodox group forms in El Paso",
+    "tradition": "Judaism",
+    "summary": "Members who leave B’nai Zion establish Achim Ne’emonim, adding a second Orthodox congregation to the border city’s Jewish community.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/texas-el-paso-encyclopedia.html"
+  },
+  {
+    "year": 1912,
+    "title": "Methodist women move their Chinatown mission into a new home",
+    "tradition": "Protestant Christianity",
+    "summary": "The new building designed by Julia Morgan houses the school and residence later known as Gum Moon, which serves Chinese women and girls in San Francisco.",
+    "sourceLabel": "San Francisco Planning Department, Chinese American Historic Context",
+    "sourceUrl": "https://sfplanning.org/sites/default/files/documents/preserv/ChineseAmericanHCS/ChineseAmericanHCS-draft.pdf#page=74"
+  },
+  {
+    "year": 1912,
+    "title": "The Orthodox seminary moves from Minneapolis to Tenafly",
+    "tradition": "Orthodox Christianity",
+    "summary": "The move brings the school closer to the diocesan administration in New York while continuing the training of Orthodox clergy for American parishes.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/orthodox-christians-na/chapter-3"
+  },
+  {
+    "year": 1912,
+    "title": "Koyasan Daishi Mission begins in Los Angeles’s Little Tokyo",
+    "tradition": "Buddhism",
+    "summary": "Japanese Buddhists gain a Shingon mission in a storefront, which grows into a larger temple and community institution.",
+    "sourceLabel": "Japanese American National Museum, Discover Nikkei",
+    "sourceUrl": "https://discovernikkei.org/en/nikkeialbum/albums/36/"
+  },
+  {
+    "year": 1912,
+    "title": "Japanese families establish the Lāhainā Jōdo Mission",
+    "tradition": "Buddhism",
+    "summary": "The Buddhist mission serves Maui families whose community grew around the island’s sugar plantations.",
+    "sourceLabel": "Lāhainā Jōdo Mission",
+    "sourceUrl": "https://lahainajodomission.org/"
+  },
+  {
     "year": 1913,
     "title": "Conservative Jewish congregations organize the United Synagogue of America",
     "tradition": "Judaism",
@@ -58118,6 +58582,86 @@
     "summary": "Young Women’s Christian Association delegates meet in Virginia as local associations expand their help for women traveling for employment and arriving alone in cities.",
     "sourceLabel": "National Archives, National Register nomination",
     "sourceUrl": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/84003578_text#page=12"
+  },
+  {
+    "year": 1913,
+    "title": "Southern Methodists open their Lake Junaluska Assembly",
+    "tradition": "Protestant Christianity",
+    "summary": "The North Carolina gathering place supports religious education, missionary training, and conferences.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1913,
+    "title": "Methodists organize a Wesley Foundation at the University of Illinois",
+    "tradition": "Protestant Christianity",
+    "summary": "The foundation creates a formal Methodist ministry for students at a public university and becomes a model for other campus ministries.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1913,
+    "title": "United Brethren set a goal of self-support for overseas missions",
+    "tradition": "Protestant Christianity",
+    "summary": "The denomination declares that its overseas programs should develop institutions capable of sustaining their own work and leadership.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1913,
+    "title": "Kinston’s Tifereth Israel purchases cemetery land",
+    "tradition": "Judaism",
+    "summary": "The congregation gains a dedicated Jewish burial ground while it still rents space for worship.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/north-carolina-kinston-encyclopedia.html"
+  },
+  {
+    "year": 1913,
+    "title": "Rodeph Sholom women organize a ladies’ aid society",
+    "tradition": "Judaism",
+    "summary": "Led by Mrs. Abram Simon, the Lafayette organization gives women a formal role in charitable and congregational support.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/louisiana-lafayette-encyclopedia.html"
+  },
+  {
+    "year": 1913,
+    "title": "Congregationalists and Disciples form a federated church in Aurora",
+    "tradition": "Interfaith",
+    "summary": "Two Ohio congregations create a joint church association, bringing different Protestant traditions into a shared local institution.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/12-67-the-church-in-aurora/"
+  },
+  {
+    "year": 1913,
+    "title": "Latter-day Saints formally affiliate with the Boy Scouts of America",
+    "tradition": "Latter-day Saints",
+    "summary": "The national affiliation extends a youth program church leaders have already tried in local wards.",
+    "sourceLabel": "Church of Jesus Christ of Latter-day Saints, A Century of Scouting",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/ensign/2013/10/a-century-of-scouting-in-the-church?id=html&lang=eng"
+  },
+  {
+    "year": 1913,
+    "title": "Rome establishes a Greek Catholic exarchate for the United States",
+    "tradition": "Catholicism",
+    "summary": "The new jurisdiction expands Bishop Soter Ortynsky’s authority over Eastern Catholic clergy and congregations under the apostolic delegate in Washington.",
+    "sourceLabel": "Ukrainian Catholic Archeparchy of Philadelphia",
+    "sourceUrl": "https://ukrcatholic.org/our-faith/our-history/history-of-the-archeparchy-of-philadelphia"
+  },
+  {
+    "year": 1913,
+    "title": "Bosnian Muslims establish a benevolent society chapter in Gary",
+    "tradition": "Islam",
+    "summary": "The Indiana chapter extends the Illinois society’s network of mutual aid and support for Muslim religious and cultural traditions.",
+    "sourceLabel": "Bosnian-Herzegovinian American Community Center, Chicago",
+    "sourceUrl": "https://bs.bhaccchicago.org/history"
+  },
+  {
+    "year": 1913,
+    "title": "Aiken Jewish families establish a cemetery",
+    "tradition": "Judaism",
+    "summary": "Local families provide a Jewish burial ground years before their community formally incorporates a congregation.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/02-66-aiken-s-jewish-merchants.html"
   },
   {
     "year": 1914,
