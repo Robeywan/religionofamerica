@@ -681,6 +681,62 @@ async function init(){
     renderIndex();
   }catch(error){console.error(error);$('event-list').innerHTML='<div class="empty-state"><h4>The collection could not be loaded.</h4><p>Please refresh the page to try again.</p></div>';}
 }
+
+function setupAppInstall() {
+  const button = $('install-app');
+  const help = $('install-app-help');
+  const helpButton = $('install-app-from-help');
+  if (!button || !help || !helpButton) return;
+
+  const standalone = window.matchMedia('(display-mode: standalone)');
+  let installPrompt;
+  let installed = false;
+
+  function updateControls() {
+    button.hidden = installed || standalone.matches || navigator.standalone === true;
+    helpButton.hidden = button.hidden || !installPrompt;
+    if (button.hidden && help.open) help.close();
+  }
+
+  function markInstalled() {
+    installed = true;
+    installPrompt = undefined;
+    updateControls();
+  }
+
+  async function install() {
+    if (!installPrompt) {
+      if (!help.open) help.showModal();
+      return;
+    }
+
+    const prompt = installPrompt;
+    installPrompt = undefined;
+    updateControls();
+    if (help.open) help.close();
+    button.disabled = true;
+    try {
+      const result = await prompt.prompt();
+      if (result?.outcome === 'accepted') markInstalled();
+    } catch {
+      if (!button.hidden && !help.open) help.showModal();
+    } finally {
+      button.disabled = false;
+    }
+  }
+
+  window.addEventListener('beforeinstallprompt', event => {
+    event.preventDefault();
+    installPrompt = event;
+    updateControls();
+  });
+  window.addEventListener('appinstalled', markInstalled);
+  standalone.addEventListener('change', updateControls);
+  button.addEventListener('click', install);
+  helpButton.addEventListener('click', install);
+  updateControls();
+}
+
 document.addEventListener('click', event => {
   const link = event.target.closest('a[data-view]');
   if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -708,6 +764,7 @@ window.addEventListener('hashchange', () => {
 
 window.addEventListener('online', showResearchView);
 
+setupAppInstall();
 restoreLocation(location.hash);
 init();
 if ('serviceWorker' in navigator) {
