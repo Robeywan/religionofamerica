@@ -39948,8 +39948,8 @@
     "title": "Charles Chauncy publishes his extended argument for universal salvation",
     "tradition": "Unitarian Universalism",
     "summary": "The Boston minister’s major work makes public a position that had already circulated in shorter texts and reshapes debate about the limits of New England orthodoxy.",
-    "sourceLabel": "Church History, study of Charles Chauncy’s Universalism",
-    "sourceUrl": "https://www.cambridge.org/core/journals/church-history/article/printing-publics-and-pudding-charles-chauncys-universal-salvation-and-the-material-transformation-of-new-england-orthodoxy/7CBAFB773F33026D7C"
+    "sourceLabel": "Richard Eddy, Universalism in America",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Universalism_in_America._A_history_%28IA_cu31924082449624%29.pdf#page=103"
   },
   {
     "year": 1784,
@@ -40517,7 +40517,7 @@
     "tradition": "Religious freedom",
     "summary": "His remarks at the Hillsborough ratification convention respond to fears that people outside the Protestant majority might become officeholders.",
     "sourceLabel": "University of Wisconsin–Madison, North Carolina ratification debates",
-    "sourceUrl": "https://csac.history.wisc.edu/wp-content/uploads/sites/281/2024/04/DC8-06-01-10_Iredell-Speech_30Jul88.pdf#page=1"
+    "sourceUrl": "https://archive.csac.history.wisc.edu/iredell_in_convention7.30.pdf#page=1"
   },
   {
     "year": 1788,
@@ -41267,9 +41267,9 @@
     "year": 1793,
     "title": "Quaker delegates travel to western treaty talks",
     "tradition": "Protestant Christianity",
-    "summary": "Philadelphia Friends send delegates including William Savery and Jacob Lindley to observe negotiations involving the Western Confederacy and the United States.",
-    "sourceLabel": "Canadian Friends Historical Association, Quaker visits to the Niagara region",
-    "sourceUrl": "https://cfha.info/publications/journal64.pdf#page=4"
+    "summary": "Friends commission William Savery, Jacob Lindley, and four others to attend proposed negotiations between the Western Confederacy and the United States at Sandusky.",
+    "sourceLabel": "Beyond Penn’s Treaty, Joseph Moore’s Journal of 1793",
+    "sourceUrl": "https://pennstreaty.tricolib.brynmawr.edu/page/SW_JM1793_001"
   },
   {
     "year": 1793,
@@ -43284,8 +43284,8 @@
     "title": "St. John’s Chapel is consecrated at Hudson Square",
     "tradition": "Protestant Christianity",
     "summary": "Benjamin Moore dedicates Trinity Parish’s new chapel in lower Manhattan, extending Episcopal services to a growing neighborhood.",
-    "sourceLabel": "Trinity Church Archives, Rectors’ Office Finding Guide",
-    "sourceUrl": "https://trinitychurchnyc.org/sites/default/files/2021-07/finding%20guide.pdf#page=8"
+    "sourceLabel": "Project Canterbury, Episcopal Acts of Bishop Benjamin Moore",
+    "sourceUrl": "https://anglicanhistory.org/usa/bmoore/acts1859.html"
   },
   {
     "year": 1807,
@@ -46840,6 +46840,70 @@
     "sourceUrl": "https://archive.org/details/religiousbodies00blisgoog/page/n629/mode/1up"
   },
   {
+    "year": 1832,
+    "title": "Choctaw worshippers establish Presbyterian services at Wheelock",
+    "tradition": "Interfaith",
+    "summary": "Alfred Wright leads a December service in Indian Territory after Choctaw removal. The congregation and school grow into lasting institutions in the Choctaw Nation.",
+    "sourceLabel": "Choctaw Nation of Oklahoma, Wheelock Church: A Brief History",
+    "sourceUrl": "https://www.choctawnation.com/news/iti-fabvssa/wheelock-church-a-brief-history/"
+  },
+  {
+    "year": 1832,
+    "title": "Ohio incorporates the Society of Separatists of Zoar",
+    "tradition": "Protestant Christianity",
+    "summary": "A state charter lets the religious community conduct business and hold common property as a corporation, securing the communal arrangements members adopted in 1819.",
+    "sourceLabel": "National Park Service, Zoar Historic District National Historic Landmark nomination",
+    "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2306721?filename=Zoar_HD_NHL_SecFinal_2023-05-03_508.pdf#page=51"
+  },
+  {
+    "year": 1832,
+    "title": "Cherokee Methodist Turtle Fields receives ordination",
+    "tradition": "Protestant Christianity",
+    "summary": "The Tennessee Conference’s ordination of Fields marks the emergence of ordained Native American leadership within the regional Methodist church.",
+    "sourceLabel": "General Commission on Archives and History, Methodist timeline",
+    "sourceUrl": "https://www.gcah.org/history/timelines/"
+  },
+  {
+    "year": 1832,
+    "title": "Four Episcopal dioceses receive bishops",
+    "tradition": "Protestant Christianity",
+    "summary": "John Henry Hopkins, Benjamin Bosworth Smith, Charles Pettit McIlvaine, and George Washington Doane are consecrated for Vermont, Kentucky, Ohio, and New Jersey.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1832,
+    "title": "Wachovia marks a century of Moravian mission work",
+    "tradition": "Protestant Christianity",
+    "summary": "North Carolina Moravians commemorate the departure of their church’s first overseas missionaries in 1732 while considering the future of the Cherokee mission.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 4011",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/4011/mode/1up"
+  },
+  {
+    "year": 1832,
+    "title": "Kaʻahumanu dies after years of supporting Protestant missions",
+    "tradition": "Interfaith",
+    "summary": "Her death ends a regency in which Hawaiian conversion and missionary activity expanded. The Hawaiian government announces Kīnaʻu as her successor.",
+    "sourceLabel": "Digital Archives of Hawaiʻi, Proclamations of July 5, 1832",
+    "sourceUrl": "https://digitalarchives.hawaii.gov/item/ark%3A70111/51Mr"
+  },
+  {
+    "year": 1832,
+    "title": "Claridon Congregationalists dedicate their Ohio church",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation opens a meetinghouse in the Western Reserve, providing a fixed place of worship in the rural settlement.",
+    "sourceLabel": "Ohio History Connection, First Congregational Church of Claridon marker",
+    "sourceUrl": "https://remarkableohio.org/marker/14-28-first-congregational-church-of-claridon-ucc/"
+  },
+  {
+    "year": 1832,
+    "title": "Kings Creek Baptists replace a log sanctuary with brick",
+    "tradition": "Protestant Christianity",
+    "summary": "The Ohio congregation erects a larger building after years of meeting in homes and in its first church.",
+    "sourceLabel": "Ohio History Connection, Kings Creek Baptist Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/12-11-kings-creek-baptist-church/"
+  },
+  {
     "year": 1833,
     "title": "Massachusetts ends its religious establishment",
     "tradition": "Religious freedom",
@@ -46918,6 +46982,70 @@
     "summary": "The congregation organizes in the original settlement of Toledo, establishing a durable Protestant institution in the growing Maumee River community.",
     "sourceLabel": "Ohio History Connection, Historical markers",
     "sourceUrl": "https://remarkableohio.org/marker/22-48-first-congregational-church/"
+  },
+  {
+    "year": 1833,
+    "title": "Georgia pardons missionaries Worcester and Butler",
+    "tradition": "Religious freedom",
+    "summary": "Governor Wilson Lumpkin’s January proclamation releases the two missionaries jailed for remaining in Cherokee territory without taking the state oath.",
+    "sourceLabel": "Digital Library of Georgia, Proclamation of January 14, 1833",
+    "sourceUrl": "https://dlg.usg.edu/record/dlg_zlna_fhp003"
+  },
+  {
+    "year": 1833,
+    "title": "Philadelphia women organize their own antislavery society",
+    "tradition": "Interfaith",
+    "summary": "Quaker minister Lucretia Mott and Black and white abolitionist women establish an organization with a role for women excluded from the existing national society’s leadership.",
+    "sourceLabel": "National Park Service, Lucretia Mott",
+    "sourceUrl": "https://www.nps.gov/people/lucretia-mott.htm"
+  },
+  {
+    "year": 1833,
+    "title": "Mary Frances Clarke’s group begins work in Philadelphia",
+    "tradition": "Catholicism",
+    "summary": "Clarke and four women from Dublin begin teaching immigrant children. Their community becomes the Sisters of Charity of the Blessed Virgin Mary.",
+    "sourceLabel": "American Catholic Studies, The Sisters of Charity of the Blessed Virgin Mary",
+    "sourceUrl": "https://muse.jhu.edu/pub/16/article/368678"
+  },
+  {
+    "year": 1833,
+    "title": "Christopher Rush ordains Thomas James in the AME Zion Church",
+    "tradition": "Protestant Christianity",
+    "summary": "James enters ordained ministry after helping organize Rochester’s Black Methodist congregation, extending his work as a preacher and abolitionist.",
+    "sourceLabel": "Rochester Public Library, Rochester History, Life of Rev. Thomas James",
+    "sourceUrl": "https://libraryweb.org/~rochhist/v37_1975/v37i4.pdf"
+  },
+  {
+    "year": 1833,
+    "title": "Georgia’s land lottery reaches a Cherokee mission tract",
+    "tradition": "Interfaith",
+    "summary": "Moravian records describe a claim to mission land through Georgia’s lottery, threatening the community and its work with Cherokee families.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 4059",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/4059/mode/1up"
+  },
+  {
+    "year": 1833,
+    "title": "Seceder Presbyterians build a log church near Darby",
+    "tradition": "Protestant Christianity",
+    "summary": "The Ohio congregation that later becomes New California Church moves its worship out of members’ homes and into a building of its own.",
+    "sourceLabel": "Ohio History Connection, New California Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/8-80-new-california-church/"
+  },
+  {
+    "year": 1833,
+    "title": "Frontier Presbyterian minister John McMillan dies",
+    "tradition": "Protestant Christianity",
+    "summary": "McMillan served congregations and trained clergy in western Pennsylvania, helping create institutions that continued after his death.",
+    "sourceLabel": "Pennsylvania Historical and Museum Commission, John McMillan marker",
+    "sourceUrl": "https://data.pa.gov/resource/xt8f-pzzz.json?id=1949HM00122"
+  },
+  {
+    "year": 1833,
+    "title": "Joseph Smith dictates the Word of Wisdom",
+    "tradition": "Latter-day Saints",
+    "summary": "The February revelation gives dietary counsel to the Latter-day Saints, addressing alcohol, tobacco, and other practices in the community.",
+    "sourceLabel": "Church Historian’s Press, Joseph Smith’s Revelations, Doctrine and Covenants 89",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/church-historians-press/jsp-revelations/dc-089-1833_02_27_000_02?lang=eng"
   },
   {
     "year": 1834,
@@ -47000,6 +47128,70 @@
     "sourceUrl": "https://www.nps.gov/inde/learn/education/timeline-early-black-philadelphia-nation.htm"
   },
   {
+    "year": 1834,
+    "title": "Lane Seminary students withdraw over restrictions on antislavery organizing",
+    "tradition": "Protestant Christianity",
+    "summary": "Students publish an account of leaving the Cincinnati seminary after trustees restrict their organizing, carrying the dispute to a wider Christian audience.",
+    "sourceLabel": "Oberlin College, Statement of the Lane Seminary Students",
+    "sourceUrl": "https://www2.oberlin.edu/external/EOG/LaneDebates/RebelsDefence.htm"
+  },
+  {
+    "year": 1834,
+    "title": "William Greenleaf Eliot establishes a Unitarian congregation in St. Louis",
+    "tradition": "Unitarian Universalism",
+    "summary": "The newly ordained minister goes west and organizes a church that becomes a lasting Unitarian institution in Missouri.",
+    "sourceLabel": "Missouri Historical Society, William Greenleaf Eliot Papers",
+    "sourceUrl": "https://mohistory.mobiusconsortium.org/repositories/2/resources/157"
+  },
+  {
+    "year": 1834,
+    "title": "James Hervey Otey becomes Tennessee’s first Episcopal bishop",
+    "tradition": "Protestant Christianity",
+    "summary": "Otey’s consecration brings resident diocesan leadership to Tennessee as the church expands its congregational and educational work.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1834,
+    "title": "St. Boniface begins as a Catholic mission near New Riegel",
+    "tradition": "Catholicism",
+    "summary": "Catholic families in northwestern Ohio gain regular services through a mission that leads to construction of a church two years later.",
+    "sourceLabel": "Ohio History Connection, New Riegel Parish and Convent marker",
+    "sourceUrl": "https://remarkableohio.org/marker/7-74-new-riegel-parish-and-convent/"
+  },
+  {
+    "year": 1834,
+    "title": "Christian Jacobson becomes inspector of Salem’s girls’ school",
+    "tradition": "Protestant Christianity",
+    "summary": "The Moravian minister takes supervisory responsibility for the boarding school that brings students from across the South to Salem.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 4125",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/4125/mode/1up"
+  },
+  {
+    "year": 1834,
+    "title": "Philadelphia abolitionist women organize a school for Black children",
+    "tradition": "Interfaith",
+    "summary": "The Female Anti-Slavery Society’s first year of work culminates in an educational effort supported by members including Quaker abolitionists.",
+    "sourceLabel": "Historical Society of Pennsylvania, Ira V. Brown, Cradle of Feminism",
+    "sourceUrl": "https://hsp.org/sites/default/files/legacy_files/migrated/cradleoffeminismpmhb.pdf#page=4"
+  },
+  {
+    "year": 1834,
+    "title": "Latter-day Saints organize a high council at Kirtland",
+    "tradition": "Latter-day Saints",
+    "summary": "In February a council of twelve takes shape to hear church disputes and assist in governing the growing Ohio community.",
+    "sourceLabel": "Church Historian’s Press, Kirtland High Council minutes",
+    "sourceUrl": "https://www.josephsmithpapers.org/paper-summary/minutes-17-february-1834/1"
+  },
+  {
+    "year": 1834,
+    "title": "Simon Bruté is consecrated for Vincennes",
+    "tradition": "Catholicism",
+    "summary": "The Sulpician becomes the first bishop of the new Indiana diocese, assuming responsibility for scattered Catholic communities across Indiana and eastern Illinois.",
+    "sourceLabel": "Catholic Encyclopedia, Archdiocese of Indianapolis",
+    "sourceUrl": "https://www.newadvent.org/cathen/07739a.htm"
+  },
+  {
     "year": 1835,
     "title": "Charles Finney publishes his lectures on revivals",
     "tradition": "Christianity",
@@ -47078,6 +47270,70 @@
     "summary": "Christ Church erects a new building for its growing congregation, a step in its development into Cincinnati’s Episcopal cathedral parish.",
     "sourceLabel": "Ohio History Connection, Historical markers",
     "sourceUrl": "https://remarkableohio.org/marker/95-31-christ-church-cathedral/"
+  },
+  {
+    "year": 1835,
+    "title": "Jackson Kemper is consecrated the Episcopal Church’s first missionary bishop",
+    "tradition": "Protestant Christianity",
+    "summary": "The General Convention sends him to serve Missouri and Indiana, extending organized Episcopal mission work across the frontier.",
+    "sourceLabel": "Archives of the Episcopal Church, Journal of the 1835 General Convention",
+    "sourceUrl": "https://www.episcopalarchives.org/files/publications/1835_GC_Journal.pdf#page=172"
+  },
+  {
+    "year": 1835,
+    "title": "Wachovia establishes a Moravian home missionary society",
+    "tradition": "Protestant Christianity",
+    "summary": "Members coordinate support for domestic religious work as they receive reports about ministers visiting scattered communities in the Blue Ridge.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 4167",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/4167/mode/1up"
+  },
+  {
+    "year": 1835,
+    "title": "Methodist bishop William McKendree dies in Tennessee",
+    "tradition": "Protestant Christianity",
+    "summary": "The longtime bishop had traveled the circuits and led the Methodist Episcopal Church through decades of westward expansion.",
+    "sourceLabel": "American National Biography, William McKendree",
+    "sourceUrl": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570480530"
+  },
+  {
+    "year": 1835,
+    "title": "A Boston mob disrupts the Female Anti-Slavery Society",
+    "tradition": "Interfaith",
+    "summary": "The group, whose members included women motivated by their religious commitments, is forced out of its meeting while a mob targets speaker William Lloyd Garrison.",
+    "sourceLabel": "National Park Service, The Boston Female Anti-Slavery Society",
+    "sourceUrl": "https://home.nps.gov/articles/000/the-boston-female-anti-slavery-society.htm"
+  },
+  {
+    "year": 1835,
+    "title": "Charles Hodge publishes his commentary on Romans",
+    "tradition": "Protestant Christianity",
+    "summary": "The Princeton Seminary professor brings Presbyterian biblical scholarship to English-language readers through a verse-by-verse study.",
+    "sourceLabel": "Princeton Theological Seminary, Theological Commons, Commentary on Romans",
+    "sourceUrl": "https://commons.ptsem.edu/id/commentaryonepis00hodg"
+  },
+  {
+    "year": 1835,
+    "title": "New York moral reformers take over a religious reform periodical",
+    "tradition": "Protestant Christianity",
+    "summary": "The women’s society renames its newspaper the Advocate of Moral Reform and uses it to organize and circulate reports from local auxiliaries.",
+    "sourceLabel": "Studies in American Popular History and Culture, Moral Reform Periodicals",
+    "sourceUrl": "https://api.pageplace.de/preview/DT0400.9781135524289_A31870031/preview-9781135524289_A31870031.pdf#page=30"
+  },
+  {
+    "year": 1835,
+    "title": "An Episcopal minister requests a Moravian baptism",
+    "tradition": "Interfaith",
+    "summary": "A minister asks his Moravian counterpart to baptize a gravely ill man at the Salem Tavern, an instance of local cooperation across churches.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 4167",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/4167/mode/1up"
+  },
+  {
+    "year": 1835,
+    "title": "A Kirtland council arranges help for Emma Smith’s hymnal",
+    "tradition": "Latter-day Saints",
+    "summary": "Church leaders ask William W. Phelps to help prepare the hymns Emma selected for publication, an effort that leads to the first Latter-day Saint hymnal.",
+    "sourceLabel": "Joseph Smith Papers, Minutes of September 14, 1835",
+    "sourceUrl": "https://www.josephsmithpapers.org/paper-summary/minutes-14-september-1835/1"
   },
   {
     "year": 1836,
@@ -47160,6 +47416,70 @@
     "sourceUrl": "https://remarkableohio.org/marker/7-74-new-riegel-parish-and-convent/"
   },
   {
+    "year": 1836,
+    "title": "The first Latter-day Saint hymnal reaches readers",
+    "tradition": "Latter-day Saints",
+    "summary": "Emma Smith’s collection bears an 1835 imprint, but the documentary record suggests copies became available in early 1836.",
+    "sourceLabel": "Joseph Smith Papers, Collection of Sacred Hymns",
+    "sourceUrl": "https://www.josephsmithpapers.org/paper-summary/collection-of-sacred-hymns-1835/34"
+  },
+  {
+    "year": 1836,
+    "title": "Methodists elect Beverly Waugh and Thomas Morris as bishops",
+    "tradition": "Protestant Christianity",
+    "summary": "The Cincinnati General Conference elects new leaders for the growing Methodist Episcopal connection. Another elected minister, Wilbur Fisk, declines the office.",
+    "sourceLabel": "Duke University Divinity Archive, The General Conferences of the Methodist Episcopal Church",
+    "sourceUrl": "https://divinityarchive.com/bitstream/handle/11258/4707/04837189.pdf?isAllowed=y&sequence=1#page=130"
+  },
+  {
+    "year": 1836,
+    "title": "Samuel McCoskry is consecrated bishop of Michigan",
+    "tradition": "Protestant Christianity",
+    "summary": "Michigan’s Episcopalians gain a bishop as their congregations become established in Detroit and beyond.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1836,
+    "title": "The discussion group known as the Transcendental Club meets",
+    "tradition": "Unitarian Universalism",
+    "summary": "Frederic Henry Hedge brings Emerson, Ripley, and George Putnam together after Harvard’s bicentennial to discuss theology and intellectual life.",
+    "sourceLabel": "Harvard Divinity School Library, Emerson and the Transcendental Club",
+    "sourceUrl": "https://guides.library.harvard.edu/hds/1st-100/hds/19th-century-emerson"
+  },
+  {
+    "year": 1836,
+    "title": "New York incorporates a Catholic orphan asylum",
+    "tradition": "Catholicism",
+    "summary": "The institution on Prince Street gains a charter. Sisters of Charity direct its work with girls.",
+    "sourceLabel": "John Homer French, Gazetteer of the State of New York, New York City charities",
+    "sourceUrl": "https://ldsgenealogy.com/NY/books/Gazetteer-of-the-State-of-New-York-embracing-a-comprehensive-view-of-the-geography-geology-and-general-history-of-the-State-and-a-complete-history-and-description-of-every-county-city-town-village-Part-2-part-17.htm"
+  },
+  {
+    "year": 1836,
+    "title": "Aiken Baptists join their neighbors in building a sanctuary",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation and worshippers from Wise Creek build together at a time when shared resources help sustain Baptist worship in the new town.",
+    "sourceLabel": "South Carolina historical marker, Aiken First Baptist Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/02-29-aiken-first-baptist-church.html"
+  },
+  {
+    "year": 1836,
+    "title": "Moravian pastor Martin Hauser visits his former communities",
+    "tradition": "Interfaith",
+    "summary": "The minister serving Hope, Indiana, returns to visit churches in North Carolina, maintaining ties between the newer western congregation and Wachovia.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 4213",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/4213/mode/1up"
+  },
+  {
+    "year": 1836,
+    "title": "Welsh Calvinistic Methodists build Moriah’s log church",
+    "tradition": "Protestant Christianity",
+    "summary": "Joshua Parry builds a worship space for the Ohio congregation formed in 1835, an early center of Welsh-language religious life in the region.",
+    "sourceLabel": "Ohio History Connection, Moriah Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/12-40-moriah-church-the-mother-of-welsh-churches-moriah-presbyterian-church/"
+  },
+  {
     "year": 1837,
     "title": "A proslavery mob kills minister and editor Elijah Lovejoy",
     "tradition": "Christianity",
@@ -47238,6 +47558,70 @@
     "summary": "Two sisters sent from France arrive at Carondelet and begin teaching deaf children. Their work develops into the St. Joseph Institute for the Deaf.",
     "sourceLabel": "Saint Louis Catholic Archives Collective, Pioneers in Deaf Education",
     "sourceUrl": "https://stlouiscatholicarchivescollective.com/laying-the-foundation-for-education-in-st-louis-2/"
+  },
+  {
+    "year": 1837,
+    "title": "Alexander Campbell and John Baptist Purcell debate Catholicism",
+    "tradition": "Interfaith",
+    "summary": "The Restoration minister and the Catholic bishop debate Scripture, church authority, and tradition for eight days before Cincinnati audiences.",
+    "sourceLabel": "Digital Library, Debate on the Roman Catholic Religion, 1837",
+    "sourceUrl": "https://cdm16998.contentdm.oclc.org/digital/collection/p16998coll18/id/15270/"
+  },
+  {
+    "year": 1837,
+    "title": "Theodore Parker is ordained in West Roxbury",
+    "tradition": "Unitarian Universalism",
+    "summary": "Parker begins leading a small Massachusetts congregation, several years before his preaching draws a national controversy over the character of Christianity.",
+    "sourceLabel": "Harvard Library, Theodore Parker Papers",
+    "sourceUrl": "https://library.harvard.edu/collections/theodore-parker-papers"
+  },
+  {
+    "year": 1837,
+    "title": "The German Reformed seminary relocates to Mercersburg",
+    "tradition": "Protestant Christianity",
+    "summary": "The move from York gives the Pennsylvania school its next home and later lends a name to a school of German Reformed theology.",
+    "sourceLabel": "Encyclopedia of Greater Philadelphia, German Reformed Church",
+    "sourceUrl": "https://philadelphiaencyclopedia.org/essays/german-reformed-church/"
+  },
+  {
+    "year": 1837,
+    "title": "Moravians receive John Ross and a Cherokee delegation",
+    "tradition": "Interfaith",
+    "summary": "Ross and his party visit Salem in the year Moravian leaders are arranging how to serve Cherokee church members facing removal.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 4258",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/4258/mode/1up"
+  },
+  {
+    "year": 1837,
+    "title": "Huron organizes an Episcopal society",
+    "tradition": "Protestant Christianity",
+    "summary": "Residents of the Ohio port organize a congregation, extending Episcopal institutional life along Lake Erie.",
+    "sourceLabel": "Ohio History Connection, Christ Episcopal Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/10-22-christ-episcopal-church/"
+  },
+  {
+    "year": 1837,
+    "title": "Dayton’s remaining Baptists incorporate as First Regular Baptist",
+    "tradition": "Protestant Christianity",
+    "summary": "Members who remained Baptist after the Campbell movement drew away some worshippers obtain a separate corporate charter.",
+    "sourceLabel": "Ohio History Connection, First Baptist Church of Dayton marker",
+    "sourceUrl": "https://remarkableohio.org/marker/38-57-first-baptist-church-of-dayton-bicentennial/"
+  },
+  {
+    "year": 1837,
+    "title": "Isaac Leeser translates the Sephardic prayer book into English",
+    "tradition": "Judaism",
+    "summary": "The Mikveh Israel minister publishes the Hebrew text and an English translation, making the congregation’s liturgy more accessible to English-speaking readers.",
+    "sourceLabel": "University of Pennsylvania Libraries, Biographical Sketch of Isaac Leeser",
+    "sourceUrl": "https://www.library.upenn.edu/sites/default/files/docs/collections/Leeser_Biographical_Sketch.pdf#page=2"
+  },
+  {
+    "year": 1837,
+    "title": "St. Louis Unitarians open the Church of the Messiah",
+    "tradition": "Unitarian Universalism",
+    "summary": "William Greenleaf Eliot’s congregation completes its first building, giving its western ministry a permanent base.",
+    "sourceLabel": "Washington University in St. Louis, William Greenleaf Eliot Jr.",
+    "sourceUrl": "https://washu.edu/people/william-greenleaf-eliot-jr/"
   },
   {
     "year": 1838,
@@ -47320,6 +47704,70 @@
     "sourceUrl": "https://stlouiscatholicarchivescollective.com/laying-the-foundation-for-education-in-st-louis-2/"
   },
   {
+    "year": 1838,
+    "title": "Angelina Grimké presents antislavery petitions in the Massachusetts State House",
+    "tradition": "Interfaith",
+    "summary": "The Quaker-raised abolitionist addresses a legislative committee in February, using a public role women had rarely been permitted to take.",
+    "sourceLabel": "National Park Service, Angelina Emily Grimké Weld",
+    "sourceUrl": "https://home.nps.gov/people/angelina-emily-grimk%C3%A9-weld.htm"
+  },
+  {
+    "year": 1838,
+    "title": "James W. C. Pennington begins a pastorate at New Town",
+    "tradition": "Protestant Christianity",
+    "summary": "The minister, who escaped slavery and attended lectures at Yale, takes charge of a Congregational church on Long Island.",
+    "sourceLabel": "American National Biography, James William Charles Pennington",
+    "sourceUrl": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570517798"
+  },
+  {
+    "year": 1838,
+    "title": "Leonidas Polk is consecrated an Episcopal missionary bishop",
+    "tradition": "Protestant Christianity",
+    "summary": "His jurisdiction includes parts of the lower Mississippi Valley and surrounding territories, preparing the way for diocesan organization in Louisiana.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1838,
+    "title": "Mechanicsburg Methodists replace their wood church with brick",
+    "tradition": "Protestant Christianity",
+    "summary": "The Ohio congregation builds a more permanent sanctuary to replace the meetinghouse put up in 1820.",
+    "sourceLabel": "Ohio History Connection, Mechanicsburg United Methodist Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/25-11-mechanicsburg-united-methodist-church/"
+  },
+  {
+    "year": 1838,
+    "title": "Windsor Township Baptists build a brick church",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation that began meeting in homes and barns in 1818 raises a permanent brick building near Stockport, Ohio.",
+    "sourceLabel": "Ohio History Connection, Brick Church and Cemetery marker",
+    "sourceUrl": "https://remarkableohio.org/marker/2-58-brick-church-and-cemetery/"
+  },
+  {
+    "year": 1838,
+    "title": "Latter-day Saints lay temple cornerstones at Far West",
+    "tradition": "Latter-day Saints",
+    "summary": "Joseph Smith and other leaders participate in the July 4 ceremony. The temple remains unfinished after the Saints are expelled from Missouri.",
+    "sourceLabel": "University of Virginia, Mormon Studies, Temples and Mormonism, 1838",
+    "sourceUrl": "https://mormonstudies.as.virginia.edu/princes-research-excerpts-temples-mormonism/year-1838/"
+  },
+  {
+    "year": 1838,
+    "title": "Jonah’s Run Baptists organize from several religious backgrounds",
+    "tradition": "Protestant Christianity",
+    "summary": "An Ohio Baptist preacher serves families with Quaker and Episcopal roots who establish a new congregation at Jonah’s Run.",
+    "sourceLabel": "Ohio History Connection, Jonah’s Run Baptist Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/12-14-jonahs-run-baptist-church-underwood-farms-historic-district/"
+  },
+  {
+    "year": 1838,
+    "title": "John Hughes is consecrated a Catholic bishop in New York",
+    "tradition": "Catholicism",
+    "summary": "Hughes begins assisting the Diocese of New York as coadjutor, entering citywide debates over Catholic worship, schooling, and civic status.",
+    "sourceLabel": "Archdiocese of New York, History",
+    "sourceUrl": "https://www.usccb.org/resources/Papal-Visit2015-Media-Resources.pdf#page=25"
+  },
+  {
     "year": 1839,
     "title": "The Cherokee Nation constitution protects religious worship",
     "tradition": "Indigenous traditions",
@@ -47400,6 +47848,70 @@
     "sourceUrl": "https://www.19thstreetbc.org/our-history"
   },
   {
+    "year": 1839,
+    "title": "Isaac Leeser publishes a catechism for younger children",
+    "tradition": "Judaism",
+    "summary": "His textbook supports the Jewish Sunday-school movement and provides English-speaking children with systematic instruction in their tradition.",
+    "sourceLabel": "University of Pennsylvania Libraries, Biographical Sketch of Isaac Leeser",
+    "sourceUrl": "https://www.library.upenn.edu/sites/default/files/docs/collections/Leeser_Biographical_Sketch.pdf#page=2"
+  },
+  {
+    "year": 1839,
+    "title": "Jackson Kemper consecrates the Oneida Episcopal church",
+    "tradition": "Interfaith",
+    "summary": "The missionary bishop dedicates a building the Wisconsin Oneidas constructed for their congregation, continuing a relationship first developed in New York.",
+    "sourceLabel": "Church of the Holy Apostles, Oneida, History",
+    "sourceUrl": "https://holyapostlesoneida.com/history/"
+  },
+  {
+    "year": 1839,
+    "title": "John Humphrey Noyes gathers a Bible class at Putney",
+    "tradition": "Protestant Christianity",
+    "summary": "The Vermont group studies Scripture around Noyes’s perfectionist teaching and grows into the community that precedes Oneida.",
+    "sourceLabel": "Syracuse University Libraries, Oneida Community, The First Hundred Years",
+    "sourceUrl": "https://library.syracuse.edu/digital/collections/f/FirstHundredYears%2C1848-1948/"
+  },
+  {
+    "year": 1839,
+    "title": "George Ripley defends Transcendentalist religious thought",
+    "tradition": "Unitarian Universalism",
+    "summary": "After Andrews Norton criticizes Transcendentalism, Ripley defends its approach to Christian belief in a public controversy among New England religious thinkers.",
+    "sourceLabel": "Harvard Square Library, George Ripley",
+    "sourceUrl": "https://www.harvardsquarelibrary.org/biographies/george-ripley-1802-1880/"
+  },
+  {
+    "year": 1839,
+    "title": "Wheelock mission adds a dormitory for Choctaw students",
+    "tradition": "Interfaith",
+    "summary": "The mission school grows to board pupils before the Choctaw Nation incorporates it into its national school system in 1842.",
+    "sourceLabel": "Oklahoma Historical Society, Wheelock Mission and Academy",
+    "sourceUrl": "https://www.okhistory.org/publications/enc/entry.php?entry=WH002"
+  },
+  {
+    "year": 1839,
+    "title": "The Evangelical Association elects John Seybert bishop",
+    "tradition": "Protestant Christianity",
+    "summary": "Seybert becomes the body’s first bishop since Jacob Albright, reinforcing a distinct hierarchy within the German-speaking evangelical movement.",
+    "sourceLabel": "General Commission on Archives and History, Methodist timeline",
+    "sourceUrl": "https://www.gcah.org/history/timelines/"
+  },
+  {
+    "year": 1839,
+    "title": "Samuel Marks begins ministry at Huron’s Christ Church",
+    "tradition": "Protestant Christianity",
+    "summary": "The Episcopal congregation calls a pastor who goes on serving the Lake Erie community for more than four decades.",
+    "sourceLabel": "Ohio History Connection, Christ Episcopal Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/10-22-christ-episcopal-church/"
+  },
+  {
+    "year": 1839,
+    "title": "William Heathcote De Lancey becomes bishop of Western New York",
+    "tradition": "Protestant Christianity",
+    "summary": "De Lancey is consecrated to lead the new Episcopal diocese, giving congregations across western New York their own bishop.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
     "year": 1840,
     "title": "Transcendentalists launch The Dial",
     "tradition": "Unitarian Universalism",
@@ -47478,6 +47990,70 @@
     "summary": "The American Baptist Missionary Convention brings Black Baptist leaders together to cooperate across congregations.",
     "sourceLabel": "American Eras, Religion chronology",
     "sourceUrl": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/1815-1850-religion-chronology"
+  },
+  {
+    "year": 1840,
+    "title": "Rabbi Abraham Rice begins serving in Baltimore",
+    "tradition": "Judaism",
+    "summary": "The Bavarian-trained rabbi joins Baltimore Hebrew Congregation, becoming the first ordained rabbi to serve in the United States.",
+    "sourceLabel": "Baltimore Hebrew Congregation, Our Story",
+    "sourceUrl": "https://www.baltimorehebrew.org/our-story"
+  },
+  {
+    "year": 1840,
+    "title": "George Ripley proposes a cooperative community to Emerson",
+    "tradition": "Unitarian Universalism",
+    "summary": "The Boston Unitarian minister describes his plan for the community that becomes Brook Farm, including a school connected to shared work.",
+    "sourceLabel": "Dictionary of Unitarian and Universalist Biography, George Ripley",
+    "sourceUrl": "https://www.uudb.org/ripley-george/"
+  },
+  {
+    "year": 1840,
+    "title": "Sisters of Notre Dame de Namur arrive in Cincinnati",
+    "tradition": "Catholicism",
+    "summary": "Eight sisters travel from Belgium to Ohio and begin a religious and educational mission at the invitation of Bishop John Baptist Purcell.",
+    "sourceLabel": "Sisters of Notre Dame de Namur, The Early Years",
+    "sourceUrl": "https://www.sndohio.org/sisters-notre-dame/the-early-years"
+  },
+  {
+    "year": 1840,
+    "title": "Gap Creek Baptists organize in the South Carolina foothills",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation begins meeting in a log building near the creek in Greenville County.",
+    "sourceLabel": "South Carolina historical marker, Gap Creek Baptist Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/23-89-gap-creek-baptist-church.html"
+  },
+  {
+    "year": 1840,
+    "title": "Catholics dedicate the log church at St. Valbert",
+    "tradition": "Catholicism",
+    "summary": "Bishop Purcell dedicates a church to serve families scattered across western Ohio, in an area shaped by French Catholic settlement.",
+    "sourceLabel": "Ohio History Connection, Saint Remy Catholic Church and the Village of Russia marker",
+    "sourceUrl": "https://remarkableohio.org/marker/7-75-saint-remy-catholic-church-the-village-of-russia/"
+  },
+  {
+    "year": 1840,
+    "title": "William Rollinson Whittingham is consecrated for Maryland",
+    "tradition": "Protestant Christianity",
+    "summary": "The Episcopal Church consecrates Whittingham to lead the Maryland diocese, where he advances theological study and diocesan organization.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1840,
+    "title": "Illinois charters Nauvoo",
+    "tradition": "Latter-day Saints",
+    "summary": "The state creates a municipal framework for the city where Latter-day Saints are gathering after expulsion from Missouri.",
+    "sourceLabel": "Joseph Smith Papers, Nauvoo Charter of December 16, 1840",
+    "sourceUrl": "https://www.josephsmithpapers.org/paper-summary/act-to-incorporate-the-city-of-nauvoo-16-december-1840/1"
+  },
+  {
+    "year": 1840,
+    "title": "Demetrius Gallitzin dies after decades at Loretto",
+    "tradition": "Catholicism",
+    "summary": "The Catholic missionary dies in the Pennsylvania community he helped establish in 1799, leaving a local parish network that grew around it.",
+    "sourceLabel": "Pennsylvania Historical and Museum Commission, Demetrius Gallitzin marker",
+    "sourceUrl": "https://data.pa.gov/resource/xt8f-pzzz.json?id=1947HM00077"
   },
   {
     "year": 1841,
