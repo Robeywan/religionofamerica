@@ -13,6 +13,7 @@ let surveyGuide={startYear:2000,endYear:2026,providers:[]};
 let pollsByYear = null;
 let renderedPollYear = null;
 let events=[],snapshots=[],shapes=[],labels=[],researchLeads=[],modernCatalog={records:[]},modernCatalogPage=0;
+let researchRequest;
 const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const external = url => /^https:\/\//.test(url) ? esc(url) : '#';
 const traditionName = t => t === 'Other traditions' ? 'Religious landscape' : t;
@@ -54,6 +55,7 @@ function updateHash(addHistory = false) {
 function selectView(view, addHistory = false) {
   showView(view);
   updateHash(addHistory);
+  return showResearchView();
 }
 
 function restoreLocation(fragment) {
@@ -61,13 +63,11 @@ function restoreLocation(fragment) {
   const view = {'#year': 'timeline', '#map': 'map', '#explore': 'map', '#sources': 'sources', '#about': 'about'}[route];
   if (!view) return;
   showView(view);
-  if (!snapshots.length) return;
-
   if (route === '#year' && /^\d{4}$/.test(period)) {
     state.year = Math.max(1521, Math.min(2026, Number(period)));
     state.decade = Math.floor(state.year / 10) * 10;
   }
-  if (route !== '#map') return;
+  if (route !== '#map' || !snapshots.length) return;
 
   const snapshot = snapshots.find(record => record.id === period);
   if (snapshot) {
@@ -151,7 +151,7 @@ function setResearchYear(year,preferred){
   const chosen=choices.find(s=>s.id===preferred)||choices.find(s=>(s.seriesId||s.provider||s.sourceLabel)===provider)||choices.find(s=>s.provider==='PRRI')||choices[0];
   state.mapYear=next;state.mapPeriod=chosen?.id||`year-${next}`;
   selectAvailableLocator(chosen);
-  renderMap();
+  if (snapshots.length) renderMap();
 }
 function renderYearResearch(){
   const snapshot=mapSnapshot();
@@ -537,9 +537,9 @@ function bind(){
   $('history-search').addEventListener('input',e=>{state.search=e.target.value.trim();renderIndex();});
   $('show-highlights').addEventListener('click',()=>{state.highlights=true;renderIndex();});
   $('timeline-panel').addEventListener('click',e=>{const year=e.target.closest('[data-year]'),era=e.target.closest('[data-era]');if(year&&!year.disabled)setYear(year.dataset.year);if(era){const range=ERAS.find(r=>r.start===Number(era.dataset.era));const first=matchingEvents().find(x=>x.year>=range.start&&x.year<=range.end);setYear(first?.year||range.start);}if(e.target.closest('[data-highlights]')){state.highlights=true;renderIndex();}});
-  $('view-year-polls').addEventListener('click', () => {
+  $('view-year-polls').addEventListener('click', async () => {
     setResearchYear(state.year);
-    selectView('map', true);
+    if (!await selectView('map', true) || state.view !== 'map') return;
     const heading = $('yearly-polls-heading');
     heading.focus({preventScroll: true});
     heading.scrollIntoView({block: 'start'});
@@ -605,9 +605,7 @@ async function loadSnapshotParts(recordSet, fileStem){
   const partName=new RegExp('^'+fileStem+'-part-\\d+\\.json$');
   const extraParts=await Promise.all(recordSet.snapshotFiles.map(async file=>{
     if(!partName.test(file))throw new Error('Invalid state-record data part');
-    const response=await fetch('assets/'+file, {cache:'no-cache'});
-    if(!response.ok)throw new Error('Unable to load '+file);
-    let part = await response.json();
+    let part = await fetchData(file);
     if (part?.encoding === 'snapshot-strings-v1') {
       if (!Array.isArray(part.strings)) throw new Error('Invalid state-record string table');
       part = restoreSnapshotStrings(part.data, part.strings);
@@ -619,33 +617,68 @@ async function loadSnapshotParts(recordSet, fileStem){
   if(completeSnapshots.length!==recordSet.snapshotCount)throw new Error('Incomplete state-record data');
   recordSet.snapshots=completeSnapshots;
 }
-async function init(){
-  const requestedHash = location.hash;
-  try{
-    const files=['events.json','religion-data.json','us-states.json','us-state-labels.json','historical-religion-data.json','state-year-research.json','historical-gss-state-model.json','state-records-1975-2000.json','national-religion-data.json','modern-state-records.json','modern-source-catalog.json','survey-source-guide.json','census-expanded-state-records.json'];
-    const pollsRequest = fetch('assets/yearly-religion-polls.json', {cache: 'no-cache'})
-      .then(response => response.ok ? response.json() : null)
-      .catch(() => null);
-    const data=await Promise.all(files.map(async f=>{const r=await fetch(`assets/${f}`, {cache:'no-cache'});if(!r.ok)throw new Error(`Unable to load ${f}`);return r.json();}));
-    pollsByYear = (await pollsRequest)?.years || null;
-    const [eventData,modernData,shapeData,labelData,historicalData,yearResearch,historicalModel,lateCenturyRecords,nationalData,modernRecords,catalog,guide,expandedCensusRecords]=data;
-    await Promise.all([
-      loadSnapshotParts(yearResearch, 'state-year-research'),
-      loadSnapshotParts(modernRecords, 'modern-state-records'),
-    ]);
+async function fetchData(file) {
+  const response = await fetch('assets/' + file, {cache: 'no-cache'});
+  if (!response.ok) throw new Error('Unable to load ' + file);
+  return response.json();
+}
 
-    events=eventData;snapshots=[...modernData.snapshots,...historicalData.snapshots,...yearResearch.snapshots,...expandedCensusRecords.snapshots,...historicalModel.snapshots,...lateCenturyRecords.snapshots,...modernRecords.snapshots];modernCatalog=catalog;surveyGuide=guide;researchLeads=yearResearch.researchLeads;shapes=shapeData;labels=labelData;events.sort((a,b)=>a.year-b.year);
-    snapshots.forEach(s=>{s.national=nationalData.sources[s.id]||s.national;s.year??=Number(s.id);s.coverageYears??=s.id==='2024'?[2023,2024]:[s.year];if(!isOld(s))s.provider??='Pew Research Center';s.seriesId??=mapKind(s)==='adherents'?'religion-census-adherents':s.provider||s.sourceLabel;});
+async function loadResearchData() {
+  const files = ['religion-data.json','us-states.json','us-state-labels.json','historical-religion-data.json','state-year-research.json','historical-gss-state-model.json','state-records-1975-2000.json','national-religion-data.json','modern-state-records.json','modern-source-catalog.json','survey-source-guide.json','census-expanded-state-records.json'];
+  const pollsRequest = fetchData('yearly-religion-polls.json').catch(() => null);
+  const [modernData,shapeData,labelData,historicalData,yearResearch,historicalModel,lateCenturyRecords,nationalData,modernRecords,catalog,guide,expandedCensusRecords] = await Promise.all(files.map(fetchData));
+  await Promise.all([
+    loadSnapshotParts(yearResearch, 'state-year-research'),
+    loadSnapshotParts(modernRecords, 'modern-state-records'),
+  ]);
+  pollsByYear = (await pollsRequest)?.years || null;
+  snapshots=[...modernData.snapshots,...historicalData.snapshots,...yearResearch.snapshots,...expandedCensusRecords.snapshots,...historicalModel.snapshots,...lateCenturyRecords.snapshots,...modernRecords.snapshots];modernCatalog=catalog;surveyGuide=guide;researchLeads=yearResearch.researchLeads;shapes=shapeData;labels=labelData;
+  snapshots.forEach(s=>{s.national=nationalData.sources[s.id]||s.national;s.year??=Number(s.id);s.coverageYears??=s.id==='2024'?[2023,2024]:[s.year];if(!isOld(s))s.provider??='Pew Research Center';s.seriesId??=mapKind(s)==='adherents'?'religion-census-adherents':s.provider||s.sourceLabel;});
+  initializeResearchBrowser();
+}
+
+function ensureResearchData() {
+  if (researchRequest) return researchRequest;
+  const mapStatus = $('map-load-status');
+  const sourcesStatus = $('sources-load-status');
+  mapStatus.textContent = 'Loading the state map…';
+  sourcesStatus.textContent = 'Loading the research index…';
+  researchRequest = loadResearchData().then(() => {
+    mapStatus.hidden = true;
+    sourcesStatus.hidden = true;
+    $('map-content').hidden = false;
+    for (const details of document.querySelectorAll('.modern-research, .research-audit')) details.hidden = false;
+    return true;
+  }).catch(error => {
+    console.error(error);
+    mapStatus.textContent = 'The state map could not load. Reopen Religion by State when you’re online.';
+    sourcesStatus.textContent = 'The research index could not load. Reopen Source Index when you’re online.';
+    researchRequest = undefined;
+    return false;
+  });
+  return researchRequest;
+}
+
+async function showResearchView() {
+  if (state.view !== 'map' && state.view !== 'sources') return false;
+  if (!await ensureResearchData()) return false;
+  if (state.view === 'map') {
+    restoreLocation(location.hash);
+    renderMap();
+  }
+  return true;
+}
+
+async function init(){
+  bind();
+  void showResearchView();
+  try{
+    events = (await fetchData('events.json')).sort((a,b)=>a.year-b.year);
     const traditions=[...new Set(events.map(e=>e.tradition))].sort();
     $('tradition-filter').insertAdjacentHTML('beforeend',traditions.map(t=>`<option value="${esc(t)}">${esc(traditionName(t))}</option>`).join(''));
     $('year-select').innerHTML=Array.from({length:506},(_,i)=>`<option value="${1521+i}">${1521+i}</option>`).join('');
     $('index-count').textContent=`${events.length} milestones · 506 years to explore`;
-    initializeResearchBrowser();
-    restoreLocation(requestedHash);
-    if (location.hash !== requestedHash) restoreLocation(location.hash);
-    bind();
     renderIndex();
-    renderMap();
   }catch(error){console.error(error);$('event-list').innerHTML='<div class="empty-state"><h4>The collection could not be loaded.</h4><p>Please refresh the page to try again.</p></div>';}
 }
 document.addEventListener('click', event => {
@@ -665,11 +698,18 @@ document.querySelector('.skip-link').addEventListener('click', event => {
 
 window.addEventListener('hashchange', () => {
   restoreLocation(location.hash);
-  if (!snapshots.length) return;
-  if (state.view === 'timeline') renderIndex();
-  if (state.view === 'map') renderMap();
-  updateHash();
+  if (state.view === 'timeline') {
+    if (events.length) renderIndex();
+    updateHash();
+  } else if (state.view === 'map' || state.view === 'sources') {
+    void showResearchView();
+  }
 });
+
+window.addEventListener('online', showResearchView);
 
 restoreLocation(location.hash);
 init();
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(error => console.warn('Offline setup could not complete.', error));
+}
