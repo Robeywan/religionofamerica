@@ -80,6 +80,62 @@
     "sourceUrl": "https://mediateca.inah.gob.mx/repositorio/islandora/object/libro%3A485/datastream/OBJ/view#page=51"
   },
   {
+    "year": 1521,
+    "title": "Santo Domingo lays the cornerstone of its stone cathedral",
+    "tradition": "Catholicism",
+    "summary": "Bishop Alessandro Geraldini led the March 25 ceremony. The new building was intended to replace a small church roofed with palm leaves.",
+    "sourceLabel": "Dominican Academy of History, The Italian Legacy in the Dominican Republic",
+    "sourceUrl": "https://italianlegacyrden.academiadominicanahistoria.org.do/files/assets/basic-html/page-253.html"
+  },
+  {
+    "year": 1521,
+    "title": "Cortés orders a shrine in honor of Saint Hippolytus",
+    "tradition": "Catholicism",
+    "summary": "The saint’s feast fell on August 13, the day Tenochtitlan fell. City records document the chapel several years later.",
+    "sourceLabel": "UNAM, Historia e influencia cultural de la iglesia de San Hipólito, PDF p. 35",
+    "sourceUrl": "https://tesiunamdocumentos.dgb.unam.mx/pmig2016/0215610/0215610.pdf#page=35"
+  },
+  {
+    "year": 1521,
+    "title": "The fall of Tenochtitlan ends Mexica rule at the sacred center",
+    "tradition": "Indigenous traditions",
+    "summary": "The Spanish-led conquest took the capital that housed the Templo Mayor, the main ceremonial precinct of the Mexica state.",
+    "sourceLabel": "Associated Press, Mexico City’s Indigenous founding and colonial conquest",
+    "sourceUrl": "https://apnews.com/article/970689896e93c5c0b9aa65e216e44984"
+  },
+  {
+    "year": 1521,
+    "title": "The Diet of Worms places Martin Luther under an imperial ban",
+    "tradition": "Protestant Christianity",
+    "summary": "Charles V outlawed Luther’s teachings after he refused to recant. Communities that later carried Lutheranism to America traced their origins to this break.",
+    "sourceLabel": "German History in Documents and Images, The Reformations",
+    "sourceUrl": "https://c105-223.cloud.gwdg.de/en/from-the-reformations-to-the-thirty-years-war-1500-1648/introduction"
+  },
+  {
+    "year": 1521,
+    "title": "Philipp Melanchthon publishes the first Loci Communes",
+    "tradition": "Protestant Christianity",
+    "summary": "Melanchthon organized reform teaching around central articles of Christian doctrine. The book became a foundational text of Lutheran theology.",
+    "sourceLabel": "Christian History Institute, Martin Luther’s Later Years",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/martin-luther-later-years-timeline"
+  },
+  {
+    "year": 1521,
+    "title": "Henry VIII publishes a defense of the seven sacraments",
+    "tradition": "Catholicism",
+    "summary": "The English king answered Luther’s account of the sacraments while England’s church was still under papal jurisdiction.",
+    "sourceLabel": "Library of Congress, Tyndale and the Making of the English Bible",
+    "sourceUrl": "https://www.loc.gov/item/prn-97-072/first-printed-english-new-testament-to-be-displayed-at-the-library-of-congress/1997-05-15/"
+  },
+  {
+    "year": 1521,
+    "title": "The Meaux circle begins a French evangelical reform effort",
+    "tradition": "Protestant Christianity",
+    "summary": "Bishop Guillaume Briçonnet gathered scholars around Jacques Lefèvre d’Étaples to improve preaching and Bible study, an early episode in the French Reformation.",
+    "sourceLabel": "Musée protestant, Le cénacle de Meaux",
+    "sourceUrl": "https://museeprotestant.org/notice/le-cenacle-de-meaux-1521-1525/"
+  },
+  {
     "year": 1522,
     "title": "Adrian VI delegates missionary authority to mendicant friars",
     "tradition": "Catholicism",
@@ -142,6 +198,46 @@
     "summary": "On March 11 the Crown presents López de Frías for the vacant abbacy after Sancho de Matienzo’s death. The appointment continues an absentee arrangement at a time when Cuban church officials are seeking clearer authority over Jamaica.",
     "sourceLabel": "English Historical Review, The Spanish Occupation of Jamaica",
     "sourceUrl": "https://en.wikisource.org/wiki/Page%3AEnglishhistorica36londuoft.djvu/83"
+  },
+  {
+    "year": 1522,
+    "title": "Luther’s German New Testament appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "The September Testament made the New Testament available in Luther’s German translation, which became part of the literary inheritance of German-speaking Lutheran settlers.",
+    "sourceLabel": "Lutheran Quarterly Reformation Timeline, Johns Hopkins University Press",
+    "sourceUrl": "https://timeline.press.jhu.edu/lut_reformation/1517-1617"
+  },
+  {
+    "year": 1522,
+    "title": "A Lenten fast dispute brings Zürich reform into public debate",
+    "tradition": "Protestant Christianity",
+    "summary": "The controversy over eating meat in Lent prompted Huldrych Zwingli to defend the freedom of Christians in matters of fasting.",
+    "sourceLabel": "Zentralbibliothek Zürich, Reformation",
+    "sourceUrl": "https://www.zb.uzh.ch/en/fokus/beitrag/reformation"
+  },
+  {
+    "year": 1522,
+    "title": "The Diet of Nuremberg calls for a council on religious reform",
+    "tradition": "Protestant Christianity",
+    "summary": "Beginning in November, imperial estates met to consider how a Christian council might address the disputes that had intensified after the Diet of Worms.",
+    "sourceLabel": "University of Oregon, The High Politics of Reformation in the Empire",
+    "sourceUrl": "https://pages.uoregon.edu/dluebke/Reformations441/441ImperialChronology.html"
+  },
+  {
+    "year": 1522,
+    "title": "Ignatius of Loyola begins the work that becomes his Spiritual Exercises",
+    "tradition": "Catholicism",
+    "summary": "The devotional practices Loyola developed at Manresa later helped guide the Jesuit order and the formation of its missionaries.",
+    "sourceLabel": "Christian History Institute, Martin Luther’s Later Years",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/martin-luther-later-years-timeline"
+  },
+  {
+    "year": 1522,
+    "title": "Luther delivers the Invocavit sermons at Wittenberg",
+    "tradition": "Protestant Christianity",
+    "summary": "After leaving the Wartburg, Luther preached a series on how the community should carry out religious reform during disputes over worship.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
+    "sourceUrl": "https://lutheranreformation.org/history/reformation-timeline/"
   },
   {
     "year": 1523,
@@ -216,6 +312,54 @@
     "sourceUrl": "https://mediateca.inah.gob.mx/repositorio/islandora/object/libro%3A485/datastream/OBJ/view#page=53"
   },
   {
+    "year": 1523,
+    "title": "Work begins on Santo Domingo’s permanent cathedral",
+    "tradition": "Catholicism",
+    "summary": "After delays following the laying of the cornerstone, Geraldini obtained support for the building project in the Caribbean diocese.",
+    "sourceLabel": "Consejo Superior de Investigaciones Científicas, Anuario de Estudios Americanos, PDF p. 6",
+    "sourceUrl": "https://estudiosamericanos.revistas.csic.es/index.php/estudiosamericanos/article/download/669/672/673#page=6"
+  },
+  {
+    "year": 1523,
+    "title": "Charles V requires church tithes from royal farms in the Indies",
+    "tradition": "Religion and public records",
+    "summary": "The July order directed officers to tithe produce from farms belonging to the Crown under the same rules that applied to other residents.",
+    "sourceLabel": "Spain’s Boletín Oficial del Estado, Recopilación de leyes de los reinos de las Indias, vol. I, PDF p. 164",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-1998-62_1.pdf#page=164"
+  },
+  {
+    "year": 1523,
+    "title": "Zürich’s council authorizes a program of religious reform",
+    "tradition": "Protestant Christianity",
+    "summary": "After a public disputation in January, the council allowed Zwingli’s reform preaching to continue. The Zürich reforms helped establish the Swiss Reformed tradition.",
+    "sourceLabel": "Zentralbibliothek Zürich, Reformation",
+    "sourceUrl": "https://www.zb.uzh.ch/en/fokus/beitrag/reformation"
+  },
+  {
+    "year": 1523,
+    "title": "William Tyndale seeks approval to translate the Bible into English",
+    "tradition": "Protestant Christianity",
+    "summary": "Bishop Cuthbert Tunstall declined to support Tyndale. Tyndale pursued the translation abroad, and it later influenced English Protestant Bibles used in America.",
+    "sourceLabel": "City of Worms, The Tyndale Bible",
+    "sourceUrl": "https://www.worms.de/en/web/luther/Lutherschriften/Schoefferdrucke/Tyndale.php"
+  },
+  {
+    "year": 1523,
+    "title": "Lutheran friars Heinrich Voes and Johann Esch are executed in Brussels",
+    "tradition": "Protestant Christianity",
+    "summary": "The execution of the Augustinians followed the spread of Luther’s works in the Low Countries, where authorities prosecuted their adherents.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, Reformation Timeline",
+    "sourceUrl": "https://www.lcms.org/resources/post/a-reformation-timeline"
+  },
+  {
+    "year": 1523,
+    "title": "Jacques Lefèvre d’Étaples makes the New Testament available in French",
+    "tradition": "Protestant Christianity",
+    "summary": "His French translation was part of the evangelical reform project at Meaux, a precursor to the later French Protestant movement.",
+    "sourceLabel": "Musée protestant, Le cénacle de Meaux",
+    "sourceUrl": "https://museeprotestant.org/notice/le-cenacle-de-meaux-1521-1525/"
+  },
+  {
     "year": 1524,
     "title": "Verrazzano records early European observations of coastal Native life",
     "tradition": "Indigenous traditions",
@@ -270,6 +414,54 @@
     "summary": "In an October letter, Cortés requests more members of religious orders to teach and convert Indigenous people. His preference for friars helps explain the prominence of mendicant orders in the first decades of mission work.",
     "sourceLabel": "Universidad Nacional Autónoma de México, Historia documental de México",
     "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/historia_documental/v01/593t1c_04_12_epocacolonial.pdf#page=140"
+  },
+  {
+    "year": 1524,
+    "title": "The Hospital of the Immaculate Conception is founded in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "Cortés helped found the institution later known as the Hospital de Jesús Nazareno. Its chapel tied medical care to the developing Catholic city.",
+    "sourceLabel": "Mexico City, Church Hospital de Jesús Nazareno",
+    "sourceUrl": "https://www.mexicocity.cdmx.gob.mx/venues/church-hospital-de-jesus-nazareno/?lang=en"
+  },
+  {
+    "year": 1524,
+    "title": "Franciscans assign friars to four mission centers in New Spain",
+    "tradition": "Catholicism",
+    "summary": "At their first chapter in Mexico the friars chose Martín de Valencia as custos and divided work among Mexico City, Texcoco, Tlaxcala, and Huejotzingo.",
+    "sourceLabel": "Diccionario de Historia Cultural de la Iglesia en América Latina, Junta Apostólica de 1524",
+    "sourceUrl": "https://dhial.org/diccionario/index.php?title=JUNTA_APOST%C3%93LICA_DE_1524%3B_Catequesis_y_sacramentos"
+  },
+  {
+    "year": 1524,
+    "title": "Bartolomé de Olmedo dies in Mexico",
+    "tradition": "Catholicism",
+    "summary": "The Mercedarian friar had provided sacramental ministry to Cortés’s expedition and had taken part in some early encounters over baptism.",
+    "sourceLabel": "Spanish Ministry of Defense, Revista de Historia Militar, PDF p. 19",
+    "sourceUrl": "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/catalogo_imagenes/grupo.do?path=347891#page=19"
+  },
+  {
+    "year": 1524,
+    "title": "Santo Domingo loses Bishop Alessandro Geraldini",
+    "tradition": "Catholicism",
+    "summary": "The bishop who had organized construction of the Caribbean cathedral died before it was completed.",
+    "sourceLabel": "Dominican Academy of History, The Italian Legacy in the Dominican Republic",
+    "sourceUrl": "https://italianlegacyrden.academiadominicanahistoria.org.do/files/assets/basic-html/page-253.html"
+  },
+  {
+    "year": 1524,
+    "title": "Luther appeals to German cities to establish schools",
+    "tradition": "Protestant Christianity",
+    "summary": "He argued that magistrates should provide instruction in languages and Scripture, a principle later carried to Lutheran parish schools.",
+    "sourceLabel": "Lutheran Quarterly Reformation Timeline, Johns Hopkins University Press",
+    "sourceUrl": "https://timeline.press.jhu.edu/lut_reformation/1517-1617"
+  },
+  {
+    "year": 1524,
+    "title": "Wittenberg publishes an early Lutheran collection for congregational singing",
+    "tradition": "Protestant Christianity",
+    "summary": "The chorale repertory put German hymns into use alongside reformed worship. Collections of Lutheran hymns eventually traveled with German-speaking migrants.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, Reformation Timeline",
+    "sourceUrl": "https://www.lcms.org/resources/post/a-reformation-timeline"
   },
   {
     "year": 1525,
@@ -336,6 +528,54 @@
     "sourceUrl": "https://www.scielo.org.mx/scielo.php?pid=S0185-25232021000100161&script=sci_arttext"
   },
   {
+    "year": 1525,
+    "title": "Franciscans relocate their principal Mexico City convent",
+    "tradition": "Catholicism",
+    "summary": "The move from San Francisco el Viejo marked the reorganization of the friars’ presence as the Spanish city was being laid out around Tenochtitlan’s former center.",
+    "sourceLabel": "Estudios de Historia Novohispana, De San Francisco el Viejo al Nuevo",
+    "sourceUrl": "https://www.scielo.org.mx/j/ehn/a/XxDgZTT5Yw5pYrWnBpwGhKD/?lang=es"
+  },
+  {
+    "year": 1525,
+    "title": "Work begins on the Franciscan complex at Tlalnepantla",
+    "tradition": "Catholicism",
+    "summary": "The religious complex dedicated to Corpus Christi developed into a base for ministry among communities north of Mexico City.",
+    "sourceLabel": "State of Mexico, Government Gazette, PDF p. 153",
+    "sourceUrl": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/gct/2021/mar041.pdf#page=153"
+  },
+  {
+    "year": 1525,
+    "title": "Peter Martyr reports on the condition of church building in Jamaica",
+    "tradition": "Catholicism",
+    "summary": "Writing to the archbishop of Cosenza from Toledo, he described difficulties faced by churches in Sevilla la Nueva and Oristán.",
+    "sourceLabel": "Consejo Superior de Investigaciones Científicas, Anuario de Estudios Americanos, PDF p. 6",
+    "sourceUrl": "https://estudiosamericanos.revistas.csic.es/index.php/estudiosamericanos/article/download/669/672/673#page=6"
+  },
+  {
+    "year": 1525,
+    "title": "Swiss Brethren practice believers’ baptism at Zürich",
+    "tradition": "Protestant Christianity",
+    "summary": "Conrad Grebel baptized George Blaurock in January. The act became an early marker of the Anabaptist movement, from which several communities in colonial America later descended.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, Reformation Timeline",
+    "sourceUrl": "https://www.lcms.org/resources/post/a-reformation-timeline"
+  },
+  {
+    "year": 1525,
+    "title": "Presswork begins on Tyndale’s English New Testament in Cologne",
+    "tradition": "Protestant Christianity",
+    "summary": "Authorities interrupted the printing. The surviving pages include part of Matthew and provide a record of the first attempt to print Tyndale’s translation.",
+    "sourceLabel": "Library of Congress, Tyndale and the Making of the English Bible",
+    "sourceUrl": "https://www.loc.gov/item/prn-97-072/first-printed-english-new-testament-to-be-displayed-at-the-library-of-congress/1997-05-15/"
+  },
+  {
+    "year": 1525,
+    "title": "The evangelical circle at Meaux dissolves under pressure",
+    "tradition": "Protestant Christianity",
+    "summary": "The closing of the reform network scattered its members. French-language evangelical preaching continued and eventually reached Huguenot congregations overseas.",
+    "sourceLabel": "Musée protestant, Le cénacle de Meaux",
+    "sourceUrl": "https://museeprotestant.org/notice/le-cenacle-de-meaux-1521-1525/"
+  },
+  {
     "year": 1526,
     "title": "San Miguel de Gualdape",
     "tradition": "Christianity",
@@ -392,6 +632,54 @@
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=89"
   },
   {
+    "year": 1526,
+    "title": "The Crown defines the territorial bounds of the Tlaxcala diocese",
+    "tradition": "Catholicism",
+    "summary": "Charles V’s September order translated the papal authorization into a jurisdiction. Julián Garcés formally set up the diocese at Tlaxcala in December.",
+    "sourceLabel": "National Institute of Anthropology and History, El cabildo eclesiástico, PDF p. 4",
+    "sourceUrl": "https://revistas.inah.gob.mx/index.php/antropologia/article/download/2932/2833/4676#page=4"
+  },
+  {
+    "year": 1526,
+    "title": "Mexico City’s officials hold council in the principal church",
+    "tradition": "Catholicism",
+    "summary": "The July minutes record the city council meeting there according to its established custom, showing how the church served as a place for colonial public business.",
+    "sourceLabel": "Actas de Cabildo, First Book of Mexico City Council Proceedings",
+    "sourceUrl": "https://archive.org/details/actasdecabildod02bejagoog"
+  },
+  {
+    "year": 1526,
+    "title": "The first complete edition of Tyndale’s English New Testament is printed at Worms",
+    "tradition": "Protestant Christianity",
+    "summary": "Published in a small format for circulation, the translation supplied much of the language used in later English Bibles.",
+    "sourceLabel": "City of Worms, The Tyndale Bible",
+    "sourceUrl": "https://www.worms.de/en/web/luther/Lutherschriften/Schoefferdrucke/Tyndale.php"
+  },
+  {
+    "year": 1526,
+    "title": "Luther publishes a German order for Mass",
+    "tradition": "Protestant Christianity",
+    "summary": "His order set out a vernacular service for German-speaking congregations, helping establish forms of German Lutheran worship.",
+    "sourceLabel": "Johns Hopkins University Press, Lutheran Quarterly Reformation Timeline",
+    "sourceUrl": "https://timeline.press.jhu.edu/lut_reformation/1517-1617"
+  },
+  {
+    "year": 1526,
+    "title": "Zürich moves to punish Anabaptist baptism by death",
+    "tradition": "Religious freedom",
+    "summary": "The council made rebaptism a capital offense as persecution separated the Swiss Brethren further from the city’s Reformed church.",
+    "sourceLabel": "Christian History Institute, Zwingli Timeline",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/zwingli-timeline"
+  },
+  {
+    "year": 1526,
+    "title": "The first Diet of Speyer leaves room for different territorial approaches to reform",
+    "tradition": "Protestant Christianity",
+    "summary": "Imperial estates gained temporary latitude in religious matters, allowing separate Lutheran and other reform institutions to develop.",
+    "sourceLabel": "University of Oregon, The High Politics of Reformation in the Empire",
+    "sourceUrl": "https://pages.uoregon.edu/dluebke/Reformations441/441ImperialChronology.html"
+  },
+  {
     "year": 1527,
     "title": "Narváez sails with Franciscan missionaries for Florida",
     "tradition": "Catholicism",
@@ -446,6 +734,46 @@
     "summary": "The Crown nominates the Franciscan in December and entrusts him with the role of protector of Indigenous people. He travels to New Spain as bishop-elect before his appointment is confirmed and he is consecrated.",
     "sourceLabel": "Félix de Carmona, Fray Juan de Zumárraga",
     "sourceUrl": "https://www.franciscanos.org/enciclopedia/jzumaraga.html"
+  },
+  {
+    "year": 1527,
+    "title": "Julián Garcés begins his episcopal ministry at Tlaxcala",
+    "tradition": "Catholicism",
+    "summary": "The Dominican bishop arrived in October and used the local church of the Assumption as his cathedral.",
+    "sourceLabel": "Diocese of Tlaxcala, History of the Diocese",
+    "sourceUrl": "https://diocesisdetlaxcala.mx/historia-de-la-diocesis/"
+  },
+  {
+    "year": 1527,
+    "title": "Anabaptists adopt the Schleitheim Articles",
+    "tradition": "Protestant Christianity",
+    "summary": "Delegates agreed on teaching about baptism, Communion, discipline, and oaths. The confession became an important document of the Swiss Brethren tradition.",
+    "sourceLabel": "German History in Documents and Images, Schleitheim Articles",
+    "sourceUrl": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Adocument-4315"
+  },
+  {
+    "year": 1527,
+    "title": "Balthasar Hubmaier disputes Anabaptist positions on civil authority",
+    "tradition": "Protestant Christianity",
+    "summary": "Writing from a German-speaking congregation in Moravia, Hubmaier defended the use of civil authority in a treatise that challenged other Anabaptists’ teaching.",
+    "sourceLabel": "Global Anabaptist Mennonite Encyclopedia, Schleitheim Confession",
+    "sourceUrl": "https://gameo.org/index.php?title=Schleitheim_Confession"
+  },
+  {
+    "year": 1527,
+    "title": "Michael Sattler is executed after the Schleitheim gathering",
+    "tradition": "Religious freedom",
+    "summary": "The death of a leading Swiss Brethren organizer became part of the Anabaptist remembrance of early persecution.",
+    "sourceLabel": "Global Anabaptist Mennonite Encyclopedia, Michael Sattler",
+    "sourceUrl": "https://gameo.org/index.php?title=Sattler%2C_Michael_%28d._1527%29"
+  },
+  {
+    "year": 1527,
+    "title": "The University of Marburg opens as a Protestant university",
+    "tradition": "Protestant Christianity",
+    "summary": "The Hessian institution trained students in a setting shaped by religious reform, an early example of territorial support for Protestant scholarship.",
+    "sourceLabel": "Christian History Institute, Martin Luther’s Later Years",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/martin-luther-later-years-timeline"
   },
   {
     "year": 1528,
@@ -528,6 +856,38 @@
     "sourceUrl": "https://www.newadvent.org/cathen/15767a.htm"
   },
   {
+    "year": 1528,
+    "title": "Charles V directs governors to provide for colonial churches",
+    "tradition": "Catholicism",
+    "summary": "The Toledo order is preserved among laws directing officials to provide suitable places for worship and support religious instruction in Spanish settlements.",
+    "sourceLabel": "Spain’s Boletín Oficial del Estado, Recopilación de leyes de los reinos de las Indias, vol. I, PDF p. 27",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-1998-62_1.pdf#page=27"
+  },
+  {
+    "year": 1528,
+    "title": "Authorities close Mexico City’s first San Lázaro hospital",
+    "tradition": "Catholicism",
+    "summary": "A colonial judge dismantled the early charitable institution for people with leprosy at Tlaxpana. Another hospital under the same dedication later opened elsewhere in the city.",
+    "sourceLabel": "National Autonomous University of Mexico, Las epidemias en la Ciudad de México durante el siglo XVI",
+    "sourceUrl": "https://www.revistaimagenes.esteticas.unam.mx/las-epidemias-en-la-ciudad-de-mexico"
+  },
+  {
+    "year": 1528,
+    "title": "Julián Garcés is received in Mexico City",
+    "tradition": "Catholicism",
+    "summary": "The bishop of Tlaxcala visited the capital, bringing a resident bishop’s authority to a city whose own bishop-elect would arrive later in 1528.",
+    "sourceLabel": "Archdiocese of Puebla, Fray Julián Garcés",
+    "sourceUrl": "https://www.arquidiocesispuebla.org/obispos/ilmo.-sr.-don-fray-juli%C3%A1n-garc%C3%A9s-o.p.-%281419-1542%29"
+  },
+  {
+    "year": 1528,
+    "title": "Tlaxcala dates an early royal chapel to 1528",
+    "tradition": "Catholicism",
+    "summary": "The Capilla Real belonged to the Catholic institutions that took shape in the territory of the Tlaxcalteca alliance after the conquest of Tenochtitlan.",
+    "sourceLabel": "Diccionario de Historia Cultural de la Iglesia en América Latina, Tlaxcaltecas",
+    "sourceUrl": "https://dhial.org/diccionario/index.php?title=TLAXCALTECAS"
+  },
+  {
     "year": 1529,
     "title": "Puerto Rico’s officials report the imprisonment of Blas de Villasante",
     "tradition": "Religion and public records",
@@ -582,6 +942,38 @@
     "summary": "Writing on June 27, the lay brother recalls his years in Texcoco and describes friars working out of nine houses. His letter gives the Flemish Franciscan province an early account of how the friars organize their work across widely separated communities.",
     "sourceLabel": "Estudios de Historia Novohispana, the letters of Pedro de Gante",
     "sourceUrl": "https://novohispana.historicas.unam.mx/index.php/ehn/article/download/3252/2807#page=40"
+  },
+  {
+    "year": 1529,
+    "title": "Mexico City assigns places to trades in the Corpus Christi procession",
+    "tradition": "Catholicism",
+    "summary": "Council minutes place artisan groups in the order of procession around the Eucharist, recording their role in the city’s public observance.",
+    "sourceLabel": "Actas de Cabildo, First Book of Mexico City Council Proceedings",
+    "sourceUrl": "https://archive.org/details/actasdecabildod02bejagoog"
+  },
+  {
+    "year": 1529,
+    "title": "A protest at the Second Diet of Speyer gives Protestants their name",
+    "tradition": "Protestant Christianity",
+    "summary": "A group of imperial estates resisted the reversal of earlier tolerance for reform, giving rise to a name later applied across Protestant traditions.",
+    "sourceLabel": "University of Oregon, The High Politics of Reformation in the Empire",
+    "sourceUrl": "https://pages.uoregon.edu/dluebke/Reformations441/441ImperialChronology.html"
+  },
+  {
+    "year": 1529,
+    "title": "Luther and Zwingli debate the Lord’s Supper at Marburg",
+    "tradition": "Protestant Christianity",
+    "summary": "The meeting exposed disagreement over Christ’s presence in Communion, a difference that continued to distinguish Lutheran and Reformed churches in America.",
+    "sourceLabel": "German Federal Agency for Civic Education, Reformation Chronology",
+    "sourceUrl": "https://www.bpb.de/shop/zeitschriften/izpb/info-aktuell/253824/zeittafel/"
+  },
+  {
+    "year": 1529,
+    "title": "Luther publishes his Small Catechism",
+    "tradition": "Protestant Christianity",
+    "summary": "The short handbook taught the Ten Commandments, Creed, Lord’s Prayer, and sacraments. It became a standard text for family and parish instruction in Lutheran communities.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, Reformation Timeline",
+    "sourceUrl": "https://www.lcms.org/resources/post/a-reformation-timeline"
   },
   {
     "year": 1530,
@@ -640,6 +1032,70 @@
     "sourceUrl": "https://portal.uned.es/Publicaciones/htdocs/pdf.jsp?articulo=0101069CT01A01#page=10"
   },
   {
+    "year": 1530,
+    "title": "The Crown limits when ecclesiastical judges can arrest laypeople",
+    "tradition": "Religion and public records",
+    "summary": "The September provision told church judges to seek help from secular authorities when pursuing lay defendants.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 107",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=107"
+  },
+  {
+    "year": 1530,
+    "title": "Mexico City is ordered to carry its banner on Saint Hippolytus's feast",
+    "tradition": "Catholicism",
+    "summary": "The Crown instructed the city to bring out its banner annually on the saint's day, combining civic remembrance of the conquest with the Catholic calendar.",
+    "sourceLabel": "Memoria Política de México, Colonial Documents Chronology",
+    "sourceUrl": "https://memoriapoliticademexico.org/cronologia/1gestacionind.html#:~:text=pend%C3%B3n%20de%20la%20ciudad"
+  },
+  {
+    "year": 1530,
+    "title": "The Crown prohibits Indigenous enslavement in New Spain",
+    "tradition": "Religious freedom",
+    "summary": "The August ban addressed a question at the center of disputes among Spanish officials, Indigenous communities, and missionaries. The Crown subsequently qualified the prohibition.",
+    "sourceLabel": "Memoria Política de México, Colonial Documents Chronology",
+    "sourceUrl": "https://memoriapoliticademexico.org/cronologia/1gestacionind.html#:~:text=proh%C3%ADbe%20la%20esclavitud"
+  },
+  {
+    "year": 1530,
+    "title": "Franciscans begin mission work at Axixic",
+    "tradition": "Catholicism",
+    "summary": "Martín de Jesús began Franciscan work at the community now called Ajijic, creating a point of departure for missions around Lake Chapala.",
+    "sourceLabel": "Revista Mexicana de Historia de la Educación, Franciscan foundations table",
+    "sourceUrl": "https://somehide.org/wp-content/uploads/2023/04/RMHE-1-1-03-11.pdf#page=4"
+  },
+  {
+    "year": 1530,
+    "title": "Vasco de Quiroga sets out views on Indigenous community life",
+    "tradition": "Catholicism",
+    "summary": "An opinion attributed to Quiroga preserves early thinking about organizing Indigenous communities, a project he later pursued through his hospital towns.",
+    "sourceLabel": "Memoria Política de México, Colonial Documents Chronology",
+    "sourceUrl": "https://memoriapoliticademexico.org/cronologia/1gestacionind.html#:~:text=Parecer%20de%20Vasco"
+  },
+  {
+    "year": 1530,
+    "title": "Lutheran representatives present the Augsburg Confession",
+    "tradition": "Protestant Christianity",
+    "summary": "Presented to Charles V, the statement became a defining confession for Lutheran churches, including congregations later established in North America.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
+    "sourceUrl": "https://lutheranreformation.org/history/reformation-timeline/"
+  },
+  {
+    "year": 1530,
+    "title": "Tyndale's English Pentateuch appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "William Tyndale's translation of the first five biblical books established English wording later carried into Protestant Bibles used in the colonies.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
+    "year": 1530,
+    "title": "The Tetrapolitan Confession sets out a distinct Reformed position",
+    "tradition": "Protestant Christianity",
+    "summary": "Four imperial cities presented a separate confession at Augsburg. Its treatment of the Lord's Supper reflected a division relevant to later Lutheran and Reformed traditions.",
+    "sourceLabel": "Philip Schaff, Creeds of Christendom, PDF p. 543",
+    "sourceUrl": "https://ccel.org/ccel/s/schaff/creeds1/cache/creeds1.pdf#page=543"
+  },
+  {
     "year": 1531,
     "title": "Witnesses testify about the status of Indigenous people brought to Puerto Rico",
     "tradition": "Indigenous traditions",
@@ -694,6 +1150,78 @@
     "summary": "A Franciscan Mass marks the establishment of Puebla de los Ángeles in April. The service connects the new settlement to nearby Franciscan communities, including the convent at Huejotzingo from which Motolinía comes.",
     "sourceLabel": "Municipio de Puebla, Boletín del Servidor Público",
     "sourceUrl": "https://memorias.pueblacapital.gob.mx/dmdocuments/boletin_abril13.pdf#page=23"
+  },
+  {
+    "year": 1531,
+    "title": "The Crown directs superiors to restrain scandalous preaching",
+    "tradition": "Catholicism",
+    "summary": "A January order instructed the superiors of New Spain's monasteries to prevent friars under their authority from using the pulpit for scandalous speech.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 108",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=108"
+  },
+  {
+    "year": 1531,
+    "title": "A Franciscan house is founded at Axixic",
+    "tradition": "Catholicism",
+    "summary": "The convent gave the Franciscans a permanent station at Axixic after Martín de Jesús began work in the locality.",
+    "sourceLabel": "Revista Mexicana de Historia de la Educación, Franciscan foundations table",
+    "sourceUrl": "https://somehide.org/wp-content/uploads/2023/04/RMHE-1-1-03-11.pdf#page=4"
+  },
+  {
+    "year": 1531,
+    "title": "Franciscans establish a convent at Jilotepec",
+    "tradition": "Catholicism",
+    "summary": "The convent served a region with extensive Otomí settlement and became a base for friars moving farther into central New Spain.",
+    "sourceLabel": "ADABI, Inventory of the Parish Archive of Jilotepec",
+    "sourceUrl": "https://file.adabi.org.mx/recursos/publicaciones/inventarios/eclesiasticos/353.pdf#page=10"
+  },
+  {
+    "year": 1531,
+    "title": "Querétaro takes the dedication of Santiago the Apostle",
+    "tradition": "Interfaith",
+    "summary": "The colonial foundation incorporated Santiago into its name. A later local founding tradition associates the saint and a cross with the encounter between Spaniards and Chichimecas.",
+    "sourceLabel": "INAH, Santiago de Querétaro",
+    "sourceUrl": "https://lugares.inah.gob.mx/es/node/4811?page=1"
+  },
+  {
+    "year": 1531,
+    "title": "The Zürich Bible is published",
+    "tradition": "Protestant Christianity",
+    "summary": "The complete German Bible produced by Zürich's reformers became a landmark of the Reformed tradition that later reached colonial North America.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
+    "year": 1531,
+    "title": "Melanchthon publishes the Apology of the Augsburg Confession",
+    "tradition": "Protestant Christianity",
+    "summary": "The Apology defended the Lutheran confession against its Catholic critics and became a confessional text of Lutheran churches in America.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
+    "sourceUrl": "https://lutheranreformation.org/history/reformation-timeline/"
+  },
+  {
+    "year": 1531,
+    "title": "English clergy acknowledge the king's supremacy with a qualification",
+    "tradition": "Protestant Christianity",
+    "summary": "The clergy recognized Henry VIII as supreme head only insofar as Christ's law permitted. The wording preceded the later statutory break with Rome.",
+    "sourceLabel": "Center for Thomas More Studies, Chronology",
+    "sourceUrl": "https://thomasmorestudies.org/wp-content/uploads/2020/08/Chronology-TM-1478-to-1535.pdf#page=3"
+  },
+  {
+    "year": 1531,
+    "title": "Zwingli dies and Heinrich Bullinger succeeds him in Zürich",
+    "tradition": "Protestant Christianity",
+    "summary": "After Zwingli's death at Kappel, Bullinger took charge of the Zürich church and helped develop the Swiss Reformed tradition later carried across the Atlantic.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
+    "sourceUrl": "https://lutheranreformation.org/history/reformation-timeline/"
+  },
+  {
+    "year": 1531,
+    "title": "Tyndale answers Thomas More on English religious reform",
+    "tradition": "Protestant Christianity",
+    "summary": "Tyndale's Answer engaged More's case against vernacular biblical translation and Protestant doctrine.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
   },
   {
     "year": 1532,
@@ -758,6 +1286,62 @@
     "summary": "The cathedral chapter’s treasurer funds a chair of theology at the Dominican convent. Friar Tomás de San Martín becomes its first professor, adding to the order’s program for preparing men for religious work.",
     "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=89"
+  },
+  {
+    "year": 1532,
+    "title": "The Crown restricts Dominican sanctuary in New Spain",
+    "tradition": "Catholicism",
+    "summary": "The order asked Dominican superiors to admit only people entitled to church immunity and to allow secular magistrates to act against others.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 110",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=110"
+  },
+  {
+    "year": 1532,
+    "title": "Zumárraga takes up the work of the religious ordinary in Mexico",
+    "tradition": "Catholicism",
+    "summary": "The bishop took over inquisitorial jurisdiction previously exercised by Dominicans. This preceded his commission as apostolic inquisitor.",
+    "sourceLabel": "Spain's Archives Portal, Mexico Inquisition Collection",
+    "sourceUrl": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=559966"
+  },
+  {
+    "year": 1532,
+    "title": "A Franciscan church opens at Tlalmanalco",
+    "tradition": "Catholicism",
+    "summary": "The municipal history dates the inauguration of the early church built by the Franciscan Juan de Rivas to 1532.",
+    "sourceLabel": "Municipality of Tlalmanalco, Llegada de los doce franciscanos",
+    "sourceUrl": "https://tlalmanalco.gob.mx/cronista/documentos/llegada%20de%20los%20doce.pdf#page=1"
+  },
+  {
+    "year": 1532,
+    "title": "Franciscans begin work at Etzatlán",
+    "tradition": "Catholicism",
+    "summary": "Juan de Padilla, Antonio de Segovia, and lay brother Andrés de Córdoba began work in the region where their order soon established a convent.",
+    "sourceLabel": "Revista Mexicana de Historia de la Educación, Franciscan foundations table",
+    "sourceUrl": "https://somehide.org/wp-content/uploads/2023/04/RMHE-1-1-03-11.pdf#page=4"
+  },
+  {
+    "year": 1532,
+    "title": "The Nuremberg Religious Peace grants Lutherans a respite",
+    "tradition": "Protestant Christianity",
+    "summary": "The agreement gave adherents of the Augsburg Confession a temporary measure of protection, allowing Lutheran territorial churches to continue to organize.",
+    "sourceLabel": "Wittenberg Center, Reformation in Germany 1517–55",
+    "sourceUrl": "https://wittenbergcenter.de/wp-content/uploads/2025/10/Reformation-in-Germany-1517-55.pdf#page=1"
+  },
+  {
+    "year": 1532,
+    "title": "Thomas More publishes the first books of his Confutation",
+    "tradition": "Catholicism",
+    "summary": "More answered Tyndale's defense of Reformation teachings in a controversy that shaped English-language religious polemic.",
+    "sourceLabel": "Center for Thomas More Studies, Chronology",
+    "sourceUrl": "https://thomasmorestudies.org/wp-content/uploads/2020/08/Chronology-TM-1478-to-1535.pdf#page=3"
+  },
+  {
+    "year": 1532,
+    "title": "The English clergy agree to submit new canons to the Crown",
+    "tradition": "Protestant Christianity",
+    "summary": "The Submission of the Clergy limited the clergy's independent lawmaking, a step toward the system of English ecclesiastical government inherited by the colonies.",
+    "sourceLabel": "Gerald Bray, Documents of the English Reformation, The Submission of the Clergy",
+    "sourceUrl": "https://biblia.com/api/plugins/embeddedpreview?historybuttons=false&layout=minimal&navigationbox=false&resourceName=LLS%3A9780227906897&sharebutton=false"
   },
   {
     "year": 1533,
@@ -840,6 +1424,70 @@
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=69"
   },
   {
+    "year": 1533,
+    "title": "The Crown orders churches, monasteries, and clergy for New Spain",
+    "tradition": "Catholicism",
+    "summary": "In August the Crown instructed the Mexican Audiencia to provide places of worship and enough clergy to serve them.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 111",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=111"
+  },
+  {
+    "year": 1533,
+    "title": "The Crown addresses the collection of Cuban tithes",
+    "tradition": "Catholicism",
+    "summary": "A September communication with Cuba's council ordered the payment of tithes on produce harvested on the island.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 111",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=111"
+  },
+  {
+    "year": 1533,
+    "title": "Augustinian friars establish their first base at Ocuituco",
+    "tradition": "Catholicism",
+    "summary": "The Augustinians developed Ocuituco as a base from which to plan missions in present-day Morelos and farther south.",
+    "sourceLabel": "UNAM, Study of the Augustinian Foundation at Ocuituco",
+    "sourceUrl": "https://tesiunamdocumentos.dgb.unam.mx/ptd2018/noviembre/0783172/0783172.pdf#page=9"
+  },
+  {
+    "year": 1533,
+    "title": "Franciscans begin work among communities at Zapotlán",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan expansion in western New Spain included a mission at Zapotlán, followed by a convent two years later.",
+    "sourceLabel": "Revista Mexicana de Historia de la Educación, Franciscan foundations table",
+    "sourceUrl": "https://somehide.org/wp-content/uploads/2023/04/RMHE-1-1-03-11.pdf#page=4"
+  },
+  {
+    "year": 1533,
+    "title": "Franciscans begin work at Tuxpan",
+    "tradition": "Catholicism",
+    "summary": "The mission added Tuxpan to the western New Spain circuit served by Juan de Padilla and his fellow Franciscans.",
+    "sourceLabel": "Revista Mexicana de Historia de la Educación, Franciscan foundations table",
+    "sourceUrl": "https://somehide.org/wp-content/uploads/2023/04/RMHE-1-1-03-11.pdf#page=4"
+  },
+  {
+    "year": 1533,
+    "title": "The Crown directs that colonists' children be raised in Christian towns",
+    "tradition": "Religion and public records",
+    "summary": "A royal ordinance addressed the upbringing of children of Spaniards born in the Indies, placing their residence in Christian communities under official direction.",
+    "sourceLabel": "Memoria Política de México, Colonial Documents Chronology",
+    "sourceUrl": "https://memoriapoliticademexico.org/cronologia/1gestacionind.html#:~:text=recojan%20los%20hijos%20de%20espa%C3%B1oles"
+  },
+  {
+    "year": 1533,
+    "title": "Thomas Cranmer is consecrated archbishop of Canterbury",
+    "tradition": "Protestant Christianity",
+    "summary": "After his consecration in March, Cranmer became central to reform of English worship. His later prayer books shaped Anglican services in North America.",
+    "sourceLabel": "Christian History Institute, Thomas Cranmer and the English Reformation",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/thomas-cranmer-timeline"
+  },
+  {
+    "year": 1533,
+    "title": "John Frith is executed for heresy in England",
+    "tradition": "Religious freedom",
+    "summary": "Frith had argued against prevailing teachings about the Eucharist. His trial and death later entered the English Protestant martyrology read in the colonies.",
+    "sourceLabel": "Center for Thomas More Studies, Chronology",
+    "sourceUrl": "https://thomasmorestudies.org/wp-content/uploads/2020/08/Chronology-TM-1478-to-1535.pdf#page=3"
+  },
+  {
     "year": 1534,
     "title": "Jacques Cartier raises a cross on the Gulf of St. Lawrence",
     "tradition": "Catholicism",
@@ -894,6 +1542,86 @@
     "summary": "A papal bull of December 18 creates the diocese. The new see puts the churches of the region under a local bishop, Francisco Marroquín, who is later consecrated in Mexico City.",
     "sourceLabel": "Arzobispado de Santiago de Guatemala, Historia",
     "sourceUrl": "https://arzobispadodeguatemala.com/historia/"
+  },
+  {
+    "year": 1534,
+    "title": "The Crown asks Mexico's Audiencia to advise on tithes",
+    "tradition": "Catholicism",
+    "summary": "The February order requested an account of how to charge tithes on land produce and personal earnings in New Spain.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 112",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=112"
+  },
+  {
+    "year": 1534,
+    "title": "Clergy housing is tied to parish churches in New Spain",
+    "tradition": "Catholicism",
+    "summary": "The Crown directed that houses built for clergy in Indigenous communities remain attached to the parish churches they served.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 112",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=112"
+  },
+  {
+    "year": 1534,
+    "title": "Augustinians hold their first New Spain chapter at Ocuituco",
+    "tradition": "Catholicism",
+    "summary": "The friars considered the problems facing their new houses and arranged assignments intended to broaden their experience with local languages and missions.",
+    "sourceLabel": "UNAM, El convento agustino y la sociedad novohispana, chronology of chapters, PDF p. 17",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/252/252_06b_apendices.pdf#page=17"
+  },
+  {
+    "year": 1534,
+    "title": "The Augustinian convent in Mexico City takes shape",
+    "tradition": "Catholicism",
+    "summary": "The convent of Santa María de Gracia provided a base for preaching and for the formation of novices.",
+    "sourceLabel": "UNAM, El convento agustino y la sociedad novohispana, chronology of chapters, PDF p. 52",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/252/252_06b_apendices.pdf#page=52"
+  },
+  {
+    "year": 1534,
+    "title": "Etzatlán gains the convent of the Immaculate Conception",
+    "tradition": "Catholicism",
+    "summary": "The Franciscans created a convent to support their work around Etzatlán and nearby communities of western New Spain.",
+    "sourceLabel": "Revista Mexicana de Historia de la Educación, Franciscan foundations table",
+    "sourceUrl": "https://somehide.org/wp-content/uploads/2023/04/RMHE-1-1-03-11.pdf#page=4"
+  },
+  {
+    "year": 1534,
+    "title": "Martín de Valencia dies after leading the early Franciscan mission",
+    "tradition": "Catholicism",
+    "summary": "The organizer of the twelve Franciscan friars was buried at Tlalmanalco, where the order had opened a church.",
+    "sourceLabel": "Municipality of Tlalmanalco, Llegada de los doce franciscanos",
+    "sourceUrl": "https://tlalmanalco.gob.mx/cronista/documentos/llegada%20de%20los%20doce.pdf#page=1"
+  },
+  {
+    "year": 1534,
+    "title": "Ignatius and his companions take vows at Montmartre",
+    "tradition": "Catholicism",
+    "summary": "Their vows formed the nucleus of the Society of Jesus. Members of the future order eventually established missions in New France, Maryland, and New Spain.",
+    "sourceLabel": "John Paul II Vatican Foundation, St. Ignatius of Loyola",
+    "sourceUrl": "https://vaticanjp2.va/news/st-ignatius-of-loyola"
+  },
+  {
+    "year": 1534,
+    "title": "England's Act of Supremacy recognizes Henry VIII as head of the church",
+    "tradition": "Protestant Christianity",
+    "summary": "The act put the English church under the monarch, laying an institutional foundation for the Anglican establishment brought to several colonies.",
+    "sourceLabel": "Christian History Institute, Thomas Cranmer and the English Reformation",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/thomas-cranmer-timeline"
+  },
+  {
+    "year": 1534,
+    "title": "Luther's complete German Bible is published",
+    "tradition": "Protestant Christianity",
+    "summary": "The Wittenberg edition joined the Old and New Testaments. Later German-speaking colonists carried the Lutheran Bible tradition to North America.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
+    "sourceUrl": "https://lutheranreformation.org/history/reformation-timeline/"
+  },
+  {
+    "year": 1534,
+    "title": "The Affair of the Placards intensifies pressure on French Protestants",
+    "tradition": "Religious freedom",
+    "summary": "Posters attacking the Catholic Mass appeared in France, setting off a crackdown on religious dissent among the communities from which the Huguenots emerged.",
+    "sourceLabel": "Musée protestant, Rise of French Protestantism",
+    "sourceUrl": "https://museeprotestant.org/notice/essor-du-protestantisme-1520-1562/"
   },
   {
     "year": 1535,
@@ -958,6 +1686,86 @@
     "summary": "On his second voyage, Cartier names a bay on the north shore of the Gulf of St. Lawrence for a Christian saint. European mapmakers later apply the name to the gulf and river.",
     "sourceLabel": "Dictionary of Canadian Biography, Jacques Cartier",
     "sourceUrl": "https://www.biographi.ca/en/bio/cartier_jacques_1491_1557_1F.html"
+  },
+  {
+    "year": 1535,
+    "title": "Oaxaca's bishop is allowed to use benefice income for instruction",
+    "tradition": "Catholicism",
+    "summary": "A royal order permitted the bishop to assign the income of certain cathedral posts to people engaged in religious teaching among Indigenous communities.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 114",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=114"
+  },
+  {
+    "year": 1535,
+    "title": "The Crown limits passage to the Indies to friars under discipline",
+    "tradition": "Catholicism",
+    "summary": "The October order told officials in Seville to allow friars to sail only if they lived under observant rule and obedience to superiors.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 115",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=115"
+  },
+  {
+    "year": 1535,
+    "title": "The viceroy gains control over new monastery sites",
+    "tradition": "Catholicism",
+    "summary": "Friars in New Spain were required to obtain authorization from the monarch or viceroy before taking a site for a monastery.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 115",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=115"
+  },
+  {
+    "year": 1535,
+    "title": "Paul III establishes the diocese of Antequera",
+    "tradition": "Catholicism",
+    "summary": "The new see at Oaxaca separated part of the territory of Tlaxcala and placed it under its own bishop.",
+    "sourceLabel": "Catholic-Hierarchy, Archdiocese of Antequera",
+    "sourceUrl": "https://www.catholic-hierarchy.org/diocese/dante.html"
+  },
+  {
+    "year": 1535,
+    "title": "Francisco de la Cruz seeks more Augustinian missionaries",
+    "tradition": "Catholicism",
+    "summary": "The Augustinian organizer returned to Spain to seek personnel for expanding the order's work. Juan de San Román directed the mission in his absence.",
+    "sourceLabel": "UNAM, El convento agustino y la sociedad novohispana, chronology of chapters, PDF p. 17",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/252/252_06b_apendices.pdf#page=17"
+  },
+  {
+    "year": 1535,
+    "title": "Franciscans establish a convent in Uruapan",
+    "tradition": "Catholicism",
+    "summary": "The house under the title of the Conception supported Juan de San Miguel's work around the Purépecha plateau.",
+    "sourceLabel": "Revista Mexicana de Historia de la Educación, Franciscan foundations table",
+    "sourceUrl": "https://somehide.org/wp-content/uploads/2023/04/RMHE-1-1-03-11.pdf#page=4"
+  },
+  {
+    "year": 1535,
+    "title": "Augustinians extend their network to Yecapixtla",
+    "tradition": "Catholicism",
+    "summary": "The friars' early foundations moved beyond Ocuituco to Yecapixtla, one of the communities in their southern mission region.",
+    "sourceLabel": "UNAM, El convento agustino y la sociedad novohispana, chronology of chapters, PDF p. 52",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/252/252_06b_apendices.pdf#page=52"
+  },
+  {
+    "year": 1535,
+    "title": "Miles Coverdale's complete English Bible is printed",
+    "tradition": "Protestant Christianity",
+    "summary": "The edition opened a new stage in English vernacular printing and helped establish biblical wording used in later English Protestant worship.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
+    "year": 1535,
+    "title": "Olivétan's French Bible appears at Neuchâtel",
+    "tradition": "Protestant Christianity",
+    "summary": "Pierre Robert Olivétan's translation became a landmark for the French Reformed communities from which Huguenot settlers later came.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
+    "year": 1535,
+    "title": "England executes John Fisher and Thomas More",
+    "tradition": "Catholicism",
+    "summary": "Both men opposed the royal claim to ecclesiastical supremacy. Their deaths became part of Catholic memory in the English-speaking Atlantic.",
+    "sourceLabel": "Christian History Institute, Thomas Cranmer and the English Reformation",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/thomas-cranmer-timeline"
   },
   {
     "year": 1536,
@@ -1040,6 +1848,78 @@
     "sourceUrl": "https://tesiunamdocumentos.dgb.unam.mx/ppt2004/0334724/0334724.pdf#page=164"
   },
   {
+    "year": 1536,
+    "title": "Santo Domingo receives limits on the authority of Crusade officials",
+    "tradition": "Catholicism",
+    "summary": "The Crown instructed the Audiencia to stop officers of the Crusade from taking property of people who died without wills.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 116",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=116"
+  },
+  {
+    "year": 1536,
+    "title": "Mexico's bishop is told to distinguish Indigenous cases in a marriage penalty",
+    "tradition": "Catholicism",
+    "summary": "The Crown directed that the monetary penalty applied to Spaniards for living outside marriage should not be imposed on Indigenous people.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 117",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=117"
+  },
+  {
+    "year": 1536,
+    "title": "New Spain is told to follow Seville's rules for tithing Indigenous payments",
+    "tradition": "Catholicism",
+    "summary": "While rules remained unsettled, the Crown required Spaniards to tithe categories of goods received from Indigenous people that were tithed in the archdiocese of Seville.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 117",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=117"
+  },
+  {
+    "year": 1536,
+    "title": "Encomenderos are ordered to provide clergy in their towns",
+    "tradition": "Catholicism",
+    "summary": "The instruction to Antonio de Mendoza called for parish clergy at encomenderos' expense to teach and administer the sacraments in Indigenous towns.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 118",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=118"
+  },
+  {
+    "year": 1536,
+    "title": "Augustinians establish a station at Mixquic",
+    "tradition": "Catholicism",
+    "summary": "The Augustinians added Mixquic to the series of houses through which they carried on religious instruction south of Mexico City.",
+    "sourceLabel": "Antonio Rubial García, El convento agustino y la sociedad novohispana",
+    "sourceUrl": "https://www.academia.edu/6375487/El_convento_agustino_y_la_sociedad_colonial_l533_l630_M%C3%A9xico_Instituto_de_Investigaciones_Hist%C3%B3ricas_UNAM_1989"
+  },
+  {
+    "year": 1536,
+    "title": "Calvin publishes the first Institutes of the Christian Religion",
+    "tradition": "Protestant Christianity",
+    "summary": "The Basel edition set out the reformer's theology. Later editions became foundational to Reformed traditions represented in colonial worship.",
+    "sourceLabel": "Christian Classics Ethereal Library, Calvin's Institutes",
+    "sourceUrl": "https://ccel.org/ccel/schaff/history/8_ch09.htm#:~:text=Calvin%E2%80%99s%20Institutes%20of%20the%20Christian%20Religion"
+  },
+  {
+    "year": 1536,
+    "title": "William Tyndale is executed for heresy",
+    "tradition": "Protestant Christianity",
+    "summary": "Tyndale was executed near Brussels. His English translation work lived on in the Bibles eventually brought to the colonies.",
+    "sourceLabel": "Society of Archbishop Justus, The Reformation",
+    "sourceUrl": "https://justus.anglican.org/resources/timeline/06reformation.html"
+  },
+  {
+    "year": 1536,
+    "title": "The Ten Articles set out an early doctrine for the English church",
+    "tradition": "Protestant Christianity",
+    "summary": "The doctrinal statement addressed Scripture, sacraments, and religious observance after the break with Rome, ahead of the later Anglican Articles.",
+    "sourceLabel": "Christian History Institute, Thomas Cranmer and the English Reformation",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/thomas-cranmer-timeline"
+  },
+  {
+    "year": 1536,
+    "title": "Menno Simons leaves the Catholic priesthood",
+    "tradition": "Protestant Christianity",
+    "summary": "Simons joined the Anabaptist movement and became a leader among communities that later sent Mennonite immigrants to North America.",
+    "sourceLabel": "Lutheran Church–Missouri Synod, A Reformation Timeline",
+    "sourceUrl": "https://www.lcms.org/resources/post/a-reformation-timeline"
+  },
+  {
     "year": 1537,
     "title": "Sublimis Deus recognizes Indigenous peoples’ liberty and property",
     "tradition": "Indigenous traditions",
@@ -1104,6 +1984,78 @@
     "sourceUrl": "https://la.wikisource.org/wiki/Altitudo_divini_consilii"
   },
   {
+    "year": 1537,
+    "title": "The Crown protects Dominican burial bequest privileges in Mexico",
+    "tradition": "Catholicism",
+    "summary": "A royal order upheld the Dominicans' exemption from a quarter share otherwise payable on bequests by people buried in their monasteries.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 119",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=119"
+  },
+  {
+    "year": 1537,
+    "title": "The Crown limits clergy in Tlaxcala to one benefice",
+    "tradition": "Catholicism",
+    "summary": "The order instructed the bishop to prevent a single cleric from holding two benefices, addressing the distribution of church posts.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 120",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=120"
+  },
+  {
+    "year": 1537,
+    "title": "The Crown addresses catechesis in Castilla del Oro",
+    "tradition": "Catholicism",
+    "summary": "The governor and bishop were told to arrange how Christian doctrine would be taught to Indigenous people in the Central American province.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 120",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=120"
+  },
+  {
+    "year": 1537,
+    "title": "Bishop Julián Garcés writes to Paul III about Indigenous converts",
+    "tradition": "Catholicism",
+    "summary": "Garcés defended the ability of Indigenous people to receive and practice Christianity, arguing against claims that they were incapable of conversion.",
+    "sourceLabel": "Memoria Política de México, Colonial Documents Chronology",
+    "sourceUrl": "https://memoriapoliticademexico.org/cronologia/1gestacionind.html#:~:text=Garc%C3%A9s%20OP%20al%20papa"
+  },
+  {
+    "year": 1537,
+    "title": "Indigenous builders begin the Franciscan complex at Tlaxcala",
+    "tradition": "Catholicism",
+    "summary": "Work on the church and convent of the Assumption made use of Indigenous labor and continued into the early 1540s.",
+    "sourceLabel": "INAH, Regional Museum of Tlaxcala",
+    "sourceUrl": "https://www.youtube.com/watch?v=CmACv75n5Rk"
+  },
+  {
+    "year": 1537,
+    "title": "Augustinians build a convent at Metztitlán",
+    "tradition": "Catholicism",
+    "summary": "INAH dates the founding period of the Augustinian complex in the highlands of present-day Hidalgo to around 1537.",
+    "sourceLabel": "INAH, Claustro del convento de los Santos Reyes en Metztitlán",
+    "sourceUrl": "https://www.inah.gob.mx/index.php/foto-del-dia/claustro-del-convento-de-los-santos-reyes-en-metztitlan"
+  },
+  {
+    "year": 1537,
+    "title": "Ignatius and fellow founders of the Jesuits are ordained",
+    "tradition": "Catholicism",
+    "summary": "Their ordination in Venice enabled the group that would become the Jesuits to undertake priestly work together.",
+    "sourceLabel": "John Paul II Vatican Foundation, St. Ignatius of Loyola",
+    "sourceUrl": "https://vaticanjp2.va/news/st-ignatius-of-loyola"
+  },
+  {
+    "year": 1537,
+    "title": "Calvin publishes a French catechism at Geneva",
+    "tradition": "Protestant Christianity",
+    "summary": "The catechism condensed the Institutes and explained Reformed teaching to French-speaking readers, part of the religious tradition later carried by Huguenots.",
+    "sourceLabel": "State Archives of Geneva, From Alliance to Blockade",
+    "sourceUrl": "https://archives-etat-ge.ch/page_de_base/1-de-la-combourgeoisie-au-blocus-1526-1534/"
+  },
+  {
+    "year": 1537,
+    "title": "John Rogers publishes the Matthew Bible",
+    "tradition": "Protestant Christianity",
+    "summary": "Rogers combined Tyndale's translations with other English biblical material in an edition licensed by Henry VIII. It contributed to the English Bible tradition inherited by colonists.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
     "year": 1538,
     "title": "A raid destroys or plunders religious buildings at San Germán",
     "tradition": "Catholicism",
@@ -1166,6 +2118,78 @@
     "summary": "A February decision gives the owner patronage over the church at his mill on the Nigua River in Hispaniola. Such arrangements make landowners responsible for supporting worship on their plantations.",
     "sourceLabel": "Historia general de la Iglesia en América Latina, Caribe",
     "sourceUrl": "https://cdn.enriquedussel.com/txt/Textos_Libros_Editados_ED/L.Edi.4_Tomo4_Caribe.pdf#page=31"
+  },
+  {
+    "year": 1538,
+    "title": "The Crown limits offerings of first fruits in New Spain",
+    "tradition": "Catholicism",
+    "summary": "The order directed the viceroy to collect first fruits only from items subject to the practice in Seville.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 121",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=121"
+  },
+  {
+    "year": 1538,
+    "title": "The Crown asks for periodic lists of colonial candidates for church office",
+    "tradition": "Catholicism",
+    "summary": "The viceroy was told to send Madrid a list every two years of qualified sons of Spaniards living in New Spain.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 122",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=122"
+  },
+  {
+    "year": 1538,
+    "title": "New Spain is asked to report on the income and qualifications of clergy",
+    "tradition": "Catholicism",
+    "summary": "The May order required the viceroy and bishop to describe the clergy serving in the diocese, their benefices, and the income they received.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 122",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=122"
+  },
+  {
+    "year": 1538,
+    "title": "Tlaxcala is told to provide parish priests to administer sacraments",
+    "tradition": "Catholicism",
+    "summary": "The Crown directed that parish priests serve in place of archpriests so congregations would have clergy to administer the sacraments.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 123",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=123"
+  },
+  {
+    "year": 1538,
+    "title": "Santo Domingo officials are ordered to arrange doctrine lessons for enslaved people",
+    "tradition": "Catholicism",
+    "summary": "A royal decree called for slaveholders to send enslaved people to a church at a designated time for Christian instruction.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 123",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=123"
+  },
+  {
+    "year": 1538,
+    "title": "Spain calls for published fees for ecclesiastical services",
+    "tradition": "Catholicism",
+    "summary": "The law directed provincial councils to fix the charges that clergy could collect for services.",
+    "sourceLabel": "Spain’s Boletín Oficial del Estado, Recopilación de leyes de los reinos de las Indias, vol. I, PDF p. 91",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-1998-62_1.pdf#page=91"
+  },
+  {
+    "year": 1538,
+    "title": "Augustinians establish San Jerónimo at Tacámbaro",
+    "tradition": "Catholicism",
+    "summary": "The house joined the Augustinian mission network in Michoacán, which also included the convent at Tiripetío.",
+    "sourceLabel": "UNAM, El convento agustino y la sociedad novohispana, chronology of chapters, PDF p. 52",
+    "sourceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/252/252_06b_apendices.pdf#page=52"
+  },
+  {
+    "year": 1538,
+    "title": "Ignatius celebrates his first Mass in Rome",
+    "tradition": "Catholicism",
+    "summary": "Ignatius said his first Mass at Santa Maria Maggiore at Christmas, a step in the formation of the missionary leadership of the future Jesuit order.",
+    "sourceLabel": "John Paul II Vatican Foundation, St. Ignatius of Loyola",
+    "sourceUrl": "https://vaticanjp2.va/news/st-ignatius-of-loyola"
+  },
+  {
+    "year": 1538,
+    "title": "Geneva expels Calvin and Guillaume Farel",
+    "tradition": "Protestant Christianity",
+    "summary": "The ministers' dispute with the Geneva council forced Calvin into exile in Strasbourg, where he ministered to a French refugee church.",
+    "sourceLabel": "Christian Classics Ethereal Library, Calvin, John",
+    "sourceUrl": "https://ccel.org/ccel/schaff/encyc02.html?term=Calvin%2C+John"
   },
   {
     "year": 1539,
@@ -1238,6 +2262,86 @@
     "summary": "Performers in Tlaxcala stage an elaborate drama during Corpus Christi. The festival gives Indigenous actors and organizers an important role in carrying out a public celebration of a Catholic feast in New Spain.",
     "sourceLabel": "Medievalia, Histriones novohispanos del siglo XVI",
     "sourceUrl": "https://revistes.uab.cat/medievalia/article/download/v15-garcia/pdf_1#page=13"
+  },
+  {
+    "year": 1539,
+    "title": "New Spain adopts Hispaniola's rules for sugar tithes",
+    "tradition": "Catholicism",
+    "summary": "A February order applied the approach used by church authorities on Hispaniola to sugar raised in New Spain.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 123",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=123"
+  },
+  {
+    "year": 1539,
+    "title": "The Crown addresses choice of burial place in Tierra Firme",
+    "tradition": "Catholicism",
+    "summary": "The bishop was asked to make arrangements so residents could choose the church or monastery in which they wished to be buried.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 124",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=124"
+  },
+  {
+    "year": 1539,
+    "title": "Silk production becomes subject to tithes in New Spain",
+    "tradition": "Catholicism",
+    "summary": "The Audiencia was told to collect tithes on silk, applying church revenue rules to a growing colonial industry.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 124",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=124"
+  },
+  {
+    "year": 1539,
+    "title": "Royal officers are told to collect the Crown's shares of diocesan tithes",
+    "tradition": "Catholicism",
+    "summary": "The instruction required yearly collection of the two ninths reserved to the Crown out of New Spain's church tithes.",
+    "sourceLabel": "Alfonso García-Gallo, chronological index to the Cedulario de Encinas, PDF p. 124",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-2018-56_5.pdf#page=124"
+  },
+  {
+    "year": 1539,
+    "title": "The Crown regulates tithes on livestock",
+    "tradition": "Catholicism",
+    "summary": "A November order addressed the collection of tithes on herds according to existing Castilian law.",
+    "sourceLabel": "Spain’s Boletín Oficial del Estado, Recopilación de leyes de los reinos de las Indias, vol. I, PDF p. 162",
+    "sourceUrl": "https://www.boe.es/biblioteca_juridica/pdf/PUB-LH-1998-62_1.pdf#page=162"
+  },
+  {
+    "year": 1539,
+    "title": "Bishop Zumárraga writes to his nephew in Spain",
+    "tradition": "Catholicism",
+    "summary": "An August letter sent from Mexico to Sancho García de Larraval preserves part of the bishop's transatlantic correspondence.",
+    "sourceLabel": "James A. Robertson, List of Documents in Spanish Archives, scan 29",
+    "sourceUrl": "https://archive.org/details/listofdocumentsi00robe/page/n28/mode/1up"
+  },
+  {
+    "year": 1539,
+    "title": "Work begins on the surviving Franciscan complex at Huejotzingo",
+    "tradition": "Catholicism",
+    "summary": "The dating distinguishes the substantial monastery and church from an earlier Franciscan place of worship on the site.",
+    "sourceLabel": "Gestión del patrimonio religioso, Franciscan convents of Puebla",
+    "sourceUrl": "https://www.academia.edu/130036905/Management_of_religious_heritage_a_proposal_of_a_poblano_former_Franciscan_convents_of_New_Spain_era_tour_guide"
+  },
+  {
+    "year": 1539,
+    "title": "The Great Bible is published for English parishes",
+    "tradition": "Protestant Christianity",
+    "summary": "The Crown authorized the English Bible for use in parish churches, strengthening the English-language biblical tradition later brought to America.",
+    "sourceLabel": "Oxford Handbook of Tudor Literature, Chronology",
+    "sourceUrl": "https://academic.oup.com/edited-volume/35009/chapter/298753931"
+  },
+  {
+    "year": 1539,
+    "title": "England's Six Articles reaffirm traditional doctrines",
+    "tradition": "Religious freedom",
+    "summary": "Parliament's measure enforced positions on the Eucharist and priestly celibacy, recording the limits of reform under Henry VIII.",
+    "sourceLabel": "Christian History Institute, Thomas Cranmer and the English Reformation",
+    "sourceUrl": "https://christianhistoryinstitute.org/magazine/article/thomas-cranmer-timeline"
+  },
+  {
+    "year": 1539,
+    "title": "A French psalter for Reformed worship is printed at Strasbourg",
+    "tradition": "Protestant Christianity",
+    "summary": "The collection associated with Calvin helped put French metrical psalms and other liturgical texts into the hands of Reformed congregations.",
+    "sourceLabel": "State Archives of Geneva, From Alliance to Blockade",
+    "sourceUrl": "https://archives-etat-ge.ch/page_de_base/1-de-la-combourgeoisie-au-blocus-1526-1534/"
   },
   {
     "year": 1540,
@@ -10704,6 +11808,94 @@
     "sourceUrl": "https://quod.lib.umich.edu/e/evans/N00233.0001.001"
   },
   {
+    "year": 1680,
+    "title": "Kateri Tekakwitha dies at Sault Saint-Louis",
+    "tradition": "Catholicism",
+    "summary": "The young Mohawk Catholic's burial place drew pilgrims after her death. Claude Chauchetière preserved an early written account of her life.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 62",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_62.html"
+  },
+  {
+    "year": 1680,
+    "title": "The Jesuits receive the seigneury of Sault Saint-Louis",
+    "tradition": "Catholicism",
+    "summary": "The May grant added a tract beside La Prairie to the mission landscape along the St. Lawrence, where the Catholic Mohawk community later known as Kahnawà:ke took shape.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 59",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_59.html"
+  },
+  {
+    "year": 1680,
+    "title": "A Huron-Wendat congregation receives a gift from Chartres",
+    "tradition": "Catholicism",
+    "summary": "Joseph-Marie Chaumonot described the ceremonies marking the receipt of a gift from the chapter of Chartres to the Huron-Wendat church.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 61",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_61.html"
+  },
+  {
+    "year": 1680,
+    "title": "Refugees from New Mexico celebrate Mass near present-day Ysleta",
+    "tradition": "Catholicism",
+    "summary": "On October 12, Spanish and Tigua refugees at Santísimo Sacramento took part in a Mass on the route south from New Mexico after the Pueblo Revolt.",
+    "sourceLabel": "W. H. Timmons, El Paso County Historical Society, Password",
+    "sourceUrl": "https://www.elpasohistory.com/wp-content/uploads/2017/01/1992-37-2.pdf#page=30"
+  },
+  {
+    "year": 1680,
+    "title": "Boston's Third Church renews and prints its covenant",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation at the Old South meetinghouse issued the covenant it renewed on June 29.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00219.xml"
+  },
+  {
+    "year": 1680,
+    "title": "Leonard Hoar's sermons on death appear in print",
+    "tradition": "Protestant Christianity",
+    "summary": "The former Harvard president's two sermons contrasted death inside and outside the Christian faith and reached readers in a Boston edition.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00223.xml"
+  },
+  {
+    "year": 1680,
+    "title": "Increase Mather defends infant baptism in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Mather drew on biblical texts and the early church to argue for baptizing infants, a public defense of a practice disputed by Baptists.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200407/N00230.xml"
+  },
+  {
+    "year": 1680,
+    "title": "Mather preaches at the Second Church's covenant renewal",
+    "tradition": "Protestant Christianity",
+    "summary": "Increase Mather's published Boston sermon interpreted the renewal as a commitment by the covenanted congregation to return to God.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200501/N00231.xml"
+  },
+  {
+    "year": 1680,
+    "title": "Flatbush records arrangements for a minister's house",
+    "tradition": "Protestant Christianity",
+    "summary": "The records document housing for the Reformed ministry at Flatbush, a practical requirement for securing a resident minister on Long Island.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. I, p. 736",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre01newy/page/736/mode/1up"
+  },
+  {
+    "year": 1680,
+    "title": "Esopus seeks the governor's approval to call a minister",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation sought provincial approval for a pastoral call and also communicated with the Classis of Amsterdam.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 748",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/748/mode/1up"
+  },
+  {
+    "year": 1680,
+    "title": "Jamaica has an established Jewish community",
+    "tradition": "Judaism",
+    "summary": "Historical estimates place European-origin Jews at around five percent of Jamaica's white population by 1680, evidence of an established community in the English Caribbean.",
+    "sourceLabel": "Jews Across the Americas, colonial-era introduction",
+    "sourceUrl": "https://www.jstor.org/stable/jj.13944144.5"
+  },
+  {
     "year": 1681,
     "title": "Hingham begins building a larger meetinghouse",
     "tradition": "Protestant Christianity",
@@ -10776,6 +11968,94 @@
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n10/mode/1up"
   },
   {
+    "year": 1681,
+    "title": "Friends gather at Robert Wade's house in Upland",
+    "tradition": "Protestant Christianity",
+    "summary": "The September meeting in what is now Chester, Pennsylvania, is an early documented Quaker meeting on the western side of the Delaware.",
+    "sourceLabel": "Delaware Public Archives, Inventory of the Church Archives of Delaware",
+    "sourceUrl": "https://archivesfiles.delaware.gov/ebooks/WPA_Church_Archives.pdf#page=69"
+  },
+  {
+    "year": 1681,
+    "title": "Samuel Willard answers New England Baptists in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Willard challenged the account Baptist writers had given of their dispute with Massachusetts authorities and Congregational ministers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00244.xml"
+  },
+  {
+    "year": 1681,
+    "title": "Massachusetts officials respond to perceived signs of divine displeasure",
+    "tradition": "Religion and public records",
+    "summary": "The General Court issued a printed order in March after deliberating about judgments and warnings that it regarded as providential.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00240.xml"
+  },
+  {
+    "year": 1681,
+    "title": "Jacques Bigot records Abenaki participation at Sillery",
+    "tradition": "Interfaith",
+    "summary": "Bigot's report describes Abenaki arrivals at the mission, participation in worship, and local attention to temperance.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 62",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_62.html"
+  },
+  {
+    "year": 1681,
+    "title": "Albany records a dispute involving Gideon Schaats",
+    "tradition": "Protestant Christianity",
+    "summary": "The April documents preserve disagreements between Schaats and his congregation, showing how the Reformed community handled conflict with its minister.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 762",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/762/mode/1up"
+  },
+  {
+    "year": 1681,
+    "title": "Kings County's Reformed church corresponds with Amsterdam",
+    "tradition": "Protestant Christianity",
+    "summary": "A letter from the Long Island church entered the files of the Classis, preserving a direct institutional connection with Dutch church authorities.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 786",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/786/mode/1up"
+  },
+  {
+    "year": 1681,
+    "title": "New York agrees on the terms of Selyns's pastoral call",
+    "tradition": "Protestant Christianity",
+    "summary": "A December contract put into writing the arrangement for Henry Selyns to return as minister of the Dutch Reformed church.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 797",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/797/mode/1up"
+  },
+  {
+    "year": 1681,
+    "title": "Father Louis Hennepin leaves Mackinac for Quebec",
+    "tradition": "Catholicism",
+    "summary": "The Recollect returned to the St. Lawrence during Easter week after wintering at Mackinac, bringing news of his travels in the upper Mississippi region.",
+    "sourceLabel": "Dictionary of Canadian Biography, Louis Hennepin",
+    "sourceUrl": "https://www.biographi.ca/en/bio/hennepin_louis_2E.html"
+  },
+  {
+    "year": 1681,
+    "title": "Salem Friends schedule worship at Thomas Maule's house",
+    "tradition": "Protestant Christianity",
+    "summary": "In August the Salem meeting voted to take turns using Maule's house for first-day and fifth-day worship, relying on a home before it had a meetinghouse.",
+    "sourceLabel": "Essex Institute Historical Collections, Thomas Maule, PDF p. 20",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Essex_Institute_Historical_Collections_%28Historical_Collections_of_the_Essex_Institute%29_%28IA_essexinstitutehi72esse%29.pdf#page=20"
+  },
+  {
+    "year": 1681,
+    "title": "Onondaga villagers receive returning missionary Jean de Lamberville",
+    "tradition": "Interfaith",
+    "summary": "Lamberville later reported returning after two years away while the Onondaga village was moving. He described the welcome and the exchange of stories about France.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 62",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_62.html"
+  },
+  {
+    "year": 1681,
+    "title": "Amsterdam writes to Kingston about its incoming minister",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dutch regional church authority sent a letter to Kingston about Johannes Weeksteen's mission and the congregation's responsibility for receiving him.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 765",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/765/mode/1up"
+  },
+  {
     "year": 1682,
     "title": "Pennsylvania’s Great Law",
     "tradition": "Religious freedom",
@@ -10846,6 +12126,94 @@
     "summary": "Before moving to Carolina, Screven helps establish a Baptist church in Maine and faces legal pressure from Massachusetts authorities over its worship.",
     "sourceLabel": "South Carolina Department of Archives and History, William Screven marker",
     "sourceUrl": "https://origin.secure.website/wscfus/263661/uploads/william_screven_info.pdf#page=2"
+  },
+  {
+    "year": 1682,
+    "title": "Samson Bond circulates the Bermuda Quaker controversy in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Bond's published account set out the case against Bermuda Friends from a 1678 proceeding, carrying the controversy into New England's print culture.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00245.xml"
+  },
+  {
+    "year": 1682,
+    "title": "Cotton Mather commemorates the minister Urian Oakes",
+    "tradition": "Protestant Christianity",
+    "summary": "In a printed poem, Mather remembered Oakes's ministry at Cambridge and his presidency of Harvard.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00251.xml"
+  },
+  {
+    "year": 1682,
+    "title": "Joseph Rowlandson's sermon on abandonment by God appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Rowlandson's sermon reflected on what it meant for a people who considered themselves bound to God to suffer a time of calamity.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00260.xml"
+  },
+  {
+    "year": 1682,
+    "title": "Samuel Willard's sermon for a Charlestown fast is printed",
+    "tradition": "Protestant Christianity",
+    "summary": "The Boston imprint preserved Willard's exhortation to a congregation observing a day of humiliation at Charlestown in 1681.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00264.xml"
+  },
+  {
+    "year": 1682,
+    "title": "Lamberville writes about Miami captives",
+    "tradition": "Interfaith",
+    "summary": "The Jesuit reported that the captives he and other missionaries hoped to help remained in danger, connecting his mission at Onondaga with diplomacy involving other Indigenous nations.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 62",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_62.html"
+  },
+  {
+    "year": 1682,
+    "title": "Chauchetière describes Catholic worship at Sault Saint-Louis",
+    "tradition": "Catholicism",
+    "summary": "His October letter recorded the chapel, religious observances, and daily life in the Mohawk Catholic community near the Lachine Rapids.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 62",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_62.html"
+  },
+  {
+    "year": 1682,
+    "title": "Missionaries brief Quebec on regional diplomacy",
+    "tradition": "Interfaith",
+    "summary": "In an October council, Jesuit and Sulpician missionaries reported what they had learned in their mission territories as officials debated relations with the Haudenosaunee.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 62",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_62.html"
+  },
+  {
+    "year": 1682,
+    "title": "Dellius receives an Albany appointment",
+    "tradition": "Protestant Christianity",
+    "summary": "The call set out a plan for another minister to serve in Albany as Gideon Schaats aged. Dellius began his service there the following year.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 815",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/815/mode/1up"
+  },
+  {
+    "year": 1682,
+    "title": "Huntington records the ministry of Eliphalet Jones",
+    "tradition": "Protestant Christianity",
+    "summary": "The records identify Jones as the minister in Huntington, Long Island, in an area with both English-speaking and Dutch congregations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 813",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/813/mode/1up"
+  },
+  {
+    "year": 1682,
+    "title": "Staten Island addresses the financial support of a minister",
+    "tradition": "Protestant Christianity",
+    "summary": "A June decision recorded arrangements for a minister's salary, a recurring issue for the island's inhabitants.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 815",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/815/mode/1up"
+  },
+  {
+    "year": 1682,
+    "title": "Friends at Salem organize rotating men's and women's meetings",
+    "tradition": "Protestant Christianity",
+    "summary": "The West Jersey general meeting scheduled six-week business meetings at different houses and provided for both men's and women's meetings.",
+    "sourceLabel": "Ezra Michener, A Retrospect of Early Quakerism, PDF p. 73",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/A_retrospect_of_early_Quakerism%2C_being_extracts_from_the_records_of_Philadelphia_Yearly_Meeting_and_the_meetings_composing_it%2C_to_which_is_prefixed_an_account_of_their_first_establishment_%28IA_cu31924010414971%29.pdf#page=73"
   },
   {
     "year": 1683,
@@ -10928,6 +12296,86 @@
     "sourceUrl": "https://quod.lib.umich.edu/e/evans/N00277.0001.001"
   },
   {
+    "year": 1683,
+    "title": "James Fitch explains Connecticut's official advice on religious reform",
+    "tradition": "Protestant Christianity",
+    "summary": "Fitch published a commentary on the Connecticut Council's recommendations about reform for the colony's residents.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00267.xml"
+  },
+  {
+    "year": 1683,
+    "title": "Samuel Torrey calls Massachusetts lawmakers to religious renewal",
+    "tradition": "Protestant Christianity",
+    "summary": "Torrey's sermon to the General Assembly described a decline in religion and urged its hearers to act on the biblical obligations he set out.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00279.xml"
+  },
+  {
+    "year": 1683,
+    "title": "Massachusetts's General Court issues a religious appeal",
+    "tradition": "Religion and public records",
+    "summary": "The court issued a printed statement in March calling attention to providential warnings and addressing religious conduct in the colony.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N29456.xml"
+  },
+  {
+    "year": 1683,
+    "title": "Hempstead confirms Jeremiah Hobart as minister",
+    "tradition": "Protestant Christianity",
+    "summary": "The recorded confirmation established Hobart in his Long Island ministry under the provincial government.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 848",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/848/mode/1up"
+  },
+  {
+    "year": 1683,
+    "title": "Amsterdam urges New Castle's Reformed congregation to avoid division",
+    "tradition": "Protestant Christianity",
+    "summary": "The Classis wrote that conflict in the Delaware congregation could weaken its church and make the establishment of an Episcopal ministry more likely.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 849",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/849/mode/1up"
+  },
+  {
+    "year": 1683,
+    "title": "Selyns reports on catechetical teaching in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "In a letter to Amsterdam, Selyns described religious instruction and rural services, giving an account of ministry beyond his regular city services.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 865",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/865/mode/1up"
+  },
+  {
+    "year": 1683,
+    "title": "Beschefer reports on three years of Canadian mission work",
+    "tradition": "Catholicism",
+    "summary": "Jesuit superior Thierry Beschefer used an October report to describe conditions in the Canadian missions, including the baptisms reported by their missionaries.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 62",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_62.html"
+  },
+  {
+    "year": 1683,
+    "title": "Hennepin publishes a Recollect account of Louisiana",
+    "tradition": "Catholicism",
+    "summary": "The Description de la Louisiane circulated in France and in translation, spreading a missionary's account of the upper Mississippi and peoples living there.",
+    "sourceLabel": "Dictionary of Canadian Biography, Louis Hennepin",
+    "sourceUrl": "https://www.biographi.ca/en/bio/hennepin_louis_2E.html"
+  },
+  {
+    "year": 1683,
+    "title": "Joshua Pardo goes to Jamaica as rabbi",
+    "tradition": "Judaism",
+    "summary": "Pardo's move to Jamaica is an early documented example of an Atlantic Sephardic community receiving a rabbi from abroad.",
+    "sourceLabel": "Jewish Encyclopedia, Jamaica",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/The_Jewish_encyclopedia_-_a_descriptive_record_of_the_history%2C_religion%2C_literature%2C_and_customs_of_the_Jewish_people_from_the_earliest_times_to_the_present_day_%28IA_cu31924091768246%29.pdf#page=91"
+  },
+  {
+    "year": 1683,
+    "title": "Chester Friends invite Darby to join their monthly meeting",
+    "tradition": "Protestant Christianity",
+    "summary": "The Chester meeting appointed a committee to invite Friends from neighboring Darby to take part in its monthly business meeting.",
+    "sourceLabel": "George Smith, History of Delaware County, PDF p. 170",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/FEDLINK_-_United_States_Federal_Collection_%28IA_historyofdelawar01smit%29.pdf#page=170"
+  },
+  {
     "year": 1684,
     "title": "Marblehead formally gathers its First Church of Christ",
     "tradition": "Protestant Christianity",
@@ -11006,6 +12454,86 @@
     "summary": "The book gathers colonial accounts of unusual events and interprets them as instances of providence. It becomes a reference in later disputes over witchcraft.",
     "sourceLabel": "Library of Congress, An Essay for the Recording of Illustrious Providences",
     "sourceUrl": "https://archive.org/details/essayforrecordin00math"
+  },
+  {
+    "year": 1684,
+    "title": "Philadelphia Friends establish a monthly meeting for the Welsh Tract",
+    "tradition": "Protestant Christianity",
+    "summary": "The quarterly meeting created a shared monthly meeting for Friends in Haverford, Merion, and Radnor.",
+    "sourceLabel": "TriCollege Libraries, Radnor Monthly Meeting Records",
+    "sourceUrl": "https://archives.tricolib.brynmawr.edu/repositories/9/resources/5603"
+  },
+  {
+    "year": 1684,
+    "title": "Haverford Friends lay out an early burial ground",
+    "tradition": "Protestant Christianity",
+    "summary": "The meeting's history dates the laying out of the burial ground to 1684, as Welsh Quaker settlers formed their community west of the Schuylkill.",
+    "sourceLabel": "Old Haverford Friends Meeting, History",
+    "sourceUrl": "https://oldhaverford.org/history/"
+  },
+  {
+    "year": 1684,
+    "title": "Spanish officials record households in the Ysleta mission pueblo",
+    "tradition": "Catholicism",
+    "summary": "A September census documents the community of Corpus Christi de la Ysleta del Sur two years after its establishment as a mission pueblo.",
+    "sourceLabel": "W. H. Timmons, El Paso County Historical Society, Password",
+    "sourceUrl": "https://www.elpasohistory.com/wp-content/uploads/2017/01/1992-37-2.pdf#page=30"
+  },
+  {
+    "year": 1684,
+    "title": "An Abenaki mission opens a station on the Chaudière",
+    "tradition": "Catholicism",
+    "summary": "Jacques Bigot described a new branch of the Abenaki mission on the Chaudière River, placed under the patronage of Francis de Sales.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 63",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_63.html"
+  },
+  {
+    "year": 1684,
+    "title": "Boston reprints Christopher Ness on conversion",
+    "tradition": "Protestant Christianity",
+    "summary": "Samuel Green printed an edition of the English Protestant author's account of conversion and Christian conduct for the New England market.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N00282.xml"
+  },
+  {
+    "year": 1684,
+    "title": "William Hubbard's public-fast sermon goes into print",
+    "tradition": "Protestant Christianity",
+    "summary": "The edition preserved a sermon on Christian conduct that Hubbard had originally delivered on a day of public humiliation in 1682.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N00285.xml"
+  },
+  {
+    "year": 1684,
+    "title": "Increase Mather publishes advice on prayer in families",
+    "tradition": "Protestant Christianity",
+    "summary": "The Boston volume paired sermons on conversion with guidance on prayer at home and in private.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200501/N00297.xml"
+  },
+  {
+    "year": 1684,
+    "title": "Bishop Laval formally establishes Quebec's cathedral chapter",
+    "tradition": "Catholicism",
+    "summary": "The chapter gave the cathedral a body of clergy to take responsibility for its common worship and institutional affairs.",
+    "sourceLabel": "Dictionary of Canadian Biography, François de Laval",
+    "sourceUrl": "https://www.biographi.ca/en/bio/890?revision_id=32136"
+  },
+  {
+    "year": 1684,
+    "title": "Samuel Willard explains the parable of the prodigal son",
+    "tradition": "Protestant Christianity",
+    "summary": "Willard published a discourse using the parable to discuss repentance and divine mercy.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00302.xml"
+  },
+  {
+    "year": 1684,
+    "title": "A Boston catechism links children in England and New England",
+    "tradition": "Protestant Christianity",
+    "summary": "The edition of John Cotton's Spiritual Milk offered short questions and answers for Protestant religious instruction on both sides of the Atlantic.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N29458.xml"
   },
   {
     "year": 1685,
@@ -11088,6 +12616,86 @@
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n15/mode/1up"
   },
   {
+    "year": 1685,
+    "title": "Dedham minister William Adams publishes a discourse on contrition",
+    "tradition": "Protestant Christianity",
+    "summary": "Adams wrote about religious humility and explained how he believed a contrite disposition shaped Christian worship.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00304.xml"
+  },
+  {
+    "year": 1685,
+    "title": "Peter Berault's account of leaving Catholicism circulates in Boston",
+    "tradition": "Protestant Christianity",
+    "summary": "The Boston edition reproduced Berault's public repudiation of Catholic doctrine, an example of anti-Catholic polemic in the colonial book trade.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00307.xml"
+  },
+  {
+    "year": 1685,
+    "title": "A Boston elegy memorializes Middletown pastor Nathanael Collins",
+    "tradition": "Protestant Christianity",
+    "summary": "The elegy, attributed to Cotton Mather, remembered Collins's years of ministry in the Connecticut congregation at Middletown.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00316.xml"
+  },
+  {
+    "year": 1685,
+    "title": "Increase Mather addresses the children of religious households",
+    "tradition": "Protestant Christianity",
+    "summary": "The published discourse considered the obligations Mather thought fell to children brought up in godly households.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00318.xml"
+  },
+  {
+    "year": 1685,
+    "title": "Joshua Moodey publishes a defense of public worship",
+    "tradition": "Protestant Christianity",
+    "summary": "Moodey's printed discourse described the communal benefits he associated with worship in a congregation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00322.xml"
+  },
+  {
+    "year": 1685,
+    "title": "Samuel Wakeman publishes an appeal for repentance",
+    "tradition": "Protestant Christianity",
+    "summary": "Wakeman's discourse brought the Connecticut minister's case for repentance and religious reform to readers of a Boston edition.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00324.xml"
+  },
+  {
+    "year": 1685,
+    "title": "New York's Reformed church records an order on its deacons",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation's February order addressed the duties of officers who handled practical affairs of the Dutch church.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 897",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/897/mode/1up"
+  },
+  {
+    "year": 1685,
+    "title": "Dellius seeks release from his Albany ministry",
+    "tradition": "Protestant Christianity",
+    "summary": "The Albany minister asked church authorities for a formal dismissal amid discussion of a return to the Netherlands.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 900",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/900/mode/1up"
+  },
+  {
+    "year": 1685,
+    "title": "Bigot reports Abenaki temperance efforts at Sillery",
+    "tradition": "Interfaith",
+    "summary": "Bigot wrote to the royal confessor in France about the Abenaki community's abstinence from alcohol and the governor's intervention after a disturbance.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 63",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_63.html"
+  },
+  {
+    "year": 1685,
+    "title": "Concord Friends establish a meeting in Pennsylvania",
+    "tradition": "Protestant Christianity",
+    "summary": "The Concord meeting dates its establishment to 1685, within the network of early Quaker meetings in the Delaware Valley.",
+    "sourceLabel": "Chester County Quaker Meetings, Dates of Origin",
+    "sourceUrl": "https://chester.pa-roots.com/quaker_research/chester_county_quaker_meetings.htm"
+  },
+  {
     "year": 1686,
     "title": "An Anglican congregation begins meeting in Boston",
     "tradition": "Protestant Christianity",
@@ -11160,6 +12768,94 @@
     "sourceUrl": "https://quod.lib.umich.edu/e/evans/N00341.0001.001"
   },
   {
+    "year": 1686,
+    "title": "Philadelphia Friends publish a statement of fellowship",
+    "tradition": "Protestant Christianity",
+    "summary": "The yearly meeting's general epistle described the conduct and commitments that it regarded as necessary for recognition within the Society of Friends.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00331.xml"
+  },
+  {
+    "year": 1686,
+    "title": "John Higginson publishes sermons on Christian peace",
+    "tradition": "Protestant Christianity",
+    "summary": "The Salem minister interpreted a passage from John about peace in troubled circumstances and set out its implications for his listeners.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00333.xml"
+  },
+  {
+    "year": 1686,
+    "title": "A New England elegy records Seaborn Cotton's Hampton ministry",
+    "tradition": "Protestant Christianity",
+    "summary": "Edward Tompson commemorated Cotton, who had ministered in Hampton, now in New Hampshire.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00345.xml"
+  },
+  {
+    "year": 1686,
+    "title": "John Whiting's Connecticut election sermon is printed",
+    "tradition": "Protestant Christianity",
+    "summary": "Whiting's address at Hartford used biblical Israel to discuss the religious commitments he considered necessary to the colony's welfare.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00346.xml"
+  },
+  {
+    "year": 1686,
+    "title": "Samuel Willard publishes Boston sermons on justification",
+    "tradition": "Protestant Christianity",
+    "summary": "Willard assembled sermons that laid out his interpretation of justification through Scripture.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00347.xml"
+  },
+  {
+    "year": 1686,
+    "title": "Alexander Innes receives a New York chaplaincy commission",
+    "tradition": "Protestant Christianity",
+    "summary": "The provincial records preserve the commission for Innes to serve as a chaplain to the British forces.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 915",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/915/mode/1up"
+  },
+  {
+    "year": 1686,
+    "title": "Livingston's manor patent includes church patronage",
+    "tradition": "Religion and public records",
+    "summary": "The patent gave Robert Livingston a role in the patronage of a church, joining rights over land with authority over religious institutions.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 920",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/920/mode/1up"
+  },
+  {
+    "year": 1686,
+    "title": "The Dutch Reformed congregation requests a New York building site",
+    "tradition": "Protestant Christianity",
+    "summary": "Church officers petitioned the mayor and common council for a site on which to build a church.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 929",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/929/mode/1up"
+  },
+  {
+    "year": 1686,
+    "title": "John Bailey is installed as minister at Watertown",
+    "tradition": "Protestant Christianity",
+    "summary": "The Presbyterian minister from Ireland had preached in Boston before beginning his ministry at Watertown in October.",
+    "sourceLabel": "Colonial Society of Massachusetts, Records of the First Church in Boston",
+    "sourceUrl": "https://www.colonialsociety.org/node/1066#:~:text=installed%20minister%20of%20the%20church%20in%20Watertown"
+  },
+  {
+    "year": 1686,
+    "title": "Radnor Friends share their monthly meetings with Haverford",
+    "tradition": "Protestant Christianity",
+    "summary": "Quaker minutes moved alternate meetings to Haverford for the convenience of Friends living farther west in the Welsh Tract.",
+    "sourceLabel": "Radnor Historical Society, Welsh Heritage",
+    "sourceUrl": "https://radnorhistory.org/archive/articles/ytmt/?tag=welsh-heritage"
+  },
+  {
+    "year": 1686,
+    "title": "Jamaica begins levying a separate tax on Jewish residents",
+    "tradition": "Judaism",
+    "summary": "The colony imposed a distinct levy for defense expenses, a tax that continued into the eighteenth century and treated Jewish residents as a separate category.",
+    "sourceLabel": "Dana Rabin, Whiteness as Process, Project MUSE",
+    "sourceUrl": "https://muse.jhu.edu/pub/60/article/961753"
+  },
+  {
     "year": 1687,
     "title": "Andros directs Boston’s Old South meetinghouse to host Anglican services",
     "tradition": "Protestant Christianity",
@@ -11222,6 +12918,102 @@
     "summary": "Joutel’s journal follows the clergy and colonists as the expedition breaks up. The account documents an early Catholic presence on the coast.",
     "sourceLabel": "Texas State Historical Association, The La Salle Expedition to Texas",
     "sourceUrl": "https://www.tshaonline.org/publications/la-salle-expedition-to-texas"
+  },
+  {
+    "year": 1687,
+    "title": "James Allen makes a printed case for supporting worship",
+    "tradition": "Protestant Christianity",
+    "summary": "The Boston minister urged New England churches and towns to maintain public worship, warning that neglect had consequences for the community.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00349.xml"
+  },
+  {
+    "year": 1687,
+    "title": "Samuel Lee distinguishes faith from assurance in a Boston treatise",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed work examined what Lee considered the minimum character of Christian faith and how it differed from certainty about salvation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00353.xml"
+  },
+  {
+    "year": 1687,
+    "title": "Boston prints Mather's sermon delivered at an execution",
+    "tradition": "Protestant Christianity",
+    "summary": "The edition preserves a sermon Increase Mather preached to a public audience in connection with a murder conviction two years earlier.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200702/N00355.xml"
+  },
+  {
+    "year": 1687,
+    "title": "Solomon Stoddard publishes a work on the Last Judgment",
+    "tradition": "Protestant Christianity",
+    "summary": "The Northampton pastor argued that safety at judgment depended on Christ's righteousness, putting his interpretation into circulation outside the congregation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00357.xml"
+  },
+  {
+    "year": 1687,
+    "title": "Amsterdam corresponds with the New York Reformed minister",
+    "tradition": "Protestant Christianity",
+    "summary": "The Classis sent Selyns an answer in November, maintaining ties between the Dutch regional church body and the New York congregation under English rule.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 947",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/947/mode/1up"
+  },
+  {
+    "year": 1687,
+    "title": "New York appoints a January thanksgiving",
+    "tradition": "Religion and public records",
+    "summary": "The December order called for thanksgiving on January 8 of the following year, setting a public religious observance by provincial authority.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 950",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/950/mode/1up"
+  },
+  {
+    "year": 1687,
+    "title": "Beschefer reports on the French campaign in Seneca country",
+    "tradition": "Interfaith",
+    "summary": "Writing in September, the Canadian Jesuit described the French expedition and the participation of allies from the upper Great Lakes.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 63",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_63.html"
+  },
+  {
+    "year": 1687,
+    "title": "People escaping slavery from Carolina reach Catholic Florida",
+    "tradition": "Religious freedom",
+    "summary": "The first recorded group to escape from Carolina to St. Augustine arrived in October. Their reception helped shape a Spanish policy in which Catholic conversion became important.",
+    "sourceLabel": "National Park Service, African Americans in St. Augustine",
+    "sourceUrl": "https://home.nps.gov/casa/learn/historyculture/african-americans-in-st-augustine-1565-1821.htm"
+  },
+  {
+    "year": 1687,
+    "title": "Kino reaches neighboring O'odham communities from Dolores",
+    "tradition": "Catholicism",
+    "summary": "Kino's early visits took him from his new base at Dolores to communities including Magdalena and Imuris, extending his contacts in the Pimería Alta.",
+    "sourceLabel": "Kino Historical Society, Explorer of Sonora and Arizona",
+    "sourceUrl": "https://padrekino.com/index.php/khs_home/kino-life/kino-explorer/kino-explorer-arizona-sonora"
+  },
+  {
+    "year": 1687,
+    "title": "James II issues his first Declaration of Indulgence",
+    "tradition": "Religious freedom",
+    "summary": "The king used the royal prerogative to suspend religious penalties in England. The initiative formed part of the confessional struggle that also shaped his colonies.",
+    "sourceLabel": "Open Yale Courses, An Unsettled Settlement",
+    "sourceUrl": "https://oyc.yale.edu/history/hist-251/lecture-22"
+  },
+  {
+    "year": 1687,
+    "title": "Étienne Guyotte begins overseeing Montreal's teaching sisters",
+    "tradition": "Catholicism",
+    "summary": "The Sulpician priest finished his missionary assignment at Sorel and began serving as ecclesiastical superior to the Congrégation de Notre-Dame in Montreal.",
+    "sourceLabel": "Dictionary of Canadian Biography, Étienne Guyotte",
+    "sourceUrl": "https://www.biographi.ca/en/bio/guyotte_etienne_2E.html"
+  },
+  {
+    "year": 1687,
+    "title": "Francis Makemie establishes a home on Virginia's Eastern Shore",
+    "tradition": "Protestant Christianity",
+    "summary": "Makemie's Accomack County property gave the Presbyterian minister a base for work in the Chesapeake and connections with Barbados.",
+    "sourceLabel": "The Oxford History of the British Empire, vol. II, PDF p. 160",
+    "sourceUrl": "https://electricscotland.com/independence/sip/Oxford-History-of-the-British-Empire02.pdf#page=160"
   },
   {
     "year": 1688,
@@ -11294,6 +13086,94 @@
     "summary": "The Boston minister seeks changes to the royal government and later participates in the negotiations that produce the province charter.",
     "sourceLabel": "Colonial Society of Massachusetts, Massachusetts and British Documents",
     "sourceUrl": "https://www.colonialsociety.org/node/1796"
+  },
+  {
+    "year": 1688,
+    "title": "Thomas Ken's Anglican catechism commentary appears in Boston",
+    "tradition": "Protestant Christianity",
+    "summary": "The edition made a Church of England exposition prepared for Bath and Wells available to colonial readers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00364.xml"
+  },
+  {
+    "year": 1688,
+    "title": "Daniel Leeds publishes Temple of Wisdom",
+    "tradition": "Protestant Christianity",
+    "summary": "Leeds's book brought religious and philosophical writings to readers in Pennsylvania. Its contents made him a subject of controversy among Friends.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00365.xml"
+  },
+  {
+    "year": 1688,
+    "title": "A Boston press prints the Church of England's Articles of Religion",
+    "tradition": "Protestant Christianity",
+    "summary": "The colonial edition made the English establishment's doctrinal articles available in print as an Anglican congregation gained a foothold in Boston.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00366.xml"
+  },
+  {
+    "year": 1688,
+    "title": "A New England pamphlet answers Boston Anglicans",
+    "tradition": "Protestant Christianity",
+    "summary": "The Vindication responded to a statement issued by supporters of the Church of England in Boston, preserving a printed exchange over religious life in the Dominion.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200501/N00369.xml"
+  },
+  {
+    "year": 1688,
+    "title": "Selyns's letter describes multiple religious communities in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dutch minister discussed Huguenot refugees, Friends, and Labadists in a report to his church authorities in Amsterdam.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 957",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/957/mode/1up"
+  },
+  {
+    "year": 1688,
+    "title": "The Dutch church addresses property at Fordham",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation considered the Manor of Fordham property that supported its ministry and other church obligations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 960",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/960/mode/1up"
+  },
+  {
+    "year": 1688,
+    "title": "Thomas Maule builds a Salem meetinghouse for Friends",
+    "tradition": "Protestant Christianity",
+    "summary": "Maule built the meetinghouse on his own land, giving Salem's Quakers a dedicated place for worship.",
+    "sourceLabel": "Historical Sketch of Salem, PDF p. 113",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Historical_sketch_of_Salem%2C_1626-1879_%28IA_cu31924025963574%29.pdf#page=113"
+  },
+  {
+    "year": 1688,
+    "title": "Salem Village hires Samuel Parris",
+    "tradition": "Protestant Christianity",
+    "summary": "The village chose Parris to serve its congregation. His later records preserve the names of covenant members and the proceedings before the witchcraft crisis.",
+    "sourceLabel": "Peabody Institute Library of Danvers, Village Church Record Book",
+    "sourceUrl": "https://www.danverslibrary.org/archive/village-church-record-book/"
+  },
+  {
+    "year": 1688,
+    "title": "James II reissues his declaration on liberty of conscience",
+    "tradition": "Religious freedom",
+    "summary": "The April declaration renewed relief from religious penalties in England, sharpening the contest between the king and the established church during the Dominion period.",
+    "sourceLabel": "Emory University, Pitts Digital Collections, Declaration of Indulgence",
+    "sourceUrl": "https://digital.pitts.emory.edu/s/digital-collections/item/5449"
+  },
+  {
+    "year": 1688,
+    "title": "Denonville seeks Lamberville's help with Onondaga neutrality",
+    "tradition": "Interfaith",
+    "summary": "The governor turned to the former Onondaga missionary to try to secure neutrality in the coming hostilities. Lamberville was too ill to return in person.",
+    "sourceLabel": "Dictionary of Canadian Biography, Jean de Lamberville",
+    "sourceUrl": "https://www.biographi.ca/en/bio/lamberville_jean_de_2E.html"
+  },
+  {
+    "year": 1688,
+    "title": "Florida's governor refuses to return escaped Carolinians",
+    "tradition": "Religious freedom",
+    "summary": "When an English representative came to claim people who had fled slavery, Governor Diego de Quiroga cited their Catholic conversion, marriages, and employment as reasons to refuse.",
+    "sourceLabel": "National Park Service, African Americans in St. Augustine",
+    "sourceUrl": "https://home.nps.gov/casa/learn/historyculture/african-americans-in-st-augustine-1565-1821.htm"
   },
   {
     "year": 1689,
@@ -11376,6 +13256,86 @@
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n18/mode/1up"
   },
   {
+    "year": 1689,
+    "title": "John Bailey's sermon notes are printed for colonial readers",
+    "tradition": "Protestant Christianity",
+    "summary": "Bailey's published notes used a passage from First Corinthians to explain why he regarded honoring God as the chief purpose of human life.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00374.xml"
+  },
+  {
+    "year": 1689,
+    "title": "Boston prints Gilbert Burnet's parliamentary thanksgiving sermon",
+    "tradition": "Protestant Christianity",
+    "summary": "The sermon, first delivered to the House of Commons, carried a Protestant interpretation of the change of monarchy to readers in New England.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00378.xml"
+  },
+  {
+    "year": 1689,
+    "title": "A Boston imprint preserves a Huguenot sermon on the Good Samaritan",
+    "tradition": "Protestant Christianity",
+    "summary": "The publication records a sermon Ezekiel Carré preached at Boston's French church and makes its interpretation of the parable available in English.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00381.xml"
+  },
+  {
+    "year": 1689,
+    "title": "Massachusetts appoints a September day of fasting and prayer",
+    "tradition": "Religion and public records",
+    "summary": "The convention governing the colony ordered a day of humiliation, fasting, and prayer in the first year after the fall of the Dominion.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00390.xml"
+  },
+  {
+    "year": 1689,
+    "title": "Cotton Mather publishes Memorable Providences",
+    "tradition": "Protestant Christianity",
+    "summary": "Mather's accounts of reported witchcraft and possession, including events in Boston, put his interpretation of such experiences into circulation before the Salem trials.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00392.xml"
+  },
+  {
+    "year": 1689,
+    "title": "A printed letter to New England clergy weighs the political crisis",
+    "tradition": "Protestant Christianity",
+    "summary": "John Palmer addressed the clergy in his account of New England affairs following resistance to the Dominion government.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00400.xml"
+  },
+  {
+    "year": 1689,
+    "title": "Pardon Tillinghast writes a defense of water baptism",
+    "tradition": "Protestant Christianity",
+    "summary": "The Rhode Island Baptist laid out the scriptural case for baptism with water, the argument that George Keith would answer in print the next year.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00402.xml"
+  },
+  {
+    "year": 1689,
+    "title": "Amsterdam writes to Selyns about unrest in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "The Classis addressed civil affairs in its letter to the Dutch Reformed minister as the province faced the consequences of the change in English rulers.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 974",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/974/mode/1up"
+  },
+  {
+    "year": 1689,
+    "title": "Salem Village begins its surviving book of church records",
+    "tradition": "Protestant Christianity",
+    "summary": "The Congregational church book records its first covenant members, admissions, dismissals, and choices of deacons under Samuel Parris.",
+    "sourceLabel": "Peabody Institute Library of Danvers, Village Church Record Book",
+    "sourceUrl": "https://www.danverslibrary.org/archive/village-church-record-book/"
+  },
+  {
+    "year": 1689,
+    "title": "England's Declaration of Rights defends a Protestant succession",
+    "tradition": "Religious freedom",
+    "summary": "The declaration accused James II of endangering Protestantism and offered the crown to William and Mary, a settlement recognized by colonial authorities in North America.",
+    "sourceLabel": "The National Archives, James II and the Declaration of Rights",
+    "sourceUrl": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/declaration-of-rights/"
+  },
+  {
     "year": 1690,
     "title": "Franciscans open San Francisco de los Tejas",
     "tradition": "Catholicism",
@@ -11446,6 +13406,94 @@
     "summary": "His September letter shows how a book produced for a New England mission circulates among Dutch ministers working with Indigenous Christians.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 2",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n19/mode/1up"
+  },
+  {
+    "year": 1690,
+    "title": "Cotton Mather defends the churches of New England in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Mather answered George Keith's charges by defending the principles and worship of New England's Protestant congregations.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00406.xml"
+  },
+  {
+    "year": 1690,
+    "title": "Henry Glover challenges Mather's invitation to Communion",
+    "tradition": "Protestant Christianity",
+    "summary": "Glover published an open letter objecting to Cotton Mather's invitation to the Lord's Supper, bringing a disagreement about the sacraments into print.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00411.xml"
+  },
+  {
+    "year": 1690,
+    "title": "George Keith writes a catechism for children",
+    "tradition": "Protestant Christianity",
+    "summary": "Keith's short catechism used religious questions to teach children and other beginners the principles of Christianity.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00415.xml"
+  },
+  {
+    "year": 1690,
+    "title": "George Keith and Pardon Tillinghast dispute water baptism",
+    "tradition": "Protestant Christianity",
+    "summary": "Keith issued a reply to three writers that challenged the Rhode Island Baptist Pardon Tillinghast's defense of baptism with water as a Gospel ordinance.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200407/N00417.xml"
+  },
+  {
+    "year": 1690,
+    "title": "A Boston press issues Mather's sermon requested by Hugh Stone",
+    "tradition": "Protestant Christianity",
+    "summary": "Cotton Mather's sermon on repentance appeared in print after he delivered it at the request of a man under sentence of death.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00429.xml"
+  },
+  {
+    "year": 1690,
+    "title": "A Boston thanksgiving sermon reflects on the fall of the Dominion",
+    "tradition": "Protestant Christianity",
+    "summary": "Cotton Mather's published thanksgiving sermon interpreted the recent political upheaval in New England as an occasion for gratitude to God.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00431.xml"
+  },
+  {
+    "year": 1690,
+    "title": "New York authorizes pay for its chaplain",
+    "tradition": "Religion and public records",
+    "summary": "A March warrant provided for the payment of a chaplain, recording government support for worship in New York.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 992",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/992/mode/1up"
+  },
+  {
+    "year": 1690,
+    "title": "Ministers join merchants in petitioning William and Mary",
+    "tradition": "Protestant Christianity",
+    "summary": "New York ministers and merchants sent the monarchs a joint address about Jacob Leisler's conduct during the struggle for control of the province.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 997",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/997/mode/1up"
+  },
+  {
+    "year": 1690,
+    "title": "Leisler takes his concerns about Dellius and the Jesuits to England",
+    "tradition": "Interfaith",
+    "summary": "Leisler wrote the Earl of Shrewsbury about Dutch minister Godfridus Dellius and Catholic missionaries, linking religion to his account of New York's affairs.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1000",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1000/mode/1up"
+  },
+  {
+    "year": 1690,
+    "title": "Albany's Reformed church sends the Classis a mission report",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation wrote to Amsterdam about its ministers, missionary work among Indigenous people, and the loss of the Schenectady minister.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1002",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1002/mode/1up"
+  },
+  {
+    "year": 1690,
+    "title": "Kingston's Dutch church reports the death of its minister",
+    "tradition": "Protestant Christianity",
+    "summary": "The Kingston congregation informed Amsterdam's Reformed church authorities that Laurentius van Gaasbeeck's successor, Johannes Weeksteen, had died.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1005",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1005/mode/1up"
   },
   {
     "year": 1691,
@@ -11528,6 +13576,86 @@
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n19/mode/1up"
   },
   {
+    "year": 1691,
+    "title": "Cotton Mather warns New England congregations about Quaker teaching",
+    "tradition": "Protestant Christianity",
+    "summary": "Mather's pamphlet addressed communities he considered especially likely to encounter Quaker preaching and argued against the Friends' teachings.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00442.xml"
+  },
+  {
+    "year": 1691,
+    "title": "Mather issues a catechism with answers from Scripture",
+    "tradition": "Protestant Christianity",
+    "summary": "Cotton Mather published a catechism that used passages of Scripture to supply answers to questions about the Christian faith.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00443.xml"
+  },
+  {
+    "year": 1691,
+    "title": "A printed life of John Eliot preserves a Puritan account of his mission",
+    "tradition": "Protestant Christianity",
+    "summary": "Cotton Mather's biography memorialized Eliot as a minister and interpreted his work among Indigenous communities as a success of Reformed Christianity.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200601/N00446.xml"
+  },
+  {
+    "year": 1691,
+    "title": "Joshua Moodey's Boston lecture on worship appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Moodey used a weekly Boston lecture to criticize worship undertaken as a matter of outward form. The sermon circulated in print.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00449.xml"
+  },
+  {
+    "year": 1691,
+    "title": "A printed narrative makes the case against the Dominion of New England",
+    "tradition": "Protestant Christianity",
+    "summary": "The account, often attributed to William Stoughton, defended the colonists' resistance to Edmund Andros and described disputes about churches and meetinghouses.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00450.xml"
+  },
+  {
+    "year": 1691,
+    "title": "Samuel Willard publishes a sermon on taking God's name in vain",
+    "tradition": "Protestant Christianity",
+    "summary": "Willard considered the religious duties he believed the commandment imposed on speech, treating it as a matter of ordinary conduct.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00459.xml"
+  },
+  {
+    "year": 1691,
+    "title": "New York applies the Test Act",
+    "tradition": "Religion and public records",
+    "summary": "The ecclesiastical records trace the introduction of the English Test Act into New York during Henry Sloughter's administration, bringing confessional tests into provincial public life.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1012",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1012/mode/1up"
+  },
+  {
+    "year": 1691,
+    "title": "Amsterdam addresses church discipline in New Netherland",
+    "tradition": "Protestant Christianity",
+    "summary": "The correspondence of the Dutch Reformed churches recorded deliberations about enforcing church discipline in the former Dutch colony.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1021",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1021/mode/1up"
+  },
+  {
+    "year": 1691,
+    "title": "Mohawk delegates meet Christian residents of Sault Saint-Louis",
+    "tradition": "Interfaith",
+    "summary": "Jesuit Jacques Bruyas reported to Frontenac on a peace council between three Mohawk chiefs and Christian Indigenous residents of the mission at Sault Saint-Louis.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 64",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_64.html"
+  },
+  {
+    "year": 1691,
+    "title": "O'odham leaders attend Epiphany at Tubutama",
+    "tradition": "Catholicism",
+    "summary": "Kino later recalled encountering leaders from the Soba O'odham at Epiphany observances during a visit to the mission at Tubutama.",
+    "sourceLabel": "Municipality of Caborca, Historia",
+    "sourceUrl": "https://caborcasonora.gob.mx/conoce-caborca/historia/"
+  },
+  {
     "year": 1692,
     "title": "The Salem witch trials",
     "tradition": "Christianity",
@@ -11606,6 +13734,86 @@
     "summary": "The Crown gives the incoming governor directions on oaths and religion, setting up another effort to provide public funding for the ministry.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 2",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n20/mode/1up"
+  },
+  {
+    "year": 1692,
+    "title": "George Keith publishes a defense of Rhode Island Friends",
+    "tradition": "Protestant Christianity",
+    "summary": "The tract explained the Christian beliefs that Keith and other Rhode Island Friends professed, presenting them to a public familiar with accusations against Quakers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00476.xml"
+  },
+  {
+    "year": 1692,
+    "title": "Keith answers Cotton Mather in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Keith directly challenged Mather's accusations and asked New England readers to weigh the claims about Quaker belief for themselves.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200407/N00480.xml"
+  },
+  {
+    "year": 1692,
+    "title": "Keith takes up the resurrection in a published theological dispute",
+    "tradition": "Protestant Christianity",
+    "summary": "Keith issued a separate tract arguing against the claim that believers entered the full resurrection as soon as they died.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00482.xml"
+  },
+  {
+    "year": 1692,
+    "title": "A printed sermon preserves Samuel Lee's Bristol assize address",
+    "tradition": "Protestant Christianity",
+    "summary": "The publication made Lee's address to the Bristol court available to a wider audience. He had preached on the Last Judgment at the assizes in 1687.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00490.xml"
+  },
+  {
+    "year": 1692,
+    "title": "Cotton Mather publishes a plea for unity among Christians",
+    "tradition": "Protestant Christianity",
+    "summary": "In Blessed Unions, Mather wrote about faith in Christ and mutual love within a congregation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200702/N00497.xml"
+  },
+  {
+    "year": 1692,
+    "title": "Phips appoints a December day of prayer in Massachusetts",
+    "tradition": "Religion and public records",
+    "summary": "A printed proclamation from Governor William Phips and his council directed the province to observe December 29 as a day of solemn prayer.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N29500.xml"
+  },
+  {
+    "year": 1692,
+    "title": "New York observes thanksgiving for royal victories",
+    "tradition": "Religion and public records",
+    "summary": "A March order appointed a day of thanksgiving, demonstrating how provincial authorities used public worship to mark news from the monarchy.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1033",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1033/mode/1up"
+  },
+  {
+    "year": 1692,
+    "title": "John Miller begins service as a military chaplain in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "Miller ministered to the British troops in New York from 1692, providing an Anglican chaplaincy alongside the city's other congregations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1037",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1037/mode/1up"
+  },
+  {
+    "year": 1692,
+    "title": "Jesuits take up posts in northern Sonora",
+    "tradition": "Catholicism",
+    "summary": "New missionary assignments at San Ignacio, Tubutama, and Cocóspera extended the network of Jesuit parishes serving Indigenous communities near today's U.S.–Mexico border.",
+    "sourceLabel": "National Park Service, Eusebio Francisco Kino",
+    "sourceUrl": "https://www.nps.gov/tuma/learn/historyculture/eusebio-francisco-kino.htm"
+  },
+  {
+    "year": 1692,
+    "title": "A Keithian pamphlet prints the Philadelphia Friends' judgments",
+    "tradition": "Protestant Christianity",
+    "summary": "A pamphlet reproduced three judgments against George Keith and his associates alongside responses, preserving the written exchange behind the Quaker disciplinary dispute.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00483.xml"
   },
   {
     "year": 1693,
@@ -11688,6 +13896,86 @@
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n21/mode/1up"
   },
   {
+    "year": 1693,
+    "title": "Philadelphia Yearly Meeting publishes a confession of faith",
+    "tradition": "Protestant Christianity",
+    "summary": "The yearly meeting issued a statement of what it regarded as essential Christian beliefs and practices, grounding the claims in Scripture.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00509.xml"
+  },
+  {
+    "year": 1693,
+    "title": "Philadelphia Monthly Meeting addresses ministers of the Society of Friends",
+    "tradition": "Protestant Christianity",
+    "summary": "The meeting issued a printed caution addressed especially to people who professed to minister among Friends.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00511.xml"
+  },
+  {
+    "year": 1693,
+    "title": "Deodat Lawson's Salem Village sermon appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Lawson's lecture-day sermon, preached in March 1692 as the Salem accusations spread, appeared in print as an argument about Satan's power and Christ's protection.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00515.xml"
+  },
+  {
+    "year": 1693,
+    "title": "Congregational ministers consider authority beyond their own churches",
+    "tradition": "Protestant Christianity",
+    "summary": "A collection published by Increase Mather addressed whether a minister could occasionally carry out pastoral acts outside the congregation that had called him.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200407/N00533.xml"
+  },
+  {
+    "year": 1693,
+    "title": "The Spanish Crown grants freedom to people who fled slavery to Florida",
+    "tradition": "Religious freedom",
+    "summary": "Charles II's first formal directive granted liberty to men and women who had reached Spanish Florida from English colonies. The order followed a dispute in which the governor had cited the refugees' Catholic conversions.",
+    "sourceLabel": "National Park Service, African Americans in St. Augustine",
+    "sourceUrl": "https://home.nps.gov/casa/learn/historyculture/african-americans-in-st-augustine-1565-1821.htm"
+  },
+  {
+    "year": 1693,
+    "title": "Benjamin Fletcher issues a Sabbath proclamation at Philadelphia",
+    "tradition": "Religion and public records",
+    "summary": "Fletcher issued the proclamation in Philadelphia while holding the royal governorship of Pennsylvania. It prohibited breaking the Lord's Day as well as swearing and drunkenness.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00540.xml"
+  },
+  {
+    "year": 1693,
+    "title": "Ichabod Wiswell commemorates the Marshfield pastor Samuel Arnold",
+    "tradition": "Protestant Christianity",
+    "summary": "Wiswell published a memorial for Arnold, recording the death of a minister who had served the Plymouth Colony congregation at Marshfield.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N29510.xml"
+  },
+  {
+    "year": 1693,
+    "title": "Jesuit Antoine Dalmas is killed near Hudson Bay",
+    "tradition": "Catholicism",
+    "summary": "Dalmas had traveled to Hudson Bay to assist Antoine Silvy. The surviving Jesuit account records his killing there in March.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 58",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_58.html"
+  },
+  {
+    "year": 1693,
+    "title": "A Kaskaskia chief and his family receive baptism",
+    "tradition": "Catholicism",
+    "summary": "Jacques Gravier reported baptizing a Kaskaskia chief and his household. He also described the chief and his wife taking active roles in religious instruction.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 64",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_64.html"
+  },
+  {
+    "year": 1693,
+    "title": "Gravier dedicates a chapel at the French fort near Peoria",
+    "tradition": "Catholicism",
+    "summary": "Returning to the Illinois mission in April, Jacques Gravier dedicated a new chapel at the fort near Peoria.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 64",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_64.html"
+  },
+  {
     "year": 1694,
     "title": "Middleborough gathers the Church at the Green",
     "tradition": "Protestant Christianity",
@@ -11758,6 +14046,94 @@
     "summary": "The Dutch church reports its loss to the Classis of Amsterdam, requiring a fresh search for ministers to serve growing congregations.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 2",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n22/mode/1up"
+  },
+  {
+    "year": 1694,
+    "title": "George Keith elaborates the case against his opponents",
+    "tradition": "Protestant Christianity",
+    "summary": "Keith's published treatise set out his understanding of Christian doctrine and identified what he regarded as serious errors among his opponents.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200407/N00561.xml"
+  },
+  {
+    "year": 1694,
+    "title": "Presbyterian Francis Makemie answers George Keith",
+    "tradition": "Protestant Christianity",
+    "summary": "A Boston edition of Makemie's reply defended his catechism against Keith's criticisms. It carried a dispute between Presbyterian and Quaker writers into print.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00564.xml"
+  },
+  {
+    "year": 1694,
+    "title": "Matthew Mayhew publishes an account of the Vineyard missions",
+    "tradition": "Protestant Christianity",
+    "summary": "Mayhew described the Christian mission on Martha's Vineyard and nearby places, offering a contemporary account of Indigenous congregations.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200501/N00571.xml"
+  },
+  {
+    "year": 1694,
+    "title": "A Newbury catechism is printed for children",
+    "tradition": "Protestant Christianity",
+    "summary": "A Boston press issued the short catechism composed by Newbury minister James Noyes for the education of children.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00577.xml"
+  },
+  {
+    "year": 1694,
+    "title": "Elias Burling addresses Friends in the Jerseys and Pennsylvania",
+    "tradition": "Protestant Christianity",
+    "summary": "Burling's printed exhortation brought a religious call to renewal to readers in East Jersey, West Jersey, and Pennsylvania.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N29511.xml"
+  },
+  {
+    "year": 1694,
+    "title": "Pew holders take over elections at King's Chapel",
+    "tradition": "Protestant Christianity",
+    "summary": "With pews installed, Boston's Anglican chapel reserved elections for wardens and vestry members to the pew proprietors.",
+    "sourceLabel": "Colonial Society of Massachusetts, Records of King's Chapel",
+    "sourceUrl": "https://www.colonialsociety.org/node/3642"
+  },
+  {
+    "year": 1694,
+    "title": "New York calls residents to a January fast and prayer",
+    "tradition": "Protestant Christianity",
+    "summary": "The province designated a day of fasting and prayer early in the administration of the new system of publicly supported ministry.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1093",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1093/mode/1up"
+  },
+  {
+    "year": 1694,
+    "title": "New York's first vestry votes to finance a minister",
+    "tradition": "Religion and public records",
+    "summary": "In its first recorded financial action, the New York City vestry approved a £100 assessment and addressed its ability to call a minister outside the Church of England.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1095",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1095/mode/1up"
+  },
+  {
+    "year": 1694,
+    "title": "The Five Nations address Dutch and Jesuit mission activity",
+    "tradition": "Interfaith",
+    "summary": "Representatives made propositions concerning Godfridus Dellius and the Jesuits, recording Haudenosaunee participation in decisions about competing missionary work.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1095",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1095/mode/1up"
+  },
+  {
+    "year": 1694,
+    "title": "A Peoria mission report records opposition from local elders",
+    "tradition": "Catholicism",
+    "summary": "Gravier sent Bruyas an account of the Illinois mission, describing the unwillingness of Peoria elders to accept his Christian teaching.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 64",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_64.html"
+  },
+  {
+    "year": 1694,
+    "title": "Marest marks the Assumption during the Hudson Bay voyage",
+    "tradition": "Catholicism",
+    "summary": "Gabriel Marest reported giving passengers devotional images and asking the crew to observe the feast while sailing north from the St. Lawrence.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 66",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_66.html"
   },
   {
     "year": 1695,
@@ -11840,6 +14216,86 @@
     "sourceUrl": "https://www.nps.gov/tuma/learn/historyculture/eusebio-francisco-kino.htm"
   },
   {
+    "year": 1695,
+    "title": "A Boston press issues a metrical psalter for congregational use",
+    "tradition": "Protestant Christianity",
+    "summary": "The volume placed psalms, hymns, and other biblical songs into English meter for singing by New England congregations.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N00584.xml"
+  },
+  {
+    "year": 1695,
+    "title": "Cotton Mather collects accounts of early New England ministers",
+    "tradition": "Protestant Christianity",
+    "summary": "The volume preserved biographical accounts of founding-era ministers, including John Cotton and John Norton, for later New England readers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00594.xml"
+  },
+  {
+    "year": 1695,
+    "title": "A printed memoir records the life of Boston minister John Wilson",
+    "tradition": "Protestant Christianity",
+    "summary": "Cotton Mather published a separate account of Wilson, the first pastor of Boston's original gathered church.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00595.xml"
+  },
+  {
+    "year": 1695,
+    "title": "Mather interprets Queen Mary's death through providence",
+    "tradition": "Protestant Christianity",
+    "summary": "In a Boston imprint on the life and death of Mary II, Cotton Mather drew a religious lesson from the public mourning and change at court.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00596.xml"
+  },
+  {
+    "year": 1695,
+    "title": "Boston ministers rule on marriage to a deceased wife's sister",
+    "tradition": "Protestant Christianity",
+    "summary": "Increase Mather published several ministers' answer to a question about whether marriage to a wife's sister was lawful.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00598.xml"
+  },
+  {
+    "year": 1695,
+    "title": "Thomas Maule publishes a Quaker account of scriptural truth",
+    "tradition": "Religious freedom",
+    "summary": "Maule's New York imprint defended his religious convictions through the testimony of Scripture. The Salem authorities later prosecuted him over the book.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00599.xml"
+  },
+  {
+    "year": 1695,
+    "title": "The Kings County Dutch churches write jointly to Amsterdam",
+    "tradition": "Protestant Christianity",
+    "summary": "The Long Island congregations sent a joint communication to the Classis of Amsterdam as they sought to maintain their ministry.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1117",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1117/mode/1up"
+  },
+  {
+    "year": 1695,
+    "title": "Amsterdam declines a request to return Van Zuuren to Long Island",
+    "tradition": "Protestant Christianity",
+    "summary": "The Classis recorded that it declined a request for the Rev. Casparus van Zuuren to return to the congregations he had previously served.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1129",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1129/mode/1up"
+  },
+  {
+    "year": 1695,
+    "title": "Lamberville reflects on French relations with the Haudenosaunee",
+    "tradition": "Interfaith",
+    "summary": "Writing from Paris to a Jesuit in China, Jean de Lamberville reviewed his unsuccessful attempts to protect peace and criticized the French governor's conduct.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 64",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_64.html"
+  },
+  {
+    "year": 1695,
+    "title": "The Hudson Bay expedition takes Marest back to France",
+    "tradition": "Catholicism",
+    "summary": "After serving as chaplain in the contested Hudson Bay region, Gabriel Marest returned with Pierre Le Moyne d'Iberville and his English prisoners.",
+    "sourceLabel": "Dictionary of Canadian Biography, Pierre-Gabriel Marest",
+    "sourceUrl": "https://www.biographi.ca/en/bio/marest_pierre_gabriel_2E.html"
+  },
+  {
     "year": 1696,
     "title": "Watertown votes to provide separate worship for its western precinct",
     "tradition": "Protestant Christianity",
@@ -11920,6 +14376,86 @@
     "sourceUrl": "https://www.nps.gov/tuma/learn/historyculture/eusebio-francisco-kino.htm"
   },
   {
+    "year": 1696,
+    "title": "Cotton Mather writes about thanksgiving as a religious duty",
+    "tradition": "Protestant Christianity",
+    "summary": "In The Christian Thank-Offering, Mather argued that receiving mercy created obligations of gratitude and obedience.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N00617.xml"
+  },
+  {
+    "year": 1696,
+    "title": "Increase Mather publishes a study of angels",
+    "tradition": "Protestant Christianity",
+    "summary": "The Boston volume Angelographia described the powers and nature of angels and considered how Christians understood their assistance.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00620.xml"
+  },
+  {
+    "year": 1696,
+    "title": "Peter Thacher preaches on death to Boston's artillery company",
+    "tradition": "Protestant Christianity",
+    "summary": "A Boston imprint records the sermon Peter Thacher delivered to the artillery company on Christian victory over sin and death.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00637.xml"
+  },
+  {
+    "year": 1696,
+    "title": "New York Anglicans petition to acquire a church site",
+    "tradition": "Protestant Christianity",
+    "summary": "Members of the Church of England sought permission to purchase land for a church as they organized worship beyond the garrison chapel.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1134",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1134/mode/1up"
+  },
+  {
+    "year": 1696,
+    "title": "New York's Reformed church acts to accept its charter",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dutch congregation took formal action on the charter that incorporated it. It subsequently presented Fletcher with silver in acknowledgment.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1167",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1167/mode/1up"
+  },
+  {
+    "year": 1696,
+    "title": "Dellius is commissioned to help negotiate with the Five Nations",
+    "tradition": "Protestant Christianity",
+    "summary": "Provincial officials appointed Godfridus Dellius and other commissioners to treat with the Haudenosaunee, drawing on the Albany minister's relationships with Indigenous communities.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1169",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1169/mode/1up"
+  },
+  {
+    "year": 1696,
+    "title": "Selyns reports on New York's congregations and Harvard",
+    "tradition": "Protestant Christianity",
+    "summary": "In a letter to Amsterdam, the Reformed minister described the state of churches in New York and also reported news of Harvard College.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1171",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1171/mode/1up"
+  },
+  {
+    "year": 1696,
+    "title": "The Lords of Trade consider Quakers and Mohawk missions",
+    "tradition": "Religious freedom",
+    "summary": "English officials reviewed religion in the northern colonies, including Friends, the work of the New England missionary society, and mission efforts among Mohawks.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1171",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1171/mode/1up"
+  },
+  {
+    "year": 1696,
+    "title": "Albany's Dutch church requests aid for people who lost their property",
+    "tradition": "Protestant Christianity",
+    "summary": "The Albany congregation asked the Reformed church in New York to assist people whose property had been taken in the fighting between French and allied forces and the English colonies.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1176",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1176/mode/1up"
+  },
+  {
+    "year": 1696,
+    "title": "Jesuit lay brother François Malherbe dies",
+    "tradition": "Catholicism",
+    "summary": "The April circular on Malherbe's death commemorated the French missionary who had served in Huronia and later worked around Lake Saint-Jean and Chicoutimi.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 46",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_46.html"
+  },
+  {
     "year": 1697,
     "title": "Salvatierra establishes a permanent mission at Loreto",
     "tradition": "Catholicism",
@@ -11990,6 +14526,94 @@
     "summary": "Members and officers consider subscriptions to support another pastor as the congregation grows, exercising rights under the new charter.",
     "sourceLabel": "Ecclesiastical Records, State of New York, volume 2",
     "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/n25/mode/1up"
+  },
+  {
+    "year": 1697,
+    "title": "John Danforth preaches on prayer at parting",
+    "tradition": "Protestant Christianity",
+    "summary": "Danforth's printed discourse recommended intercessory prayer as a way for friends and members of churches to sustain their bonds when they separated.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00642.xml"
+  },
+  {
+    "year": 1697,
+    "title": "Cotton Mather publishes a life of Jonathan Mitchel",
+    "tradition": "Protestant Christianity",
+    "summary": "The volume recorded the career of the minister at Cambridge, Massachusetts, including his connection to Harvard and the gathered church.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00651.xml"
+  },
+  {
+    "year": 1697,
+    "title": "A Boston sermon memorializes Joshua Moodey",
+    "tradition": "Protestant Christianity",
+    "summary": "Mather's published response to Moodey's death included a biographical account of the minister and reflected on his service to New England churches.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00655.xml"
+  },
+  {
+    "year": 1697,
+    "title": "Thomas Maule publishes an account of persecution in Boston",
+    "tradition": "Religious freedom",
+    "summary": "Maule's tract revisited Massachusetts laws and their use against people who dissented from the religious establishment.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00659.xml"
+  },
+  {
+    "year": 1697,
+    "title": "Gurdon Saltonstall preaches before Connecticut's assembly",
+    "tradition": "Protestant Christianity",
+    "summary": "Connecticut's legislature heard Saltonstall's May election sermon in Hartford. It circulated in a Boston printing.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00669.xml"
+  },
+  {
+    "year": 1697,
+    "title": "Onondaga representatives present proposals to Dellius",
+    "tradition": "Interfaith",
+    "summary": "The record of a June meeting preserves the proposals Onondaga representatives delivered to the Albany minister in his role as a go-between.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1181",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1181/mode/1up"
+  },
+  {
+    "year": 1697,
+    "title": "Trinity's leaders petition over funds raised for captives",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation ordered a petition about money previously raised to redeem captives held at Salé, linking public fundraising to its building effort.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1187",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1187/mode/1up"
+  },
+  {
+    "year": 1697,
+    "title": "Dutch church officers set charges for burials",
+    "tradition": "Religion and public records",
+    "summary": "New York's Reformed church recorded burial rates and defined the title of the officers who administered the church property.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1218",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1218/mode/1up"
+  },
+  {
+    "year": 1697,
+    "title": "Gravier appeals for the reopening of the Chicago mission",
+    "tradition": "Catholicism",
+    "summary": "Gravier told the retired bishop François de Laval that Frontenac had driven missionaries from Chicago and asked him to help reinstate Pierre Pinet.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 65",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_65.html"
+  },
+  {
+    "year": 1697,
+    "title": "François de Crépieul records life among Innu communities",
+    "tradition": "Catholicism",
+    "summary": "Writing from Chicoutimi, de Crépieul described the work and everyday movements of a missionary in the country of the people the text calls Montagnais.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 65",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_65.html"
+  },
+  {
+    "year": 1697,
+    "title": "Laval gives altar silver to the Illinois mission",
+    "tradition": "Catholicism",
+    "summary": "In a September letter, Jacques Gravier acknowledged the former bishop's gift of silver for the mission's altar, material support for worship far from Quebec.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 65",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_65.html"
   },
   {
     "year": 1698,
@@ -12072,6 +14696,86 @@
     "sourceUrl": "https://ldsgenealogy.com/MA/books/History-of-the-church-in-Brattle-street-Boston-part-3.htm"
   },
   {
+    "year": 1698,
+    "title": "A sermon records the life and death of Boston minister John Bailey",
+    "tradition": "Protestant Christianity",
+    "summary": "Cotton Mather's published memorial preserved an account of Bailey's ministry and death for Boston readers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00683.xml"
+  },
+  {
+    "year": 1698,
+    "title": "Cotton Mather writes about sickness and recovery",
+    "tradition": "Protestant Christianity",
+    "summary": "The Boston imprint offered religious counsel on how a person recovering from illness should use restored health.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00684.xml"
+  },
+  {
+    "year": 1698,
+    "title": "Boston sends a pastoral letter to English captives in Africa",
+    "tradition": "Protestant Christianity",
+    "summary": "Mather published a letter addressed to English captives held in Africa, connecting Boston's churches with the concerns of people overseas.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00685.xml"
+  },
+  {
+    "year": 1698,
+    "title": "An Anglican funeral sermon enters Boston's print record",
+    "tradition": "Protestant Christianity",
+    "summary": "Samuel Myles preached at Elizabeth Riscarrick's funeral on December 20. Its printing offers a record of Anglican preaching in Boston.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00688.xml"
+  },
+  {
+    "year": 1698,
+    "title": "Solomon Stoddard preaches on assurance at a Boston lecture",
+    "tradition": "Protestant Christianity",
+    "summary": "Stoddard's lecture sermon examined how a Christian might recognize assurance of salvation.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00707.xml"
+  },
+  {
+    "year": 1698,
+    "title": "Selyns sends Amsterdam a list of New York catechumens",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dutch minister's September correspondence preserved the names of people receiving instruction for membership in New York's Reformed church.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1230",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1230/mode/1up"
+  },
+  {
+    "year": 1698,
+    "title": "Dutch church officers answer a request to rebury Leisler",
+    "tradition": "Protestant Christianity",
+    "summary": "The church masters responded to a proposal to move Jacob Leisler's remains into the Dutch church, bringing a provincial conflict into a decision about sacred burial space.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1242",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1242/mode/1up"
+  },
+  {
+    "year": 1698,
+    "title": "Schuyler and Dellius report on talks with New France",
+    "tradition": "Interfaith",
+    "summary": "The delegation reported that contacts with Canada included disputes over the place of French Catholic and English Protestant missionaries among Indigenous nations.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1225",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1225/mode/1up"
+  },
+  {
+    "year": 1698,
+    "title": "Quebec seminary missionaries reach Mackinac",
+    "tradition": "Catholicism",
+    "summary": "Gravier wrote that priests from the Seminary of Quebec had arrived at Mackinac and that the Jesuits planned to assist them on the western missions.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 65",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_65.html"
+  },
+  {
+    "year": 1698,
+    "title": "Bellomont proclaims an October fast in New York",
+    "tradition": "Religion and public records",
+    "summary": "A proclamation signed at Fort William Henry called for a province-wide day of fasting and prayer on October 26.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00697.xml"
+  },
+  {
     "year": 1699,
     "title": "Zuni people descend from Corn Mountain and establish a new village",
     "tradition": "Indigenous traditions",
@@ -12150,6 +14854,86 @@
     "summary": "The Jesuit’s journeys bring him into contact with regional Indigenous communities and add information about routes that could link New Spain’s mission districts.",
     "sourceLabel": "Kino Historical Society, Timeline",
     "sourceUrl": "https://padrekino.com/index.php/khs_home/kino-life/khs_timeline"
+  },
+  {
+    "year": 1699,
+    "title": "Daniel Leeds reprints an internal Quaker dispute",
+    "tradition": "Protestant Christianity",
+    "summary": "A New York imprint presented a case involving Edward Billing and reproduced judgments attributed to George Fox and other early Quaker leaders.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00677.xml"
+  },
+  {
+    "year": 1699,
+    "title": "Jonathan Dickinson publishes a Quaker account of shipwreck and survival",
+    "tradition": "Protestant Christianity",
+    "summary": "The Philadelphia publication described captivity and travel along Florida's coast after the 1696 wreck, interpreting the experience through divine providence.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200404/N00716.xml"
+  },
+  {
+    "year": 1699,
+    "title": "Cotton Mather offers advice on governing a household",
+    "tradition": "Protestant Christianity",
+    "summary": "A Family Well-Ordered treated relations between parents and children as religious responsibilities and offered guidance to both.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200510/N00727.xml"
+  },
+  {
+    "year": 1699,
+    "title": "John Williams's Springfield execution sermon is published",
+    "tradition": "Protestant Christianity",
+    "summary": "The Boston title records the sermon Williams preached in 1698 at the execution of Sarah Smith, an example of public preaching tied to punishment.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200407/N00748.xml"
+  },
+  {
+    "year": 1699,
+    "title": "A Hartford minister's short catechism appears in Boston",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed work preserved instruction prepared by Samuel Stone, an early minister at Hartford, for a later generation of readers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200609/N29550.xml"
+  },
+  {
+    "year": 1699,
+    "title": "The Classis of Amsterdam acknowledges a Massachusett Bible",
+    "tradition": "Protestant Christianity",
+    "summary": "The Dutch regional church body acknowledged receipt of an Indigenous-language Bible in its correspondence with Henry Selyns.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1296",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1296/mode/1up"
+  },
+  {
+    "year": 1699,
+    "title": "Ministers of three traditions defend Dellius",
+    "tradition": "Protestant Christianity",
+    "summary": "Dutch, French, and English clergy in New York signed a testimonial on behalf of the embattled Albany minister.",
+    "sourceLabel": "Ecclesiastical Records, State of New York, vol. II, p. 1320",
+    "sourceUrl": "https://archive.org/details/ecclesiasticalre02newy/page/1320/mode/1up"
+  },
+  {
+    "year": 1699,
+    "title": "Marest reports a larger church for the Illinois mission",
+    "tradition": "Catholicism",
+    "summary": "Writing from the Illinois country in April, Marest reported that a new church had been built to serve an increased number of converts.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 65",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_65.html"
+  },
+  {
+    "year": 1699,
+    "title": "Jacques Bigot writes from the Abenaki mission",
+    "tradition": "Catholicism",
+    "summary": "A surviving letter attributed to Bigot records communications between Jesuits from the Abenaki country in the final year of the century.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 65",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_65.html"
+  },
+  {
+    "year": 1699,
+    "title": "A deed confirms Jesuit possession of the Sillery property",
+    "tradition": "Catholicism",
+    "summary": "The deed concerned church and mission lands the Jesuits had administered as guardians of Indigenous property. Their subsequent memorial characterized it as confirmation of possession.",
+    "sourceLabel": "Jesuit Relations and Allied Documents, vol. 66",
+    "sourceUrl": "https://moses.creighton.edu/kripke/jesuitrelations/relations_66.html"
   },
   {
     "year": 1700,
