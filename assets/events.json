@@ -41224,6 +41224,70 @@
     "sourceUrl": "https://wellcomecollection.org/works/raw94r89"
   },
   {
+    "year": 1793,
+    "title": "Yellow fever kills Baltimore’s designated Catholic coadjutor",
+    "tradition": "Catholicism",
+    "summary": "Lawrence Graessel, whom John Carroll had chosen as a prospective assistant bishop, dies during the Philadelphia epidemic after ministering to the sick.",
+    "sourceLabel": "John Gilmary Shea, History of the Catholic Church in the United States, vol. II, p. 410",
+    "sourceUrl": "https://archive.org/details/historyofcatholi02inshea/page/410/mode/1up"
+  },
+  {
+    "year": 1793,
+    "title": "A Biddeford church publishes a heresy proceeding",
+    "tradition": "Protestant Christianity",
+    "summary": "A printed account records the May 2 trial of Jeremiah Hill before Biddeford’s Church of Christ. The controversy shows how a local congregation judged disputed beliefs.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-201004/N19619.xml"
+  },
+  {
+    "year": 1793,
+    "title": "Samuel Hopkins preaches against the slave trade in Providence",
+    "tradition": "Protestant Christianity",
+    "summary": "The Newport minister addresses Rhode Island abolitionists at a Baptist meetinghouse, bringing a religious case against both the transatlantic trade and slavery itself.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N19635.xml"
+  },
+  {
+    "year": 1793,
+    "title": "A Vermont imprint records an account of Black conversion",
+    "tradition": "Protestant Christianity",
+    "summary": "Printers in Windsor publish an unnamed Black Christian’s testimony with a separate account of Polly Davis of New Hampshire. The pamphlet preserves two conversion narratives assembled by local ministers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200909/N19388.xml"
+  },
+  {
+    "year": 1793,
+    "title": "Salem Moravians use a new baptismal liturgy",
+    "tradition": "Protestant Christianity",
+    "summary": "Johann Kohler introduces the community’s new rite while baptizing Henriette Fredericke Vierling at an evening service in December.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2474",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2474/mode/1up"
+  },
+  {
+    "year": 1793,
+    "title": "Quaker delegates travel to western treaty talks",
+    "tradition": "Protestant Christianity",
+    "summary": "Philadelphia Friends send delegates including William Savery and Jacob Lindley to observe negotiations involving the Western Confederacy and the United States.",
+    "sourceLabel": "Canadian Friends Historical Association, Quaker visits to the Niagara region",
+    "sourceUrl": "https://cfha.info/publications/journal64.pdf#page=4"
+  },
+  {
+    "year": 1793,
+    "title": "A New York Episcopal pamphlet challenges Methodist teaching",
+    "tradition": "Protestant Christianity",
+    "summary": "An anonymous author addresses members of the city’s Episcopal church and objects to Methodist doctrine and styles of religious experience.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-201004/N19498.xml"
+  },
+  {
+    "year": 1793,
+    "title": "James Bolton prints a defense of universal restoration",
+    "tradition": "Unitarian Universalism",
+    "summary": "Bolton argues that the final restoration of humanity follows from Jesus’s teaching, adding a published voice to the early American Universalist debate.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200909/N19360.xml"
+  },
+  {
     "year": 1794,
     "title": "Orthodox missionaries arrive in Alaska",
     "tradition": "Christianity",
@@ -41302,6 +41366,70 @@
     "summary": "The Methodist bishop visits the Dorchester County site, which develops a lasting role in the region’s circuit and camp-meeting tradition.",
     "sourceLabel": "South Carolina Department of Archives and History, Cypress marker",
     "sourceUrl": "https://www.palmettomarkers.com/markers/18-14-cypress-methodist-camp-ground.html"
+  },
+  {
+    "year": 1794,
+    "title": "Philadelphia’s African Church opens for worship",
+    "tradition": "Protestant Christianity",
+    "summary": "Absalom Jones’s congregation opens its church on July 17, with Episcopal minister Samuel Magaw preaching at the dedication. The congregation subsequently joins the Episcopal diocese.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N20759.xml"
+  },
+  {
+    "year": 1794,
+    "title": "Quakers witness the Canandaigua negotiations",
+    "tradition": "Interfaith",
+    "summary": "William Savery’s diary records the treaty council between the Haudenosaunee and a United States commissioner, where Friends attended at Indigenous leaders’ request.",
+    "sourceLabel": "Haverford College Quaker and Special Collections, William Savery diaries",
+    "sourceUrl": "https://archives.tricolib.brynmawr.edu/resources/hcmc-975-01-061"
+  },
+  {
+    "year": 1794,
+    "title": "A Philadelphia edition preserves a woman’s Quaker preaching",
+    "tradition": "Protestant Christianity",
+    "summary": "A publisher prints a discourse delivered by a visiting English Friend at the Pine Street Meeting House in 1769, paired with another Friend’s prayer.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200902/N20500.xml"
+  },
+  {
+    "year": 1794,
+    "title": "A Boston edition brings Hannah More’s education argument to American readers",
+    "tradition": "Protestant Christianity",
+    "summary": "More answers a speech from the French National Convention and argues for grounding public education in religion. The Boston edition also includes her appeal to women.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N20823.xml"
+  },
+  {
+    "year": 1794,
+    "title": "Charleston’s German Lutherans incorporate St. John’s",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation receives its charter under the name German Lutheran Congregation of St. John’s Church, giving a durable legal identity to a German-language religious community.",
+    "sourceLabel": "South Carolina historical marker, St. John’s Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/36-07-st-johns-church.html"
+  },
+  {
+    "year": 1794,
+    "title": "Wachovia Moravians clarify baptism for children outside membership",
+    "tradition": "Protestant Christianity",
+    "summary": "The year’s records distinguish children of regular hearers from families attached to other denominations as ministers respond to baptism requests.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2495",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2495/mode/1up"
+  },
+  {
+    "year": 1794,
+    "title": "Samuel Hopkins publishes a study of the millennium",
+    "tradition": "Protestant Christianity",
+    "summary": "The Congregational theologian interprets the biblical promise of a thousand-year age and considers what that future would mean for Christian life.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-201004/N20278.xml"
+  },
+  {
+    "year": 1794,
+    "title": "Neely’s Creek receives its first settled minister",
+    "tradition": "Protestant Christianity",
+    "summary": "William Blackstock takes charge of the Associate Reformed Presbyterian congregation near present-day Rock Hill, South Carolina.",
+    "sourceLabel": "South Carolina historical marker, Neely’s Creek A.R.P. Church and Cemetery",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/46-83-neelys-creek-arp-church-and-cemetery.html"
   },
   {
     "year": 1795,
@@ -41384,6 +41512,70 @@
     "sourceUrl": "https://files.nc.gov/ncdcr/nr/LN0212.pdf#page=17"
   },
   {
+    "year": 1795,
+    "title": "Bishop Peñalver takes up his post in New Orleans",
+    "tradition": "Catholicism",
+    "summary": "Luis Peñalver y Cárdenas arrives from Cuba to take charge of the Catholic diocese that covers Spanish Louisiana and the Floridas.",
+    "sourceLabel": "Archdiocese of New Orleans, Our Archbishops",
+    "sourceUrl": "https://archdiocese-no.org/archbishops"
+  },
+  {
+    "year": 1795,
+    "title": "Francis Asbury opens Mount Bethel Academy",
+    "tradition": "Protestant Christianity",
+    "summary": "Asbury opens an early Methodist school in South Carolina on land supplied by Edward Finch, extending a church network into formal education.",
+    "sourceLabel": "South Carolina historical marker, Mount Bethel Academy",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/36-11-mount-bethel-academy.html"
+  },
+  {
+    "year": 1795,
+    "title": "Wachovia observes a nationwide day of prayer and thanksgiving",
+    "tradition": "Religion and public records",
+    "summary": "Moravian communities follow the federal proclamation setting February 19 aside for public prayer and thanks, recording the observance in their annual account.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2528",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2528/mode/1up"
+  },
+  {
+    "year": 1795,
+    "title": "Jeremy Belknap compiles Sacred Poetry",
+    "tradition": "Protestant Christianity",
+    "summary": "The Boston minister selects psalms and hymns for a collection intended for public worship and private devotion.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200604/N21498.xml"
+  },
+  {
+    "year": 1795,
+    "title": "Union College receives a nonsectarian charter",
+    "tradition": "Interfaith",
+    "summary": "The Schenectady college begins with a charter that gives it a common institutional home across religious denominations.",
+    "sourceLabel": "Schenectady County Public Library, History of the Mohawk Valley",
+    "sourceUrl": "https://www.schenectadyhistory.org/~schenect/resources/mvgw/history/106.html"
+  },
+  {
+    "year": 1795,
+    "title": "Enos Hitchcock dedicates two Congregational meetinghouses",
+    "tradition": "Protestant Christianity",
+    "summary": "Hitchcock uses a dedication discourse in Providence and at the West Parish of Brookfield, Massachusetts, where the new meetinghouse opens in November.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N21895.xml"
+  },
+  {
+    "year": 1795,
+    "title": "Portsmouth Universalists publish a Christmas discourse",
+    "tradition": "Unitarian Universalism",
+    "summary": "Wardens at the Universal Meeting-House arrange to print George Richards’s 1794 Christmas sermon, sharing the congregation’s teaching beyond the place where it was delivered.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N22291.xml"
+  },
+  {
+    "year": 1795,
+    "title": "North Yarmouth Baptists publish two discourses on baptism",
+    "tradition": "Protestant Christianity",
+    "summary": "Abraham Cummings addresses the form of baptism and who should receive it. His hearers in what is now Maine ask for the discourses to be printed.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-201004/N21675.xml"
+  },
+  {
     "year": 1796,
     "title": "Black Methodists organize separate worship in New York",
     "tradition": "Protestant Christianity",
@@ -41462,6 +41654,70 @@
     "summary": "Charleston’s remaining independent Huguenot congregation loses its earlier building in a city fire. It rebuilds and preserves a distinctive French Protestant presence.",
     "sourceLabel": "South Carolina historical marker, Huguenot Church",
     "sourceUrl": "https://www.palmettomarkers.com/markers/10-137-huguenot-church.html"
+  },
+  {
+    "year": 1796,
+    "title": "Philadelphia’s first Unitarian society organizes",
+    "tradition": "Unitarian Universalism",
+    "summary": "Twenty organizers form the First Unitarian Society of Philadelphia in June with encouragement from Joseph Priestley, the English minister and scientist who settled in Pennsylvania.",
+    "sourceLabel": "First Unitarian Church of Philadelphia, Congregational History",
+    "sourceUrl": "https://philauu.org/history-of-our-congregation/"
+  },
+  {
+    "year": 1796,
+    "title": "Samuel Seabury dies in New London",
+    "tradition": "Protestant Christianity",
+    "summary": "The first bishop in the American Episcopal succession dies after serving Connecticut and Rhode Island, leaving those dioceses to choose successors.",
+    "sourceLabel": "The Episcopal Church, Past presiding bishops",
+    "sourceUrl": "https://www.episcopalchurch.org/who-we-are/our-history/past-presiding-bishops/"
+  },
+  {
+    "year": 1796,
+    "title": "St. Thomas secures a Pennsylvania charter",
+    "tradition": "Protestant Christianity",
+    "summary": "Pennsylvania incorporates Philadelphia’s African Episcopal Church of St. Thomas, giving Absalom Jones’s congregation formal standing under state law.",
+    "sourceLabel": "Historical Society of the Episcopal Church, History of the African Episcopal Church of St. Thomas",
+    "sourceUrl": "https://hsec.us/news?pg=9%2C8"
+  },
+  {
+    "year": 1796,
+    "title": "William Savery begins a religious visit to Europe",
+    "tradition": "Protestant Christianity",
+    "summary": "The Philadelphia Quaker minister begins the journey recorded in his diaries, visiting Friends and their meetings across Britain and continental Europe.",
+    "sourceLabel": "Haverford College Quaker and Special Collections, William Savery diaries",
+    "sourceUrl": "https://archives.tricolib.brynmawr.edu/resources/hcmc-975-01-061"
+  },
+  {
+    "year": 1796,
+    "title": "Quaker lawyer Miers Fisher answers Thomas Paine",
+    "tradition": "Protestant Christianity",
+    "summary": "Fisher’s Philadelphia reply to The Age of Reason links the debate over revelation to questions about Scripture, moral evil, and training for Christian ministry.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-201106/N23021.xml"
+  },
+  {
+    "year": 1796,
+    "title": "Salem admits Friedrich Meinung to its choir of singers",
+    "tradition": "Protestant Christianity",
+    "summary": "The Moravian elders record a young Salem resident’s entry into the choir, one of the organized roles through which members participated in worship.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2566",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2566/mode/1up"
+  },
+  {
+    "year": 1796,
+    "title": "An Associate Reformed congregation begins at Midway",
+    "tradition": "Protestant Christianity",
+    "summary": "Midway, later called Concord, begins as a daughter congregation of Generostee in the South Carolina backcountry.",
+    "sourceLabel": "South Carolina historical marker, Generostee A.R.P. Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/04-31-generostee-arp-church.html"
+  },
+  {
+    "year": 1796,
+    "title": "Edmund Botsford takes charge of Georgetown’s Baptist congregation",
+    "tradition": "Protestant Christianity",
+    "summary": "The English-born minister begins serving the congregation that had separated from the Waccamaw Baptist church two years earlier.",
+    "sourceLabel": "South Carolina historical marker, Antipedo Baptist Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/22-17-antipedo-baptist-church.html"
   },
   {
     "year": 1797,
@@ -41544,6 +41800,70 @@
     "sourceUrl": "https://www.palmettomarkers.com/markers/39-07-oolenoy-baptist-church.html"
   },
   {
+    "year": 1797,
+    "title": "Massachusetts and Connecticut consecrate Episcopal bishops",
+    "tradition": "Protestant Christianity",
+    "summary": "Edward Bass becomes the first diocesan bishop of Massachusetts in May. Abraham Jarvis succeeds Samuel Seabury as bishop of Connecticut in October.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1797,
+    "title": "Philadelphia Catholics establish St. Joseph’s orphan asylum",
+    "tradition": "Catholicism",
+    "summary": "Catholics organize care for children left without parents after yellow fever, laying the foundation for St. Joseph’s Orphan Asylum.",
+    "sourceLabel": "Encyclopedia of Greater Philadelphia, Orphanages and Orphans",
+    "sourceUrl": "https://philadelphiaencyclopedia.org/essays/orphanages-and-orphans/"
+  },
+  {
+    "year": 1797,
+    "title": "German-speaking families request Moravian preaching beyond Muddy Creek",
+    "tradition": "Protestant Christianity",
+    "summary": "About thirty families ask for regular services after Johann Kohler resumes preaching at the rural North Carolina church on April 23.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2584",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2584/mode/1up"
+  },
+  {
+    "year": 1797,
+    "title": "Anna Benigna Benzien succeeds Johanna Colver in Salem",
+    "tradition": "Protestant Christianity",
+    "summary": "At a memorial lovefeast, the Single Sisters and schoolgirls learn that Benzien will succeed Colver as the choir’s leader.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2583",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2583/mode/1up"
+  },
+  {
+    "year": 1797,
+    "title": "Samuel Miller addresses the New York Manumission Society",
+    "tradition": "Protestant Christianity",
+    "summary": "The Presbyterian minister speaks at the society’s request on April 12. The published discourse brought clerical support to the city’s organizing against slavery.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N24540.xml"
+  },
+  {
+    "year": 1797,
+    "title": "Job Scott’s travels appear in print",
+    "tradition": "Protestant Christianity",
+    "summary": "A New York publisher issues the late Friends minister’s journal, circulating a record of a Quaker ministry conducted through travel, preaching, and meetings.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200909/N24755.xml"
+  },
+  {
+    "year": 1797,
+    "title": "Building begins on San Juan Capistrano’s Great Stone Church",
+    "tradition": "Catholicism",
+    "summary": "The mission begins a nine-year project on February 2. Indigenous laborers build the church that opens in 1806.",
+    "sourceLabel": "Library of Congress, California Missions and Landmarks",
+    "sourceUrl": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/californiamissio00forb/californiamissio00forb.pdf#page=89"
+  },
+  {
+    "year": 1797,
+    "title": "John Mitchell Mason addresses the New York Missionary Society",
+    "tradition": "Protestant Christianity",
+    "summary": "At the annual meeting in November the Presbyterian minister makes a theological case for the interdenominational society’s mission work. The printed sermon includes a report of the meeting.",
+    "sourceLabel": "John Mitchell Mason, Hope for the Heathen, 1797",
+    "sourceUrl": "https://media.confessional.org/archives/mason-1797-hope-for-the-heathen.pdf"
+  },
+  {
     "year": 1798,
     "title": "Connecticut Congregationalists organize a missionary society",
     "tradition": "Protestant Christianity",
@@ -41622,6 +41942,70 @@
     "summary": "The congregation that becomes First Baptist Church of Spartanburg adopts the name Bethel, part of its development as a local institution.",
     "sourceLabel": "South Carolina historical marker, First Baptist Church",
     "sourceUrl": "https://www.palmettomarkers.com/markers/42-41-first-baptist-church.html"
+  },
+  {
+    "year": 1798,
+    "title": "Cornplanter invites Friends to work with the Seneca",
+    "tradition": "Interfaith",
+    "summary": "The Seneca leader invites five Quakers to support agriculture and schooling. Their visits become part of the Philadelphia Friends’ longstanding involvement in the region.",
+    "sourceLabel": "Haverford College Quaker and Special Collections, Joel Swayne diary",
+    "sourceUrl": "https://archives.tricolib.brynmawr.edu/resources/hcmc-975-01-078"
+  },
+  {
+    "year": 1798,
+    "title": "Presbyterians organize at Spruce Creek",
+    "tradition": "Protestant Christianity",
+    "summary": "A congregation forms in what is now Huntingdon County, Pennsylvania. It later establishes its surviving rural church building there.",
+    "sourceLabel": "Pennsylvania Historical and Museum Commission, Spruce Creek Church marker",
+    "sourceUrl": "https://data.pa.gov/resource/xt8f-pzzz.json?id=1949HM00074"
+  },
+  {
+    "year": 1798,
+    "title": "A Baltimore pamphlet explains New Jerusalem theology",
+    "tradition": "Protestant Christianity",
+    "summary": "The compendium sets out distinctive teachings of the New Church associated with Emanuel Swedenborg for a new American readership.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-201004/N25307.xml"
+  },
+  {
+    "year": 1798,
+    "title": "Lemuel Haynes addresses Rutland’s voters",
+    "tradition": "Protestant Christianity",
+    "summary": "The Black Congregational pastor delivers a sermon at the Vermont town’s annual freemen’s meeting, giving a local example of clergy addressing citizens gathered for elections.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N25513.xml"
+  },
+  {
+    "year": 1798,
+    "title": "A new organ serves Salem’s Moravian meeting hall",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation records the installation of an organ in its communal worship room. Donations help finance the instrument.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2603",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2603/mode/1up"
+  },
+  {
+    "year": 1798,
+    "title": "Elihu Hubbard Smith speaks to New York emancipation advocates",
+    "tradition": "Religion and public records",
+    "summary": "The New York Manumission Society prints Smith’s April address, a public contribution to the abolition discussion alongside sermons from the city’s ministers.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N25981.xml"
+  },
+  {
+    "year": 1798,
+    "title": "A Boston church observes a prayer day amid epidemic disease",
+    "tradition": "Protestant Christianity",
+    "summary": "An address at Brattle Street Church marks a day the congregation sets aside for religious observance in response to the illnesses affecting American towns.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N25587.xml"
+  },
+  {
+    "year": 1798,
+    "title": "An American imprint challenges universal salvation",
+    "tradition": "Protestant Christianity",
+    "summary": "The printed argument sets Scripture against the claim that all people will ultimately be saved, evidence of the controversy accompanying the spread of Universalism.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200809/N25970.xml"
   },
   {
     "year": 1799,
@@ -41704,6 +42088,70 @@
     "sourceUrl": "https://content.www.wellcomecollection.org/works/rhbqrf8b"
   },
   {
+    "year": 1799,
+    "title": "Alice Lalor and her companions establish a Georgetown school",
+    "tradition": "Catholicism",
+    "summary": "Invited by Leonard Neale, Lalor, Maria McDermott, and Maria Sharpe begin educating girls. Their school grows into Georgetown Visitation.",
+    "sourceLabel": "Georgetown Visitation Preparatory School, School History",
+    "sourceUrl": "https://www.visi.org/our-mission/history-of-georgetown-visitation"
+  },
+  {
+    "year": 1799,
+    "title": "Two Moravians set out to explore a Cherokee mission",
+    "tradition": "Protestant Christianity",
+    "summary": "Abraham Steiner and Friedrich Christian von Schweinitz receive instructions in Salem and head toward Knoxville to consult about work with the Cherokees.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2626",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2626/mode/1up"
+  },
+  {
+    "year": 1799,
+    "title": "Dorchester’s religious youth society marks its centenary",
+    "tradition": "Protestant Christianity",
+    "summary": "Thaddeus Mason Harris addresses the Religious Society of Young Men on its hundredth anniversary. The Massachusetts society had formed in 1699.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-1/N26744.xml"
+  },
+  {
+    "year": 1799,
+    "title": "New York missionaries publish their instructions and charge",
+    "tradition": "Protestant Christianity",
+    "summary": "A volume records sermons from two denominations and a charge to the first missionary, making the New York Missionary Society’s plans public.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200809/N26848.xml"
+  },
+  {
+    "year": 1799,
+    "title": "Richard Allen delivers a eulogy at Bethel Church",
+    "tradition": "Protestant Christianity",
+    "summary": "On December 29 the Philadelphia minister uses George Washington’s emancipation provision to press his congregation and a wider public to reckon with slavery.",
+    "sourceLabel": "George Washington Presidential Library at Mount Vernon, Eulogies",
+    "sourceUrl": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/eulogies"
+  },
+  {
+    "year": 1799,
+    "title": "Jonathan Edwards becomes president of Union College",
+    "tradition": "Protestant Christianity",
+    "summary": "The Congregational minister, author of a published antislavery sermon, takes up the presidency of the young nonsectarian college in Schenectady.",
+    "sourceLabel": "Union College, Presidents of Union College",
+    "sourceUrl": "https://www.union.edu/about/history-and-traditions/presidents/jonathan-edwards"
+  },
+  {
+    "year": 1799,
+    "title": "A published critic examines Presbyterian confessional teaching",
+    "tradition": "Protestant Christianity",
+    "summary": "A new imprint questions principles in the Presbyterian confession, documenting public debate over how the denomination defines and enforces its doctrine.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-201106/N26801.xml"
+  },
+  {
+    "year": 1799,
+    "title": "A Connecticut discourse lays out a millennial interpretation",
+    "tradition": "Protestant Christianity",
+    "summary": "A printed East Windsor discourse makes an account of the latter days available to readers, part of the period’s debate over biblical prophecy.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200504/N26414.xml"
+  },
+  {
     "year": 1800,
     "title": "A religious revival draws worshippers to Red River",
     "tradition": "Christianity",
@@ -41782,6 +42230,70 @@
     "summary": "The legislature restricts Black religious gatherings, part of a wider system of law limiting independent worship by enslaved and free Black people.",
     "sourceLabel": "American Eras, Religion chronology",
     "sourceUrl": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/1783-1815-religion-chronology"
+  },
+  {
+    "year": 1800,
+    "title": "John Carroll consecrates Leonard Neale in Baltimore",
+    "tradition": "Catholicism",
+    "summary": "Carroll makes Neale his assistant bishop on December 7 at St. Peter’s. It is the first Catholic episcopal consecration held in the United States.",
+    "sourceLabel": "John Gilmary Shea, History of the Catholic Church in the United States, vol. II, p. 499",
+    "sourceUrl": "https://archive.org/details/historyofcatholi02inshea/page/499/mode/1up"
+  },
+  {
+    "year": 1800,
+    "title": "Baltimore Catholics join the national mourning for Washington",
+    "tradition": "Catholicism",
+    "summary": "John Carroll delivers a memorial address at St. Peter’s on February 22. The Catholic bishop’s address appears in a Baltimore edition.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-2/N27849.xml"
+  },
+  {
+    "year": 1800,
+    "title": "Salem dedicates its new Moravian church",
+    "tradition": "Protestant Christianity",
+    "summary": "The North Carolina congregation consecrates a new sanctuary after years of meeting in the hall of the communal house.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VI, p. 2949",
+    "sourceUrl": "https://archive.org/details/recordsofthemora06frie/page/2949/mode/1up"
+  },
+  {
+    "year": 1800,
+    "title": "Edward Bass consecrates a new church in Newburyport",
+    "tradition": "Protestant Christianity",
+    "summary": "Massachusetts’s Episcopal bishop consecrates the new building of the congregation he serves in October.",
+    "sourceLabel": "William B. Sprague, Annals of the American Pulpit, Episcopal clergy",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Annals_of_the_American_pulpit%2C_or%2C_Commemorative_notices_of_distinguished_American_clergymen_of_various_denominations_-_from_the_early_settlement_of_the_country_to_the_close_of_the_year_%28IA_00839292.1349.emory.edu%29.pdf#page=167"
+  },
+  {
+    "year": 1800,
+    "title": "Mount Hebron Methodists gather in Martin Hook’s home",
+    "tradition": "Protestant Christianity",
+    "summary": "The South Carolina congregation begins with a household meeting before establishing a separate place of worship near Half Way Ground.",
+    "sourceLabel": "South Carolina historical marker, Mt. Hebron United Methodist Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/32-15-mt-hebron-united-methodist-church.html"
+  },
+  {
+    "year": 1800,
+    "title": "Goshen Baptists adopt the Goucher Creek name",
+    "tradition": "Protestant Christianity",
+    "summary": "The rural South Carolina church changes its name to Goucher Creek Baptist Church, linking the congregation to the community where it worshipped.",
+    "sourceLabel": "South Carolina historical marker, Groucher Baptist Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/11-11-groucher-baptist-church.html"
+  },
+  {
+    "year": 1800,
+    "title": "A New York edition circulates George Fox’s journal",
+    "tradition": "Protestant Christianity",
+    "summary": "The two-volume edition gives American readers an account of the Quaker founder’s spiritual experiences, travels, and ministry.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200902/N28090.xml"
+  },
+  {
+    "year": 1800,
+    "title": "New Brunswick’s Dutch Reformed church holds a Washington commemoration",
+    "tradition": "Protestant Christianity",
+    "summary": "A published New Jersey oration documents how a Dutch Reformed congregation took part in public mourning for the first president.",
+    "sourceLabel": "Evans Early American Imprints, Text Creation Partnership",
+    "sourceUrl": "https://github.com/Text-Creation-Partnership/Evans-TCP/blob/04bfb0c994a0d57a0bcfa2464263242a05b2c6e8/evans/XML/xml-200802-2/N28109.xml"
   },
   {
     "year": 1801,
