@@ -44441,11 +44441,11 @@
   },
   {
     "year": 1815,
-    "title": "A fire destroys the colonial Biggin church",
+    "title": "A fire destroys the colonial St. Thomas church",
     "tradition": "Protestant Christianity",
-    "summary": "A forest fire destroys the parish church in present-day Berkeley County, South Carolina, forcing a new phase in the congregation’s life.",
-    "sourceLabel": "South Carolina historical marker, Biggin Church Ruins",
-    "sourceUrl": "https://www.palmettomarkers.com/markers/08-13-biggin-church-ruins.html"
+    "summary": "A forest fire destroys the Berkeley County parish’s worship building, which dated to 1708. The Episcopal congregation replaces it four years later.",
+    "sourceLabel": "South Carolina historical marker, St. Thomas Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/08-13-st-thomas-church.html"
   },
   {
     "year": 1815,
@@ -44737,11 +44737,11 @@
   },
   {
     "year": 1817,
-    "title": "John’s Island Presbyterians build a new church",
+    "title": "St. John’s Episcopal parish rebuilds on Johns Island",
     "tradition": "Protestant Christianity",
-    "summary": "The South Carolina congregation builds the church it uses until fire destroys the building during the Civil War.",
-    "sourceLabel": "South Carolina historical marker, Johns Island Presbyterian Church",
-    "sourceUrl": "https://www.palmettomarkers.com/markers/10-134-johns-island-presbyterian-church.html"
+    "summary": "The South Carolina congregation puts up a new church after its colonial parish building fell into ruin following the Revolution.",
+    "sourceLabel": "South Carolina historical marker, St. John’s Episcopal Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/10-134-st-john-s-episcopal-church.html"
   },
   {
     "year": 1818,
@@ -44881,11 +44881,11 @@
   },
   {
     "year": 1818,
-    "title": "Cashaway Baptists relocate and take the name Mechanicsville",
+    "title": "Mount Pleasant Baptists relocate and take the name Mechanicsville",
     "tradition": "Protestant Christianity",
-    "summary": "A South Carolina congregation moves from its earlier sanctuary and builds a new one, carrying on the joint congregation formed through the earlier Cashaway merger.",
-    "sourceLabel": "South Carolina historical marker, Cashaway Baptist Church",
-    "sourceUrl": "https://www.palmettomarkers.com/markers/16-61-cashaway-baptist-church.html"
+    "summary": "The South Carolina congregation, which absorbed Cashaway Baptist Church in 1791, moves about two miles south and builds another sanctuary.",
+    "sourceLabel": "South Carolina historical marker, Mount Pleasant Baptist Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/16-61-mount-pleasant-baptist-church.html"
   },
   {
     "year": 1819,
@@ -44969,7 +44969,7 @@
   },
   {
     "year": 1819,
-    "title": "Philander Chase and Thomas Brownell join the Episcopal episcopate",
+    "title": "Ohio and Connecticut consecrate Episcopal bishops",
     "tradition": "Protestant Christianity",
     "summary": "Chase is consecrated as the first bishop of Ohio in February. Brownell is consecrated as bishop of Connecticut in October.",
     "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
@@ -45155,7 +45155,7 @@
     "year": 1820,
     "title": "Sumter Baptists become an independent congregation",
     "tradition": "Protestant Christianity",
-    "summary": "Thirteen years after forming as a branch of a neighboring Baptist church, the Sumter body becomes independent on September 24.",
+    "summary": "Seven years after forming as a branch of a neighboring Baptist church, the Sumter body becomes independent on September 24.",
     "sourceLabel": "South Carolina historical marker, First Baptist Church of Sumter",
     "sourceUrl": "https://www.palmettomarkers.com/markers/43-21-first-baptist-church.html"
   },
@@ -45297,11 +45297,11 @@
   },
   {
     "year": 1821,
-    "title": "Jacksonboro Episcopalians establish a summer chapel",
+    "title": "Jacksonboro Presbyterians establish a summer chapel",
     "tradition": "Protestant Christianity",
-    "summary": "The congregation puts up a chapel used during the summer at Walterboro, South Carolina.",
-    "sourceLabel": "South Carolina historical marker, St. Jude’s Episcopal Church",
-    "sourceUrl": "https://www.palmettomarkers.com/markers/15-19-st-jude-s-episcopal-church.html"
+    "summary": "The congregation puts up a chapel at Walterboro, South Carolina, which later becomes Bethel Presbyterian Church’s main place of worship.",
+    "sourceLabel": "South Carolina historical marker, Bethel Presbyterian Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/15-19-bethel-presbyterian-church.html"
   },
   {
     "year": 1821,
@@ -45452,8 +45452,8 @@
     "title": "Ruhamah Methodists begin meeting under a brush arbor",
     "tradition": "Protestant Christianity",
     "summary": "The South Carolina congregation organizes and worships outdoors before securing a church building.",
-    "sourceLabel": "South Carolina historical marker, Ruhamah Methodist Church",
-    "sourceUrl": "https://www.palmettomarkers.com/markers/04-50-ruhamah-methodist-church.html"
+    "sourceLabel": "South Carolina historical marker, Ruhamah Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/04-50-ruhamah-church.html"
   },
   {
     "year": 1822,
@@ -45544,6 +45544,70 @@
     "sourceUrl": "https://www.palmettomarkers.com/markers/19-03-first-baptist-church.html"
   },
   {
+    "year": 1823,
+    "title": "The Jesuits force six enslaved people to move to Missouri",
+    "tradition": "Catholicism",
+    "summary": "Thomas and Molly Brown, Moses and Nancy Queen, and Isaac and Susan Hawkins are taken from Maryland to help establish the Jesuit mission near St. Louis.",
+    "sourceLabel": "Society of Jesus, Slavery, History, Memory and Reconciliation, Missouri",
+    "sourceUrl": "https://www.jesuits.org/our-work/shmr/what-we-have-learned/missouri/"
+  },
+  {
+    "year": 1823,
+    "title": "Black Moravians move into a log church in Salem",
+    "tradition": "Protestant Christianity",
+    "summary": "A congregation formed among a largely enslaved population begins using a log church beside its own burial ground.",
+    "sourceLabel": "Old Salem Museums and Gardens, African-American History",
+    "sourceUrl": "https://www.oldsalem.org/african-american-interpretation/"
+  },
+  {
+    "year": 1823,
+    "title": "The Wachovia Missionary Society adopts its constitution",
+    "tradition": "Protestant Christianity",
+    "summary": "At its first meeting on October 2, the new society hears reports about the Cherokee mission and other Moravian mission work.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3632",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3632/mode/1up"
+  },
+  {
+    "year": 1823,
+    "title": "Boston Methodists launch Zion’s Herald",
+    "tradition": "Protestant Christianity",
+    "summary": "The new weekly gives Methodist readers a regular source of denominational news and religious commentary from New England.",
+    "sourceLabel": "General Commission on Archives and History, Methodist timeline",
+    "sourceUrl": "https://www.gcah.org/history/timelines/"
+  },
+  {
+    "year": 1823,
+    "title": "John Stark Ravenscroft becomes North Carolina’s Episcopal bishop",
+    "tradition": "Protestant Christianity",
+    "summary": "His consecration gives North Carolina a resident diocesan bishop, bringing oversight closer to its growing Episcopal congregations.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1823,
+    "title": "Keōpūolani brings a Protestant mission to Lahaina",
+    "tradition": "Interfaith",
+    "summary": "The Hawaiian queen mother moves to Maui with her Tahitian chaplain and American ministers. The mission takes root under her patronage.",
+    "sourceLabel": "William DeWitt Alexander, A Brief History of the Hawaiian People",
+    "sourceUrl": "https://hawaiiankingdom.org/pdf/1891_Brief_History.pdf#page=201"
+  },
+  {
+    "year": 1823,
+    "title": "Fairfield County’s Bethel Church incorporates",
+    "tradition": "Protestant Christianity",
+    "summary": "The South Carolina Associate Reformed Presbyterian congregation receives its charter before installing its first settled pastors.",
+    "sourceLabel": "South Carolina historical marker, Bethel Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/20-19-bethel-church.html"
+  },
+  {
+    "year": 1823,
+    "title": "Jean Cheverus leaves the Boston diocese for France",
+    "tradition": "Catholicism",
+    "summary": "Boston’s first Catholic bishop is summoned back to France after years leading the diocese. Its parishes depend on an administrator until a successor arrives.",
+    "sourceLabel": "John Gilmary Shea, History of the Catholic Church in the United States, vol. III, p. 107",
+    "sourceUrl": "https://archive.org/details/historyofcatholi03shea/page/107/mode/1up"
+  },
+  {
     "year": 1824,
     "title": "The American Sunday School Union organizes nationally",
     "tradition": "Christianity",
@@ -45622,6 +45686,70 @@
     "summary": "A new Baptist congregation forms in the growing Ohio town with meetings that precede construction of its first sanctuary.",
     "sourceLabel": "Ohio History Connection, Historical markers",
     "sourceUrl": "https://remarkableohio.org/marker/38-57-first-baptist-church-of-dayton-bicentennial/"
+  },
+  {
+    "year": 1824,
+    "title": "Philander Chase establishes the school that becomes Kenyon",
+    "tradition": "Protestant Christianity",
+    "summary": "The Ohio Episcopal bishop starts a seminary in his Worthington home, bringing clerical education to his frontier diocese.",
+    "sourceLabel": "Kenyon College, Bicentennial Timeline",
+    "sourceUrl": "https://www.kenyon.edu/bicentennial/timeline/"
+  },
+  {
+    "year": 1824,
+    "title": "African Methodist missionaries travel to Haiti",
+    "tradition": "Protestant Christianity",
+    "summary": "Black American Methodists take part in emigration to independent Haiti. Richard Allen supports the project and the development of religious work there.",
+    "sourceLabel": "SOAS University of London, A History of Methodism in Haiti",
+    "sourceUrl": "https://eprints.soas.ac.uk/34083/1/11015892.pdf#page=59"
+  },
+  {
+    "year": 1824,
+    "title": "Kapiʻolani publicly challenges veneration of Pele at Kīlauea",
+    "tradition": "Interfaith",
+    "summary": "The Hawaiian chiefess visits the crater and openly expresses her Christian faith, an episode recorded by missionaries as religious practices change under the Hawaiian monarchy.",
+    "sourceLabel": "National Park Service, Hawaiʻi Volcanoes archival documentation",
+    "sourceUrl": "https://irma.nps.gov/DataStore/DownloadFile/472764#page=9"
+  },
+  {
+    "year": 1824,
+    "title": "Ann Mattingly’s reported recovery prompts a religious controversy",
+    "tradition": "Catholicism",
+    "summary": "Washington Catholics attribute Mattingly’s recovery in March to intercessory prayer. The claim prompts competing accounts of what took place.",
+    "sourceLabel": "John Gilmary Shea, History of the Catholic Church in the United States, vol. III, p. 86",
+    "sourceUrl": "https://archive.org/details/historyofcatholi03shea/page/86/mode/1up"
+  },
+  {
+    "year": 1824,
+    "title": "Aurora Congregationalists dedicate a brick church",
+    "tradition": "Protestant Christianity",
+    "summary": "The Ohio church dedicates a new building on land supplied by Samuel Forward, fifteen years after the congregation formed.",
+    "sourceLabel": "Ohio History Connection, The Church in Aurora marker",
+    "sourceUrl": "https://remarkableohio.org/marker/12-67-the-church-in-aurora/"
+  },
+  {
+    "year": 1824,
+    "title": "Presbyterians organize in McConnelsville and Malta",
+    "tradition": "Protestant Christianity",
+    "summary": "John Hunt and twelve charter members establish a congregation to serve two settlements along Ohio’s Muskingum River.",
+    "sourceLabel": "Ohio History Connection, First Presbyterian Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/16-58-first-presbyterian-church/"
+  },
+  {
+    "year": 1824,
+    "title": "Salem’s girls’ school adds a chapel",
+    "tradition": "Protestant Christianity",
+    "summary": "The Moravian boarding school completes an addition and dedicates a chapel for the religious life of its students.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3675",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3675/mode/1up"
+  },
+  {
+    "year": 1824,
+    "title": "Wyandot Methodists open a stone church at Upper Sandusky",
+    "tradition": "Interfaith",
+    "summary": "A permanent church serves the mission begun by John Stewart. The congregation includes Native worshippers and leaders.",
+    "sourceLabel": "General Commission on Archives and History, Wyandott Indian Mission",
+    "sourceUrl": "https://gcah.org/landmarks/wyandott-indian-mission/"
   },
   {
     "year": 1825,
@@ -45704,6 +45832,70 @@
     "sourceUrl": "https://remarkableohio.org/marker/8-75-first-presbyterian-bicentennial/"
   },
   {
+    "year": 1825,
+    "title": "New York’s B’nai Jeshurun organizes",
+    "tradition": "Judaism",
+    "summary": "Jewish worshippers establish another congregation in New York, where Shearith Israel had long been the only synagogue.",
+    "sourceLabel": "B’nai Jeshurun, Why Was a New Congregation Formed?",
+    "sourceUrl": "https://bj.org/november-28-1825-why-was-a-new-congregation-formed/"
+  },
+  {
+    "year": 1825,
+    "title": "Charleston reformers organize the Reformed Society of Israelites",
+    "tradition": "Judaism",
+    "summary": "After their earlier petition to Beth Elohim, reformers establish their own society and adapt Jewish worship for a new generation of English-speaking congregants.",
+    "sourceLabel": "Jewish Historical Society of South Carolina, Charleston Jewish history",
+    "sourceUrl": "https://jhc.charleston.edu/wp-content/uploads/2022/06/JHSSC-Magazine-Spring-2020-Spring-2022.pdf#page=18"
+  },
+  {
+    "year": 1825,
+    "title": "Boston Baptists organize a theological school",
+    "tradition": "Protestant Christianity",
+    "summary": "Ministers of the Boston Baptist Association begin gathering funds for a seminary in Newton, seeking more training for New England Baptist clergy.",
+    "sourceLabel": "Yale University Library, Newton Theological Institution",
+    "sourceUrl": "https://onlineexhibits.library.yale.edu/s/history-of-andover-newton/page/newton"
+  },
+  {
+    "year": 1825,
+    "title": "German Reformed clergy open a seminary at Carlisle",
+    "tradition": "Protestant Christianity",
+    "summary": "The denomination begins classes on the campus of Dickinson College in March. Lewis Mayer becomes its first professor.",
+    "sourceLabel": "Lancaster Theological Seminary, History of Lancaster Seminary",
+    "sourceUrl": "https://s3-us-west-2.amazonaws.com/lancasterseminary-digitalarchive/original/b293d34aa6092b553a0be4ca9e5b1405.pdf#page=16"
+  },
+  {
+    "year": 1825,
+    "title": "John Connolly dies after a decade leading New York Catholics",
+    "tradition": "Catholicism",
+    "summary": "The first bishop to reside in New York dies in February, leaving diocesan affairs to an administrator while Rome chooses his successor.",
+    "sourceLabel": "John Gilmary Shea, History of the Catholic Church in the United States, vol. III, p. 182",
+    "sourceUrl": "https://archive.org/details/historyofcatholi03shea/page/182/mode/1up"
+  },
+  {
+    "year": 1825,
+    "title": "Friedland marks fifty years as a Moravian congregation",
+    "tradition": "Protestant Christianity",
+    "summary": "The North Carolina congregation commemorates its organized beginnings in one of the Wachovia settlements.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3735",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3735/mode/1up"
+  },
+  {
+    "year": 1825,
+    "title": "St. James’ Mission builds a church at Greenville",
+    "tradition": "Protestant Christianity",
+    "summary": "The South Carolina Episcopal mission builds on land supplied by Vardry McBee. The church is later consecrated as Christ Church.",
+    "sourceLabel": "South Carolina historical marker, Christ Church Episcopal",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/23-10-christ-church-episcopal.html"
+  },
+  {
+    "year": 1825,
+    "title": "James Lyle becomes a settled pastor at Bethel",
+    "tradition": "Protestant Christianity",
+    "summary": "The Associate Reformed Presbyterian congregation in Fairfield County, South Carolina, installs Lyle two years after its incorporation.",
+    "sourceLabel": "South Carolina historical marker, Bethel Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/20-19-bethel-church.html"
+  },
+  {
     "year": 1826,
     "title": "Maryland opens public office to Jewish citizens",
     "tradition": "Religious freedom",
@@ -45782,6 +45974,70 @@
     "summary": "Members establish the Associate Congregation of Darby, later known as New California Church, and preserve a distinct Scottish Presbyterian heritage.",
     "sourceLabel": "Ohio History Connection, Historical markers",
     "sourceUrl": "https://remarkableohio.org/marker/8-80-new-california-church/"
+  },
+  {
+    "year": 1826,
+    "title": "Peter Williams Jr. is ordained an Episcopal priest",
+    "tradition": "Protestant Christianity",
+    "summary": "John Henry Hobart ordains Williams, the first Black Episcopal priest in New York and the longtime leader of St. Philip’s congregation.",
+    "sourceLabel": "Archives of the Episcopal Church, The Reverend Peter Williams Jr.",
+    "sourceUrl": "https://exhibits.episcopalarchives.org/s/church-awakens/page/pwilliams"
+  },
+  {
+    "year": 1826,
+    "title": "Elias Boudinot addresses a Philadelphia church about the Cherokee Nation",
+    "tradition": "Interfaith",
+    "summary": "The Cherokee Christian speaks at First Presbyterian Church on May 26 in support of Cherokee education and publishing. The address circulates in print.",
+    "sourceLabel": "Library of Congress, Elias Boudinot, An Address to the Whites",
+    "sourceUrl": "https://www.loc.gov/item/15008366/"
+  },
+  {
+    "year": 1826,
+    "title": "John DuBois is consecrated bishop of New York",
+    "tradition": "Catholicism",
+    "summary": "The founder of Mount St. Mary’s in Maryland succeeds John Connolly and takes responsibility for a growing Catholic population in New York.",
+    "sourceLabel": "John Gilmary Shea, History of the Catholic Church in the United States, vol. III, p. 195",
+    "sourceUrl": "https://archive.org/details/historyofcatholi03shea/page/195/mode/1up"
+  },
+  {
+    "year": 1826,
+    "title": "Newton Theological Institution receives its charter",
+    "tradition": "Protestant Christianity",
+    "summary": "Massachusetts incorporates the Baptist school in February. Its first classes begin in November.",
+    "sourceLabel": "Yale University Library, Guide to the Newton Theological Institution Records",
+    "sourceUrl": "https://ead-pdfs-new.library.yale.edu/10773.pdf#page=4"
+  },
+  {
+    "year": 1826,
+    "title": "Salem’s Moravians begin a boarding school for boys",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation adapts buildings and assigns teachers for a new boys’ school while continuing its established girls’ academy.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3764",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3764/mode/1up"
+  },
+  {
+    "year": 1826,
+    "title": "Methodists launch the Christian Advocate",
+    "tradition": "Protestant Christianity",
+    "summary": "The New York weekly becomes a channel for news and policy under the authority of the Methodist Episcopal General Conference.",
+    "sourceLabel": "Indiana University Libraries, The Christian Advocate",
+    "sourceUrl": "https://iucat.iu.edu/iusb/3152229"
+  },
+  {
+    "year": 1826,
+    "title": "McConnelsville Methodists organize formally",
+    "tradition": "Protestant Christianity",
+    "summary": "Ohio Methodists establish a congregation on the Muskingum River, where they become McConnelsville’s oldest organized denomination.",
+    "sourceLabel": "Ohio History Connection, Trinity Methodist Episcopal Church marker",
+    "sourceUrl": "https://remarkableohio.org/marker/6-58-lelia-morris-trinity-methodist-episcopal-church/"
+  },
+  {
+    "year": 1826,
+    "title": "St. Matthew’s Lutherans build a new church in Orangeburg District",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation erects the church it uses until replacing it at the end of the nineteenth century.",
+    "sourceLabel": "South Carolina historical marker, St. Matthew’s Lutheran Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/09-04-st-matthew-s-lutheran-church-parent-lutheran-church-of-this-area.html"
   },
   {
     "year": 1827,
@@ -45864,6 +46120,70 @@
     "sourceUrl": "https://www.palmettomarkers.com/markers/02-04-historic-church.html"
   },
   {
+    "year": 1827,
+    "title": "Philadelphia Orthodox Friends launch The Friend",
+    "tradition": "Protestant Christianity",
+    "summary": "The new Quaker weekly follows the Philadelphia separation, giving Orthodox Friends a continuing forum for religious and institutional news.",
+    "sourceLabel": "Haverford College Quaker and Special Collections, The Friend records",
+    "sourceUrl": "https://archives.tricolib.brynmawr.edu/resources/hcmc-950-072"
+  },
+  {
+    "year": 1827,
+    "title": "The Hawaiian government proclaims laws shaped by Christian principles",
+    "tradition": "Interfaith",
+    "summary": "In Kaʻahumanu’s regency, new laws reflect the public influence of Protestant Christianity under the Hawaiian monarchy.",
+    "sourceLabel": "Hawaiʻi State Archives, Kaʻahumanu",
+    "sourceUrl": "https://ags.hawaii.gov/archives/online-exhibitions/centennial-exhibit/kaahumanu/"
+  },
+  {
+    "year": 1827,
+    "title": "Friedberg consecrates its new Moravian church",
+    "tradition": "Protestant Christianity",
+    "summary": "Worshippers from neighboring communities join the North Carolina congregation for the dedication of the church it had begun planning several years earlier.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3816",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3816/mode/1up"
+  },
+  {
+    "year": 1827,
+    "title": "Salem opens a Sunday school at its Black Moravian church",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation begins classes at the log church built for Black worshippers in 1823, extending instruction within the segregated Moravian community.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3793",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3793/mode/1up"
+  },
+  {
+    "year": 1827,
+    "title": "John Mason Peck builds Rock Spring Seminary",
+    "tradition": "Protestant Christianity",
+    "summary": "The Baptist missionary establishes a school on his Illinois farm to train ministers nearer to the settlements they serve.",
+    "sourceLabel": "Southern Baptist Historical Library and Archives, John Mason Peck",
+    "sourceUrl": "https://sbhla.org/biographies/john-mason-peck/"
+  },
+  {
+    "year": 1827,
+    "title": "Henry Ustick Onderdonk becomes an Episcopal bishop",
+    "tradition": "Protestant Christianity",
+    "summary": "His consecration as assistant bishop gives Pennsylvania additional episcopal leadership during the closing years of William White’s tenure.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1827,
+    "title": "Mount Zion Baptists gain independent standing",
+    "tradition": "Protestant Christianity",
+    "summary": "Worshippers from a branch of Bethlehem Baptist Church organize formally as Mount Zion in Spartanburg County.",
+    "sourceLabel": "South Carolina historical marker, Mount Zion Baptist Church Cemetery",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/42-22-mount-zion-baptist-church-cemetery.html"
+  },
+  {
+    "year": 1827,
+    "title": "Dayton Baptists build on Main Street",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation organized three years earlier erects its first meetinghouse in the growing Ohio city.",
+    "sourceLabel": "Ohio History Connection, First Baptist Church of Dayton marker",
+    "sourceUrl": "https://remarkableohio.org/marker/38-57-first-baptist-church-of-dayton-bicentennial/"
+  },
+  {
     "year": 1828,
     "title": "The Cherokee Phoenix begins printing in Cherokee and English",
     "tradition": "Indigenous traditions",
@@ -45942,6 +46262,70 @@
     "summary": "German-speaking Brethren build a log meetinghouse in Lycoming County, giving a settlement founded in part for religious freedom a permanent worship site.",
     "sourceLabel": "Pennsylvania Historical and Museum Commission, Historical markers",
     "sourceUrl": "https://data.pa.gov/resource/xt8f-pzzz.json?id=1931HM00003"
+  },
+  {
+    "year": 1828,
+    "title": "William Ellery Channing preaches Likeness to God",
+    "tradition": "Unitarian Universalism",
+    "summary": "At an ordination in Providence, the Unitarian minister develops a view of religious life centered on humanity’s spiritual capacity to resemble God.",
+    "sourceLabel": "The Walden Woods Project, William Ellery Channing, Likeness to God",
+    "sourceUrl": "https://www.walden.org/work/revwmechanningdd-likeness-to-god-1828/"
+  },
+  {
+    "year": 1828,
+    "title": "The Quaker separation reaches New York and other yearly meetings",
+    "tradition": "Protestant Christianity",
+    "summary": "New York, Ohio, Indiana, and Baltimore experience the division between Hicksite and Orthodox Friends after the original Philadelphia separation.",
+    "sourceLabel": "New York Yearly Meeting, A History of Quakerism",
+    "sourceUrl": "https://nyym.org/node/124"
+  },
+  {
+    "year": 1828,
+    "title": "Ursulines move into the new Mount Benedict convent",
+    "tradition": "Catholicism",
+    "summary": "The sisters begin using their new Charlestown building, which houses an academy for girls from Catholic and Protestant families.",
+    "sourceLabel": "Charlestown Historical Society, Historic Timeline",
+    "sourceUrl": "https://www.charlestownhistoricalsociety.org/history/historic-timeline"
+  },
+  {
+    "year": 1828,
+    "title": "James Whitfield is consecrated archbishop of Baltimore",
+    "tradition": "Catholicism",
+    "summary": "Whitfield assumes oversight after Ambrose Maréchal’s death and soon convenes the bishops of the Catholic province.",
+    "sourceLabel": "John Gilmary Shea, History of the Catholic Church in the United States, vol. III, p. 101",
+    "sourceUrl": "https://archive.org/details/historyofcatholi03shea/page/101/mode/1up"
+  },
+  {
+    "year": 1828,
+    "title": "Bishop Bowen consecrates Greenville’s Christ Church",
+    "tradition": "Protestant Christianity",
+    "summary": "The South Carolina Episcopal bishop consecrates the church built for St. James’ Mission and gives it the name Christ Church.",
+    "sourceLabel": "South Carolina historical marker, Christ Church Episcopal",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/23-10-christ-church-episcopal.html"
+  },
+  {
+    "year": 1828,
+    "title": "John Papa ʻĪʻī requests Hawaiian primers",
+    "tradition": "Interfaith",
+    "summary": "In an April letter to Hiram Bingham, the Hawaiian teacher asks for forty primers and describes efforts to spread religious literacy among his students.",
+    "sourceLabel": "Hawaiian Mission Houses Digital Archive, Aliʻi Letters",
+    "sourceUrl": "https://hmha.missionhouses.org/items/browse?collection=408%2F1000&sort_field=added"
+  },
+  {
+    "year": 1828,
+    "title": "Salem Moravians organize prayer meetings in homes",
+    "tradition": "Protestant Christianity",
+    "summary": "The North Carolina records document cottage meetings as a local setting for prayer alongside worship at the congregation’s church.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3830",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3830/mode/1up"
+  },
+  {
+    "year": 1828,
+    "title": "Classes begin at the Methodist school that becomes McKendree",
+    "tradition": "Protestant Christianity",
+    "summary": "The Illinois initiative offers education in a region where Baptist and Methodist leaders are beginning to establish denominational schools.",
+    "sourceLabel": "Clarence W. Alvord and Theodore C. Pease, The Settlement of Illinois, 1778–1830",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/The_settlement_of_Illinois%2C_1778-1830_%28IA_settlementofillibogg%29.pdf#page=192"
   },
   {
     "year": 1829,
@@ -46024,6 +46408,70 @@
     "sourceUrl": "https://remarkableohio.org/marker/6-22-sanduskys-first-congregation/"
   },
   {
+    "year": 1829,
+    "title": "Alexander Campbell debates Robert Owen in Cincinnati",
+    "tradition": "Christianity",
+    "summary": "The religious reformer and the social reformer hold a public exchange about Christianity, revelation, and the social effects of religious belief.",
+    "sourceLabel": "Ohio History Connection, Ohio History Journal",
+    "sourceUrl": "https://resources.ohiohistory.org/ohj/search/display.php?ipp=20&page=65&pages=5-17&searchterm=general+assembly&vol=79"
+  },
+  {
+    "year": 1829,
+    "title": "William Meade becomes an assistant bishop in Virginia",
+    "tradition": "Protestant Christianity",
+    "summary": "Meade is consecrated to assist Bishop Richard Channing Moore as Virginia’s Episcopal diocese continues rebuilding its institutions.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1829,
+    "title": "The German Reformed seminary moves from Carlisle to York",
+    "tradition": "Protestant Christianity",
+    "summary": "The denomination relocates its clergy-training school in Pennsylvania, continuing a course of instruction it began at Dickinson College.",
+    "sourceLabel": "Encyclopedia of Greater Philadelphia, German Reformed Church",
+    "sourceUrl": "https://philadelphiaencyclopedia.org/essays/german-reformed-church/"
+  },
+  {
+    "year": 1829,
+    "title": "Salem musicians perform Haydn’s The Creation",
+    "tradition": "Protestant Christianity",
+    "summary": "Moravian singers present the sacred oratorio in church on July 4 after weeks of rehearsal.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3871",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3871/mode/1up"
+  },
+  {
+    "year": 1829,
+    "title": "Dayton Baptists divide over Campbell’s teachings",
+    "tradition": "Protestant Christianity",
+    "summary": "A dispute over the Restoration movement leads to a split in the Ohio congregation, an example of the effect Campbell’s teaching has on local Baptist churches.",
+    "sourceLabel": "Ohio History Connection, First Baptist Church of Dayton marker",
+    "sourceUrl": "https://remarkableohio.org/marker/38-57-first-baptist-church-of-dayton-bicentennial/"
+  },
+  {
+    "year": 1829,
+    "title": "Antioch Baptists organize in the Pee Dee region",
+    "tradition": "Protestant Christianity",
+    "summary": "Thirty-six members leave Catfish Creek Baptist Church to organize their own congregation in Marion County, South Carolina.",
+    "sourceLabel": "South Carolina historical marker, Antioch Baptist Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/34-20-antioch-baptist-church.html"
+  },
+  {
+    "year": 1829,
+    "title": "A new Presbyterian meetinghouse burns at Blendon",
+    "tradition": "Protestant Christianity",
+    "summary": "Local Presbyterians dedicate their first church on December 6, then lose the building to fire the same night.",
+    "sourceLabel": "Ohio History Connection, Blendon Township’s early Presbyterian churches marker",
+    "sourceUrl": "https://remarkableohio.org/marker/122-25-blendon-townships-early-presbyterian-churches-and-church-bell/"
+  },
+  {
+    "year": 1829,
+    "title": "A Sunday school gets its own building at Pfafftown",
+    "tradition": "Protestant Christianity",
+    "summary": "Moravians consecrate a schoolhouse for Sunday instruction, part of a wider effort to maintain schools in the Wachovia countryside.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3865",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3865/mode/1up"
+  },
+  {
     "year": 1830,
     "title": "The Book of Mormon and a new church",
     "tradition": "Christianity",
@@ -46104,6 +46552,70 @@
     "sourceUrl": "https://www.nps.gov/inde/learn/education/timeline-early-black-philadelphia-nation.htm"
   },
   {
+    "year": 1830,
+    "title": "Thomas James establishes a Black Methodist church in Rochester",
+    "tradition": "Protestant Christianity",
+    "summary": "The formerly enslaved minister secures a site for a congregation that becomes Memorial AME Zion, a center of Rochester’s Black religious and civic life.",
+    "sourceLabel": "New York State Unified Court System, Seventh Judicial District Black History Month",
+    "sourceUrl": "https://www.nycourts.gov/legacypdfs/courts/7jd/7JD%20Black%20History%20Month%202022%20Overview%20Booklet.pdf#page=24"
+  },
+  {
+    "year": 1830,
+    "title": "David Walker expands his Appeal before his death",
+    "tradition": "Protestant Christianity",
+    "summary": "A new edition circulated in 1830 elaborates the Black Methodist abolitionist’s argument against slavery and the failure of professed Christians to oppose it.",
+    "sourceLabel": "National Park Service, David Walker",
+    "sourceUrl": "https://home.nps.gov/people/david-walker.htm"
+  },
+  {
+    "year": 1830,
+    "title": "A revelation assigns Emma Smith work on hymns",
+    "tradition": "Latter-day Saints",
+    "summary": "The July text asks Emma Smith to make a selection of sacred hymns. It later informs how Latter-day Saint women understand her leadership.",
+    "sourceLabel": "Church Historian’s Press, The First Fifty Years of Relief Society",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/church-historians-press/the-first-fifty-years-of-relief-society/part-1?id=p17&lang=eng"
+  },
+  {
+    "year": 1830,
+    "title": "Stokes County’s Sunday School Union meets in Salem",
+    "tradition": "Interfaith",
+    "summary": "Sunday-school supporters convene in the Moravian town square, giving local expression to the wider interdenominational movement for children’s religious instruction.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3912",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3912/mode/1up"
+  },
+  {
+    "year": 1830,
+    "title": "Alexander Campbell begins the Millennial Harbinger",
+    "tradition": "Protestant Christianity",
+    "summary": "Campbell replaces The Christian Baptist with a new periodical that carries his arguments about restoring early Christian practice to a broader audience.",
+    "sourceLabel": "Rochester Christian University, American Origins of Churches of Christ",
+    "sourceUrl": "https://rcu.edu/american-origins-of-churches-of-christ/"
+  },
+  {
+    "year": 1830,
+    "title": "Darlington Baptists build their first sanctuary",
+    "tradition": "Protestant Christianity",
+    "summary": "The South Carolina worshippers construct a building shortly before organizing formally as the Darlington Baptist Church of Christ.",
+    "sourceLabel": "South Carolina historical marker, First Baptist Church of Darlington",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/16-38-first-baptist-church.html"
+  },
+  {
+    "year": 1830,
+    "title": "Latter-day Saints receive a directive to gather in Ohio",
+    "tradition": "Latter-day Saints",
+    "summary": "A December revelation calls church members to assemble in Ohio, beginning a migration from New York to a new center of church life.",
+    "sourceLabel": "Church History, Doctrinal Development in Ohio",
+    "sourceUrl": "https://www.churchofjesuschrist.org/learn/history/sites/ohio/doctrinal-development?lang=eng"
+  },
+  {
+    "year": 1830,
+    "title": "Maryland and New York receive new Episcopal bishops",
+    "tradition": "Protestant Christianity",
+    "summary": "William Murray Stone is consecrated for Maryland. Benjamin Tredwell Onderdonk is consecrated for New York.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
     "year": 1831,
     "title": "Omar ibn Said writes his autobiography",
     "tradition": "Islam",
@@ -46182,6 +46694,70 @@
     "summary": "Irish Catholic settlers around present-day Catholic Hill help form an ecclesiastical district serving Colleton, Beaufort, and Barnwell.",
     "sourceLabel": "South Carolina historical marker, Catholic Hill",
     "sourceUrl": "https://www.palmettomarkers.com/markers/15-10-catholic-hill.html"
+  },
+  {
+    "year": 1831,
+    "title": "Richard Allen dies in Philadelphia",
+    "tradition": "Protestant Christianity",
+    "summary": "The founder and first bishop of the African Methodist Episcopal Church dies in March after decades of ministry and organizing for independent Black worship.",
+    "sourceLabel": "General Commission on Archives and History, African Methodist Episcopal Church timeline",
+    "sourceUrl": "https://s3.amazonaws.com/gcah.org/African_Methodist_Episcopal_Church-1.pdf#page=3"
+  },
+  {
+    "year": 1831,
+    "title": "Rome recognizes the Oblate Sisters of Providence",
+    "tradition": "Catholicism",
+    "summary": "Papal approval gives the Baltimore congregation of Black Catholic women formal standing two years after its first sisters took vows.",
+    "sourceLabel": "Maryland Historical Trust, Oblates African American Survey District",
+    "sourceUrl": "https://apps.mht.maryland.gov/Medusa/PDF/BaltimoreCounty/BA-3110.pdf#page=5"
+  },
+  {
+    "year": 1831,
+    "title": "New Haven rejects a proposed college for Black students",
+    "tradition": "Religious freedom",
+    "summary": "Local voters oppose a plan advanced by Black leaders and abolitionists, including Congregational minister Simeon Jocelyn, for a college open to African American students.",
+    "sourceLabel": "Associated Press, New Haven’s proposed Black college of 1831",
+    "sourceUrl": "https://apnews.com/article/04ac07a6777dda818b012a921c4f0c54"
+  },
+  {
+    "year": 1831,
+    "title": "Levi Silliman Ives is consecrated bishop of North Carolina",
+    "tradition": "Protestant Christianity",
+    "summary": "Ives succeeds John Stark Ravenscroft, assuming responsibility for a diocese whose Episcopal congregations are spread across the state.",
+    "sourceLabel": "Archives of the Episcopal Church, Clerical Directory and American Episcopate",
+    "sourceUrl": "https://www.episcopalarchives.org/files/clerical-directories/1917_Clerical_Directory.pdf#page=11"
+  },
+  {
+    "year": 1831,
+    "title": "Mount Elon Baptists organize in Darlington County",
+    "tradition": "Protestant Christianity",
+    "summary": "The new congregation soon joins the Welsh Neck Baptist Association, linking it to churches across the South Carolina Pee Dee.",
+    "sourceLabel": "South Carolina historical marker, Mount Elon Baptist Church",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/16-89-mount-elon-baptist-church.html"
+  },
+  {
+    "year": 1831,
+    "title": "David Dunlap opens an infant school for boys in Salem",
+    "tradition": "Protestant Christianity",
+    "summary": "The new school extends Moravian teaching to younger boys and is recorded alongside other changes in the community’s educational work.",
+    "sourceLabel": "Records of the Moravians in North Carolina, vol. VIII, p. 3956",
+    "sourceUrl": "https://archive.org/details/recordsofthemora08righ/page/3956/mode/1up"
+  },
+  {
+    "year": 1831,
+    "title": "Latter-day Saint elders meet to receive a law for the church",
+    "tradition": "Latter-day Saints",
+    "summary": "Joseph Smith convenes twelve elders in Ohio in February. The resulting text sets out religious and communal practices later included in the Doctrine and Covenants.",
+    "sourceLabel": "Church History, Doctrinal Development in Ohio",
+    "sourceUrl": "https://www.churchofjesuschrist.org/learn/history/sites/ohio/doctrinal-development?lang=eng"
+  },
+  {
+    "year": 1831,
+    "title": "Nat Turner’s account of his religious visions appears in print",
+    "tradition": "Protestant Christianity",
+    "summary": "Thomas R. Gray publishes a purported account from Turner’s jail interviews, a contested document that became a major source for how the public understood Turner’s beliefs.",
+    "sourceLabel": "University of North Carolina, Documenting the American South, The Confessions of Nat Turner",
+    "sourceUrl": "https://docsouth.unc.edu/neh/turner/turner.html"
   },
   {
     "year": 1832,
