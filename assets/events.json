@@ -56392,6 +56392,70 @@
     "sourceUrl": "https://archive.org/details/religiousbodies10002unit/page/n509/mode/1up"
   },
   {
+    "year": 1898,
+    "title": "Carpatho-Russian immigrants organize an Orthodox church in Marblehead",
+    "tradition": "Orthodox Christianity",
+    "summary": "The congregation in northern Ohio begins as the Church of the Dormition and becomes known as Holy Assumption.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/21-62-holy-assumption-orthodox-church-immigrants-of-ottawa-county/"
+  },
+  {
+    "year": 1898,
+    "title": "Henry McNeal Turner organizes AME conferences in South Africa",
+    "tradition": "Protestant Christianity",
+    "summary": "The American bishop’s visit brings South African congregations into denominational conferences and extends the African Methodist Episcopal Church’s international work.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=495"
+  },
+  {
+    "year": 1898,
+    "title": "Evangelical Christians form the Missionary Church Association in Indiana",
+    "tradition": "Protestant Christianity",
+    "summary": "Members from several denominations organize at Berne to support domestic and overseas missions.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=283"
+  },
+  {
+    "year": 1898,
+    "title": "Mennonites organize an advisory General Conference",
+    "tradition": "Protestant Christianity",
+    "summary": "Delegates of the Mennonite Church hold a general conference, strengthening cooperation among bodies that retain considerable local authority.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=419"
+  },
+  {
+    "year": 1898,
+    "title": "An Orthodox Jewish group begins meeting in Wilmington",
+    "tradition": "Judaism",
+    "summary": "Eastern European immigrants form the B’nai Israel Society for prayer, adding an Orthodox community alongside the city’s Reform congregation.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/north-carolina-wilmington-encyclopedia.html"
+  },
+  {
+    "year": 1898,
+    "title": "Greenwood Jewish women establish a sewing society",
+    "tradition": "Judaism",
+    "summary": "The group organizes charitable work as the Mississippi community develops permanent religious institutions.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/mississippi-greenwood-encyclopedia.html"
+  },
+  {
+    "year": 1898,
+    "title": "Early American Bahá’ís make a pilgrimage to ʻAkká",
+    "tradition": "Bahá’í Faith",
+    "summary": "Members of the first Western pilgrimage travel to meet ʻAbdu’l-Bahá. Their return helps shape the organization and teaching of the American community.",
+    "sourceLabel": "Bahá’í Reference Library, God Passes By",
+    "sourceUrl": "https://reference.bahai.org/en/t/se/GPB/gpb-17.html"
+  },
+  {
+    "year": 1898,
+    "title": "United Brethren missionaries die during the Sierra Leone uprising",
+    "tradition": "Protestant Christianity",
+    "summary": "Seven missionaries associated with the Women’s Missionary Association are killed, a major loss for the American denomination’s overseas work.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
     "year": 1899,
     "title": "Shin Buddhist clergy arrive in San Francisco",
     "tradition": "Buddhism",
@@ -56470,6 +56534,70 @@
     "summary": "Delegates in Kokomo, Indiana, form a new body to encourage broad Christian fellowship and cooperative work among congregations.",
     "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1906",
     "sourceUrl": "https://archive.org/details/religiousbodies10002unit/page/n291/mode/1up"
+  },
+  {
+    "year": 1899,
+    "title": "The Reformed Methodist Union Episcopal Church elects a bishop",
+    "tradition": "Protestant Christianity",
+    "summary": "E. Russell Middleton is elected and consecrated, consolidating the leadership of a small Black Methodist denomination.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=520"
+  },
+  {
+    "year": 1899,
+    "title": "The Methodist Episcopal Church begins a mission in the Philippines",
+    "tradition": "Protestant Christianity",
+    "summary": "The American church enters the islands following the Spanish-American War, beginning a new chapter of Protestant mission under American control.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1899,
+    "title": "Jewish and Christian neighbors help build El Paso’s Mount Sinai synagogue",
+    "tradition": "Interfaith",
+    "summary": "Local Christians contribute to the building fund for the Jewish congregation, which had held some services in a Presbyterian church.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/texas-el-paso-encyclopedia.html"
+  },
+  {
+    "year": 1899,
+    "title": "Asheville’s traditionalist Jews form Bikur Cholim",
+    "tradition": "Judaism",
+    "summary": "Recent immigrants and members who prefer traditional practice establish a congregation separate from the city’s Reform-oriented Beth HaTephila.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/north-carolina-asheville-encyclopedia.html"
+  },
+  {
+    "year": 1899,
+    "title": "Independent Mennonite congregations form a Central Illinois conference",
+    "tradition": "Protestant Christianity",
+    "summary": "Churches that kept apart from existing conferences establish a general meeting while retaining their distinctive rules of church discipline.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=442"
+  },
+  {
+    "year": 1899,
+    "title": "Christian traveling salesmen organize the Gideons",
+    "tradition": "Protestant Christianity",
+    "summary": "The Wisconsin group begins as a fellowship that later becomes known for distributing Bibles in hotels and other public settings.",
+    "sourceLabel": "Wisconsin Historical Society",
+    "sourceUrl": "https://legacy.wisconsinhistory.org/Records/Article/CS297"
+  },
+  {
+    "year": 1899,
+    "title": "Dunton Chapel opens a school for Black students in Gaffney",
+    "tradition": "Protestant Christianity",
+    "summary": "The Methodist church provides a site for the South Carolina town’s first school serving African American children.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/11-14-dunton-chapel-methodist-church.html"
+  },
+  {
+    "year": 1899,
+    "title": "Jewish charities organize a national conference",
+    "tradition": "Judaism",
+    "summary": "Local Jewish welfare organizations create a forum to coordinate relief work and share experience across American communities.",
+    "sourceLabel": "American Jewish Archives",
+    "sourceUrl": "https://www.americanjewisharchives.org/educational-resources/timeline/"
   },
   {
     "year": 1900,
@@ -56552,6 +56680,86 @@
     "sourceUrl": "https://archive.org/details/religiousbodies10002unit/page/n402/mode/1up"
   },
   {
+    "year": 1900,
+    "title": "African Methodists organize the Allen Christian Endeavor League",
+    "tradition": "Protestant Christianity",
+    "summary": "The AME General Conference in Columbus establishes a denominational youth organization modeled in part on other Protestant youth societies.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=495"
+  },
+  {
+    "year": 1900,
+    "title": "Katherine Tingley opens a Theosophical school at Point Loma",
+    "tradition": "Other traditions",
+    "summary": "The Raja-Yoga school begins with a small group of pupils and makes Theosophical teachings part of a program of education in San Diego.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=688"
+  },
+  {
+    "year": 1900,
+    "title": "Maurice Muller organizes a Lake Charles B’nai B’rith lodge",
+    "tradition": "Judaism",
+    "summary": "The new lodge develops into an important Jewish civic and fraternal institution alongside the local synagogue.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/louisiana-lake-charles-encyclopedia.html"
+  },
+  {
+    "year": 1900,
+    "title": "Isaac Mayer Wise dies in Cincinnati",
+    "tradition": "Judaism",
+    "summary": "The Reform rabbi’s death ends a career that helped establish Hebrew Union College, a national union of congregations, and a national organization of Reform rabbis.",
+    "sourceLabel": "Ohio History Connection, Hebrew Union College",
+    "sourceUrl": "https://remarkableohio.org/marker/44-31-hebrew-union-college-jewish-institute-of-religion/"
+  },
+  {
+    "year": 1900,
+    "title": "New York hosts the Ecumenical Conference on Foreign Missions",
+    "tradition": "Interfaith",
+    "summary": "Delegates and visitors from Protestant churches meet to review missionary work and discuss cooperation across denominations.",
+    "sourceLabel": "Columbia University, Ecumenical Conference on Foreign Missions Records",
+    "sourceUrl": "https://library.columbia.edu/content/dam/libraryweb/locations/burke/fa/mrl/ldpd_4492656.pdf#page=1"
+  },
+  {
+    "year": 1900,
+    "title": "Ibrahim Kheiralla breaks with ʻAbdu’l-Bahá",
+    "tradition": "Bahá’í Faith",
+    "summary": "The teacher who introduced the Bahá’í Faith to many Americans changes allegiances, leaving American communities to determine which leadership to recognize.",
+    "sourceLabel": "Encyclopaedia Iranica, Bahá’í and Bábí Schisms",
+    "sourceUrl": "https://www.iranicaonline.org/articles/bahaism-index/bahaism-iii/?generate_pdf=1#page=3"
+  },
+  {
+    "year": 1900,
+    "title": "Cross Roads Baptists build a church in Oconee County",
+    "tradition": "Protestant Christianity",
+    "summary": "The South Carolina congregation includes Allen and Oglesby families descended from Cherokee communities of the Lower Towns.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/37-17-cross-roads-baptist-church.html"
+  },
+  {
+    "year": 1900,
+    "title": "American missionaries from Oberlin die in the Boxer Uprising",
+    "tradition": "Christianity",
+    "summary": "The killings in Shanxi lead Oberlin to memorialize the missionaries and eventually renew an educational relationship with the province.",
+    "sourceLabel": "Oberlin College Archives, Shansi Memorial Association",
+    "sourceUrl": "https://oberlin.libraryhost.com/repositories/2/resources/668"
+  },
+  {
+    "year": 1900,
+    "title": "Advent Christians approve a declaration of principles",
+    "tradition": "Protestant Christianity",
+    "summary": "The national association adopts a shared statement about Scripture, the Second Advent, and other teachings central to the denomination.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=14"
+  },
+  {
+    "year": 1900,
+    "title": "El Paso Orthodox Jews establish B’nai Zion",
+    "tradition": "Judaism",
+    "summary": "Immigrants who favor traditional worship organize a congregation distinct from Mount Sinai and acquire land for an Orthodox cemetery.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/texas-el-paso-encyclopedia.html"
+  },
+  {
     "year": 1901,
     "title": "Topeka Bible school students report speaking in tongues",
     "tradition": "Christianity",
@@ -56630,6 +56838,70 @@
     "summary": "Lorenzo Snow sends Heber J. Grant and three other missionaries from the United States to begin the church’s missionary work in Japan.",
     "sourceLabel": "Church Newsroom",
     "sourceUrl": "https://newsroom.churchofjesuschrist.org/article/history-of-the-church-in-japan"
+  },
+  {
+    "year": 1901,
+    "title": "Vicksburg Orthodox Jews organize Beth Israel",
+    "tradition": "Judaism",
+    "summary": "Recent immigrants establish a congregation for traditional worship while retaining ties with some leaders of the older Anshe Chesed congregation.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/mississippi-vicksburg-encyclopedia.html"
+  },
+  {
+    "year": 1901,
+    "title": "Presbyterians establish a permanent evangelism committee",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The committee begins in Philadelphia as a way to coordinate the denomination’s evangelistic work across local churches.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=558"
+  },
+  {
+    "year": 1901,
+    "title": "Jōdo Shinshū worship begins in Seattle",
+    "tradition": "Buddhism",
+    "summary": "Kakuryo Nishijima conducts the first service of the congregation that becomes the Seattle Betsuin Buddhist Temple.",
+    "sourceLabel": "Seattle Betsuin Buddhist Temple",
+    "sourceUrl": "https://seattlebetsuin.org/a-brief-history/"
+  },
+  {
+    "year": 1901,
+    "title": "Joseph F. Smith becomes Latter-day Saint church president",
+    "tradition": "Latter-day Saints",
+    "summary": "Smith is sustained as the sixth president, succeeding Lorenzo Snow as the church enters a period of institutional expansion.",
+    "sourceLabel": "Church of Jesus Christ of Latter-day Saints, Joseph F. Smith Historical Summary",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/manual/teachings-joseph-f-smith/historical-summary?lang=eng"
+  },
+  {
+    "year": 1901,
+    "title": "Adventists reorganize their General Conference system",
+    "tradition": "Protestant Christianity",
+    "summary": "Delegates redraw administrative responsibilities and make provision for union conferences, bringing decisions closer to local fields of work.",
+    "sourceLabel": "Encyclopedia of Seventh-day Adventists",
+    "sourceUrl": "https://encyclopedia.adventist.org/article?id=DC19"
+  },
+  {
+    "year": 1901,
+    "title": "John Alexander Dowie opens Zion City to settlers",
+    "tradition": "Protestant Christianity",
+    "summary": "Members begin moving into the Illinois settlement they have planned as a religious community and a center of Dowie’s church.",
+    "sourceLabel": "Newberry Library, Zion City Records",
+    "sourceUrl": "https://archives.newberry.org/repositories/2/resources/194"
+  },
+  {
+    "year": 1901,
+    "title": "Columbia’s Good Shepherd congregation moves into a new Episcopal church",
+    "tradition": "Protestant Christianity",
+    "summary": "The parish occupies the building that gives its growing congregation a lasting place of worship on the edge of downtown Columbia.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/40-88-church-of-the-good-shepherd.html"
+  },
+  {
+    "year": 1901,
+    "title": "Ebenezer Baptists build a church in Clarendon County",
+    "tradition": "Black Baptist Christianity",
+    "summary": "The sanctuary gives a permanent home to a congregation organized under Mary Scott Harvin after the Civil War.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/14-18-ebenezer-baptist-church.html"
   },
   {
     "year": 1902,
@@ -56712,6 +56984,70 @@
     "sourceUrl": "https://documents.adventistarchives.org/Periodicals/RH/RH19771208-V154-49.pdf#page=3"
   },
   {
+    "year": 1902,
+    "title": "Alma White incorporates the Pentecostal Union Church",
+    "tradition": "Protestant Christianity",
+    "summary": "The Denver-based evangelist creates a Holiness denomination that takes the name Pillar of Fire in later years.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=287"
+  },
+  {
+    "year": 1902,
+    "title": "Tennessee Holiness congregations reorganize under a new name",
+    "tradition": "Protestant Christianity",
+    "summary": "The group that began as Christian Union adopts the name Holiness Church before becoming the Church of God based in Cleveland, Tennessee.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=210"
+  },
+  {
+    "year": 1902,
+    "title": "The Morris Pratt Institute opens for Spiritualist education",
+    "tradition": "Other traditions",
+    "summary": "The Wisconsin school trains students in Spiritualist belief and public ministry, creating a specialized institution for the movement.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=679"
+  },
+  {
+    "year": 1902,
+    "title": "Shreveport Orthodox congregations merge as Agudath Achim",
+    "tradition": "Judaism",
+    "summary": "The consolidation joins fifty-eight founding members and gives the new congregation responsibility for the Orthodox burial grounds.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/louisiana-shreveport-agudath-achim-encyclopedia.html"
+  },
+  {
+    "year": 1902,
+    "title": "Greenwood Jews convert a former Episcopal church into a synagogue",
+    "tradition": "Judaism",
+    "summary": "Beth Israel’s purchase on Main Street gives the Jewish congregation a permanent home after several years of organizing.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/mississippi-greenwood-encyclopedia.html"
+  },
+  {
+    "year": 1902,
+    "title": "Katharine Drexel’s sisters open St. Michael Indian School",
+    "tradition": "Catholicism",
+    "summary": "The Sisters of the Blessed Sacrament establish a Catholic school serving Navajo children in eastern Arizona.",
+    "sourceLabel": "Catholic Education Arizona, History of St. Michael Indian School",
+    "sourceUrl": "https://catholiceducationarizona.org/catholic-schools/st-michael-indian-school-a-legacy-of-st-katharine-drexel/"
+  },
+  {
+    "year": 1902,
+    "title": "William Howard Taft negotiates with the Vatican over Philippine friar lands",
+    "tradition": "Religion and public records",
+    "summary": "Representatives of the U.S. colonial administration open talks in Rome over Catholic religious orders’ extensive landholdings in the Philippines.",
+    "sourceLabel": "Philippine Law Journal, Owen J. Lynch Jr.",
+    "sourceUrl": "https://philippinelawjournal.org/wp-content/uploads/2025/03/63PLJ249_LYNCH.pdf#page=49"
+  },
+  {
+    "year": 1902,
+    "title": "The Bahá’í Proofs appears in English",
+    "tradition": "Bahá’í Faith",
+    "summary": "The first English translation of Mírzá Abu’l-Faḍl’s work gives American readers access to an argument for the Bahá’í teachings by a visiting Persian scholar.",
+    "sourceLabel": "Peter Smith, The American Bahá’í Community, 1894–1917",
+    "sourceUrl": "https://bahai-library.com/pdf/s/smith_american_community_1894-1917.pdf#page=29"
+  },
+  {
     "year": 1903,
     "title": "Atlanta University publishes a study of Black churches",
     "tradition": "Christianity",
@@ -56790,6 +57126,70 @@
     "summary": "Crowdy acquires Virginia land that becomes the center of Belleville, a community tied to the Church of God and Saints of Christ he founded.",
     "sourceLabel": "Virginia Department of Historic Resources",
     "sourceUrl": "https://www.dhr.virginia.gov/press-release-posts/suffolk-community-founded-by-formerly-enslaved-man-belleville/"
+  },
+  {
+    "year": 1903,
+    "title": "Louisville’s Orthodox Jewish council appoints a chief rabbi",
+    "tradition": "Judaism",
+    "summary": "The Vaad Haer hires A. L. Zarchy as spiritual leader for the city’s Orthodox congregations, which cooperate in education and ritual services.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/kentucky-encyclopedia.html"
+  },
+  {
+    "year": 1903,
+    "title": "B’nai Zion appoints Nathan Schechter as cantor and kosher butcher",
+    "tradition": "Judaism",
+    "summary": "The recently chartered El Paso congregation hires Schechter to lead prayer and provide kosher slaughter, helping sustain traditional Jewish practice locally.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/texas-el-paso-encyclopedia.html"
+  },
+  {
+    "year": 1903,
+    "title": "Ellen White challenges the theology in John Harvey Kellogg’s The Living Temple",
+    "tradition": "Protestant Christianity",
+    "summary": "White objects that the physician’s account of God and nature conflicts with Adventist teaching, sharpening a dispute over religious and medical leadership.",
+    "sourceLabel": "Ellen G. White, Letter to John Harvey Kellogg",
+    "sourceUrl": "https://ellenwhiteresearch.com/works/18LtMs/lt-232-1903"
+  },
+  {
+    "year": 1903,
+    "title": "Brigham Young Academy becomes Brigham Young University",
+    "tradition": "Latter-day Saints",
+    "summary": "Trustees change the name of the Latter-day Saint school in Provo to reflect its growing work in higher education.",
+    "sourceLabel": "BYU Library, Special Collections",
+    "sourceUrl": "https://archives.lib.byu.edu/agents/corporate_entities/18?page=2"
+  },
+  {
+    "year": 1903,
+    "title": "Maud Booth publishes an account of Christian prison reform",
+    "tradition": "Protestant Christianity",
+    "summary": "The Volunteers of America cofounder describes work with people in prison and practical support for those returning to their communities.",
+    "sourceLabel": "Maud Ballington Booth, After Prison—What?",
+    "sourceUrl": "https://www.gutenberg.org/files/45234/45234-h/45234-h.htm"
+  },
+  {
+    "year": 1903,
+    "title": "Tikhon consecrates an auxiliary Orthodox bishop for Alaska",
+    "tradition": "Orthodox Christianity",
+    "summary": "The appointment gives far-flung Alaskan communities a bishop with regional responsibility as the wider diocese expands.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/orthodox-christians-na/chapter-3"
+  },
+  {
+    "year": 1903,
+    "title": "New York Christian Scientists dedicate their first major church building",
+    "tradition": "Christian Science",
+    "summary": "First Church of Christ, Scientist opens its new house of worship. Eddy sends a letter connecting the dedication with the church’s religious mission.",
+    "sourceLabel": "The Christian Science Journal, Mary Baker Eddy’s Letter",
+    "sourceUrl": "https://journal.christianscience.com/issues/1904/1/21-10/mrs.-eddy-s-letter-to-first-church-of-christ-scientist-new-york-n.-y"
+  },
+  {
+    "year": 1903,
+    "title": "Hermon Presbyterians complete a church built by their own members",
+    "tradition": "Presbyterian Christianity",
+    "summary": "Congregants who work as masons and carpenters finish their Gothic Revival sanctuary in York County, South Carolina.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/46-50-hermon-presbyterian-church.html"
   },
   {
     "year": 1904,
@@ -56872,6 +57272,70 @@
     "sourceUrl": "https://www2.census.gov/library/publications/1910/demographics/religious-bodies-1906/1906-religious-bodies-part-2-sect02.pdf#page=118"
   },
   {
+    "year": 1904,
+    "title": "Hungarian Reformed congregations organize a national church",
+    "tradition": "Presbyterian Christianity",
+    "summary": "Six congregations and six ministers meet in New York to arrange clergy training and aid for immigrant congregations.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=639"
+  },
+  {
+    "year": 1904,
+    "title": "Unitarians open the Pacific Unitarian School in Berkeley",
+    "tradition": "Unitarian Universalism",
+    "summary": "The seminary brings ministerial education to the West Coast under a policy that does not impose a doctrinal test on teachers or students.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=690"
+  },
+  {
+    "year": 1904,
+    "title": "AME Zion ministers organize a mutual-aid brotherhood",
+    "tradition": "Protestant Christianity",
+    "summary": "Ministers create a fund with annual contributions to help the widows and children of colleagues who die.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=502"
+  },
+  {
+    "year": 1904,
+    "title": "Spartanburg’s Church of the Epiphany opens a school",
+    "tradition": "Protestant Christianity",
+    "summary": "The Episcopal congregation provides schooling for Black students during a period when the city’s churches make separate provisions for Black worshippers.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/42-36-episcopal-church-of-the-epiphany.html"
+  },
+  {
+    "year": 1904,
+    "title": "Aberdeen Jewish families join Columbus’s B’nai Israel",
+    "tradition": "Judaism",
+    "summary": "Members help turn the Mississippi synagogue into a regional congregation serving several towns.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/mississippi-aberdeen-encyclopedia.html"
+  },
+  {
+    "year": 1904,
+    "title": "General Baptists create a foreign missionary society",
+    "tradition": "Protestant Christianity",
+    "summary": "The general association creates a new body specifically to oversee overseas work that had previously been funded through another mission board.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=122"
+  },
+  {
+    "year": 1904,
+    "title": "The Senate opens public hearings on Reed Smoot",
+    "tradition": "Religious freedom",
+    "summary": "The hearings examine the eligibility and loyalty of a Utah senator who also serves as a Latter-day Saint apostle after protests against seating him.",
+    "sourceLabel": "U.S. Senate, Reed Smoot Case",
+    "sourceUrl": "https://www.senate.gov/about/powers-procedures/expulsion/091ReedSmoot_expulsion.htm"
+  },
+  {
+    "year": 1904,
+    "title": "Anderson Episcopalians open a new Grace Church",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation first uses its brick Gothic Revival building on Easter, carrying windows from the older church into the new space.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/04-30-grace-episcopal-church.html"
+  },
+  {
     "year": 1905,
     "title": "Rhode Island records religious preferences in its state census",
     "tradition": "Other traditions",
@@ -56950,6 +57414,70 @@
     "summary": "General Baptists establish a convention that can bring together congregations and associations to discuss denominational, moral, and religious questions.",
     "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
     "sourceUrl": "https://archive.org/details/religiousbodies00blisgoog/page/n59/mode/1up"
+  },
+  {
+    "year": 1905,
+    "title": "Orthodox leaders establish a Minneapolis seminary",
+    "tradition": "Orthodox Christianity",
+    "summary": "The school trains American-born and immigrant men for the priesthood as Orthodox parishes grow across the country.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=260"
+  },
+  {
+    "year": 1905,
+    "title": "Beaufort Jews charter Congregation Beth Israel",
+    "tradition": "Judaism",
+    "summary": "The congregation gains a formal organization for Jewish worship in the South Carolina coastal town.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/07-44-beth-israel-synagogue.html"
+  },
+  {
+    "year": 1905,
+    "title": "Jewish women organize the Hebrew Ladies Aid Society in Portsmouth",
+    "tradition": "Judaism",
+    "summary": "Women of Congregation Gomley Chesed establish a charitable society to support Jewish families in need.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/virginia-portsmouth-encyclopedia.html"
+  },
+  {
+    "year": 1905,
+    "title": "Dermott Jews organize a small Orthodox congregation",
+    "tradition": "Judaism",
+    "summary": "Families gather for traditional services in the Arkansas Delta town, sustaining regular worship without a formal charter.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/arkansas-dermott-encyclopedia.html"
+  },
+  {
+    "year": 1905,
+    "title": "Charles Parham opens a Bible school in Houston",
+    "tradition": "Protestant Christianity",
+    "summary": "The school introduces students to Parham’s teaching on the Holy Spirit and draws William J. Seymour into the movement that spreads from Los Angeles the following year.",
+    "sourceLabel": "Boston University School of Theology, History of Missiology",
+    "sourceUrl": "https://www.bu.edu/missiology/missionary-biography/n-o-p-q/parham-charles-fox-1873-1929/"
+  },
+  {
+    "year": 1905,
+    "title": "Orthodox monks establish St. Tikhon’s Monastery in Pennsylvania",
+    "tradition": "Orthodox Christianity",
+    "summary": "The community in South Canaan becomes the first Orthodox monastery for men in the United States.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/orthodox-christians-na/chapter-3"
+  },
+  {
+    "year": 1905,
+    "title": "Bohemian and Moravian Brethren collect funds for missions",
+    "tradition": "Protestant Christianity",
+    "summary": "Immigrant congregations inaugurate regular mission offerings divided between work at home and work overseas.",
+    "sourceLabel": "U.S. Census Bureau, Religious Bodies: 1916",
+    "sourceUrl": "https://www2.census.gov/library/publications/1919/demographics/religious-bodies-1916/1916-religious-bodies-part-2.pdf#page=528"
+  },
+  {
+    "year": 1905,
+    "title": "Tikhon proposes a multiethnic American Orthodox diocese",
+    "tradition": "Orthodox Christianity",
+    "summary": "He asks the Russian Holy Synod to allow American Orthodox communities to support themselves and preserve their different languages and church customs under local bishops.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/orthodox-christians-na/chapter-3"
   },
   {
     "year": 1906,
