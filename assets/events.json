@@ -69056,6 +69056,14 @@
     "sourceUrl": "https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/p2648.html"
   },
   {
+    "year": 1978,
+    "title": "Two Lutheran schools merge to create Trinity Lutheran Seminary",
+    "tradition": "Protestant Christianity",
+    "summary": "The Evangelical Lutheran Theological Seminary and Wittenberg University’s Hamma School of Theology combined to educate clergy at a shared Ohio institution.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/57-25-trinity-lutheran-seminary/"
+  },
+  {
     "year": 1979,
     "title": "The Moral Majority is founded",
     "tradition": "Christianity",
@@ -70488,6 +70496,14 @@
     "sourceUrl": "https://www.pbs.org/wgbh/americanexperience/films/eyesontheprize/"
   },
   {
+    "year": 1987,
+    "title": "St. Peter Catholic Church moves its parish to Lady’s Island",
+    "tradition": "Catholicism",
+    "summary": "The Beaufort, South Carolina, parish moved regular worship to a new site and continued to use its historic Carteret Street church for special occasions.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/07-45-st-peter-catholic-church.html"
+  },
+  {
     "year": 1988,
     "title": "Hsi Lai Temple opens in Southern California",
     "tradition": "Buddhism",
@@ -70640,6 +70656,14 @@
     "sourceUrl": "https://americanbuddhism.pages.wm.edu/bhavana-society/"
   },
   {
+    "year": 1988,
+    "title": "Southern California faith leaders gather to oppose antisemitism",
+    "tradition": "Interfaith",
+    "summary": "Christian organizers and Jewish speakers came together after the vandalism and burning of Temple Beth Tikvah in Fullerton.",
+    "sourceLabel": "Los Angeles Times",
+    "sourceUrl": "https://www.latimes.com/archives/la-xpm-1988-06-19-me-7956-story.html"
+  },
+  {
     "year": 1989,
     "title": "Barbara Harris becomes the first woman bishop in the Anglican Communion",
     "tradition": "Christianity",
@@ -70790,6 +70814,14 @@
     "summary": "Oklahoma City’s two congregations combined educational resources through a shared school for local Jewish children.",
     "sourceLabel": "Institute of Southern Jewish Life",
     "sourceUrl": "https://www.encyclopediasjc.org/oklahoma-oklahoma-city-encyclopedia.html"
+  },
+  {
+    "year": 1989,
+    "title": "The Supreme Court rules for a worker who observed Sunday as a Sabbath",
+    "tradition": "Religious freedom",
+    "summary": "In Frazee, the Court held that Illinois could not deny unemployment benefits because the claimant’s sincere religious objection to Sunday work was independent of formal church membership.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep489/usrep489829/usrep489829.pdf#page=2"
   },
   {
     "year": 1990,
@@ -72036,8 +72068,8 @@
     "title": "The first edition of Buddhism Without Beliefs appears",
     "tradition": "Buddhism",
     "summary": "Stephen Batchelor’s American-published book presented meditation and Buddhist ethics through an approach centered on experience.",
-    "sourceLabel": "Open Library, first edition record",
-    "sourceUrl": "https://openlibrary.org/books/OL8737871M/Buddhism_without_Beliefs"
+    "sourceLabel": "Publishers Weekly, first edition review",
+    "sourceUrl": "https://www.publishersweekly.com/9781573220583"
   },
   {
     "year": 1997,
@@ -72652,8 +72684,8 @@
     "title": "Diana Eck publishes A New Religious America",
     "tradition": "Interfaith",
     "summary": "Eck drew on fieldwork to show how Muslim, Hindu, Buddhist, and other communities were changing the country’s religious life.",
-    "sourceLabel": "Open Library, first edition record",
-    "sourceUrl": "https://openlibrary.org/books/OL3940639M/A_new_religious_America"
+    "sourceLabel": "Miami University Bookstore, first edition record",
+    "sourceUrl": "https://campusstore.miamioh.edu/new-religious-america-1st-eck-diana-l/bk/9780060621582"
   },
   {
     "year": 2001,
@@ -72980,8 +73012,8 @@
     "title": "Under the Banner of Heaven brings Mormon fundamentalism into national discussion",
     "tradition": "Christianity",
     "summary": "Jon Krakauer’s book drew on the history of Mormonism and examined a fundamentalist movement separate from the main Latter-day Saint church.",
-    "sourceLabel": "Open Library, edition records",
-    "sourceUrl": "https://openlibrary.org/works/OL1974545W/Under_the_Banner_of_Heaven"
+    "sourceLabel": "Mercyhurst University Libraries catalog",
+    "sourceUrl": "https://catalog.mercyhurst.edu/bib/110445"
   },
   {
     "year": 2003,
@@ -75085,7 +75117,7 @@
     "tradition": "Latter-day Saints",
     "summary": "The church published materials for members, their families, and local leaders, including accounts by people discussing their experiences in the faith.",
     "sourceLabel": "The Church of Jesus Christ of Latter-day Saints",
-    "sourceUrl": "https://www.churchofjesuschrist.org/church/news/church-updates-resources-addressing-same-sex-attraction?_r=1&lang=eng"
+    "sourceUrl": "https://www.churchofjesuschrist.org/bc/content/ldsorg/topics/same-sex-attraction/14413_059.pdf#page=1"
   },
   {
     "year": 2016,
@@ -75680,6 +75712,78 @@
     "sourceUrl": "https://www.samaritanspurse.org/media/pr-sp-opens-efh-in-nyc-4-1-20/"
   },
   {
+    "year": 2020,
+    "title": "The Supreme Court applies the ministerial exception to religious-school teachers",
+    "tradition": "Religious freedom",
+    "summary": "In Our Lady of Guadalupe School v. Morrissey-Berru, the Court held that the teachers’ religious duties put them within the constitutional employment exception.",
+    "sourceLabel": "Supreme Court of the United States",
+    "sourceUrl": "https://www.supremecourt.gov/opinions/19pdf/19-267_1an2.pdf#page=32"
+  },
+  {
+    "year": 2020,
+    "title": "The Supreme Court upholds federal authority to make religious coverage exemptions",
+    "tradition": "Religious freedom",
+    "summary": "In Little Sisters of the Poor v. Pennsylvania, the Court held that federal agencies had authority to issue religious and moral exemptions from contraceptive coverage rules.",
+    "sourceLabel": "Supreme Court of the United States",
+    "sourceUrl": "https://www.supremecourt.gov/opinions/19pdf/19-431_5i36.pdf"
+  },
+  {
+    "year": 2020,
+    "title": "United Methodist leaders announce a proposed separation agreement",
+    "tradition": "Protestant Christianity",
+    "summary": "A negotiating group representing several positions proposed a path for congregations to separate after years of disputes over ordination and marriage.",
+    "sourceLabel": "United Methodist Council of Bishops",
+    "sourceUrl": "https://www.unitedmethodistbishops.org/newsdetail/united-methodist-traditionalists-centrists-progressives-bishops-sign-agreement-aimed-at-separation-13133654"
+  },
+  {
+    "year": 2020,
+    "title": "Marvin Harada begins serving as bishop of the Buddhist Churches of America",
+    "tradition": "Buddhism",
+    "summary": "Harada assumed leadership of the Jōdo Shinshū denomination during a period when temples were adapting services and instruction to pandemic restrictions.",
+    "sourceLabel": "Buddhist Churches of America",
+    "sourceUrl": "https://www.buddhistchurchesofamerica.org/post/bca-bishop-rev-harada-officially-confirmed-by-gomonshu"
+  },
+  {
+    "year": 2020,
+    "title": "The American Humanist Association moves its national conference online",
+    "tradition": "Other traditions",
+    "summary": "Humanists from around the country joined a virtual gathering for talks and community programs during the COVID-19 pandemic.",
+    "sourceLabel": "American Humanist Association",
+    "sourceUrl": "https://americanhumanist.org/wp-content/uploads/2021/03/2020-AnnualReport-1.pdf#page=12"
+  },
+  {
+    "year": 2020,
+    "title": "Michigan Muslims adapt Eid al-Fitr to pandemic restrictions",
+    "tradition": "Islam",
+    "summary": "Families and congregations improvised ways to mark the end of Ramadan and greet one another while limiting close contact.",
+    "sourceLabel": "Michigan Public",
+    "sourceUrl": "https://www.michiganpublic.org/arts-culture/2020-05-25/photos-finding-happiness-with-an-unconventional-eid-celebration-in-the-time-of-covid-19"
+  },
+  {
+    "year": 2020,
+    "title": "Jewish congregations move classes and gatherings online",
+    "tradition": "Judaism",
+    "summary": "In the early pandemic, synagogue communities reworked religious education, prayer, and communal support for people unable to gather.",
+    "sourceLabel": "New York Jewish Week",
+    "sourceUrl": "https://www.jta.org/2020/03/17/ny/jews-turn-to-internet-to-salvage-community"
+  },
+  {
+    "year": 2020,
+    "title": "North Carolina churches issue a statement on systemic racism",
+    "tradition": "Interfaith",
+    "summary": "The ecumenical council called on congregations to confront racism and support changes after George Floyd’s death and the protests that followed.",
+    "sourceLabel": "North Carolina Council of Churches",
+    "sourceUrl": "https://ncchurches.org/2020/06/statement-on-systemic-racism/"
+  },
+  {
+    "year": 2020,
+    "title": "Faith groups and law enforcement hold the first Faith & Blue Weekend",
+    "tradition": "Interfaith",
+    "summary": "Local houses of worship and law enforcement agencies organized community discussions and service events through a new national initiative.",
+    "sourceLabel": "National Faith & Blue",
+    "sourceUrl": "https://faithandblue.org/faith-blue-weekend/past-events/"
+  },
+  {
     "year": 2021,
     "title": "The Interior Department launches a review of federal Indian boarding schools",
     "tradition": "Indigenous traditions",
@@ -75766,6 +75870,78 @@
     "summary": "On January 3, the House of Representatives elects the Reverend Margaret Grun Kibben as chaplain for the new Congress. A Presbyterian minister and former chief of Navy chaplains, she becomes the first woman elected to the position. Her duties include offering opening prayers and providing pastoral care at the Capitol.",
     "sourceLabel": "Congressional Research Service, House and Senate Chaplains",
     "sourceUrl": "https://chaplain.house.gov/chaplaincy/ChaplainHistoryCRS.pdf#page=7"
+  },
+  {
+    "year": 2021,
+    "title": "Catholic bishops approve a national teaching document on the Eucharist",
+    "tradition": "Catholicism",
+    "summary": "The November vote issued a text on Communion, worship, and Christian life that laid groundwork for a national Eucharistic initiative.",
+    "sourceLabel": "United States Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/resources/mystery-eucharist-life-church"
+  },
+  {
+    "year": 2021,
+    "title": "Rosebud Sioux families receive children’s remains from Carlisle",
+    "tradition": "Indigenous traditions",
+    "summary": "Nine children who died at the former Pennsylvania boarding school were returned for reburial in their Native community.",
+    "sourceLabel": "Office of Army Cemeteries",
+    "sourceUrl": "https://armycemeteries.army.mil/Portals/1/Documents/CarlisleBarracks/CBDP%202021%20Project%20Findings.pdf?ver=DpH0bcS0NrmQUgriEZ7mWg%3D%3D#page=1"
+  },
+  {
+    "year": 2021,
+    "title": "The Supreme Court blocks limits on some religious gatherings in private homes",
+    "tradition": "Religious freedom",
+    "summary": "The justices granted interim relief in a California case where pandemic restrictions treated home worship more strictly than some comparable secular activities.",
+    "sourceLabel": "Supreme Court order, Tandon v. Newsom",
+    "sourceUrl": "https://supreme.justia.com/cases/federal/us/2021/20A151/"
+  },
+  {
+    "year": 2021,
+    "title": "Pew publishes its Jewish Americans in 2020 study",
+    "tradition": "Judaism",
+    "summary": "The survey examined religious and cultural identity, participation in Jewish communities, and American Jews’ experiences of antisemitism.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/religious-landscape-study/2021/05/11/jewish-americans-in-2020/"
+  },
+  {
+    "year": 2021,
+    "title": "A national survey reports growth in the number of U.S. mosques",
+    "tradition": "Islam",
+    "summary": "The American Mosque 2020 research, released in 2021, counted nearly 2,800 mosques and described their communities and programs.",
+    "sourceLabel": "Institute for Social Policy and Understanding",
+    "sourceUrl": "https://ispu.org/research-areas/mosque-survey/"
+  },
+  {
+    "year": 2021,
+    "title": "Indianapolis Sikhs grieve after a workplace shooting",
+    "tradition": "Sikhism",
+    "summary": "Sikh congregations cared for families and joined the wider city in mourning after four Sikh community members were among those killed.",
+    "sourceLabel": "The Christian Science Monitor",
+    "sourceUrl": "https://www.csmonitor.com/USA/Society/2021/0422/We-will-come-through-it-all.-Sikhs-find-strength-in-community"
+  },
+  {
+    "year": 2021,
+    "title": "The Sikh Coalition marks twenty years of civil rights advocacy",
+    "tradition": "Sikhism",
+    "summary": "The organization reflected on its founding after September 11 and its work on hate crimes, schools, and religious accommodations.",
+    "sourceLabel": "The Sikh Coalition",
+    "sourceUrl": "https://www.sikhcoalition.org/blog/2021/20-years-beyond-9-11-founding/"
+  },
+  {
+    "year": 2021,
+    "title": "Gallup reports that fewer than half of American adults belong to a house of worship",
+    "tradition": "Religious demographics",
+    "summary": "Forty-seven percent reported membership in 2020 interviews, the first reading below half in Gallup’s long-running series.",
+    "sourceLabel": "Gallup",
+    "sourceUrl": "https://news.gallup.com/poll/341963/church-membership-falls-below-majority-first.aspx"
+  },
+  {
+    "year": 2021,
+    "title": "St. Nicholas shrine is illuminated for the September 11 anniversary",
+    "tradition": "Orthodox Christianity",
+    "summary": "A lighting ceremony at the rebuilt Greek Orthodox shrine honored those who died and marked progress toward reopening for worship.",
+    "sourceLabel": "Greek Orthodox Archdiocese of America",
+    "sourceUrl": "https://www.goarch.org/-/saint-nicholas-shrine-lights"
   },
   {
     "year": 2022,
@@ -75856,6 +76032,78 @@
     "sourceUrl": "https://www.bia.gov/sites/default/files/dup/inline-files/bsi_investigative_report_may_2022_508.pdf"
   },
   {
+    "year": 2022,
+    "title": "The Supreme Court strikes down Maine’s exclusion of religious schools from tuition aid",
+    "tradition": "Religious freedom",
+    "summary": "In Carson v. Makin, the Court held that Maine could not exclude schools from its tuition assistance program because they provided religious instruction.",
+    "sourceLabel": "Supreme Court of the United States",
+    "sourceUrl": "https://www.supremecourt.gov/opinions/21pdf/20-1088_dbfi.pdf#page=23"
+  },
+  {
+    "year": 2022,
+    "title": "The Supreme Court protects a Texas prisoner’s request for a pastor at his execution",
+    "tradition": "Religious freedom",
+    "summary": "The Court held that the prisoner was likely to succeed on claims that his pastor should be allowed to pray audibly and place hands on him.",
+    "sourceLabel": "Supreme Court opinion, Ramirez v. Collier",
+    "sourceUrl": "https://www.law.cornell.edu/supremecourt/text/21-5592"
+  },
+  {
+    "year": 2022,
+    "title": "The Orthodox Church in America holds its national council in Baltimore",
+    "tradition": "Orthodox Christianity",
+    "summary": "The 20th All-American Council brought clergy and laity together to conduct church business, share ministry reports, and plan future work.",
+    "sourceLabel": "Orthodox Church in America, official council minutes",
+    "sourceUrl": "https://files.oca.org/aacs/20thAAC-Minutes-Reports-Book.pdf#page=1"
+  },
+  {
+    "year": 2022,
+    "title": "Latter-day Saints rededicate the Washington D.C. Temple",
+    "tradition": "Latter-day Saints",
+    "summary": "Following renovation and a public open house, the temple in Kensington, Maryland, returned to religious use.",
+    "sourceLabel": "The Church of Jesus Christ of Latter-day Saints",
+    "sourceUrl": "https://newsroom.churchofjesuschrist.org/event/washington-dc-temple-rededication"
+  },
+  {
+    "year": 2022,
+    "title": "Pew models how U.S. religious affiliation could change by 2070",
+    "tradition": "Religious demographics",
+    "summary": "The research presented multiple scenarios based on religious switching, the faith in which children are raised, and demographic change.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/religion/2022/09/13/modeling-the-future-of-religion-in-america/"
+  },
+  {
+    "year": 2022,
+    "title": "U.S. Catholic bishops respond to the Dobbs ruling",
+    "tradition": "Catholicism",
+    "summary": "The bishops welcomed the decision overturning Roe v. Wade and called for support for expectant parents, children, and families.",
+    "sourceLabel": "United States Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/news/2022/usccb-statement-us-supreme-court-ruling-dobbs-v-jackson"
+  },
+  {
+    "year": 2022,
+    "title": "U.S. Orthodox Christians mobilize aid for people displaced from Ukraine",
+    "tradition": "Orthodox Christianity",
+    "summary": "The archdiocese worked with International Orthodox Christian Charities to direct donations to relief and refugee support.",
+    "sourceLabel": "Greek Orthodox Archdiocese of America",
+    "sourceUrl": "https://www.goarch.org/-/goarch-ukrainian-relief-funds-distributed-through-iocc-collaboration"
+  },
+  {
+    "year": 2022,
+    "title": "Muslims gather for Ramadan prayers in Times Square",
+    "tradition": "Islam",
+    "summary": "Worshippers broke their fast and took part in public tarawih prayers in one of New York City’s busiest public spaces.",
+    "sourceLabel": "The Indian Panorama",
+    "sourceUrl": "https://www.theindianpanorama.news/wp-content/uploads/2022/04/TIP-April-8-Dual-Edition.pdf#page=13"
+  },
+  {
+    "year": 2022,
+    "title": "Congress adopts protections against exporting certain Native cultural items",
+    "tradition": "Indigenous traditions",
+    "summary": "The STOP Act added measures aimed at recovering Native American cultural items and preventing unlawful export of sacred and other protected objects.",
+    "sourceLabel": "United States Congress, Statutes at Large",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/STATUTE-136/pdf/STATUTE-136-Pg2372.pdf#page=1"
+  },
+  {
     "year": 2023,
     "title": "The Parliament of the World’s Religions returns to Chicago",
     "tradition": "Interfaith",
@@ -75942,6 +76190,78 @@
     "summary": "In June, Southern Baptist Convention delegates meeting in New Orleans uphold decisions declaring Saddleback Church in California and Fern Creek Baptist Church in Kentucky outside the convention’s bounds of cooperation. The two congregations had appealed after being excluded over women serving as pastors. The vote makes national news in the denomination’s debate over who may hold pastoral office.",
     "sourceLabel": "The Baptist Record, coverage of the 2023 convention appeals",
     "sourceUrl": "https://thebaptistrecord.org/messengers-uphold-expulsion-of-churches-not-in-friendly-cooperation/"
+  },
+  {
+    "year": 2023,
+    "title": "The White House releases a national strategy to counter antisemitism",
+    "tradition": "Religion and public records",
+    "summary": "The plan called for education, security and enforcement efforts, improved reporting, and partnerships among Jewish and other communities.",
+    "sourceLabel": "United States Department of Justice",
+    "sourceUrl": "https://www.justice.gov/hatecrimes/resource/us-national-strategy-counter-antisemitism"
+  },
+  {
+    "year": 2023,
+    "title": "The Supreme Court rules for a Colorado designer with religious objections",
+    "tradition": "Religious freedom",
+    "summary": "In 303 Creative v. Elenis, the Court held that Colorado could not compel a website designer to create expressive wedding sites conveying messages she opposed.",
+    "sourceLabel": "Supreme Court of the United States",
+    "sourceUrl": "https://www.supremecourt.gov/opinions/22pdf/21-476_c185.pdf"
+  },
+  {
+    "year": 2023,
+    "title": "Pew measures spiritual beliefs inside and outside religious affiliation",
+    "tradition": "Religious demographics",
+    "summary": "Seven in ten U.S. adults described themselves as spiritual in some way, including about one in five who were spiritual but not religious.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/religion/2023/12/07/spirituality-among-americans/"
+  },
+  {
+    "year": 2023,
+    "title": "U.S. Catholics receive new Vatican guidance on pastoral blessings",
+    "tradition": "Catholicism",
+    "summary": "Fiducia Supplicans allowed priests to offer brief, informal blessings to same-sex couples under specified conditions, prompting discussion in U.S. dioceses.",
+    "sourceLabel": "United States Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/news/2023/doctrinal-dicastery-explains-how-when-gay-couples-can-be-blessed"
+  },
+  {
+    "year": 2023,
+    "title": "Dearborn makes Eid a paid holiday for city employees",
+    "tradition": "Islam",
+    "summary": "The Michigan city formally recognized the Muslim holiday in its municipal employment calendar.",
+    "sourceLabel": "CBS Detroit",
+    "sourceUrl": "https://www.cbsnews.com/detroit/news/dearborn-mayor-makes-history-by-marking-eid-as-paid-holiday-recaps-memorable-month-of-ramadan/"
+  },
+  {
+    "year": 2023,
+    "title": "An Asbury University chapel service grows into a multi-day revival",
+    "tradition": "Protestant Christianity",
+    "summary": "Worship continued after a scheduled service at the Kentucky university, drawing students and visitors for days of public prayer and singing.",
+    "sourceLabel": "Asbury University",
+    "sourceUrl": "https://www.asbury.edu/about/revival-history/outpouring/"
+  },
+  {
+    "year": 2023,
+    "title": "Maui’s Lahaina Jodo Mission begins recovery after a wildfire",
+    "tradition": "Buddhism",
+    "summary": "The Japanese Buddhist mission lost major buildings and began planning recovery while members mourned the devastation to the wider town.",
+    "sourceLabel": "Lahaina Jodo Mission",
+    "sourceUrl": "https://lahainajodomission.org/fire-recovery-updates/"
+  },
+  {
+    "year": 2023,
+    "title": "Latter-day Saints dedicate their first temple in Puerto Rico",
+    "tradition": "Latter-day Saints",
+    "summary": "The San Juan temple gave church members in Puerto Rico a local place for temple rites following years of travel to other sites.",
+    "sourceLabel": "The Church of Jesus Christ of Latter-day Saints",
+    "sourceUrl": "https://newsroom.churchofjesuschrist.org/article/elder-d--todd-christofferson-dedicates-the-san-juan-puerto-rico-temple"
+  },
+  {
+    "year": 2023,
+    "title": "Interior issues a new rule on Native repatriation and consent",
+    "tradition": "Indigenous traditions",
+    "summary": "The revised regulations strengthened consultation and required consent for certain museum activities involving Native remains or cultural items.",
+    "sourceLabel": "United States Department of the Interior",
+    "sourceUrl": "https://www.doi.gov/pressreleases/interior-department-announces-final-rule-implementation-native-american-graves"
   },
   {
     "year": 2024,
@@ -76032,6 +76352,78 @@
     "sourceUrl": "https://www.umes.edu/scm/umes-to-host-harvard-divinity-dean-dr-marla-frederick-on-feb-5/"
   },
   {
+    "year": 2024,
+    "title": "Pew studies the beliefs and practices of religiously unaffiliated adults",
+    "tradition": "Religious demographics",
+    "summary": "The report examined differences among atheists, agnostics, and people who say their religion is nothing in particular.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/religious-landscape-study/2024/01/24/religious-nones-in-america-who-they-are-and-what-they-believe/"
+  },
+  {
+    "year": 2024,
+    "title": "An appeals court declines to halt the transfer of Oak Flat",
+    "tradition": "Indigenous traditions",
+    "summary": "The full Ninth Circuit denied Apache Stronghold’s request for a preliminary injunction protecting an Arizona site used for Western Apache ceremonies.",
+    "sourceLabel": "United States Court of Appeals for the Ninth Circuit",
+    "sourceUrl": "https://cdn.ca9.uscourts.gov/datastore/opinions/2024/05/14/21-15295.pdf"
+  },
+  {
+    "year": 2024,
+    "title": "A Southern Baptist amendment on women pastors falls short",
+    "tradition": "Protestant Christianity",
+    "summary": "A proposal to write a male-only pastor requirement into the denomination’s constitution received majority support but fell short of the required two-thirds vote.",
+    "sourceLabel": "Baptist Standard",
+    "sourceUrl": "https://baptiststandard.com/news/baptists/law-amendment-fails-to-receive-required-vote/"
+  },
+  {
+    "year": 2024,
+    "title": "Latter-day Saint leaders revise handbook rules for transgender members",
+    "tradition": "Latter-day Saints",
+    "summary": "Updated guidance addressed participation in church callings, activities, and other aspects of congregational life.",
+    "sourceLabel": "The Salt Lake Tribune",
+    "sourceUrl": "https://www.sltrib.com/religion/2024/08/19/lds-church-updates-transgender/"
+  },
+  {
+    "year": 2024,
+    "title": "Oklahoma’s education superintendent directs schools to use the Bible",
+    "tradition": "Religion and public records",
+    "summary": "The state superintendent issued instructional guidance on using the Bible in public school lessons, prompting debate over authority and religious neutrality.",
+    "sourceLabel": "Oklahoma State Department of Education",
+    "sourceUrl": "https://oklahoma.gov/education/divisions/media/newsroom/2024/july/walters-issues-guidance-on-bible-usage-in-historical--literary-c.html"
+  },
+  {
+    "year": 2024,
+    "title": "The Buddhist Churches of America celebrate their 125th anniversary",
+    "tradition": "Buddhism",
+    "summary": "The denomination marked the arrival of the first Jōdo Shinshū missionaries in San Francisco with commemorative services and public events.",
+    "sourceLabel": "Buddhist Churches of America",
+    "sourceUrl": "https://www.buddhistchurchesofamerica.org/125"
+  },
+  {
+    "year": 2024,
+    "title": "Julia Whitworth becomes bishop of Massachusetts",
+    "tradition": "Protestant Christianity",
+    "summary": "Whitworth was consecrated as the diocese’s first woman diocesan bishop, succeeding Alan Gates.",
+    "sourceLabel": "Episcopal Diocese of Massachusetts",
+    "sourceUrl": "https://www.diomass.org/news/diocesan-news/rt-rev-julia-e-whitworth-ordained-and-consecrated-17th-bishop-massachusetts"
+  },
+  {
+    "year": 2024,
+    "title": "The Global Methodist Church convenes its first General Conference",
+    "tradition": "Protestant Christianity",
+    "summary": "Delegates from the United States and other countries met in Costa Rica to establish the new denomination’s rules and leadership.",
+    "sourceLabel": "Christianity Today",
+    "sourceUrl": "https://www.christianitytoday.com/2024/09/global-methodist-church-first-general-conference-costa-rica/"
+  },
+  {
+    "year": 2024,
+    "title": "A New York museum reexamines displays of Native cultural items",
+    "tradition": "Indigenous traditions",
+    "summary": "The museum closed two halls and reviewed exhibits and collections as it implemented updated federal rules on repatriation and tribal consent.",
+    "sourceLabel": "American Museum of Natural History",
+    "sourceUrl": "https://www.amnh.org/explore/new-approaches/statement-new-nagpra-regulations/july-2024-update-president"
+  },
+  {
     "year": 2025,
     "title": "A new Religious Landscape Study is published",
     "tradition": "Other traditions",
@@ -76120,6 +76512,78 @@
     "sourceUrl": "https://www.gov.ca.gov/2025/10/06/governor-newsom-issues-legislative-update-10-6-25/"
   },
   {
+    "year": 2025,
+    "title": "The Supreme Court rules for Catholic Charities in a Wisconsin tax case",
+    "tradition": "Religious freedom",
+    "summary": "The Court held that Wisconsin denied the religious exemption using a test that treated denominations differently based on how they carry out their charitable work.",
+    "sourceLabel": "Supreme Court of the United States",
+    "sourceUrl": "https://www.supremecourt.gov/opinions/24pdf/24-154new_5i36.pdf#page=4"
+  },
+  {
+    "year": 2025,
+    "title": "An evenly divided Supreme Court leaves Oklahoma’s religious charter school ruling in place",
+    "tradition": "Religious freedom",
+    "summary": "The tie left standing a state court judgment blocking a proposed publicly funded Catholic virtual charter school.",
+    "sourceLabel": "Supreme Court docket, Oklahoma Statewide Charter School Board v. Drummond",
+    "sourceUrl": "https://www.supremecourt.gov/search.aspx?filename=%2Fdocket%2Fdocketfiles%2Fhtml%2Fpublic%2F24-394.html"
+  },
+  {
+    "year": 2025,
+    "title": "A presidential order establishes the Religious Liberty Commission",
+    "tradition": "Religion and public records",
+    "summary": "The commission was charged with studying religious liberty and recommending steps for federal policy.",
+    "sourceLabel": "Office of the Federal Register",
+    "sourceUrl": "https://www.govinfo.gov/app/details/DCPD-202500549"
+  },
+  {
+    "year": 2025,
+    "title": "A federal judge grants interim protection to congregations in an immigration enforcement case",
+    "tradition": "Religious freedom",
+    "summary": "The order limited enforcement at houses of worship belonging to plaintiff religious groups while their religious-freedom challenge proceeded.",
+    "sourceLabel": "United States District Court for the District of Maryland",
+    "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2025/04/maryland-chuang-ice-raids-quaker-injunction-opinion.pdf#page=2"
+  },
+  {
+    "year": 2025,
+    "title": "Latter-day Saints remember church president Russell M. Nelson",
+    "tradition": "Latter-day Saints",
+    "summary": "Memorial services and tributes followed the death of Nelson, who led the church from 2018 and oversaw a period of temple expansion.",
+    "sourceLabel": "The Church of Jesus Christ of Latter-day Saints",
+    "sourceUrl": "https://newsroom.churchofjesuschrist.org/article/president-nelson-official-tributes-services"
+  },
+  {
+    "year": 2025,
+    "title": "BAPS inaugurates a mandir in the Baltimore area",
+    "tradition": "Hinduism",
+    "summary": "The Swaminarayan community dedicated its mandir with devotional music, worship, and the installation of sacred images.",
+    "sourceLabel": "BAPS",
+    "sourceUrl": "https://www.baps.org/News/2025/BAPS-Baltimore-inauguration-29082.aspx"
+  },
+  {
+    "year": 2025,
+    "title": "The first Ismaili Center in the United States opens in Houston",
+    "tradition": "Islam",
+    "summary": "The Aga Khan and Houston’s mayor opened a center designed for Ismaili worship, community service, and encounters with the wider public.",
+    "sourceLabel": "Aga Khan Development Network",
+    "sourceUrl": "https://the.akdn/en/resources-media/whats-new/news-release/his-highness-the-aga-khan-and-houston-mayor-john-whitmire-open-ismaili-center"
+  },
+  {
+    "year": 2025,
+    "title": "Tibetan Americans mark the Dalai Lama’s 90th birthday at the U.S. Capitol",
+    "tradition": "Buddhism",
+    "summary": "Tibetan community members and supporters joined a pre-birthday observance celebrating the Buddhist leader’s spiritual and public work.",
+    "sourceLabel": "Office of Tibet",
+    "sourceUrl": "https://tibetoffice.org/media-press/news/pre-celebration-of-his-holiness-the-dalai-lamas-90th-birthday-held-at-u-s-capitol-alongside-tibet-lobby-day"
+  },
+  {
+    "year": 2025,
+    "title": "Grand Blanc gathers to mourn after an attack on a Latter-day Saint church",
+    "tradition": "Latter-day Saints",
+    "summary": "Church members and neighbors held a memorial vigil in Michigan to remember those killed and support those injured and bereaved.",
+    "sourceLabel": "Michigan Public",
+    "sourceUrl": "https://www.michiganpublic.org/community/2025-10-08/grand-blanc-unites-at-memorial-vigil-seeking-healing-after-church-tragedy"
+  },
+  {
     "year": 2026,
     "title": "A report examines Christian nationalism by state",
     "tradition": "Christianity",
@@ -76206,5 +76670,77 @@
     "summary": "On December 13, Pope Leo XIV announces that Ronald Hicks, the archbishop of New York, will join the College of Cardinals. Hicks took office in New York in February. The announcement names him a cardinal-elect in the first group selected by the first pope born in the United States.",
     "sourceLabel": "Archdiocese of New York, Archbishop Ronald Hicks biography and appointment notice",
     "sourceUrl": "https://www.archny.org/archbishop-hicks"
+  },
+  {
+    "year": 2026,
+    "title": "Milwaukee’s Muslim community mourns after an attack at a mosque",
+    "tradition": "Islam",
+    "summary": "Muslim residents and their neighbors gathered after the attack at the Islamic Da’wa Center, renewing public discussion of anti-Muslim hostility and the safety of worshippers.",
+    "sourceLabel": "Associated Press",
+    "sourceUrl": "https://apnews.com/article/c70eb31dc2cce60b7fd6b643e28bf66c"
+  },
+  {
+    "year": 2026,
+    "title": "Pew reports recent stability in U.S. religious affiliation",
+    "tradition": "Religious demographics",
+    "summary": "The October study found that affiliation had broadly leveled off in recent years, with a mixed pattern of belief and practice among younger adults.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/religion/2026/10/28/religion-remains-stable-in-the-us-with-mixed-signals-for-young-adults/"
+  },
+  {
+    "year": 2026,
+    "title": "Greek Orthodox clergy and lay delegates gather in Cleveland",
+    "tradition": "Orthodox Christianity",
+    "summary": "The archdiocese’s 48th biennial Clergy-Laity Congress brought together parish and diocesan representatives to discuss their common work.",
+    "sourceLabel": "Greek Orthodox Archdiocese of America",
+    "sourceUrl": "https://www.goarch.org/-/archbishop-elpidophoros-grand%C2%A0banquet%C2%A0archpastoral-exhortation%C2%A0-%C2%A048th%C2%A0clergy-laity-congress%C2%A0july%C2%A02-2026-in-cleveland-ohio"
+  },
+  {
+    "year": 2026,
+    "title": "Swaminarayan Hindus open a new mandir in Huntsville",
+    "tradition": "Hinduism",
+    "summary": "The Alabama congregation inaugurated its worship space in May with a festival and the installation of sacred images.",
+    "sourceLabel": "BAPS",
+    "sourceUrl": "https://www.baps.org/News/2026/BAPS-Huntsville-Inauguration-31507.aspx"
+  },
+  {
+    "year": 2026,
+    "title": "The Supreme Court rules on a Rastafari prisoner’s religious-liberty claim",
+    "tradition": "Religious freedom",
+    "summary": "In Landor, the Court held that the federal religious land use and institutionalized persons law did not allow this damages claim against individual state prison officials.",
+    "sourceLabel": "Congressional Research Service",
+    "sourceUrl": "https://www.everycrsreport.com/files/2026-07-20_LSB11458_b34bb02365dee9df899f379f9b60ad8f6963141b.pdf#page=1"
+  },
+  {
+    "year": 2026,
+    "title": "Hare Krishna devotees mark ISKCON’s sixtieth anniversary in New York",
+    "tradition": "Hinduism",
+    "summary": "Anniversary gatherings celebrated the movement’s 1966 founding in New York through devotional music, visits to historic sites, and community events.",
+    "sourceLabel": "ISKCON News",
+    "sourceUrl": "https://iskconnews.org/historic-gala-launches-iskcons-60th-anniversary-celebrations-in-nyc/"
+  },
+  {
+    "year": 2026,
+    "title": "Presbyterian delegates elect new General Assembly moderators",
+    "tradition": "Presbyterian Christianity",
+    "summary": "Delegates at the denomination’s 227th General Assembly elected Pumroy-Cordero and Schondelmeyer as co-moderators on the first ballot.",
+    "sourceLabel": "Presbyterian Church (U.S.A.)",
+    "sourceUrl": "https://pcusa.org/news-storytelling/news/2026/7/2/pumroy-cordero-and-schondelmeyer-are-elected-moderators-first-ballot"
+  },
+  {
+    "year": 2026,
+    "title": "PRRI releases new national and local estimates of religious identity",
+    "tradition": "Religious demographics",
+    "summary": "In its April release based on 2025 interviews, 66 percent identified as Christian, 28 percent as religiously unaffiliated, and 6 percent with another religion.",
+    "sourceLabel": "Public Religion Research Institute",
+    "sourceUrl": "https://prri.org/press-release/new-prri-data-rebuts-religious-revival-claims/"
+  },
+  {
+    "year": 2026,
+    "title": "The Sikh Coalition raises safety concerns at a U.S. religious freedom hearing",
+    "tradition": "Sikhism",
+    "summary": "The organization urged federal officials to address the effects of transnational repression on Sikh Americans and other diaspora communities.",
+    "sourceLabel": "U.S. Commission on International Religious Freedom, hearing record",
+    "sourceUrl": "https://www.uscirf.gov/sites/default/files/Sikh%20Coalition%20USCIRF%20Statement%20May%202026.pdf#page=1"
   }
 ]
