@@ -49432,6 +49432,70 @@
     "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/llst/001/001.pdf#page=272"
   },
   {
+    "year": 1850,
+    "title": "Salt Lake City publishes the first Deseret News",
+    "tradition": "Latter-day Saints",
+    "summary": "The June 15 issue launches a newspaper that carries sermons and church notices as well as news to a growing Latter-day Saint settlement.",
+    "sourceLabel": "Library of Congress",
+    "sourceUrl": "https://www.loc.gov/item/sn83045555/"
+  },
+  {
+    "year": 1850,
+    "title": "African Methodists observe a day of prayer against slavery",
+    "tradition": "Protestant Christianity",
+    "summary": "The denominational chronology records a June observance that makes opposition to slavery a matter of collective worship.",
+    "sourceLabel": "R. R. Wright Jr., AME Centennial Encyclopaedia, p. 15",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Centennial_encyclopaedia_of_the_African_Methodist_Episcopal_Church_%28IA_centennialencycl00wrig%29.pdf#page=21"
+  },
+  {
+    "year": 1850,
+    "title": "Detroit’s Jewish families form the Bet El Society",
+    "tradition": "Judaism",
+    "summary": "Twelve families establish Michigan’s first Jewish congregation. The society becomes Detroit’s Temple Beth El.",
+    "sourceLabel": "Elmwood Historic Cemetery",
+    "sourceUrl": "https://elmwoodhistoriccemetery.org/foundation/lafayette-cemetery-of-temple-beth-el"
+  },
+  {
+    "year": 1850,
+    "title": "Presbyterians organize a church in Stockton",
+    "tradition": "Presbyterian Christianity",
+    "summary": "James Woods leads the new congregation in a California port serving the Gold Rush interior.",
+    "sourceLabel": "James L. Woods, California Pioneer Decade",
+    "sourceUrl": "https://static1.squarespace.com/static/590be125ff7c502a07752a5b/t/5c60c2b6e79c703cac2a2ebf/1549845179928/Woods%2C%2BJames%2BL.%2C%2BCalifornia%2BPioneer%2BDecade%2Bof%2B1849%2BThe%2BPresbyterian%2BChurch.pdf#page=31"
+  },
+  {
+    "year": 1850,
+    "title": "Methodists establish the Five Points Mission in New York",
+    "tradition": "Protestant Christianity",
+    "summary": "The mission brings Methodist religious and charitable work into the crowded Five Points neighborhood of lower Manhattan.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1850,
+    "title": "Precious Blood priests take up a parish in western Ohio",
+    "tradition": "Catholicism",
+    "summary": "The establishment of parish boundaries and the priests’ arrival give the French-speaking settlement now known as Russia a Catholic parish of its own.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/7-75-saint-remy-catholic-church-the-village-of-russia/"
+  },
+  {
+    "year": 1850,
+    "title": "Albany members of Beth El form a reform congregation",
+    "tradition": "Judaism",
+    "summary": "Members who favor changes in worship establish a separate congregation. It later reunites with Beth El under the name Beth Emeth.",
+    "sourceLabel": "Isaac Mayer Wise, American Jews’ Annual",
+    "sourceUrl": "https://collections.americanjewisharchives.org/wise/attachment/5333/am_jews_ann_1886_1887_aResumeOfTheYear.pdf#page=7"
+  },
+  {
+    "year": 1850,
+    "title": "New School Presbyterians reject a scriptural defense of slavery",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The denomination’s General Assembly repudiates the claim that slavery carries divine sanction amid a continuing dispute over church policy.",
+    "sourceLabel": "American Eras",
+    "sourceUrl": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/1850-1877-religion-chronology"
+  },
+  {
     "year": 1851,
     "title": "Boston organizes the first YMCA in the United States",
     "tradition": "Christianity",
@@ -49510,6 +49574,70 @@
     "summary": "The president of the Latter-day Saint church takes the territorial oath in February, bringing church leadership and federal territorial authority together in one officeholder.",
     "sourceLabel": "Church History in the Fulness of Times",
     "sourceUrl": "https://www.churchofjesuschrist.org/study/manual/church-history-in-the-fulness-of-times/chapter-twenty-eight?lang=eng"
+  },
+  {
+    "year": 1851,
+    "title": "Latter-day Saints establish a colony in San Bernardino",
+    "tradition": "Latter-day Saints",
+    "summary": "Amasa Lyman and Charles C. Rich lead a return to California to establish the Southern California settlement.",
+    "sourceLabel": "Brigham Young University Religious Studies Center",
+    "sourceUrl": "https://rsc.byu.edu/oakland-temple-portal-eternity/beginnings"
+  },
+  {
+    "year": 1851,
+    "title": "Concepción Argüello receives the Dominican habit",
+    "tradition": "Catholicism",
+    "summary": "Argüello becomes the first native-born Californian to enter a women’s religious community, helping mark the Dominican sisters’ early presence in California.",
+    "sourceLabel": "New Catholic Encyclopedia, San Francisco",
+    "sourceUrl": "https://cvdvn.net/wp-content/uploads/2018/05/new-catholic-encyclopedia-vol-12.pdf#page=658"
+  },
+  {
+    "year": 1851,
+    "title": "Irish Sisters of Mercy establish a Little Rock community",
+    "tradition": "Catholicism",
+    "summary": "Sisters from Naas, Ireland, establish a foundation in Arkansas as the order expands its American educational work.",
+    "sourceLabel": "Deirdre Raftery and Catriona Delaney, Irish Nuns and Education",
+    "sourceUrl": "https://journals.sagepub.com/doi/10.1177/09667350221085167"
+  },
+  {
+    "year": 1851,
+    "title": "Hawaiian Latter-day Saints organize their first branch",
+    "tradition": "Latter-day Saints",
+    "summary": "The August gathering in Kealahou on Maui establishes the church’s first branch in the Hawaiian Kingdom.",
+    "sourceLabel": "Church of Jesus Christ of Latter-day Saints, Hawaiʻi Chronology",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/hi-chronology?lang=eng"
+  },
+  {
+    "year": 1851,
+    "title": "French Jews organize Shaare Brocho in New York",
+    "tradition": "Judaism",
+    "summary": "The city gains a congregation shaped by French Jewish immigration alongside its older Sephardic and German communities.",
+    "sourceLabel": "The Jewish Encyclopedia, New York",
+    "sourceUrl": "https://sefaria.jewishencyclopedia.com/articles/11501-new-york"
+  },
+  {
+    "year": 1851,
+    "title": "Twelve Baptists organize Bethel in Allendale County",
+    "tradition": "Protestant Christianity",
+    "summary": "Lewis Parker and John Hoover help organize the congregation. Members initially worship under a brush arbor, and Hoover becomes their first minister.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/03-10-bethel-baptist-church.html"
+  },
+  {
+    "year": 1851,
+    "title": "Francis Patrick Kenrick succeeds Baltimore’s Archbishop Eccleston",
+    "tradition": "Catholicism",
+    "summary": "The Irish-born bishop moves from Philadelphia to Baltimore, where he leads the country’s oldest Catholic archdiocese.",
+    "sourceLabel": "American Eras",
+    "sourceUrl": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/1850-1877-religion-chronology"
+  },
+  {
+    "year": 1851,
+    "title": "John Nobili opens a Jesuit college at Santa Clara",
+    "tradition": "Catholicism",
+    "summary": "Nobili establishes the college at the former Franciscan mission. It becomes Santa Clara University.",
+    "sourceLabel": "University of San Francisco, Jesuits and Native Communities",
+    "sourceUrl": "https://myusf.usfca.edu/provost/The-Jesuits-and-Native-Communities"
   },
   {
     "year": 1852,
@@ -49592,6 +49720,70 @@
     "sourceUrl": "https://www.churchhistorianspress.org/at-the-pulpit/events?lang=eng&pubDomain=at-the-pulpit"
   },
   {
+    "year": 1852,
+    "title": "Eastern European Jews organize a congregation in New York",
+    "tradition": "Judaism",
+    "summary": "Beth Hamedrash Hagodol brings Eastern European Jewish worship and study to organized congregational life in the city.",
+    "sourceLabel": "American Jewish Archives",
+    "sourceUrl": "https://www.americanjewisharchives.org/educational-resources/timeline/"
+  },
+  {
+    "year": 1852,
+    "title": "Jacob Netsvetov baptizes Athabascan people on the Innoko River",
+    "tradition": "Orthodox Christianity",
+    "summary": "Netsvetov’s journal records a large number of baptisms during his mission among communities in the Alaskan interior.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/nineteenth-century/russia-missionary-activity"
+  },
+  {
+    "year": 1852,
+    "title": "John Neumann begins organizing Philadelphia’s parochial school system",
+    "tradition": "Catholicism",
+    "summary": "The new bishop starts coordinating Catholic education at diocesan scale in a city where parishes already run schools.",
+    "sourceLabel": "Encyclopedia of Greater Philadelphia",
+    "sourceUrl": "https://philadelphiaencyclopedia.org/essays/roman-catholic-education/"
+  },
+  {
+    "year": 1852,
+    "title": "The California Wesleyan College opens in Santa Clara",
+    "tradition": "Protestant Christianity",
+    "summary": "The early Methodist college teaches both men and women. It develops into the University of the Pacific.",
+    "sourceLabel": "Methodist History, General Commission on Archives and History",
+    "sourceUrl": "https://archives.gcah.org/server/api/core/bitstreams/4059572b-333a-4c0d-a083-45ea2811bc57/content#page=3"
+  },
+  {
+    "year": 1852,
+    "title": "Modeste Demers holds a Catholic service in Seattle",
+    "tradition": "Catholicism",
+    "summary": "The visiting bishop holds a service at the new settlement. Catholic missionaries had already baptized Coast Salish residents of the area.",
+    "sourceLabel": "HistoryLink, Washington State History",
+    "sourceUrl": "https://www.historylink.org/File/2024"
+  },
+  {
+    "year": 1852,
+    "title": "Chicago’s Congregation B’nai Sholom organizes",
+    "tradition": "Judaism",
+    "summary": "Fourteen members form Chicago’s second Jewish congregation, extending Jewish institutional life in the young city.",
+    "sourceLabel": "The Jewish Encyclopedia, Chicago",
+    "sourceUrl": "https://www.jewishencyclopedia.com/articles/4320"
+  },
+  {
+    "year": 1852,
+    "title": "Zion’s Herald calls for Methodist deaconesses",
+    "tradition": "Protestant Christianity",
+    "summary": "The March 17 issue urges a recognized order of women deaconesses decades before the Methodist Episcopal Church authorizes one.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1852,
+    "title": "Marion Presbyterians dedicate a house of worship",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The February dedication establishes a permanent place of worship on land given by Archibald McIntyre in Marion, South Carolina.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/34-07-marion-presbyterian-church.html"
+  },
+  {
     "year": 1853,
     "title": "Anthony Bowen organizes the first Black YMCA",
     "tradition": "Christianity",
@@ -49670,6 +49862,70 @@
     "summary": "Muhlenberg and fellow clergy ask the Episcopal bishops to consider how the church might reach Christians who worship outside its usual forms.",
     "sourceLabel": "Episcopal General Convention journal",
     "sourceUrl": "https://www.episcopalarchives.org/files/publications/1853_GC_Journal.pdf#page=188"
+  },
+  {
+    "year": 1853,
+    "title": "Isaac Leeser publishes an English translation of the Hebrew Bible",
+    "tradition": "Judaism",
+    "summary": "The Philadelphia rabbi completes an English Bible translation from the Hebrew text for Jewish readers in the United States.",
+    "sourceLabel": "American Jewish Archives",
+    "sourceUrl": "https://www.americanjewisharchives.org/educational-resources/timeline/"
+  },
+  {
+    "year": 1853,
+    "title": "Black Methodists lay a cornerstone in Delaware, Ohio",
+    "tradition": "Protestant Christianity",
+    "summary": "Zion African Methodist Episcopal Church starts building its first dedicated meetinghouse after organizing in the 1840s.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/13-21-zion-african-methodist-episcopal-church/"
+  },
+  {
+    "year": 1853,
+    "title": "New Jersey becomes a separate Catholic diocese",
+    "tradition": "Catholicism",
+    "summary": "The Diocese of Newark takes responsibility for all of New Jersey after Bishop John Neumann requests a separate jurisdiction.",
+    "sourceLabel": "Encyclopedia of Greater Philadelphia",
+    "sourceUrl": "https://philadelphiaencyclopedia.org/essays/roman-catholic-church-and-catholics/"
+  },
+  {
+    "year": 1853,
+    "title": "James White argues for organizing Sabbatarian Adventists",
+    "tradition": "Protestant Christianity",
+    "summary": "White writes an extended case for a recognized church order among scattered Sabbathkeeping congregations and traveling preachers.",
+    "sourceLabel": "Encyclopedia of Seventh-day Adventists",
+    "sourceUrl": "https://encyclopedia.adventist.org/article?id=6C18"
+  },
+  {
+    "year": 1853,
+    "title": "Welsh Presbyterians organize in San Francisco",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The congregation begins under William Williams, adding a Welsh-speaking Protestant community to the city’s religious landscape.",
+    "sourceLabel": "James L. Woods, California Pioneer Decade",
+    "sourceUrl": "https://static1.squarespace.com/static/590be125ff7c502a07752a5b/t/5c60c2b6e79c703cac2a2ebf/1549845179928/Woods%2C%2BJames%2BL.%2C%2BCalifornia%2BPioneer%2BDecade%2Bof%2B1849%2BThe%2BPresbyterian%2BChurch.pdf#page=31"
+  },
+  {
+    "year": 1853,
+    "title": "Zoar’s German Separatists build a meetinghouse",
+    "tradition": "Protestant Christianity",
+    "summary": "The Ohio communal society erects a meetinghouse that remains in use after the members dissolve the commune.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/22-79-zoar-meeting-house/"
+  },
+  {
+    "year": 1853,
+    "title": "The United Brethren establish a missionary society",
+    "tradition": "Protestant Christianity",
+    "summary": "The church creates a denominational society to support missions, including the overseas work it begins in Sierra Leone two years later.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1853,
+    "title": "A papal envoy faces anti-Catholic accusations in New York",
+    "tradition": "Catholicism",
+    "summary": "Former priest Alessandro Gavazzi uses a public lecture to attack the record of visiting Archbishop Gaetano Bedini, a flashpoint in opposition to the papal envoy’s tour.",
+    "sourceLabel": "American Eras",
+    "sourceUrl": "https://www.encyclopedia.com/history/news-wires-white-papers-and-books/1850-1877-religion-chronology"
   },
   {
     "year": 1854,
@@ -49752,6 +50008,70 @@
     "sourceUrl": "https://ecwo.org/wp-content/uploads/2023/03/ECWO-History-Archived.pdf#page=1"
   },
   {
+    "year": 1854,
+    "title": "Lawrence settlers organize Plymouth Congregational Church",
+    "tradition": "Protestant Christianity",
+    "summary": "Missionary Samuel Y. Lum and settlers form the church in the new Kansas Territory community associated with the New England Emigrant Aid Company.",
+    "sourceLabel": "Kansas Historical Society",
+    "sourceUrl": "https://www.kansashistory.gov/p/lewis-bodwell-frontier-preacher-1/12947"
+  },
+  {
+    "year": 1854,
+    "title": "Know-Nothings attack the Jesuit John Bapst in Maine",
+    "tradition": "Religious freedom",
+    "summary": "A mob seizes the Catholic priest in Ellsworth amid a dispute over Bible reading in the town’s public schools.",
+    "sourceLabel": "Boston College Burns Library, John Bapst Papers",
+    "sourceUrl": "https://findingaids.bc.edu/repositories/2/resources/2"
+  },
+  {
+    "year": 1854,
+    "title": "The first Sisters of Mercy arrive in San Francisco",
+    "tradition": "Catholicism",
+    "summary": "Sisters from Kinsale, Ireland, establish a community on the Pacific Coast and begin building a Catholic charitable presence in the city.",
+    "sourceLabel": "Deirdre Raftery and Catriona Delaney, Irish Nuns and Education",
+    "sourceUrl": "https://journals.sagepub.com/doi/10.1177/09667350221085167"
+  },
+  {
+    "year": 1854,
+    "title": "Hawaiian Latter-day Saints set up a gathering place on Lānaʻi",
+    "tradition": "Latter-day Saints",
+    "summary": "Unable to emigrate to Utah, church members choose Lānaʻi as a place where they can gather within the Hawaiian Kingdom.",
+    "sourceLabel": "Church of Jesus Christ of Latter-day Saints, Hawaiʻi Chronology",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/hi-chronology?lang=eng"
+  },
+  {
+    "year": 1854,
+    "title": "Clay Hill families form Allison Creek Presbyterian Church",
+    "tradition": "Presbyterian Christianity",
+    "summary": "Residents of the South Carolina community establish a local congregation drawing members from the older Bethel and Ebenezer churches.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/46-56-allison-creek-presbyterian-church.html"
+  },
+  {
+    "year": 1854,
+    "title": "Cholera takes Detroit’s first Beth El rabbi",
+    "tradition": "Judaism",
+    "summary": "Rabbi Samuel Marcus dies in a cholera outbreak. He and other early members are buried in the congregation’s Lafayette Cemetery.",
+    "sourceLabel": "Elmwood Historic Cemetery",
+    "sourceUrl": "https://elmwoodhistoriccemetery.org/foundation/lafayette-cemetery-of-temple-beth-el"
+  },
+  {
+    "year": 1854,
+    "title": "Sabbathkeeping Adventists meet in a New Hampshire home",
+    "tradition": "Protestant Christianity",
+    "summary": "Josiah Hart records about forty participants at John Stowell’s home in Washington, New Hampshire, while local worship still takes place in houses.",
+    "sourceLabel": "Encyclopedia of Seventh-day Adventists",
+    "sourceUrl": "https://encyclopedia.adventist.org/article?id=7AD8"
+  },
+  {
+    "year": 1854,
+    "title": "An anti-Catholic mob burns a church in Bath, Maine",
+    "tradition": "Religious freedom",
+    "summary": "Rioters destroy the former Old South Church after local Catholics acquire it for worship, denying the congregation a place to gather.",
+    "sourceLabel": "Maine Historical Society, Maine Memory Network",
+    "sourceUrl": "https://www.mainememory.net/sitebuilder/site/3103/page/4904/display?page=8"
+  },
+  {
     "year": 1855,
     "title": "Anti-Catholic violence erupts on election day in Louisville",
     "tradition": "Catholicism",
@@ -49830,6 +50150,70 @@
     "summary": "The American denomination begins overseas mission work by sending missionaries to Sierra Leone, putting its newly organized missionary society into operation.",
     "sourceLabel": "United Methodist General Commission on Archives and History",
     "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1855,
+    "title": "Jewish religious and lay leaders convene the Cleveland Assembly",
+    "tradition": "Judaism",
+    "summary": "Isaac Mayer Wise and Isaac Leeser take part in a national discussion of unity and ritual. Delegates appoint a committee to prepare a common prayer book.",
+    "sourceLabel": "Case Western Reserve University, Encyclopedia of Cleveland History",
+    "sourceUrl": "https://case.edu/ech/articles/c/cleveland-assembly-1855"
+  },
+  {
+    "year": 1855,
+    "title": "Jesuits open St. Ignatius Academy in San Francisco",
+    "tradition": "Catholicism",
+    "summary": "Antonio Maraschi begins teaching the academy’s first students. The school becomes the University of San Francisco.",
+    "sourceLabel": "University of San Francisco",
+    "sourceUrl": "https://www.usfca.edu/arts-sciences/our-difference/centennial/history"
+  },
+  {
+    "year": 1855,
+    "title": "Pittsburgh’s Sisters of Mercy establish a Baltimore foundation",
+    "tradition": "Catholicism",
+    "summary": "The new community extends the order’s American network of institutions run by women religious.",
+    "sourceLabel": "Deirdre Raftery and Catriona Delaney, Irish Nuns and Education",
+    "sourceUrl": "https://journals.sagepub.com/doi/10.1177/09667350221085167"
+  },
+  {
+    "year": 1855,
+    "title": "A Hawaiian Book of Mormon appears in San Francisco",
+    "tradition": "Latter-day Saints",
+    "summary": "George Q. Cannon prints the translation he prepared with Jonathan H. Nāpela. Copies reach Hawaiʻi in October.",
+    "sourceLabel": "Brigham Young University Religious Studies Center",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/hi-chronology?lang=eng"
+  },
+  {
+    "year": 1855,
+    "title": "A Sacramento AME church hosts California’s first Colored Convention",
+    "tradition": "Protestant Christianity",
+    "summary": "Delegates gather at the Black Methodist church to organize for civil rights, including equal access to schooling and the right to testify in court.",
+    "sourceLabel": "City of Sacramento Historic Context Statement",
+    "sourceUrl": "https://www.cityofsacramento.gov/content/dam/portal/cdd/Planning/Urban-Design/Preservation/AAH/2023-06-29-Sacramento-AAE-Historic-Context-Statement-Final.pdf#page=93"
+  },
+  {
+    "year": 1855,
+    "title": "Abolitionists organize a Congregational church in Berea",
+    "tradition": "Protestant Christianity",
+    "summary": "Seven founding members organize the Ohio congregation at a schoolhouse. Opposition to slavery is shared among the founders.",
+    "sourceLabel": "Ohio History Connection",
+    "sourceUrl": "https://remarkableohio.org/marker/82-18-first-congregational-united-church-of-christ-of-berea/"
+  },
+  {
+    "year": 1855,
+    "title": "Black Disciples of Christ organize Cherry Grove",
+    "tradition": "Protestant Christianity",
+    "summary": "Members associated with Three Mile Creek Christian Church establish the African American congregation in what is now Hampton County, South Carolina.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/25-13-cherry-grove-christian-church.html"
+  },
+  {
+    "year": 1855,
+    "title": "Baptist pastor Leonard Grimes helps secure Anthony Burns’s freedom",
+    "tradition": "Black Baptist Christianity",
+    "summary": "After Burns is returned to slavery from Boston, Grimes of the Twelfth Street Baptist Church leads the effort to purchase his freedom.",
+    "sourceLabel": "Dickinson College, House Divided",
+    "sourceUrl": "https://housedivided.dickinson.edu/ugrr/case_1854.htm"
   },
   {
     "year": 1856,
@@ -49912,6 +50296,70 @@
     "sourceUrl": "https://www.encyclopediasjc.org/alabama-mobile-encyclopedia.html"
   },
   {
+    "year": 1856,
+    "title": "George Q. Cannon launches the Western Standard",
+    "tradition": "Latter-day Saints",
+    "summary": "The San Francisco weekly gives Latter-day Saints a West Coast press to state their own positions and answer hostile coverage.",
+    "sourceLabel": "Brigham Young University Religious Studies Center",
+    "sourceUrl": "https://rsc.byu.edu/oakland-temple-portal-eternity/beginnings"
+  },
+  {
+    "year": 1856,
+    "title": "A South Carolina Lutheran school becomes Newberry College",
+    "tradition": "Protestant Christianity",
+    "summary": "The broadened program builds on a seminary that the Lutheran synod established to train ministers.",
+    "sourceLabel": "Newberry College Catalog",
+    "sourceUrl": "https://newberry.cleancatalog.net/early-history-of-the-college"
+  },
+  {
+    "year": 1856,
+    "title": "Dwight L. Moody moves to Chicago",
+    "tradition": "Protestant Christianity",
+    "summary": "Moody enters business in Chicago and begins evangelistic work there, laying the groundwork for his later urban ministry.",
+    "sourceLabel": "Boston University School of Theology, History of Missiology",
+    "sourceUrl": "https://www.bu.edu/missiology/missionary-biography/l-m/moody-dwight-lyman-1837-1899/"
+  },
+  {
+    "year": 1856,
+    "title": "Sisters of Providence reach Fort Vancouver",
+    "tradition": "Catholicism",
+    "summary": "Mother Joseph and four sisters arrive from Montreal to begin the community’s work in Washington Territory.",
+    "sourceLabel": "Providence Archives",
+    "sourceUrl": "https://www.providence.org/about/providence-archives/history-online/historical-timelines/journey-to-a-mission"
+  },
+  {
+    "year": 1856,
+    "title": "Methodist Episcopalians organize a Kansas conference",
+    "tradition": "Protestant Christianity",
+    "summary": "The meeting in Lawrence connects congregations and ministers in a regional church body during the territorial period.",
+    "sourceLabel": "William E. Connelley, A Standard History of Kansas and Kansans",
+    "sourceUrl": "https://usgenwebsites.org/KSGenWeb/archives/1918ks/v2/1009.html"
+  },
+  {
+    "year": 1856,
+    "title": "The Methodist Episcopal Church sends its first missionaries to India",
+    "tradition": "Protestant Christianity",
+    "summary": "William and Clementina Rowe Butler reach India, beginning a new field of overseas work for the American denomination.",
+    "sourceLabel": "United Methodist General Commission on Archives and History",
+    "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1856,
+    "title": "Louisville Jews organize Congregation Beth Israel",
+    "tradition": "Judaism",
+    "summary": "Members use a charter previously granted to the Polish House of Israel to establish a congregation distinct from the city’s older Jewish institutions.",
+    "sourceLabel": "The Jewish Encyclopedia, Kentucky",
+    "sourceUrl": "https://www.jewishencyclopedia.com/articles/9281-kentucky"
+  },
+  {
+    "year": 1856,
+    "title": "Four Methodist churches consolidate at Bethel",
+    "tradition": "Protestant Christianity",
+    "summary": "The new congregation in Sumter District brings together the Lodebar, Rembert, Clark, and Sardis churches.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/43-28-bethel-methodist-church.html"
+  },
+  {
     "year": 1857,
     "title": "The Fulton Street prayer meeting begins",
     "tradition": "Christianity",
@@ -49990,6 +50438,70 @@
     "summary": "The denomination’s General Conference resolves that women should be barred from preaching. The decision limits a role women such as Lydia Sexton already exercised.",
     "sourceLabel": "United Methodist General Commission on Archives and History",
     "sourceUrl": "https://gcah.org/history/timelines/"
+  },
+  {
+    "year": 1857,
+    "title": "Benedictines found what becomes Saint John’s University",
+    "tradition": "Catholicism",
+    "summary": "The school grows from the central Minnesota mission begun by monks from Saint Vincent Abbey in Pennsylvania.",
+    "sourceLabel": "Saint John’s University",
+    "sourceUrl": "https://www.csbsju.edu/about/saint-johns-university/sju-history/"
+  },
+  {
+    "year": 1857,
+    "title": "Samuel M. Isaacs starts The Jewish Messenger",
+    "tradition": "Judaism",
+    "summary": "The New York rabbi begins a weekly Jewish newspaper that gives traditionalist opinion a public outlet in English.",
+    "sourceLabel": "Peter Wiernik, History of the Jews in America",
+    "sourceUrl": "https://www.cyberlibrary.org/en/books/history-of-the-jews-in-america-from-the-period-of-the-discovery-128d59bd/chapters/66/"
+  },
+  {
+    "year": 1857,
+    "title": "Wise’s Cincinnati congregation adopts Minhag America",
+    "tradition": "Judaism",
+    "summary": "B’nai Jeshurun adopts Isaac Mayer Wise’s American Jewish liturgy, which spreads among moderate Reform congregations.",
+    "sourceLabel": "Sefton D. Temkin, American Jewish Archives",
+    "sourceUrl": "https://collections.americanjewisharchives.org/wise/attachment/5288/IsaacMayerWise_temkin.pdf#page=23"
+  },
+  {
+    "year": 1857,
+    "title": "Cedar City women meet as a Benevolent Society",
+    "tradition": "Latter-day Saints",
+    "summary": "Members in southern Utah Territory organize relief for neighbors and use their gatherings to share testimony and exercise leadership.",
+    "sourceLabel": "Church Historian’s Press",
+    "sourceUrl": "https://www.churchhistorianspress.org/at-the-pulpit/events?lang=eng&pubDomain=at-the-pulpit"
+  },
+  {
+    "year": 1857,
+    "title": "Charleston’s German church dedicates Bethany Cemetery",
+    "tradition": "Protestant Christianity",
+    "summary": "Yellow fever epidemics crowd the congregation’s older burial ground, prompting it to provide a new cemetery north of the city.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/10-70-hampstead-cemetery.html"
+  },
+  {
+    "year": 1857,
+    "title": "Presbyterians organize Union Church south of the Black River",
+    "tradition": "Presbyterian Christianity",
+    "summary": "Residents who had been traveling to worship near Kingstree establish a congregation closer to their homes in Williamsburg County.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/45-20-union-presbyterian-church.html"
+  },
+  {
+    "year": 1857,
+    "title": "James Buchanan appoints a successor to Brigham Young",
+    "tradition": "Latter-day Saints",
+    "summary": "The president names Alfred Cumming as Utah’s territorial governor and sends federal troops to enforce the change, setting off the Utah War.",
+    "sourceLabel": "Utah Division of Archives and Records Service",
+    "sourceUrl": "https://archives.utah.gov/2021/07/01/utahs-road-to-statehood-seven-bids-for-statehood/"
+  },
+  {
+    "year": 1857,
+    "title": "Orangeburg Episcopalians consecrate the Church of the Redeemer",
+    "tradition": "Protestant Christianity",
+    "summary": "A land gift makes a permanent sanctuary possible for the renewed Episcopal congregation in Orangeburg, South Carolina.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/38-22-episcopal-church-of-the-redeemer-and-graveyard.html"
   },
   {
     "year": 1858,
