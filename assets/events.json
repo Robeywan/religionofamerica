@@ -72640,6 +72640,78 @@
     "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2001-12-07/html/CREC-2001-12-07-pt1-PgS12678-2.htm"
   },
   {
+    "year": 2001,
+    "title": "Hartford Seminary establishes an Islamic chaplaincy program",
+    "tradition": "Islam",
+    "summary": "The program trained Muslim chaplains for settings such as hospitals, prisons, the armed forces, and colleges.",
+    "sourceLabel": "Hartford International University",
+    "sourceUrl": "https://www.hartfordinternational.edu/about/history"
+  },
+  {
+    "year": 2001,
+    "title": "Diana Eck publishes A New Religious America",
+    "tradition": "Interfaith",
+    "summary": "Eck drew on fieldwork to show how Muslim, Hindu, Buddhist, and other communities were changing the country’s religious life.",
+    "sourceLabel": "Open Library, first edition record",
+    "sourceUrl": "https://openlibrary.org/books/OL3940639M/A_new_religious_America"
+  },
+  {
+    "year": 2001,
+    "title": "The National Cathedral hosts a memorial service after September 11",
+    "tradition": "Interfaith",
+    "summary": "Religious leaders from several traditions joined national officials and mourners at a service three days after the attacks.",
+    "sourceLabel": "ABC News",
+    "sourceUrl": "https://abcnews.com/US/story?id=92503"
+  },
+  {
+    "year": 2001,
+    "title": "Sikh Americans mourn Balbir Singh Sodhi after an anti-Sikh killing",
+    "tradition": "Sikhism",
+    "summary": "Sodhi’s death in Mesa, Arizona, brought national attention to violence aimed at people perceived to be Muslim after September 11.",
+    "sourceLabel": "Smithsonian National Museum of American History",
+    "sourceUrl": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/09/09/sodhi/"
+  },
+  {
+    "year": 2001,
+    "title": "South Florida Swaminarayan Hindus open a mandir",
+    "tradition": "Hinduism",
+    "summary": "BAPS inaugurated a Miami-area worship site that also provided space for religious education and cultural programs.",
+    "sourceLabel": "BAPS",
+    "sourceUrl": "https://www.baps.org/News/2001/Inauguration-of-New-Mandir-3267.aspx"
+  },
+  {
+    "year": 2001,
+    "title": "A national poll measures support and concerns about faith-based public funding",
+    "tradition": "Religious demographics",
+    "summary": "Three-quarters supported allowing religious organizations to seek public funds for social services. Respondents also raised concerns about church-state boundaries.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/politics/2001/04/10/faith-based-funding-backed-but-church-state-doubts-abound/"
+  },
+  {
+    "year": 2001,
+    "title": "Two national Catholic bodies merge to form the USCCB",
+    "tradition": "Catholicism",
+    "summary": "The National Conference of Catholic Bishops and the United States Catholic Conference combined their structures and national operations.",
+    "sourceLabel": "United States Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/about/usccb-timeline-1917-2017"
+  },
+  {
+    "year": 2001,
+    "title": "The Supreme Court protects a Bible club’s after-school access",
+    "tradition": "Religious freedom",
+    "summary": "In Good News Club v. Milford Central School, the Court held that a public school’s exclusion of a religious club was viewpoint discrimination.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-533/pdf/USREPORTS-533-98.pdf"
+  },
+  {
+    "year": 2001,
+    "title": "The American Hebrew Academy opens in Greensboro",
+    "tradition": "Judaism",
+    "summary": "The Jewish college-preparatory boarding school began offering a program for students from outside the local community.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/north-carolina-greensboro-encyclopedia.html"
+  },
+  {
     "year": 2002,
     "title": "Catholic bishops adopt the Dallas Charter",
     "tradition": "Christianity",
@@ -72726,6 +72798,78 @@
     "summary": "California pastor Rick Warren publishes The Purpose Driven Life with Zondervan. Written as a forty-day guide, the book invites people to consider their purpose through prayer, service and participation in a church. Its popularity carries Warren’s approach to evangelical discipleship into bookstores and small groups around the country.",
     "sourceLabel": "Zondervan, 2002 edition via Google Books",
     "sourceUrl": "https://books.google.com/books/about/The_Purpose_driven_Life.html?id=9uhJd_2rZIwC"
+  },
+  {
+    "year": 2002,
+    "title": "The Boston Globe investigates abuse and cover-up in the Catholic Church",
+    "tradition": "Catholicism",
+    "summary": "Spotlight’s reporting exposed how church officials had handled reports of abuse by priests and prompted investigations beyond Boston.",
+    "sourceLabel": "The Boston Globe, Spotlight archive",
+    "sourceUrl": "https://graphics.boston.com/globe/spotlight/abuse/coverage/feb_02.htm"
+  },
+  {
+    "year": 2002,
+    "title": "PBS broadcasts Faith and Doubt at Ground Zero",
+    "tradition": "Interfaith",
+    "summary": "Frontline interviewed survivors, families, and religious thinkers about how September 11 affected their faith, grief, and understanding of evil.",
+    "sourceLabel": "PBS Frontline",
+    "sourceUrl": "https://www.pbs.org/wgbh/pages/frontline/shows/faith/etc/synopsis.html"
+  },
+  {
+    "year": 2002,
+    "title": "The Orthodox Church in America elects Metropolitan Herman",
+    "tradition": "Orthodox Christianity",
+    "summary": "The All-American Council chose a new primate after Metropolitan Theodosius retired.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/media/photos/2002-oca-year-in-review"
+  },
+  {
+    "year": 2002,
+    "title": "A major consecration expands a Maryland Hindu temple",
+    "tradition": "Hinduism",
+    "summary": "At its Mahakumbabhishekam, the temple in Lanham marked an expanded complex with a new entrance tower and hall for gatherings.",
+    "sourceLabel": "Sri Siva Vishnu Temple",
+    "sourceUrl": "https://ssvt.org/about/"
+  },
+  {
+    "year": 2002,
+    "title": "A federal appeals court rules on “under God” in public-school pledges",
+    "tradition": "Religious freedom",
+    "summary": "The Ninth Circuit ruled for Michael Newdow in his challenge to school-led pledges, setting up further review by the Supreme Court.",
+    "sourceLabel": "United States Court of Appeals for the Ninth Circuit",
+    "sourceUrl": "https://images.procon.org/wp-content/uploads/sites/41/newdowvus.pdf#page=1"
+  },
+  {
+    "year": 2002,
+    "title": "St. Petersburg’s Temple Beth-El adds a religious school",
+    "tradition": "Judaism",
+    "summary": "The Reform congregation expanded local Jewish education as its membership reached about 430 families.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/florida-st-petersburg-encyclopedia.html"
+  },
+  {
+    "year": 2002,
+    "title": "A national survey records the place of prayer in everyday life",
+    "tradition": "Religious demographics",
+    "summary": "In the August survey, roughly four in five respondents agreed that prayer was an important part of their daily lives.",
+    "sourceLabel": "Pew Research Center, American Values Survey trend tables",
+    "sourceUrl": "https://assets.pewresearch.org/wp-content/uploads/sites/5/legacy-pdf/517.pdf"
+  },
+  {
+    "year": 2002,
+    "title": "An executive order addresses access to federal service grants for faith groups",
+    "tradition": "Religion and public records",
+    "summary": "The order directed federal agencies to apply equal treatment to applicants while separating government-funded services from worship and religious instruction.",
+    "sourceLabel": "Federal Register",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/CFR-2003-title3-vol1/pdf/CFR-2003-title3-vol1-eo13279.pdf#page=3"
+  },
+  {
+    "year": 2002,
+    "title": "The Supreme Court strikes down a permit requirement for door-to-door advocacy",
+    "tradition": "Religious freedom",
+    "summary": "In Watchtower v. Village of Stratton, the Court ruled against a local permit rule challenged by Jehovah’s Witnesses.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-536/pdf/USREPORTS-536-150.pdf"
   },
   {
     "year": 2003,
@@ -72816,6 +72960,78 @@
     "sourceUrl": "https://law.resource.org/pub/us/case/reporter/F3/324/324.F3d.880.02-3102.html"
   },
   {
+    "year": 2003,
+    "title": "The main U.S. Reform synagogue union adopts a new name",
+    "tradition": "Judaism",
+    "summary": "Delegates changed the Union of American Hebrew Congregations to the Union for Reform Judaism, making its religious identity more explicit.",
+    "sourceLabel": "Union for Reform Judaism",
+    "sourceUrl": "https://urj.org/press-room/delegates-reform-judaism-convention-adopt-new-name"
+  },
+  {
+    "year": 2003,
+    "title": "Latter-day Saints dedicate a temple in Redlands",
+    "tradition": "Latter-day Saints",
+    "summary": "Gordon B. Hinckley dedicated the temple to serve congregations in Southern California’s Inland Empire and nearby areas.",
+    "sourceLabel": "The Church of Jesus Christ of Latter-day Saints",
+    "sourceUrl": "https://www.churchofjesuschrist.org/study/ensign/2003/11/news-of-the-church/president-hinckley-dedicates-redlands-california-temple?lang=eng"
+  },
+  {
+    "year": 2003,
+    "title": "Under the Banner of Heaven brings Mormon fundamentalism into national discussion",
+    "tradition": "Christianity",
+    "summary": "Jon Krakauer’s book drew on the history of Mormonism and examined a fundamentalist movement separate from the main Latter-day Saint church.",
+    "sourceLabel": "Open Library, edition records",
+    "sourceUrl": "https://openlibrary.org/works/OL1974545W/Under_the_Banner_of_Heaven"
+  },
+  {
+    "year": 2003,
+    "title": "An Army investigation focuses attention on Muslim military chaplaincy",
+    "tradition": "Islam",
+    "summary": "The arrest of Muslim chaplain James Yee at Guantánamo sparked scrutiny of the military’s treatment of its Muslim religious personnel. The court-martial charges were later dropped.",
+    "sourceLabel": "Los Angeles Times",
+    "sourceUrl": "https://www.latimes.com/archives/la-xpm-2003-sep-22-na-chaplain-story.html"
+  },
+  {
+    "year": 2003,
+    "title": "About four in five American adults say prayer is important in daily life",
+    "tradition": "Religious demographics",
+    "summary": "The Pew survey measured agreement with the statement across adults in the contiguous United States.",
+    "sourceLabel": "Pew July Values Update Survey, ARDA",
+    "sourceUrl": "https://www.thearda.com/data-archive?fid=VALUES03&tab=1"
+  },
+  {
+    "year": 2003,
+    "title": "Work advances on a major mosque and cultural center in Boston",
+    "tradition": "Islam",
+    "summary": "The Islamic Society of Boston began construction on a purpose-built Roxbury center for worship and education.",
+    "sourceLabel": "Society of Architectural Historians",
+    "sourceUrl": "https://sah-archipedia.org/buildings/MA-01-RX9"
+  },
+  {
+    "year": 2003,
+    "title": "Bethel Baptist opens a new sanctuary in Richland County",
+    "tradition": "Protestant Christianity",
+    "summary": "The congregation continued a local tradition of worship and education that included the historic Bethel School behind the church.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/40-162-bethel-baptist-church.html"
+  },
+  {
+    "year": 2003,
+    "title": "Catholic abuse reporting wins the Pulitzer Prize for Public Service",
+    "tradition": "Catholicism",
+    "summary": "The Boston Globe was honored for a series that documented abuse and institutional secrecy and led to wider reporting across the country.",
+    "sourceLabel": "The Pulitzer Prizes",
+    "sourceUrl": "https://www.pulitzer.org/winners/boston-globe-1"
+  },
+  {
+    "year": 2003,
+    "title": "Episcopalians adopt standards for safe church programs",
+    "tradition": "Protestant Christianity",
+    "summary": "The General Convention called for safeguards in programs involving children and young people, including screening and training for church workers.",
+    "sourceLabel": "Archives of the Episcopal Church",
+    "sourceUrl": "https://digitalarchives.episcopalarchives.org/cgi-bin/acts/acts_resolution.pl?resolution=2003-B008"
+  },
+  {
     "year": 2004,
     "title": "A stone Hindu temple opens near Houston",
     "tradition": "Hinduism",
@@ -72902,6 +73118,78 @@
     "summary": "On June 13, church president Gordon B. Hinckley dedicates the Manhattan New York Temple. Located in an existing church building near Lincoln Center, the temple provides space for ordinances amid the city’s dense neighborhoods. A public open house allows visitors to see the interior before the dedication.",
     "sourceLabel": "Church of Jesus Christ of Latter-day Saints, Manhattan temple history",
     "sourceUrl": "https://www.churchofjesuschrist.org/temples/details/manhattan-new-york-temple?lang=eng"
+  },
+  {
+    "year": 2004,
+    "title": "BAPS opens a mandir and haveli near Chicago",
+    "tradition": "Hinduism",
+    "summary": "The Bartlett complex provided space for worship and education in a carved stone mandir and an adjoining gathering hall.",
+    "sourceLabel": "BAPS",
+    "sourceUrl": "https://www.baps.org/chicago/explore/haveli/history"
+  },
+  {
+    "year": 2004,
+    "title": "A Sikh advocacy organization takes the SALDEF name",
+    "tradition": "Sikhism",
+    "summary": "The former Sikh Mediawatch and Resource Task Force adopted a name reflecting its broader civil rights and education work.",
+    "sourceLabel": "Sikh American Legal Defense and Education Fund",
+    "sourceUrl": "https://saldef.org/our-history/"
+  },
+  {
+    "year": 2004,
+    "title": "The Passion of the Christ becomes a major U.S. box-office success",
+    "tradition": "Christianity",
+    "summary": "The film’s portrayal of Jesus’s final hours drew a large theatrical audience and prompted public discussion of how the crucifixion was represented.",
+    "sourceLabel": "Box Office Mojo",
+    "sourceUrl": "https://www.boxofficemojo.com/article/ed1668678660/"
+  },
+  {
+    "year": 2004,
+    "title": "Khenmo Drolma is installed as a Tibetan Buddhist abbess",
+    "tradition": "Buddhism",
+    "summary": "The American nun took on monastic leadership in the Drikung Kagyu lineage and went on to establish an American nunnery.",
+    "sourceLabel": "Vajra Dakini Nunnery",
+    "sourceUrl": "https://vajradakininunnery.org/about/our-teachers/"
+  },
+  {
+    "year": 2004,
+    "title": "The Army drops court-martial charges against chaplain James Yee",
+    "tradition": "Islam",
+    "summary": "The decision ended the threat of a court-martial in a case that had renewed attention to the role of Muslim chaplains in the military.",
+    "sourceLabel": "The Washington Post",
+    "sourceUrl": "https://www.washingtonpost.com/archive/politics/2004/03/20/army-drops-chaplains-court-martial/ed48fb51-d85c-4331-9eeb-009982969214/"
+  },
+  {
+    "year": 2004,
+    "title": "A national survey asks whether houses of worship should speak on public issues",
+    "tradition": "Religious demographics",
+    "summary": "About 51 percent of respondents in the August survey said religious institutions should express views on social and political questions.",
+    "sourceLabel": "Pew Religion and Public Life Survey, ARDA",
+    "sourceUrl": "https://www.thearda.com/data-archive?fid=RELPUB04&tab=1"
+  },
+  {
+    "year": 2004,
+    "title": "A historical count records 38 Jewish congregations in metropolitan Atlanta",
+    "tradition": "Judaism",
+    "summary": "The Institute of Southern Jewish Life contrasts the 2004 total with just six congregations in 1947, illustrating the rise of suburban Jewish communities.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/georgia-atlanta-encyclopedia.html"
+  },
+  {
+    "year": 2004,
+    "title": "Lynchburg Presbyterian Church and cemetery enter the National Register",
+    "tradition": "Presbyterian Christianity",
+    "summary": "The South Carolina site received federal recognition for the surviving church and its cemetery.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/31-17-lynchburg-presbyterian-church-and-cemetery.html"
+  },
+  {
+    "year": 2004,
+    "title": "Baylor starts an interdisciplinary institute to study religion",
+    "tradition": "Religious demographics",
+    "summary": "The Waco institute brought scholars from several fields together to study religion in society, including through national surveys.",
+    "sourceLabel": "Baylor University Institute for Studies of Religion",
+    "sourceUrl": "https://isr.web.baylor.edu/about-isr"
   },
   {
     "year": 2005,
@@ -72992,6 +73280,78 @@
     "sourceUrl": "https://cme.asu.edu/sites/g/files/litvpz1056/files/2025-07/From%20Muslims%20in%20America%2C%20a%20New%20Fatwa%20on%20Terrorism%20%207.28.2005.pdf#page=3"
   },
   {
+    "year": 2005,
+    "title": "The Supreme Court upholds a Ten Commandments monument on Texas Capitol grounds",
+    "tradition": "Religious freedom",
+    "summary": "In Van Orden v. Perry, the Court upheld the longstanding monument as part of a setting with several other historical displays.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep545/usrep545677/usrep545677.pdf#page=44"
+  },
+  {
+    "year": 2005,
+    "title": "The Supreme Court bars Ten Commandments displays in Kentucky courthouses",
+    "tradition": "Religious freedom",
+    "summary": "In McCreary County, the Court upheld an injunction after examining the religious purpose and history of the courthouse displays.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep545/usrep545844/usrep545844.pdf#page=40"
+  },
+  {
+    "year": 2005,
+    "title": "Catholic bishops launch a national campaign against the death penalty",
+    "tradition": "Catholicism",
+    "summary": "The nationwide effort asked dioceses and congregations to educate members about Catholic teaching and advocate for ending capital punishment.",
+    "sourceLabel": "Diocese of Tucson",
+    "sourceUrl": "https://diocesetucson.org/news/march-2005"
+  },
+  {
+    "year": 2005,
+    "title": "American Muslim organizations pledge aid after Hurricane Katrina",
+    "tradition": "Islam",
+    "summary": "A coalition announced a fundraising goal of $10 million and coordinated help for communities affected by the storm.",
+    "sourceLabel": "Council on American-Islamic Relations",
+    "sourceUrl": "https://www.cair.com/press_releases/u-s-muslims-pledge-10-million-for-hurricane-relief/"
+  },
+  {
+    "year": 2005,
+    "title": "The White House calls a day of prayer and remembrance after Katrina",
+    "tradition": "Interfaith",
+    "summary": "President Bush designated September 16 for remembrance and invited Americans to support their neighbors in the aftermath of the hurricane.",
+    "sourceLabel": "Public Papers of President George W. Bush",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/WCPD-2005-09-12/pdf/WCPD-2005-09-12.pdf#page=19"
+  },
+  {
+    "year": 2005,
+    "title": "An Orthodox council discusses its mission in North America",
+    "tradition": "Orthodox Christianity",
+    "summary": "Delegates at the All-American Council in Toronto considered the Orthodox Church in America’s common work and how parishes could carry it out.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/aacs/the-14th-all-american-council"
+  },
+  {
+    "year": 2005,
+    "title": "Temple Chai forms in San Antonio",
+    "tradition": "Judaism",
+    "summary": "Organizers established a new Reform Jewish congregation as the metropolitan area’s Jewish institutions diversified.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/texas-san-antonio-encyclopedia.html"
+  },
+  {
+    "year": 2005,
+    "title": "A Barna survey finds 45 percent report reading the Bible outside church",
+    "tradition": "Religious demographics",
+    "summary": "The national survey measured reading in a typical week along with worship attendance, prayer, and other forms of religious participation.",
+    "sourceLabel": "Barna Group",
+    "sourceUrl": "https://www.barna.com/research/annual-barna-group-survey-describes-changes-in-americas-religious-beliefs-and-practices/"
+  },
+  {
+    "year": 2005,
+    "title": "First Calvary Baptist dedicates a new sanctuary in Columbia",
+    "tradition": "Black Baptist Christianity",
+    "summary": "The congregation replaced its midcentury building with another sanctuary on the same South Carolina site, maintaining its presence in the neighborhood.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/40-190-first-calvary-baptist-church.html"
+  },
+  {
     "year": 2006,
     "title": "The United States observes its first Jewish American Heritage Month",
     "tradition": "Judaism",
@@ -73078,6 +73438,78 @@
     "summary": "On December 6, the Conservative movement’s Committee on Jewish Law and Standards approves an opinion permitting the ordination of gay and lesbian rabbis and allowing same-sex commitment ceremonies. The committee also approves opinions maintaining earlier restrictions, leaving congregations and institutions with more than one authoritative position.",
     "sourceLabel": "Rabbinical Assembly, Dorff–Nevins–Reisner responsum",
     "sourceUrl": "https://www.rabbinicalassembly.org/sites/default/files/2023-01/dorff_nevins_reisner_dignity.pdf"
+  },
+  {
+    "year": 2006,
+    "title": "Baylor publishes its first national religion survey",
+    "tradition": "Religious demographics",
+    "summary": "The study explored affiliation, beliefs about God, and religious activities, with more detailed questions about American religious identity.",
+    "sourceLabel": "Baylor University",
+    "sourceUrl": "https://news.web.baylor.edu/news/story/2006/losing-my-religion-no-says-baylor-religion-survey"
+  },
+  {
+    "year": 2006,
+    "title": "The Network of Spiritual Progressives convenes in Washington",
+    "tradition": "Interfaith",
+    "summary": "After organizing in 2005, the network brought religious and secular participants together in Washington to discuss progressive public policy.",
+    "sourceLabel": "The Network of Spiritual Progressives",
+    "sourceUrl": "https://spiritualprogressives.org/index.php/who-we-are/history/"
+  },
+  {
+    "year": 2006,
+    "title": "An Atlanta Jewish community survey estimates 120,000 residents",
+    "tradition": "Judaism",
+    "summary": "The federation survey documented growth in the metropolitan Jewish population and the spread of households and congregations into northern suburbs.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/georgia-atlanta-encyclopedia.html"
+  },
+  {
+    "year": 2006,
+    "title": "Episcopalians vote to exercise restraint in approving some bishops",
+    "tradition": "Protestant Christianity",
+    "summary": "The General Convention asked leaders to consider how approving episcopal candidates would affect relations with other churches in the Anglican Communion.",
+    "sourceLabel": "Archives of the Episcopal Church",
+    "sourceUrl": "https://www.episcopalarchives.org/files/publications/2006_GC_Journal.pdf#page=33"
+  },
+  {
+    "year": 2006,
+    "title": "National Geographic releases an English translation of the Gospel of Judas",
+    "tradition": "Christianity",
+    "summary": "The U.S. publisher presented a Coptic text to a mass audience, drawing discussion of the range of beliefs and writings in early Christianity.",
+    "sourceLabel": "National Geographic",
+    "sourceUrl": "https://www.nationalgeographic.com/science/article/lost-gospel-judas-revealed-jesus-archaeology"
+  },
+  {
+    "year": 2006,
+    "title": "Episcopalians approve interim Eucharistic sharing with United Methodists",
+    "tradition": "Interfaith",
+    "summary": "The General Convention endorsed a step toward fuller relations that allowed the churches to celebrate communion together under agreed conditions.",
+    "sourceLabel": "Archives of the Episcopal Church",
+    "sourceUrl": "https://digitalarchives.episcopalarchives.org/cgi-bin/acts/acts_resolution-complete.pl?resolution=2006-A055"
+  },
+  {
+    "year": 2006,
+    "title": "A Gallup survey asks Americans how they interpret the Bible",
+    "tradition": "Religious demographics",
+    "summary": "Twenty-eight percent called the Bible the literal word of God, while a larger share described it as inspired by God.",
+    "sourceLabel": "Gallup",
+    "sourceUrl": "https://news.gallup.com/poll/22885/twentyeight-percent-believe-bible-actual-word-god.aspx"
+  },
+  {
+    "year": 2006,
+    "title": "A Rosenwald school becomes the Hope Community Center",
+    "tradition": "Protestant Christianity",
+    "summary": "The Newberry County building, built with support from a neighboring church and Black residents, gained a new role as a community center.",
+    "sourceLabel": "South Carolina Historical Markers",
+    "sourceUrl": "https://www.palmettomarkers.com/markers/36-20-hope-rosenwald-school.html"
+  },
+  {
+    "year": 2006,
+    "title": "Parsippany approves a new Hindu worship center",
+    "tradition": "Hinduism",
+    "summary": "The New Jersey zoning board approved a BAPS proposal to use part of a warehouse as worship space and a residence for its priest.",
+    "sourceLabel": "Harvard Pluralism Project",
+    "sourceUrl": "https://pluralismarchive.hsites.harvard.edu/news/zoning-board-approves-hindu-temple-parsippany"
   },
   {
     "year": 2007,
@@ -73168,6 +73600,78 @@
     "sourceUrl": "https://www.pbs.org/wgbh/americanexperience/films/mormons/"
   },
   {
+    "year": 2007,
+    "title": "BAPS opens a carved stone mandir in Lilburn, Georgia",
+    "tradition": "Hinduism",
+    "summary": "The Atlanta-area temple brought together Swaminarayan congregants and visitors for worship, religious education, and public programs.",
+    "sourceLabel": "BAPS, Atlanta Mandir dedication announcement",
+    "sourceUrl": "https://www.swaminarayan.org/news/usa/2007/08/atlanta/pressrelease/BAPSAtlantaMandirOpening-English.pdf#page=1"
+  },
+  {
+    "year": 2007,
+    "title": "U.S. Christian leaders answer an open letter from Muslim scholars",
+    "tradition": "Interfaith",
+    "summary": "A Yale-based response welcomed A Common Word and identified love of God and neighbor as a basis for continuing Muslim-Christian dialogue.",
+    "sourceLabel": "Yale Center for Faith and Culture",
+    "sourceUrl": "https://faith.yale.edu/legacy-projects/a-common-word"
+  },
+  {
+    "year": 2007,
+    "title": "Reform Judaism issues a new prayer book",
+    "tradition": "Judaism",
+    "summary": "Mishkan T’filah brought together Hebrew, transliteration, English translations, and alternative readings for congregational worship.",
+    "sourceLabel": "Central Conference of American Rabbis",
+    "sourceUrl": "https://www.ccarpress.org/9780881231144/mishkan-tfilah-a-reform-siddur-non-transliterated-shabbat-weekdays-festivals/"
+  },
+  {
+    "year": 2007,
+    "title": "Catholic bishops issue Forming Consciences for Faithful Citizenship",
+    "tradition": "Catholicism",
+    "summary": "The bishops asked American Catholics to draw on church teaching when weighing their responsibilities in elections and public life.",
+    "sourceLabel": "United States Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/offices/justice-peace-human-development/forming-consciences-faithful-citizenship-call-political"
+  },
+  {
+    "year": 2007,
+    "title": "Mitt Romney discusses his Latter-day Saint faith during his presidential campaign",
+    "tradition": "Latter-day Saints",
+    "summary": "In his December Faith in America speech, Romney addressed how his religious commitments would relate to the duties of the presidency.",
+    "sourceLabel": "Pew Research Center, Project for Excellence in Journalism",
+    "sourceUrl": "https://www.pewresearch.org/journalism/2008/07/10/mitt-romneyfaith-in-america/"
+  },
+  {
+    "year": 2007,
+    "title": "The Supreme Court limits taxpayer challenges to executive faith-based grants activities",
+    "tradition": "Religious freedom",
+    "summary": "In Hein v. Freedom From Religion Foundation, the Court ruled that taxpayers lacked standing in the case against executive conferences and similar activities.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-551/pdf/USREPORTS-551-587.pdf"
+  },
+  {
+    "year": 2007,
+    "title": "Pew reports on Catholic and Pentecostal traditions among U.S. Latinos",
+    "tradition": "Religious demographics",
+    "summary": "The report drew on thousands of interviews to examine Latino Catholicism, conversion, worship practices, and the growth of evangelical churches.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/race-and-ethnicity/2007/04/25/changing-faiths-latinos-and-the-transformation-of-american-religion/"
+  },
+  {
+    "year": 2007,
+    "title": "Baton Rouge’s B’nai Israel calls its first woman rabbi",
+    "tradition": "Judaism",
+    "summary": "Corie Yutkin succeeded Barry Weinstein as spiritual leader of the Louisiana Reform congregation.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/louisiana-baton-rouge-encyclopedia.html"
+  },
+  {
+    "year": 2007,
+    "title": "New Vatican rules expand access to an older Latin Mass",
+    "tradition": "Catholicism",
+    "summary": "Summorum Pontificum widened the circumstances in which Catholic priests, including those in U.S. dioceses, could celebrate Mass using the 1962 missal.",
+    "sourceLabel": "Pope Benedict XVI, Apostolic Letter",
+    "sourceUrl": "https://cbcew.b-cdn.net/wp-content/uploads/sites/3/2020/08/BXVI-Summorum-Pontificum-2007.pdf#page=2"
+  },
+  {
     "year": 2008,
     "title": "Pew documents widespread changes in religious affiliation",
     "tradition": "Religious demographics",
@@ -73254,6 +73758,78 @@
     "summary": "On November 12, delegates to the Orthodox Church in America’s All-American Council in Pittsburgh elect Bishop Jonah of Fort Worth as metropolitan. A convert to Orthodoxy, Jonah takes leadership of the church just months after his selection as a bishop. The vote brings a new leader to its U.S. and Canadian dioceses.",
     "sourceLabel": "Orthodox Church in America, 2008 election announcement",
     "sourceUrl": "https://www.oca.org/news/archived/bishop-jonah-of-fort-worth-elected-metropolitan-of-all-america-and-canada"
+  },
+  {
+    "year": 2008,
+    "title": "Pope Benedict XVI visits Park East Synagogue in New York",
+    "tradition": "Interfaith",
+    "summary": "Meeting Rabbi Arthur Schneier and the congregation during Passover preparations, the pope offered greetings to American Jews.",
+    "sourceLabel": "Holy See Press Office",
+    "sourceUrl": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2008/04/18/0258/00585.html"
+  },
+  {
+    "year": 2008,
+    "title": "A federal appeals court rules on a sacred mountain dispute in Arizona",
+    "tradition": "Indigenous traditions",
+    "summary": "In Navajo Nation v. U.S. Forest Service, the full appeals court rejected a federal religious-freedom challenge to artificial snowmaking on the San Francisco Peaks.",
+    "sourceLabel": "United States Court of Appeals for the Ninth Circuit",
+    "sourceUrl": "https://cdn.ca9.uscourts.gov/datastore/opinions/2008/08/07/0615371.pdf#page=19"
+  },
+  {
+    "year": 2008,
+    "title": "Muslim and Jewish congregations hold their first Weekend of Twinning",
+    "tradition": "Interfaith",
+    "summary": "Mosques and synagogues brought members together for visits, study, and local conversations under a shared program.",
+    "sourceLabel": "Foundation for Ethnic Understanding",
+    "sourceUrl": "https://www.ffeu.org/our-impact/timeline/2006-2010/"
+  },
+  {
+    "year": 2008,
+    "title": "Barack Obama addresses a controversy over his Chicago pastor",
+    "tradition": "Black Baptist Christianity",
+    "summary": "In Philadelphia, Obama discussed the Rev. Jeremiah Wright, the history of Black churches, and his own experience at Trinity United Church of Christ.",
+    "sourceLabel": "The Washington Post, speech transcript",
+    "sourceUrl": "https://www.washingtonpost.com/graphics/national/obama-legacy/jeremiah-wright-2008-philadelphia-race-speech.html"
+  },
+  {
+    "year": 2008,
+    "title": "Columbia’s Jewish day school reports more than 200 students",
+    "tradition": "Judaism",
+    "summary": "Enrollment at the school grew from 12 students at its 1992 opening to 205 in 2008.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/south-carolina-columbia-encyclopedia.html"
+  },
+  {
+    "year": 2008,
+    "title": "The Newseum opens a Washington building devoted to First Amendment freedoms",
+    "tradition": "Religion and public records",
+    "summary": "The museum’s new home provided public exhibits and educational programs on constitutional freedoms, including religious liberty.",
+    "sourceLabel": "Freedom Forum",
+    "sourceUrl": "https://www.freedomforum.org/about-freedom-forum/timeline/"
+  },
+  {
+    "year": 2008,
+    "title": "Latter-day Saints dedicate a temple in Twin Falls",
+    "tradition": "Latter-day Saints",
+    "summary": "The southern Idaho temple gave members from the Magic Valley and nearby areas a closer place to participate in temple rites.",
+    "sourceLabel": "Church News",
+    "sourceUrl": "https://www.thechurchnews.com/2008/8/30/23231352/new-temple-is-dedicated-in-idaho/"
+  },
+  {
+    "year": 2008,
+    "title": "A national survey interviews mainline Protestant clergy about scripture",
+    "tradition": "Religious demographics",
+    "summary": "About 29 percent of the clergy interviewed in 2008 agreed or strongly agreed with the survey’s statement on biblical inerrancy.",
+    "sourceLabel": "Public Religion Research Institute clergy survey, ARDA",
+    "sourceUrl": "https://www.thearda.com/data-archive?fid=PRRIPRT08&tab=1"
+  },
+  {
+    "year": 2008,
+    "title": "U.S. Catholic bishops approve their first five-year strategic plan",
+    "tradition": "Catholicism",
+    "summary": "The plan established national priorities in areas including faith formation, cultural diversity, pastoral support for families, and vocations.",
+    "sourceLabel": "United States Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/about/usccb-timeline-1917-2017"
   },
   {
     "year": 2009,
@@ -73344,6 +73920,78 @@
     "sourceUrl": "https://templeofwitchcraft.org/structure/organization/"
   },
   {
+    "year": 2009,
+    "title": "Yeshivat Maharat opens a path to Orthodox women’s ordination",
+    "tradition": "Judaism",
+    "summary": "The New York seminary organized training and ordination for women to serve as clergy and teachers in Orthodox Jewish communities.",
+    "sourceLabel": "Yeshivat Maharat",
+    "sourceUrl": "https://yeshivatmaharat.org/about/history/"
+  },
+  {
+    "year": 2009,
+    "title": "The Islamic Society of Boston Cultural Center opens in Roxbury",
+    "tradition": "Islam",
+    "summary": "The opening brought a large congregation and community programs into the mosque after years of fundraising, construction, and public debate.",
+    "sourceLabel": "WBUR",
+    "sourceUrl": "https://www.wbur.org/news/2009/06/26/roxbury-mosque"
+  },
+  {
+    "year": 2009,
+    "title": "Notre Dame hosts President Obama at commencement",
+    "tradition": "Catholicism",
+    "summary": "The Catholic university’s honorary degree and commencement invitation prompted disagreement over how Catholic campuses should engage elected officials.",
+    "sourceLabel": "University of Notre Dame presidential archive",
+    "sourceUrl": "https://president.nd.edu/about/history-of-the-presidency/president-emeritus-rev-john-i-jenkins-csc/father-jenkins-communications-archive/introduction-of-president-barack-obama/"
+  },
+  {
+    "year": 2009,
+    "title": "Chabad opens a building in St. Petersburg",
+    "tradition": "Judaism",
+    "summary": "The new space gave the local Chabad community a permanent site for worship, education, and other programs.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/florida-st-petersburg-encyclopedia.html"
+  },
+  {
+    "year": 2009,
+    "title": "The Supreme Court rules that city park monuments are government speech",
+    "tradition": "Religious freedom",
+    "summary": "In Pleasant Grove City v. Summum, the Court ruled that Utah city officials could decline a religious group’s proposed monument without violating the Free Speech Clause.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://www.govinfo.gov/app/details/USREPORTS-555/USREPORTS-555-460"
+  },
+  {
+    "year": 2009,
+    "title": "Congress broadens the federal hate-crimes law",
+    "tradition": "Religious freedom",
+    "summary": "The Matthew Shepard and James Byrd Jr. Act broadened federal authority over certain bias-motivated crimes, including crimes motivated by actual or perceived religion.",
+    "sourceLabel": "United States Department of Justice",
+    "sourceUrl": "https://www.justice.gov/hatecrimes/laws-and-policies"
+  },
+  {
+    "year": 2009,
+    "title": "The Oquirrh Mountain Utah Temple is dedicated",
+    "tradition": "Latter-day Saints",
+    "summary": "Latter-day Saints gained another site for temple ceremonies in the growing southwest Salt Lake Valley.",
+    "sourceLabel": "The Church of Jesus Christ of Latter-day Saints",
+    "sourceUrl": "https://newsroom.churchofjesuschrist.org/ldsnewsroom/eng/news-releases-stories/2009-brought-new-temples-church-progress"
+  },
+  {
+    "year": 2009,
+    "title": "Rabbis and imams meet for a national interfaith summit",
+    "tradition": "Interfaith",
+    "summary": "American religious leaders discussed ways to continue Jewish-Muslim dialogue in congregations after a gathering in New York.",
+    "sourceLabel": "Jewish Telegraphic Agency",
+    "sourceUrl": "https://www.jta.org/2009/07/24/culture/rabbis-imams-vow-to-bring-jews-muslims-together"
+  },
+  {
+    "year": 2009,
+    "title": "Pew interviews Americans who changed their religious affiliation",
+    "tradition": "Religious demographics",
+    "summary": "Faith in Flux followed up with people who had switched religions or become unaffiliated to learn what had prompted those changes.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/religion/2009/04/27/faith-in-flux/"
+  },
+  {
     "year": 2010,
     "title": "A proposed Muslim community center draws debate in Lower Manhattan",
     "tradition": "Islam",
@@ -73430,6 +74078,78 @@
     "summary": "In August, Zaytuna College begins its first semester in Berkeley, California. The college adapts the work of the earlier Zaytuna Institute into an undergraduate program that combines Islamic studies with the liberal arts. The opening gives Muslim students a new setting for religious and higher education in the United States.",
     "sourceLabel": "Inside Higher Ed, coverage of Zaytuna College’s opening",
     "sourceUrl": "https://www.insidehighered.com/news/2010/08/30/opening-doors"
+  },
+  {
+    "year": 2010,
+    "title": "Orthodox bishops convene a new regional assembly in New York",
+    "tradition": "Orthodox Christianity",
+    "summary": "Bishops from different Orthodox jurisdictions met to develop closer cooperation in North and Central America.",
+    "sourceLabel": "Assembly of Canonical Orthodox Bishops",
+    "sourceUrl": "https://www.assemblyofbishops.org/news/2010/first-episcopal-assembly"
+  },
+  {
+    "year": 2010,
+    "title": "Public television premieres God in America",
+    "tradition": "Religion and public records",
+    "summary": "The historical series examined how religious belief, political institutions, and constitutional freedoms shaped one another in American life.",
+    "sourceLabel": "PBS Frontline",
+    "sourceUrl": "https://www.pbs.org/wgbh/frontline/documentary/godinamerica/"
+  },
+  {
+    "year": 2010,
+    "title": "A Supreme Court ruling returns a Mojave Desert cross dispute to lower court",
+    "tradition": "Religious freedom",
+    "summary": "In Salazar v. Buono, the Court ordered further consideration of a land transfer involving a veterans memorial cross on federal land.",
+    "sourceLabel": "United States Reports",
+    "sourceUrl": "https://www.govinfo.gov/app/details/USREPORTS-559/USREPORTS-559-700"
+  },
+  {
+    "year": 2010,
+    "title": "The Justice Department reviews a decade of religious land-use enforcement",
+    "tradition": "Religious freedom",
+    "summary": "The report described federal investigations of zoning and institutional religious-exercise complaints and the communities affected.",
+    "sourceLabel": "United States Department of Justice",
+    "sourceUrl": "https://www.justice.gov/archives/opa/pr/justice-department-issues-report-10th-anniversary-religious-land-use-and-institutionalized"
+  },
+  {
+    "year": 2010,
+    "title": "Lutheran congregations welcome clergy once excluded for same-sex relationships",
+    "tradition": "Protestant Christianity",
+    "summary": "After the ELCA’s 2009 policy change, services in 2010 marked the reception or reinstatement of ministers previously kept off the denomination’s roster.",
+    "sourceLabel": "Minnesota Public Radio",
+    "sourceUrl": "https://www.mprnews.org/story/2010/09/16/elca-lesbian-clergy"
+  },
+  {
+    "year": 2010,
+    "title": "A national survey records religious affiliation among U.S. Latinos",
+    "tradition": "Religious demographics",
+    "summary": "About 86 percent of Latino adults in the survey identified as Christian, across Catholic, Protestant, and other Christian traditions.",
+    "sourceLabel": "Pew Research Center, National Survey of Latinos",
+    "sourceUrl": "https://www.pewresearch.org/religion/wp-content/uploads/sites/7/2019/10/Detailed-Tables-v1-FOR-WEB.pdf#page=37"
+  },
+  {
+    "year": 2010,
+    "title": "Congregation Ohev Shalom breaks ground on a campus in Maitland",
+    "tradition": "Judaism",
+    "summary": "The move toward a new campus followed the spread of the Orlando area’s Jewish population into northern suburbs.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/florida-orlando-encyclopedia.html"
+  },
+  {
+    "year": 2010,
+    "title": "Catholic Relief Services responds to the Haiti earthquake",
+    "tradition": "Catholicism",
+    "summary": "The U.S. Catholic aid agency worked with local partners to provide emergency relief and begin longer-term recovery.",
+    "sourceLabel": "Catholic Relief Services",
+    "sourceUrl": "https://impact.crs.org/timeline/"
+  },
+  {
+    "year": 2010,
+    "title": "Humanists launch a national public advertising campaign",
+    "tradition": "Other traditions",
+    "summary": "The association used media and outdoor advertising to present secular ethics and question selected religious texts.",
+    "sourceLabel": "American Humanist Association",
+    "sourceUrl": "https://americanhumanist.org/news/2010-11-humanists-launch-largest-national-advertising-campai/"
   },
   {
     "year": 2011,
@@ -73520,6 +74240,78 @@
     "sourceUrl": "https://www.texastribune.org/2011/08/06/thousands-attend-prayer-rally-houston/"
   },
   {
+    "year": 2011,
+    "title": "The Book of Mormon musical opens on Broadway",
+    "tradition": "Latter-day Saints",
+    "summary": "The satirical musical centered on fictional Latter-day Saint missionaries and brought representations of their faith into popular theater.",
+    "sourceLabel": "Internet Broadway Database",
+    "sourceUrl": "https://www.ibdb.com/broadway-production/the-book-of-mormon-488721"
+  },
+  {
+    "year": 2011,
+    "title": "Conservative Judaism ordains its first openly gay rabbi",
+    "tradition": "Judaism",
+    "summary": "The Jewish Theological Seminary’s ordination of Rachel Isaacs followed the movement’s decision to allow gay and lesbian people to enter rabbinical training.",
+    "sourceLabel": "New York Jewish Week",
+    "sourceUrl": "https://www.jta.org/2011/05/29/ny/conservative-movement-ordains-first-openly-gay-rabbi"
+  },
+  {
+    "year": 2011,
+    "title": "The Air Force Academy dedicates an outdoor worship circle",
+    "tradition": "Other traditions",
+    "summary": "Falcon Circle provided a designated place for cadets practicing Pagan and other earth-centered religious traditions.",
+    "sourceLabel": "Colorado Springs Gazette",
+    "sourceUrl": "https://gazette.com/2011/05/03/afa-dedicates-outdoor-chapel-for-earth-centered-groups-c0420f9d-a540-556a-bc39-59d2b750fe63/"
+  },
+  {
+    "year": 2011,
+    "title": "An All-American Orthodox council meets in the Pacific Northwest",
+    "tradition": "Orthodox Christianity",
+    "summary": "Clergy and lay delegates gathered near Seattle for the first All-American Council hosted by the Orthodox Church in America’s Diocese of the West.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/aacs/the-16th-all-american-council"
+  },
+  {
+    "year": 2011,
+    "title": "A House hearing examines extremism and American Muslim civic life",
+    "tradition": "Islam",
+    "summary": "Witnesses disagreed about how officials should approach violent extremism and whether singling out American Muslims undermined religious equality.",
+    "sourceLabel": "United States Congress, House hearing record",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg72541/pdf/CHRG-112hhrg72541.pdf#page=9"
+  },
+  {
+    "year": 2011,
+    "title": "The American Bible Society surveys American reading habits",
+    "tradition": "Religious demographics",
+    "summary": "The early State of the Bible report compared familiarity with scripture, Bible readership, and other forms of engagement.",
+    "sourceLabel": "American Bible Society, State of the Bible",
+    "sourceUrl": "https://1s712.americanbible.org/state-of-the-bible/stateofthebible/State_of_the_bible-2011.pdf#page=16"
+  },
+  {
+    "year": 2011,
+    "title": "Two Jacksonville Conservative congregations reunite",
+    "tradition": "Judaism",
+    "summary": "Congregation Beth Shalom rejoined the Jacksonville Jewish Center after several decades of separate worship.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/florida-jacksonville-encyclopedia.html"
+  },
+  {
+    "year": 2011,
+    "title": "A federal court rules for the EEOC in a Muslim applicant’s headscarf case",
+    "tradition": "Religious freedom",
+    "summary": "The court held that a retailer failed to accommodate an applicant’s religious dress, a dispute that eventually reached the Supreme Court.",
+    "sourceLabel": "United States Equal Employment Opportunity Commission",
+    "sourceUrl": "https://www.eeoc.gov/newsroom/court-finds-eeoc-religious-discrimination-suit-against-abercrombie-fitch"
+  },
+  {
+    "year": 2011,
+    "title": "Public television examines interfaith work a decade after September 11",
+    "tradition": "Interfaith",
+    "summary": "The program looked at religious partnerships built after the attacks and the continuing challenges faced by Muslim and other minority communities.",
+    "sourceLabel": "PBS Religion & Ethics NewsWeekly",
+    "sourceUrl": "https://www.pbs.org/wnet/religionandethics/2011/09/02/september-2-2011-interfaith-relations-ten-years-on/9416/"
+  },
+  {
     "year": 2012,
     "title": "Sikh communities mourn after the Oak Creek gurdwara attack",
     "tradition": "Sikhism",
@@ -73606,6 +74398,78 @@
     "summary": "In July, the Episcopal Church’s General Convention authorizes provisional use of The Witnessing and Blessing of a Lifelong Covenant. The vote gives congregations a liturgy to bless same-gender relationships, subject to the direction of their bishops. The authorization takes effect at the beginning of Advent.",
     "sourceLabel": "Episcopal News Service, report on the convention vote",
     "sourceUrl": "https://episcopalnewsservice.org/2012/07/10/blessing-rite-authorized-for-provisional-use-from-first-advent/"
+  },
+  {
+    "year": 2012,
+    "title": "Federal guidance recognizes tribal use of eagle feathers",
+    "tradition": "Indigenous traditions",
+    "summary": "The Justice Department clarified enforcement for members of federally recognized tribes using eagle feathers and other protected bird parts in religious and cultural practices.",
+    "sourceLabel": "United States Department of Justice",
+    "sourceUrl": "https://www.justice.gov/archives/opa/pr/justice-department-announces-policy-tribal-member-use-eagle-feathers"
+  },
+  {
+    "year": 2012,
+    "title": "Pew finds that nearly one in five adults has no religious affiliation",
+    "tradition": "Religious demographics",
+    "summary": "The report documented rapid growth in the unaffiliated population, especially among younger adults.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/religion/2012/10/09/nones-on-the-rise/"
+  },
+  {
+    "year": 2012,
+    "title": "Catholic bishops organize the first Fortnight for Freedom",
+    "tradition": "Catholicism",
+    "summary": "The campaign called for prayer and public engagement on religious liberty, including disputes over federal health insurance rules.",
+    "sourceLabel": "United States Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/resources/Dignitatis-Humane-Reflections.pdf#page=1"
+  },
+  {
+    "year": 2012,
+    "title": "Pew publishes a national survey of Latter-day Saints",
+    "tradition": "Latter-day Saints",
+    "summary": "The report documented members’ religious practices and experiences. About 77 percent reported attending worship at least weekly.",
+    "sourceLabel": "Pew Research Center",
+    "sourceUrl": "https://www.pewresearch.org/wp-content/uploads/sites/7/2012/01/Mormons-in-America.pdf#page=36"
+  },
+  {
+    "year": 2012,
+    "title": "Researchers publish the 2010 U.S. Religion Census",
+    "tradition": "Religious demographics",
+    "summary": "The census combined reports from participating religious groups to list congregations and adherents by county.",
+    "sourceLabel": "U.S. Religion Census",
+    "sourceUrl": "https://www.usreligioncensus.org/images/2010_US_Religion_Census.pdf#page=1"
+  },
+  {
+    "year": 2012,
+    "title": "The Orthodox Church in America elects Metropolitan Tikhon",
+    "tradition": "Orthodox Christianity",
+    "summary": "An All-American Council meeting in Ohio selected Archbishop Tikhon of Philadelphia to lead the church.",
+    "sourceLabel": "Orthodox Church in America",
+    "sourceUrl": "https://www.oca.org/history-archives/aacs/the-17th-all-american-council"
+  },
+  {
+    "year": 2012,
+    "title": "Marianne Cope is canonized for a life of service in Hawai‘i",
+    "tradition": "Catholicism",
+    "summary": "The Franciscan sister had spent decades caring for people with Hansen’s disease in Hawai‘i, including at the Kalaupapa settlement.",
+    "sourceLabel": "United States Conference of Catholic Bishops",
+    "sourceUrl": "https://www.usccb.org/committees/evangelization-catechesis/us-saints-and-blesseds"
+  },
+  {
+    "year": 2012,
+    "title": "Temple B’nai Israel calls Rabbi Vered Harris",
+    "tradition": "Judaism",
+    "summary": "Harris became the fifth rabbi in the long history of Oklahoma City’s Reform congregation.",
+    "sourceLabel": "Institute of Southern Jewish Life",
+    "sourceUrl": "https://www.encyclopediasjc.org/oklahoma-oklahoma-city-encyclopedia.html"
+  },
+  {
+    "year": 2012,
+    "title": "Latter-day Saints dedicate a temple in the Kansas City area",
+    "tradition": "Latter-day Saints",
+    "summary": "The dedication created a site for temple rites in a region closely connected to the church’s early history.",
+    "sourceLabel": "The Church of Jesus Christ of Latter-day Saints",
+    "sourceUrl": "https://newsroom.churchofjesuschrist.org/multimedia/file/List-of-Temples.pdf#page=2"
   },
   {
     "year": 2013,
