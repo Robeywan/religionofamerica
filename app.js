@@ -8,7 +8,8 @@ const ERAS = [
   {name:'Faith in modern America',start:1914,end:1964},
   {name:'A changing landscape',start:1965,end:2026}
 ];
-const state = {year:1565,decade:1560,tradition:'all',search:'',highlights:false,view:'map',mapState:'VA',reportingRegion:null,mapReligion:'Christian',mapPeriod:'2024',mapYear:2024};
+const HOME_YEAR = 1565;
+const state = {year:HOME_YEAR,decade:Math.floor(HOME_YEAR / 10) * 10,tradition:'all',search:'',highlights:false,view:'timeline',mapState:'VA',reportingRegion:null,mapReligion:'Christian',mapPeriod:'2024',mapYear:2024};
 let surveyGuide={startYear:2000,endYear:2026,providers:[]};
 let pollsByYear = null;
 let renderedPollYear = null;
@@ -67,11 +68,12 @@ function selectView(view, addHistory = false) {
 
 function restoreLocation(fragment) {
   const [route, period, encodedReligion, region, year] = fragment.split('/');
-  const view = {'#year': 'timeline', '#map': 'map', '#explore': 'map', '#sources': 'sources', '#about': 'about'}[route];
+  const view = {'': 'timeline', '#year': 'timeline', '#map': 'map', '#explore': 'map', '#sources': 'sources', '#about': 'about'}[route];
   if (!view) return;
   showView(view);
-  if (route === '#year' && /^\d{4}$/.test(period)) {
-    state.year = Math.max(1521, Math.min(2026, Number(period)));
+  if (view === 'timeline') {
+    if (!route) state.year = HOME_YEAR;
+    else if (/^\d{4}$/.test(period)) state.year = Math.max(1521, Math.min(2026, Number(period)));
     state.decade = Math.floor(state.year / 10) * 10;
   }
   if (route !== '#map' || !snapshots.length) return;
@@ -809,7 +811,8 @@ function setupAppInstall() {
   }
 
   async function install() {
-    if (!installPrompt) {
+    if (button.disabled) return;
+    if (!installPrompt && typeof navigator.install !== 'function') {
       if (!help.open) help.showModal();
       return;
     }
@@ -820,10 +823,15 @@ function setupAppInstall() {
     if (help.open) help.close();
     button.disabled = true;
     try {
-      const result = await prompt.prompt();
-      if (result?.outcome === 'accepted') markInstalled();
-    } catch {
-      if (!button.hidden && !help.open) help.showModal();
+      if (prompt) {
+        const result = await prompt.prompt();
+        if (result?.outcome === 'accepted') markInstalled();
+      } else {
+        await navigator.install();
+        markInstalled();
+      }
+    } catch (error) {
+      if (error.name !== 'AbortError' && !button.hidden && !help.open) help.showModal();
     } finally {
       button.disabled = false;
     }

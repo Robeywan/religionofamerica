@@ -1,7 +1,7 @@
 'use strict';
 
 const shellPrefix = 'religion-of-america-shell-';
-const shellCache = shellPrefix + 'v2';
+const shellCache = shellPrefix + 'v3';
 const indexCache = 'religion-of-america-yearly-index';
 const scope = self.registration.scope;
 const resource = path => new URL(path, scope).href;

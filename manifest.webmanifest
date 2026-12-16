@@ -4,7 +4,7 @@
   "short_name": "Religion of America",
   "description": "Explore American religious history year by year.",
   "lang": "en",
-  "start_url": "./#year/1965",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "theme_color": "#00645d",

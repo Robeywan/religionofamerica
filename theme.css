@@ -148,6 +148,7 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
   font-weight: 700;
 }
 .install-app-button { white-space: nowrap; }
+.site-header nav .install-app-button svg { display: block; }
 .install-app-help {
   width: min(32rem, calc(100% - 2rem));
   max-height: calc(100% - 2rem);
