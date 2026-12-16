@@ -110,7 +110,16 @@ function renderIndex(){
   $('previous-decade').disabled=state.decade<=1520;$('next-decade').disabled=state.decade>=2020;
   const matches=matchingEvents();
   const era=ERAS.find(x=>state.year>=x.start&&state.year<=x.end);
-  $('era-list').innerHTML=ERAS.map(e=>`<button class="era-button ${e===era?'active':''}" data-era="${e.start}" aria-pressed="${e===era}"><span class="era-name">${esc(e.name)}</span><span class="era-years"><span>${e.start}–${e.end}</span><span aria-label="${events.filter(x=>x.year>=e.start&&x.year<=e.end).length} entries">${events.filter(x=>x.year>=e.start&&x.year<=e.end).length}</span></span></button>`).join('');
+  $('era-list').innerHTML=ERAS.map(e=>{
+    const milestoneCount=events.filter(event=>event.year>=e.start&&event.year<=e.end).length;
+    return `<button class="era-button ${e===era?'active':''}" data-era="${e.start}" aria-pressed="${e===era}">
+      <span class="era-name">${esc(e.name)}</span>
+      <span class="era-years">
+        <span>${e.start}–${e.end}</span>
+        <span class="era-count"><span>${milestoneCount}</span> <span class="era-count-label">milestones</span></span>
+      </span>
+    </button>`;
+  }).join('');
   $('decade-label').textContent=`${Math.max(state.decade,1521)}–${Math.min(state.decade+9,2026)}`;
   $('year-grid').innerHTML=Array.from({length:10},(_,i)=>state.decade+i).map(y=>`<button class="year-cell ${y===state.year?'selected':''} ${matches.some(e=>e.year===y)?'has-event':''}" data-year="${y}" ${y<1521||y>2026?'disabled':''} aria-label="${y}${matches.some(e=>e.year===y)?', entry available':''}" aria-pressed="${y===state.year}">${y}</button>`).join('');
   const results=state.highlights||state.search?matches:matches.filter(e=>e.year===state.year);

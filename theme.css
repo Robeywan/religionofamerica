@@ -356,8 +356,10 @@ main a:not(.nav-link):not([data-view]):hover { color: #004f53; text-decoration-c
   font-size: .9375rem;
   font-weight: 700;
 }
-.era-button .era-years { color: #e3f5ff; font-size: .8125rem; font-weight: 500; margin-top: 6px; }
+.era-button .era-years { align-items: baseline; gap: 6px; color: #e3f5ff; font-size: .8125rem; font-weight: 500; margin-top: 6px; }
 .era-years span, .era-button.active .era-years { color: var(--tab-icon); font-weight: 700; }
+.era-count { display: grid; justify-items: end; gap: 2px; line-height: 1.2; }
+.era-count .era-count-label { font-size: .6875rem; font-weight: 500; }
 .sidebar-note p { font-size: .875rem; line-height: 1.6; color: var(--muted); }
 .year-controls { gap: 7px; }
 .year-top { flex-wrap: wrap; }
