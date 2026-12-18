@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "assign-ids": "node scripts/assign-milestone-ids.mjs",
-    "build": "node scripts/build-site.mjs",
-    "test": "node scripts/build-site.mjs && node --test"
+    "build": "node scripts/build-site.mjs && node .wcag/check.cjs",
+    "test": "node scripts/build-site.mjs && node --test",
+    "test:wcag": "node .wcag/check.cjs",
+    "prepublishOnly": "node .wcag/release.cjs"
   }
 }

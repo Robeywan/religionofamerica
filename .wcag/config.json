@@ -1,0 +1,12 @@
+{
+  "root": "dist",
+  "sampleLimit": 8,
+  "redirect": false,
+  "generate": [
+    [
+      "scripts/build-site.mjs"
+    ]
+  ],
+  "probes": [],
+  "paths": []
+}
