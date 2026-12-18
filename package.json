@@ -1,0 +1,10 @@
+{
+  "name": "religion-of-america",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assign-ids": "node scripts/assign-milestone-ids.mjs",
+    "build": "node scripts/build-site.mjs",
+    "test": "node scripts/build-site.mjs && node --test"
+  }
+}

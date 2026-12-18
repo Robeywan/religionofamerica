@@ -5,8 +5,8 @@ const offlineResearch = (() => {
   const gzipSupported = typeof CompressionStream === 'function' && typeof DecompressionStream === 'function';
   const snapshotPrefix = 'religion-of-america-research-v1-';
   const settingsCache = 'religion-of-america-research-settings';
-  const snapshotKey = new URL('./offline-research-snapshot', location.href).href;
-  const fileUrl = file => new URL('assets/' + file, location.href).href;
+  const snapshotKey = new URL('/offline-research-snapshot', location.origin).href;
+  const fileUrl = file => new URL('/assets/' + file, location.origin).href;
   const manifestFiles = ['state-year-research.json', 'modern-state-records.json'];
   const exportFiles = [
     'modern-source-catalog.csv', 'modern-source-catalog.json',

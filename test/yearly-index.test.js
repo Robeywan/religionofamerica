@@ -1,0 +1,140 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {test} from 'node:test';
+import {
+  ERAS, FIRST_YEAR, HOME_YEAR, LAST_YEAR, MILESTONE_ID, YEAR_DIRECTORY, YEARS,
+  esc, eventCard, milestoneUrl, traditionName, yearFromPath, yearUrl
+} from '../yearly-index.js';
+
+const output = fileURLToPath(new URL('../dist/', import.meta.url));
+const read = file => fs.readFileSync(path.join(output, file), 'utf8');
+const origin = `https://${read('CNAME').trim()}`;
+const events = JSON.parse(fs.readFileSync(new URL('../assets/events.json', import.meta.url), 'utf8'));
+const itemsByYear = Map.groupBy(events, event => event.year);
+const page = pathname => read(path.join(pathname, 'index.html'));
+const canonical = pathname => `${origin}${pathname}`;
+const headings = html => [...html.matchAll(/<h([1-6])\b/g)].map(match => Number(match[1]));
+const hrefs = html => [...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1]);
+const linkedYears = html => hrefs(html).filter(url => yearFromPath(url) !== null);
+
+function main(html) {
+  assert.match(html, /<a class="skip-link" href="#main-content">Skip to main content<\/a>/);
+  const match = html.match(/<main\b[^>]*id="main-content"[^>]*>([\s\S]+?)<\/main>/);
+  assert.ok(match, 'The skip link leads to the main landmark');
+  return match[1];
+}
+
+function metadata(html, pathname, type) {
+  const canonicalLink = html.match(/<link rel="canonical" href="([^"]+)">/);
+  assert.equal(canonicalLink?.[1], canonical(pathname));
+  const data = JSON.parse(html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1]);
+  assert.equal(data['@context'], 'https://schema.org');
+  assert.equal(data['@type'], type);
+  assert.equal(data['@id'], canonical(pathname));
+  return data;
+}
+
+function eventHrefs(html) {
+  return hrefs(html).filter(url => url.startsWith('/milestone/'));
+}
+
+test('the year directory links to every year under its era without JavaScript', () => {
+  const html = page(YEAR_DIRECTORY);
+  const content = main(html);
+  assert.deepEqual(headings(content), [1, ...ERAS.map(() => 2)]);
+  assert.deepEqual(linkedYears(content), YEARS.map(yearUrl));
+  const data = metadata(html, YEAR_DIRECTORY, 'CollectionPage');
+  assert.equal(data.mainEntity.numberOfItems, YEARS.length);
+  assert.deepEqual(data.mainEntity.itemListElement.map(record => record.item['@id']), YEARS.map(year => canonical(yearUrl(year))));
+});
+
+test('the homepage and every year contain their milestone cards and native navigation in the initial HTML', () => {
+  for (const [year, pathname] of [[HOME_YEAR, '/'], ...YEARS.map(year => [year, yearUrl(year)])]) {
+    const html = page(pathname);
+    const content = main(html);
+    const navigation = content.match(/<div class="year-browser">([\s\S]+?)<div id="event-list">/)?.[1];
+    const items = itemsByYear.get(year) ?? [];
+    const data = metadata(html, pathname, 'CollectionPage');
+    assert.ok(content.includes(`<h1 id="page-heading" class="sr-only">Religion in ${year}</h1>`), pathname);
+    assert.match(content, new RegExp(`<h3 id="result-title">In ${year}</h3>`), pathname);
+    assert.match(navigation, /<a href="\/year\/" class="year-directory-link">Browse all years<\/a>/, pathname);
+    assert.match(navigation, new RegExp(`<a[^>]+href="${yearUrl(year)}"[^>]+aria-current="page"[^>]*>`), pathname);
+    assert.match(navigation, /<select id="year-select" aria-label="Select a year" hidden>/, pathname);
+    for (const [id, label, destination] of [
+      ['previous-year', 'Previous year', year > FIRST_YEAR ? yearUrl(year - 1) : null],
+      ['next-year', 'Next year', year < LAST_YEAR ? yearUrl(year + 1) : null]
+    ]) {
+      const control = navigation.match(new RegExp(`<a id="${id}"[^>]+>`))?.[0];
+      assert.ok(control?.includes(`aria-label="${label}"`), pathname);
+      if (destination) assert.ok(control.includes(`href="${destination}"`), pathname);
+      else {
+        assert.ok(control.includes('aria-disabled="true"'), pathname);
+        assert.doesNotMatch(control, /\bhref=/, pathname);
+      }
+    }
+    assert.doesNotMatch(navigation, /tabindex="-\d"|href="#"|onclick=/, pathname);
+    const cards = [...content.matchAll(/<article class="event-card"[^>]*>[\s\S]*?<\/article>/g)].map(match => match[0]);
+    assert.equal(cards.length, items.length, pathname);
+    for (const [index, event] of items.entries()) {
+      const card = cards[index];
+      assert.ok(card.includes(`<h4 class="event-title">${esc(event.title)}</h4>`), event.id);
+      assert.ok(card.includes(`<p>${esc(event.summary)}</p>`), event.id);
+      assert.ok(card.includes(`href="${esc(event.sourceUrl)}"`), event.id);
+      assert.ok(card.includes(`aria-label="Permanent link for ${esc(event.title)}"`), event.id);
+    }
+    assert.deepEqual(eventHrefs(content), items.map(milestoneUrl), pathname);
+    assert.equal(data.temporalCoverage, String(year), pathname);
+    assert.equal(data.mainEntity.numberOfItems, items.length, pathname);
+    assert.deepEqual(data.mainEntity.itemListElement.map(record => record.item['@id']), items.map(event => canonical(milestoneUrl(event))), pathname);
+  }
+});
+
+test('each milestone has a unique permanent URL, accessible text, and a traceable citation', () => {
+  const identifiers = new Set();
+  for (const event of events) {
+    assert.match(event.id, MILESTONE_ID);
+    assert.ok(!identifiers.has(event.id), event.id);
+    identifiers.add(event.id);
+    const pathname = milestoneUrl(event);
+    assert.equal(milestoneUrl({...event, year: event.year + 1, title: 'Corrected title'}), pathname);
+    const html = page(pathname);
+    const content = main(html);
+    const data = metadata(html, pathname, 'Article');
+    assert.doesNotMatch(html, /<script\b(?! type="application\/ld\+json")/, pathname);
+    assert.deepEqual(headings(content), [1], pathname);
+    assert.ok(content.includes(`<h1 class="event-title">${esc(event.title)}</h1>`), pathname);
+    assert.ok(content.includes(`<time datetime="${event.year}">${event.year}</time>`), pathname);
+    assert.ok(content.includes(`<p>${esc(event.summary)}</p>`), pathname);
+    assert.ok(content.includes(`href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceLabel)}`), pathname);
+    assert.ok(hrefs(content).includes(yearUrl(event.year)), pathname);
+    assert.equal(data.headline, event.title, pathname);
+    assert.equal(data.description, event.summary, pathname);
+    assert.equal(data.temporalCoverage, String(event.year), pathname);
+    assert.equal(data.about.name, traditionName(event.tradition), pathname);
+    assert.equal(data.isPartOf['@id'], canonical(yearUrl(event.year)), pathname);
+    assert.equal(data.citation.name, event.sourceLabel, pathname);
+    assert.equal(data.citation.url, event.sourceUrl, pathname);
+  }
+});
+
+test('the sitemap matches the public HTML inventory and the build includes the timeline dataset', () => {
+  const sitemap = read('sitemap.xml');
+  assert.match(sitemap, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/);
+  const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+  assert.deepEqual(listed, ['/', YEAR_DIRECTORY, ...YEARS.map(yearUrl), ...events.map(milestoneUrl)].map(canonical));
+  assert.equal(read('robots.txt'), `Sitemap: ${canonical('/sitemap.xml')}\n`);
+  assert.deepEqual(JSON.parse(read('assets/events.json')), events);
+  for (const excluded of ['AGENTS.md', '.git', '.github', 'scripts', 'test']) {
+    assert.ok(!fs.existsSync(path.join(output, excluded)), excluded);
+  }
+});
+
+test('the shared renderer escapes record text and tolerates a cached record without an ID', () => {
+  const record = {...events[0], title: 'Test </script> & "quoted"', sourceUrl: 'javascript:alert(1)'};
+  assert.ok(eventCard(record).includes('Test &lt;/script&gt; &amp; &quot;quoted&quot;'));
+  assert.doesNotMatch(eventCard(record), /<\/script>|javascript:/);
+  assert.doesNotMatch(eventCard({...record, id: undefined}), /id="undefined"|\/milestone\/|Permanent link/);
+  assert.doesNotMatch(eventCard({...record, id: '" onclick="alert(1)'}), /onclick|Permanent link/);
+});

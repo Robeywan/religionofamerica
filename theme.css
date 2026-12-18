@@ -122,7 +122,7 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
 .survey-map-button, .modern-pagination button, .modern-research th button.text-button,
 .research-audit th button, .text-button[data-map-year], .text-button[data-highlights],
 .year-top button.text-button, .timeline-polls-link, .research-card > a[data-view],
-.year-controls .icon-button, .map-toolbar .research-year-control .icon-button, .decade-top button {
+.year-controls .icon-button, .map-toolbar .research-year-control .icon-button, .decade-top .text-button {
   background: var(--tab-fill);
   color: #fff;
   font: 650 .875rem/1.35 var(--sans);
@@ -186,8 +186,8 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
   stroke-width: 1.8;
 }
 .site-header nav a.nav-link[aria-current],
-.era-sidebar .era-button[aria-pressed="true"],
-.year-grid .year-cell[aria-pressed="true"],
+.era-sidebar .era-button[aria-current],
+.year-grid .year-cell[aria-current],
 .reporting-region-grid button[aria-pressed="true"] {
   border-color: var(--tab-gold);
   box-shadow: inset 0 0 0 1.5px var(--tab-gold), 0 3px 9px rgb(15 61 92 / 22%);
@@ -267,7 +267,7 @@ select:disabled { opacity: .72; cursor: default; }
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
-.year-controls .icon-button, .map-toolbar .research-year-control .icon-button, .decade-top button {
+.year-controls .icon-button, .map-toolbar .research-year-control .icon-button, .decade-top .text-button {
   width: 38px;
   height: 40px;
   padding: 0;
@@ -354,7 +354,8 @@ select:disabled { opacity: .72; cursor: default; }
   line-height: 1.65;
 }
 .state-detail a, .method-note a, .survey-provider a, .event-card .event-source,
-.modern-research a, .research-audit a, .survey-guide-header a, .poll-actions a {
+.modern-research a, .research-audit a, .survey-guide-header a, .poll-actions a,
+.year-directory-link, .reading-navigation a {
   color: #065888;
   font-size: .875rem;
   font-weight: 650;
@@ -395,14 +396,33 @@ main a:not(.nav-link):not([data-view]):hover { color: #004f53; text-decoration-c
 .sidebar-note p { font-size: .875rem; line-height: 1.6; color: var(--muted); }
 .year-controls { gap: 7px; }
 .year-top { flex-wrap: wrap; }
+.year-display {
+  min-width: 4rem;
+  text-align: center;
+  font: 700 1.125rem/1.35 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
 .year-top > .text-button span, .research-card a[data-view] > span { display: none; }
 .decade-top { border-color: var(--line); font-weight: 700; font-size: 1rem; color: var(--ink); }
 .decade-top .text-button { width: 36px; height: 34px; }
+.year-controls .icon-button, .decade-top .text-button { display: inline-grid; place-items: center; }
 .year-grid .year-cell {
+  display: block;
   padding: 10px 0 7px;
   min-height: 50px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+  box-shadow: none;
+  text-align: center;
+}
+main :is(.era-sidebar .era-button, .year-grid .year-cell, .year-controls .icon-button, .decade-top .text-button)[href]:hover {
+  color: white;
+  filter: brightness(1.12);
+}
+.year-grid .unavailable-year, .year-controls .icon-button[aria-disabled="true"], .decade-top .text-button[aria-disabled="true"] {
+  color: var(--muted);
+  background: #e5edef;
+  border-color: #c5d6da;
   box-shadow: none;
 }
 .year-grid .year-cell::after, .year-key i { width: 5px; height: 5px; }
@@ -423,13 +443,24 @@ main a:not(.nav-link):not([data-view]):hover { color: #004f53; text-decoration-c
   font-weight: 650;
 }
 .event-body .tradition-tag, .nearby-card .tradition-tag { color: #174561; }
-.event-card h4 { font-size: 1.875rem; }
+.event-card .event-title {
+  font: 400 1.875rem/1.2 var(--serif);
+  margin: 0 0 10px;
+  letter-spacing: -.1px;
+}
 .event-year, .nearby-card .nearby-year { color: #00645d; }
+.event-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 .event-card .event-source { max-width: 100%; }
 .nearby-card, .source-grid > a { background: white; border-radius: 10px; border-top: 4px solid var(--tab-edge); }
 .nearby-card h4 { font-size: 1rem; font-weight: 650; }
 .nearby-card:hover, .source-grid > a:hover { background: #f1fbfc; border-color: var(--tab-edge); }
 .year-gap-note button.text-button { margin-top: 8px; }
+.reading-heading { margin: 0 0 24px; font-size: clamp(2rem, 4vw, 3rem); }
+.reading-navigation { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 18px; }
+.year-directory + .year-directory { margin-top: 28px; }
+.year-directory h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.year-directory h2 span { font-size: 1rem; }
+.year-directory ul { padding: 0; list-style: none; }
 
 /* Source listings, reading panels and tables */
 .about-section, .sources-section { background: rgb(248 252 252 / 94%); }
@@ -589,5 +620,8 @@ main a:not(.nav-link):not([data-view]):hover { color: #004f53; text-decoration-c
 }
 @media (forced-colors: active) {
   select { appearance: auto !important; }
-  .nav-link.active, button[aria-pressed="true"] { outline: 3px solid Highlight; outline-offset: -5px; }
+  .nav-link.active, button[aria-pressed="true"], .year-grid a[aria-current], .era-sidebar a[aria-current] {
+    outline: 3px solid Highlight;
+    outline-offset: -5px;
+  }
 }

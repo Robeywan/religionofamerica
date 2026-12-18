@@ -1,15 +1,13 @@
-'use strict';
+import {
+  ERAS, FIRST_YEAR, LAST_YEAR, HOME_YEAR, YEARS, YEAR_DIRECTORY, clampYear, decadeFor,
+  decadeLabel, entryCount, eraFor, eraLabel, eraLinks, esc, eventCard, external,
+  nearbyCards, tag, traditionName, validYear, yearFromPath, yearHeading, yearLinks, yearUrl, yearWithNoEntries
+} from './yearly-index.js';
+
 const $ = id => document.getElementById(id);
-const ERAS = [
-  {name:'Colonial beginnings',start:1521,end:1699},
-  {name:'Awakening & revolution',start:1700,end:1775},
-  {name:'A new nation',start:1776,end:1849},
-  {name:'Expansion & change',start:1850,end:1913},
-  {name:'Faith in modern America',start:1914,end:1964},
-  {name:'A changing landscape',start:1965,end:2026}
-];
-const HOME_YEAR = 1565;
-const state = {year:HOME_YEAR,decade:Math.floor(HOME_YEAR / 10) * 10,tradition:'all',search:'',highlights:false,view:'timeline',mapState:'VA',reportingRegion:null,mapReligion:'Christian',mapPeriod:'2024',mapYear:2024};
+const state = {year:HOME_YEAR,decade:decadeFor(HOME_YEAR),tradition:'all',search:'',highlights:false,view:'timeline',mapState:'VA',reportingRegion:null,mapReligion:'Christian',mapPeriod:'2024',mapYear:2024};
+const eraCounts = new Map(ERAS.map(era => [era.start, 0]));
+let renderedLocation = location.href;
 let surveyGuide={startYear:2000,endYear:2026,providers:[]};
 let pollsByYear = null;
 let renderedPollYear = null;
@@ -22,15 +20,15 @@ const RESEARCH_FILES = [
   'survey-source-guide.json', 'census-expanded-state-records.json',
 ];
 const POLL_FILE = 'yearly-religion-polls.json';
-const esc = s => String(s ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const external = url => /^https:\/\//.test(url) ? esc(url) : '#';
-const traditionName = t => t === 'Other traditions' ? 'Religious landscape' : t;
-const tag = t => `<span class="tradition-tag" data-tradition="${esc(t)}">${esc(traditionName(t))}</span>`;
 const additionalQualityLinks = (items,primary) => [...new Map((items||[]).filter(x=>x?.url&&x.url!==primary).map(x=>[x.url,x])).values()].map(x=>`<p><a href="${external(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label||'Additional source-quality review')} ↗</a></p>`).join('');
 const VIEW_PANELS = {timeline: 'timeline-panel', map: 'map-panel', sources: 'sources', about: 'about'};
 
 function showView(view) {
   state.view = view;
+  if (view !== 'timeline') {
+    $('page-heading').textContent = 'Religion of America';
+    document.title = 'Religion of America';
+  }
   $('explore').hidden = view !== 'map' && view !== 'timeline';
   for (const [name, id] of Object.entries(VIEW_PANELS)) $(id).hidden = name !== view;
   document.querySelectorAll('.nav-link').forEach(link => {
@@ -41,42 +39,45 @@ function showView(view) {
   });
 }
 
-function viewHash(view) {
-  if (view === 'timeline') return `#year/${state.year}`;
-  if (view !== 'map') return '#' + view;
+function viewAddress(view) {
+  if (view === 'timeline') return yearUrl(state.year);
+  if (view !== 'map') return '/#' + view;
   const snapshot = mapSnapshot();
   const year = snapshot && state.mapYear !== snapshot.year ? '/' + state.mapYear : '';
   const geography = snapshot?.reportingRegionsOnly ? selectedMapArea(snapshot).id : state.mapState;
-  return `#map/${state.mapPeriod}/${encodeURIComponent(state.mapReligion)}/${geography}${year}`;
+  return `/#map/${state.mapPeriod}/${encodeURIComponent(state.mapReligion)}/${geography}${year}`;
 }
 
-function updateHash(addHistory = false) {
-  const hash = viewHash(state.view);
-  if (hash !== location.hash) {
-    if (addHistory) history.pushState(null, '', hash);
-    else history.replaceState(null, '', hash);
+function updateAddress(addHistory = false) {
+  const address = viewAddress(state.view);
+  if (address !== location.pathname + location.hash) {
+    if (addHistory) history.pushState(null, '', address);
+    else history.replaceState(null, '', address);
   }
-  $('timeline-nav').href = viewHash('timeline');
-  $('map-nav').href = viewHash('map');
+  renderedLocation = location.href;
+  $('timeline-nav').href = viewAddress('timeline');
+  $('map-nav').href = viewAddress('map');
 }
 
 function selectView(view, addHistory = false) {
   showView(view);
-  updateHash(addHistory);
+  updateAddress(addHistory);
   return showResearchView();
 }
 
 function restoreLocation(fragment) {
   const [route, period, encodedReligion, region, year] = fragment.split('/');
-  const view = {'': 'timeline', '#year': 'timeline', '#map': 'map', '#explore': 'map', '#sources': 'sources', '#about': 'about'}[route];
-  if (!view) return;
+  const pathYear = yearFromPath(location.pathname);
+  const view = {'': 'timeline', '#year': 'timeline', '#map': 'map', '#explore': 'map', '#sources': 'sources', '#about': 'about'}[route]
+    || (pathYear !== null ? 'timeline' : null);
+  if (!view) return false;
   showView(view);
   if (view === 'timeline') {
-    if (!route) state.year = HOME_YEAR;
-    else if (/^\d{4}$/.test(period)) state.year = Math.max(1521, Math.min(2026, Number(period)));
-    state.decade = Math.floor(state.year / 10) * 10;
+    state.year = route === '#year' && /^\d{4}$/.test(period) ? clampYear(period) : pathYear ?? HOME_YEAR;
+    state.decade = decadeFor(state.year);
   }
-  if (route !== '#map' || !snapshots.length) return;
+  $('timeline-nav').href = viewAddress('timeline');
+  if (route !== '#map' || !snapshots.length) return true;
 
   const snapshot = snapshots.find(record => record.id === period);
   if (snapshot) {
@@ -101,47 +102,58 @@ function restoreLocation(fragment) {
   } else if (selected?.preferredLocator) {
     state.mapState = selected.preferredLocator;
   }
+  return true;
 }
 
 function setYear(year){
-  state.year=Math.max(1521,Math.min(2026,Number(year)));
-  state.decade=Math.floor(state.year/10)*10;
+  const next = clampYear(year);
+  if (!validYear(next)) return;
+  state.year=next;
+  state.decade=decadeFor(state.year);
   state.highlights=false;state.search='';$('history-search').value='';
-  renderIndex();updateHash();
+  updateAddress(true);renderIndex();
 }
 function matchingEvents(){return events.filter(e=>(state.tradition==='all'||e.tradition===state.tradition)&&(!state.search||`${e.year} ${e.title} ${e.summary} ${e.tradition}`.toLowerCase().includes(state.search.toLowerCase())));}
-function eventCard(e){return `<article class="event-card"><div class="event-year">${e.year}</div><div class="event-body"><div class="event-meta">${tag(e.tradition)}<span>Historical milestone</span></div><h4>${esc(e.title)}</h4><p>${esc(e.summary)}</p><a class="event-source" href="${external(e.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(e.sourceLabel)} <span aria-hidden="true">↗</span></a></div></article>`;}
+function setYearNavigation(id, year, selectsYear) {
+  const link = $(id);
+  const available = validYear(year);
+  if (available) link.href = yearUrl(year);
+  else link.removeAttribute('href');
+  if (selectsYear && available) link.dataset.year = year;
+  else delete link.dataset.year;
+  if (available) link.removeAttribute('aria-disabled');
+  else link.setAttribute('aria-disabled', 'true');
+}
+
 function renderIndex(){
+  if (state.view === 'timeline') {
+    const heading = yearHeading(state.year);
+    $('page-heading').textContent = heading;
+    document.title = location.pathname === '/' && state.year === HOME_YEAR ? 'Religion of America' : `${heading} | Religion of America`;
+  }
   const focused=document.activeElement;
-  const restoreFocus=focused?.dataset?.year?`#timeline-panel [data-year="${focused.dataset.year}"]`:focused?.dataset?.era?`[data-era="${focused.dataset.era}"]`:null;
+  const restoreFocus=focused?.closest('#year-grid, #nearby-list') && focused.dataset.year
+    ? `#${focused.parentElement.id} [data-year="${focused.dataset.year}"]`
+    : focused?.dataset?.era ? `[data-era="${focused.dataset.era}"]` : null;
   $('year-select').value=state.year;
-  $('previous-year').disabled=state.year===1521;$('next-year').disabled=state.year===2026;
-  $('previous-decade').disabled=state.decade<=1520;$('next-decade').disabled=state.decade>=2020;
+  setYearNavigation('previous-year', state.year - 1, true);
+  setYearNavigation('next-year', state.year + 1, true);
+  setYearNavigation('previous-decade', state.decade > decadeFor(FIRST_YEAR) ? clampYear(state.decade - 10) : null);
+  setYearNavigation('next-decade', state.decade + 10);
   const matches=matchingEvents();
-  const era=ERAS.find(x=>state.year>=x.start&&state.year<=x.end);
-  $('era-list').innerHTML=ERAS.map(e=>{
-    const milestoneCount=events.filter(event=>event.year>=e.start&&event.year<=e.end).length;
-    return `<button class="era-button ${e===era?'active':''}" data-era="${e.start}" aria-pressed="${e===era}">
-      <span class="era-name">${esc(e.name)}</span>
-      <span class="era-years">
-        <span>${e.start}–${e.end}</span>
-        <span class="era-count"><span>${milestoneCount}</span> <span class="era-count-label">milestones</span></span>
-      </span>
-    </button>`;
-  }).join('');
-  $('decade-label').textContent=`${Math.max(state.decade,1521)}–${Math.min(state.decade+9,2026)}`;
-  $('year-grid').innerHTML=Array.from({length:10},(_,i)=>state.decade+i).map(y=>`<button class="year-cell ${y===state.year?'selected':''} ${matches.some(e=>e.year===y)?'has-event':''}" data-year="${y}" ${y<1521||y>2026?'disabled':''} aria-label="${y}${matches.some(e=>e.year===y)?', entry available':''}" aria-pressed="${y===state.year}">${y}</button>`).join('');
+  $('era-list').innerHTML=eraLinks(state.year, eraCounts);
+  $('decade-label').textContent=decadeLabel(state.decade);
+  $('year-grid').innerHTML=yearLinks(state.year, state.decade, new Set(matches.map(event=>event.year)));
   const results=state.highlights||state.search?matches:matches.filter(e=>e.year===state.year);
-  $('result-kicker').textContent=state.search?'ACROSS ALL YEARS':state.highlights?'1521–2026':`${era.name.toUpperCase()} · ${era.start}–${era.end}`;
+  $('result-kicker').textContent=state.search?'ACROSS ALL YEARS':state.highlights?`${FIRST_YEAR}–${LAST_YEAR}`:eraLabel(state.year);
   $('result-title').textContent=state.search?`Results for “${state.search}”`:state.highlights?'The historical highlights':`In ${state.year}`;
   $('view-year-polls').hidden = Boolean(state.search || state.highlights);
   $('view-year-polls').textContent = 'Religion polls for ' + state.year;
-  $('result-count').textContent=`${results.length} ${results.length===1?'entry':'entries'}`;
-  $('event-list').innerHTML=results.length?results.map(eventCard).join(''):`<div class="empty-state"><h4>${state.search?'No matching stories yet.':'A year waiting to be explored.'}</h4><p>${state.search?'Try another name, place, or tradition to explore the collection.':state.tradition!=='all'?`No ${esc(traditionName(state.tradition))} entry has been added for ${state.year}. Try a nearby milestone or browse the available highlights.`:`No entry has been added for ${state.year} yet. This growing index leaves room for future research; an empty year does not mean there was no religious history.`}</p><button class="text-button" data-highlights>Browse available highlights →</button></div>`;
-  $('nearby-section').hidden=!!(state.highlights||state.search);
-  const nearby=matches.filter(e=>e.year!==state.year).sort((a,b)=>Math.abs(a.year-state.year)-Math.abs(b.year-state.year)).filter((e,i,a)=>a.findIndex(x=>x.year===e.year)===i).slice(0,3).sort((a,b)=>a.year-b.year);
-  $('nearby-list').innerHTML=nearby.map(e=>`<button class="nearby-card" data-year="${e.year}"><span class="nearby-year">${e.year}</span><h4>${esc(e.title)}</h4>${tag(e.tradition)}</button>`).join('');
-  if(!nearby.length)$('nearby-section').hidden=true;
+  $('result-count').textContent=entryCount(results.length);
+  $('event-list').innerHTML=results.length?results.map(event=>eventCard(event)).join(''):`<div class="empty-state"><h4>${state.search?'No matching stories yet.':'A year waiting to be explored.'}</h4><p>${state.search?'Try another name, place, or tradition to explore the collection.':state.tradition!=='all'?`No ${esc(traditionName(state.tradition))} entry has been added for ${state.year}. Try a nearby milestone or browse the available highlights.`:esc(yearWithNoEntries(state.year))}</p><button class="text-button" data-highlights>Browse available highlights →</button></div>`;
+  const nearby = state.highlights || state.search ? '' : nearbyCards(matches, state.year);
+  $('nearby-list').innerHTML=nearby;
+  $('nearby-section').hidden=!nearby;
   if(restoreFocus)document.querySelector(restoreFocus)?.focus({preventScroll:true});
 }
 function sourceYears(snapshot){return snapshot.coverageYears||[snapshot.year||Number(snapshot.id)].filter(Number.isFinite);}
@@ -470,7 +482,7 @@ function renderMap(){
     const moe=typeof group.marginOfError==='number'?` · ±${group.marginOfError} pp sample margin`:'';
     return `<tr><th scope="row">${esc(group.name)}${regionType?'':old?' (historical reporting area)':' (combined source geography)'}${sample||moe?`<br><small>${esc((sample+moe).replace(/^ · /,''))}</small>`:''}</th><td>${esc(reported(c))}</td><td>${n?esc(reported(n)):'—'}</td>${old?`<td>${reportedCountText(c)}</td><td>${typeof group.denominator==='number'?group.denominator.toLocaleString():'—'}</td>`:''}</tr>`;
   }).join('');
-  renderStateDetail();updateHash();
+  renderStateDetail();updateAddress();
 }
 function renderStateDetail(){
   const snapshot = mapSnapshot();
@@ -540,12 +552,29 @@ function openMapSelection(event) {
 
 function bind(){
   $('year-select').addEventListener('change',e=>setYear(e.target.value));
-  $('previous-year').addEventListener('click',()=>setYear(state.year-1));$('next-year').addEventListener('click',()=>setYear(state.year+1));
-  $('previous-decade').addEventListener('click',()=>{state.decade=Math.max(1520,state.decade-10);renderIndex();});$('next-decade').addEventListener('click',()=>{state.decade=Math.min(2020,state.decade+10);renderIndex();});
   $('tradition-filter').addEventListener('change',e=>{state.tradition=e.target.value;state.highlights=state.tradition!=='all';renderIndex();});
   $('history-search').addEventListener('input',e=>{state.search=e.target.value.trim();renderIndex();});
   $('show-highlights').addEventListener('click',()=>{state.highlights=true;renderIndex();});
-  $('timeline-panel').addEventListener('click',e=>{const year=e.target.closest('[data-year]'),era=e.target.closest('[data-era]');if(year&&!year.disabled)setYear(year.dataset.year);if(era){const range=ERAS.find(r=>r.start===Number(era.dataset.era));const first=matchingEvents().find(x=>x.year>=range.start&&x.year<=range.end);setYear(first?.year||range.start);}if(e.target.closest('[data-highlights]')){state.highlights=true;renderIndex();}});
+  $('timeline-panel').addEventListener('click', event => {
+    if (!events.length || !plainClick(event)) return;
+    const link = event.target.closest('a[href]');
+    if (link?.matches('#previous-decade, #next-decade')) {
+      event.preventDefault();
+      state.decade += link.id === 'previous-decade' ? -10 : 10;
+      renderIndex();
+    } else if (link?.dataset.year) {
+      event.preventDefault();
+      setYear(link.dataset.year);
+    } else if (link?.dataset.era) {
+      event.preventDefault();
+      const range = ERAS.find(era => era.start === Number(link.dataset.era));
+      const first = matchingEvents().find(entry => entry.year >= range.start && entry.year <= range.end);
+      setYear(first?.year ?? range.start);
+    } else if (event.target.closest('[data-highlights]')) {
+      state.highlights=true;
+      renderIndex();
+    }
+  });
   $('view-year-polls').addEventListener('click', async () => {
     setResearchYear(state.year);
     if (!await selectView('map', true) || state.view !== 'map') return;
@@ -627,7 +656,7 @@ async function loadSnapshotParts(recordSet, fileStem, read){
   recordSet.snapshots=completeSnapshots;
 }
 async function fetchData(file, signal) {
-  const response = await fetch('assets/' + file, {cache: 'no-cache', signal});
+  const response = await fetch('/assets/' + file, {cache: 'no-cache', signal});
   if (!response.ok) throw new Error('Unable to load ' + file);
   return response.json();
 }
@@ -780,12 +809,25 @@ async function init(){
   void showResearchView();
   try{
     events = (await fetchData('events.json')).sort((a,b)=>a.year-b.year);
+    for (const event of events) {
+      const era = eraFor(event.year);
+      eraCounts.set(era.start, eraCounts.get(era.start) + 1);
+    }
     const traditions=[...new Set(events.map(e=>e.tradition))].sort();
     $('tradition-filter').insertAdjacentHTML('beforeend',traditions.map(t=>`<option value="${esc(t)}">${esc(traditionName(t))}</option>`).join(''));
-    $('year-select').innerHTML=Array.from({length:506},(_,i)=>`<option value="${1521+i}">${1521+i}</option>`).join('');
-    $('index-count').textContent=`${events.length} milestones · 506 years to explore`;
+    $('year-select').innerHTML=YEARS.map(year=>`<option value="${year}">${year}</option>`).join('');
+    $('index-static-year').hidden=true;
+    $('year-select').hidden=false;
+    $('index-filters').hidden=false;
+    $('show-highlights').hidden=false;
+    $('index-count').textContent=`${events.length} milestones · ${YEARS.length} years to explore`;
     renderIndex();
-  }catch(error){console.error(error);$('event-list').innerHTML='<div class="empty-state"><h4>The collection could not be loaded.</h4><p>Please refresh the page to try again.</p></div>';}
+  } catch (error) {
+    console.error(error);
+    if ($('event-list').querySelector('.loading')) {
+      $('event-list').innerHTML=`<div class="empty-state"><h4>The collection could not be loaded.</h4><p><a href="${YEAR_DIRECTORY}">Browse the year pages</a></p></div>`;
+    }
+  }
 }
 
 function setupAppInstall() {
@@ -849,9 +891,13 @@ function setupAppInstall() {
   updateControls();
 }
 
+function plainClick(event) {
+  return event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
+}
+
 document.addEventListener('click', event => {
   const link = event.target.closest('a[data-view]');
-  if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (!link || !plainClick(event)) return;
   event.preventDefault();
   const view = link.dataset.view;
   selectView(view, true);
@@ -864,15 +910,19 @@ document.querySelector('.skip-link').addEventListener('click', event => {
   $('main-content').focus();
 });
 
-window.addEventListener('hashchange', () => {
-  restoreLocation(location.hash);
+function renderLocation() {
+  if (location.href === renderedLocation) return;
+  renderedLocation = location.href;
+  if (!restoreLocation(location.hash)) return;
   if (state.view === 'timeline') {
     if (events.length) renderIndex();
-    updateHash();
   } else if (state.view === 'map' || state.view === 'sources') {
     void showResearchView();
   }
-});
+}
+
+window.addEventListener('hashchange', renderLocation);
+window.addEventListener('popstate', renderLocation);
 
 window.addEventListener('online', showResearchView);
 
@@ -881,5 +931,5 @@ restoreLocation(location.hash);
 void setupOfflineResearch();
 init();
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').catch(error => console.warn('Offline setup could not complete.', error));
+  navigator.serviceWorker.register('/sw.js').catch(error => console.warn('Offline setup could not complete.', error));
 }
