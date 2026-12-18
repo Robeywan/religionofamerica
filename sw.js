@@ -1,7 +1,7 @@
 'use strict';
 
 const shellPrefix = 'religion-of-america-shell-';
-const shellCache = shellPrefix + 'v4';
+const shellCache = shellPrefix + 'v5';
 const indexCache = 'religion-of-america-yearly-index';
 const readingCache = 'religion-of-america-reading-v1';
 const scope = self.registration.scope;
@@ -14,6 +14,7 @@ const shell = new Set([
   resource('app.js'),
   resource('offline-research.js'),
   resource('yearly-index.js'),
+  resource('research-index.js'),
   resource('styles.css'),
   resource('theme.css'),
   resource('manifest.webmanifest'),
@@ -64,8 +65,9 @@ self.addEventListener('fetch', event => {
   url.hash = '';
   const address = url.href;
   const isYearPage = url.origin === origin && /^\/year\/\d{4}(?:\/(?:index\.html)?)?$/.test(url.pathname);
+  const isAppView = url.origin === origin && /^\/(?:map|sources|about)(?:\/(?:index\.html)?)?$/.test(url.pathname);
   const isReadingPage = url.origin === origin && (
-    isYearPage || url.pathname === '/year/' || /^\/milestone\/[a-z0-9-]+\/$/.test(url.pathname)
+    isYearPage || isAppView || url.pathname === '/year/' || /^\/(?:milestone|source|sources|map)\//.test(url.pathname)
   );
 
   if (request.mode === 'navigate' && pages.has(address)) {
@@ -73,7 +75,7 @@ self.addEventListener('fetch', event => {
   } else if (request.mode === 'navigate' && isReadingPage) {
     event.respondWith((async () => {
       const response = await latestAvailable(request, readingCache, address);
-      if (isYearPage && response.type === 'error') {
+      if ((isYearPage || isAppView) && response.type === 'error') {
         return (await caches.match(home, {cacheName: shellCache}).catch(() => null)) || response;
       }
       return response;

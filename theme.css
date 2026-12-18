@@ -119,7 +119,7 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
 .offline-research-control button,
 .era-sidebar .era-button, .year-grid .year-cell,
 .reporting-region-grid button,
-.survey-map-button, .modern-pagination button, .modern-research th button.text-button,
+.survey-map-button, .modern-pagination button, .modern-research th .text-button,
 .research-audit th button, .text-button[data-map-year], .text-button[data-highlights],
 .year-top button.text-button, .timeline-polls-link, .research-card > a[data-view],
 .year-controls .icon-button, .map-toolbar .research-year-control .icon-button, .decade-top .text-button {
@@ -457,6 +457,36 @@ main :is(.era-sidebar .era-button, .year-grid .year-cell, .year-controls .icon-b
 .year-gap-note button.text-button { margin-top: 8px; }
 .reading-heading { margin: 0 0 24px; font-size: clamp(2rem, 4vw, 3rem); }
 .reading-navigation { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 18px; }
+.research-navigation { margin-block: 8px 18px; }
+.research-reading, #map-reading > .research-block {
+  padding: clamp(16px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--tab-edge);
+  border-radius: 10px;
+  background: var(--white);
+  overflow-wrap: anywhere;
+}
+.research-reading > p, .research-block p { margin-block: 0 10px; }
+.research-block { margin-block: 22px; }
+.research-block h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 10px; }
+.research-block a, .research-reading > p a, .modern-research th a, .poll-card h4 a, .survey-study-title a {
+  color: #065888;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: #88b9cf;
+}
+.research-link-list { padding-inline-start: 1.5rem; }
+.research-link-list li { margin-block: 5px; }
+.research-link-list small, .research-data-table th small { display: block; color: var(--muted); font-weight: 400; }
+.research-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 10px 20px; margin-block: 12px 18px; }
+.research-facts dt { font-weight: 700; }
+.research-facts dd { margin: 2px 0 0; }
+.research-data-table th, .research-data-table td { vertical-align: top; }
+.research-data-table tbody + tbody { border-top: 2px solid var(--line); }
+.timeline-polls-link, .modern-research th a.text-button { display: inline-flex; }
+.modern-research th a.text-button { margin-top: 5px; color: white; text-decoration: none; }
+.reference-link { margin-inline-start: 6px; font-size: .875rem; }
+main .timeline-polls-link[href]:hover, main .modern-research th a.text-button:hover { color: white; filter: brightness(1.12); }
 .year-directory + .year-directory { margin-top: 28px; }
 .year-directory h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .year-directory h2 span { font-size: 1rem; }

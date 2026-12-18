@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {test} from 'node:test';
 import {
   ERAS, FIRST_YEAR, HOME_YEAR, LAST_YEAR, MILESTONE_ID, YEAR_DIRECTORY, YEARS,
-  esc, eventCard, milestoneUrl, traditionName, yearFromPath, yearUrl
+  esc, eventCard, milestoneCitationUrl, milestoneUrl, traditionName, yearFromPath, yearUrl
 } from '../yearly-index.js';
 
 const output = fileURLToPath(new URL('../dist/', import.meta.url));
@@ -116,14 +116,19 @@ test('each milestone has a unique permanent URL, accessible text, and a traceabl
     assert.equal(data.isPartOf['@id'], canonical(yearUrl(event.year)), pathname);
     assert.equal(data.citation.name, event.sourceLabel, pathname);
     assert.equal(data.citation.url, event.sourceUrl, pathname);
+    assert.equal(data.citation['@id'], canonical(milestoneCitationUrl(event)), pathname);
+    assert.ok(hrefs(content).includes(milestoneCitationUrl(event)), pathname);
   }
 });
 
 test('the sitemap matches the public HTML inventory and the build includes the timeline dataset', () => {
   const sitemap = read('sitemap.xml');
-  assert.match(sitemap, /<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/);
-  const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-  assert.deepEqual(listed, ['/', YEAR_DIRECTORY, ...YEARS.map(yearUrl), ...events.map(milestoneUrl)].map(canonical));
+  const locations = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+  const maps = sitemap.includes('<sitemapindex') ? locations(sitemap).map(url => read(new URL(url).pathname)) : [sitemap];
+  const listed = new Set(maps.flatMap(locations));
+  for (const pathname of ['/', YEAR_DIRECTORY, ...YEARS.map(yearUrl), ...events.map(milestoneUrl)]) {
+    assert.ok(listed.has(canonical(pathname)), pathname);
+  }
   assert.equal(read('robots.txt'), `Sitemap: ${canonical('/sitemap.xml')}\n`);
   assert.deepEqual(JSON.parse(read('assets/events.json')), events);
   for (const excluded of ['AGENTS.md', '.git', '.github', 'scripts', 'test']) {

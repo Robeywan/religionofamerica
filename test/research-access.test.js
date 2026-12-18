@@ -1,0 +1,149 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {test} from 'node:test';
+import {esc, milestoneCitationUrl, milestoneUrl, YEARS} from '../yearly-index.js';
+import {
+  ABOUT_URL, CATALOG_PAGE_SIZE, COVERAGE_URL, MAP_URL, SOURCES_URL, catalogIndexUrl,
+  datasetUrl, researchYearUrl, sourceRecordUrl, surveyId
+} from '../research-index.js';
+import {referenceId, renderDatasetData} from '../scripts/research-public-data.mjs';
+
+const output = fileURLToPath(new URL('../dist/', import.meta.url));
+const read = file => fs.readFileSync(path.join(output, file), 'utf8');
+const asset = file => JSON.parse(read(`/assets/${file}.json`));
+const page = pathname => read(path.join(pathname, 'index.html'));
+const origin = `https://${read('CNAME').trim()}`;
+const hrefs = html => [...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1]);
+const data = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+
+function panelTag(html, id) {
+  return html.match(new RegExp(`<(?:div|section) id="${id}"[^>]*>`))?.[0];
+}
+
+test('each primary site section provides visible initial HTML and a direct navigation link', () => {
+  const cases = [
+    [MAP_URL, 'map-panel', 'Religion by State', 'Pew Research Center Religious Landscape Study'],
+    [SOURCES_URL, 'sources', 'Source Index', 'Browse the complete research index'],
+    [ABOUT_URL, 'about', 'About the Project', 'A place to keep learning.']
+  ];
+  for (const [pathname, panel, heading, content] of cases) {
+    const html = page(pathname);
+    assert.match(data(html)['@id'], new RegExp(`${pathname}$`));
+    assert.ok(html.includes(`<h1 id="page-heading" class="sr-only">${heading}</h1>`), pathname);
+    assert.ok(panelTag(html, panel), pathname);
+    assert.doesNotMatch(panelTag(html, panel), /\bhidden\b/, pathname);
+    assert.match(panelTag(html, 'timeline-panel'), /\bhidden\b/, pathname);
+    assert.ok(html.includes(content), pathname);
+    for (const [destination] of cases) assert.ok(hrefs(html).includes(destination), destination);
+  }
+  const home = page('/');
+  assert.ok(hrefs(home).includes(researchYearUrl(1565)));
+  const sources = page(SOURCES_URL);
+  assert.ok(hrefs(sources).includes(COVERAGE_URL));
+  assert.ok(hrefs(sources).some(url => url.startsWith('/source/catalog/')));
+  assert.ok(hrefs(sources).some(url => url.startsWith('/source/resource/')));
+  assert.match(sources, /<div class="modern-source-filters" hidden>/);
+  assert.match(sources, /id="modern-source-review-date">[A-Z][a-z]+ \d+, \d{4}<\/span>/);
+  assert.match(page(MAP_URL), /<th scope="col">Reported measure<\/th>/);
+});
+
+test('the source and coverage inventories are discoverable and every listed page exists', () => {
+  const coverage = asset('research-gap-review');
+  const catalog = asset('modern-source-catalog');
+  const polls = asset('yearly-religion-polls');
+  const guides = asset('survey-source-guide').providers;
+  const events = asset('events');
+  const firstSitemap = read('sitemap.xml');
+  const locations = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+  const maps = firstSitemap.includes('<sitemapindex') ? locations(firstSitemap).map(url => read(new URL(url).pathname)) : [firstSitemap];
+  const listed = maps.flatMap(locations);
+  assert.equal(new Set(listed).size, listed.length);
+  const paths = new Set();
+  for (const url of listed) {
+    const parsed = new URL(url);
+    assert.equal(parsed.origin, origin);
+    assert.ok(fs.existsSync(path.join(output, parsed.pathname, 'index.html')), parsed.pathname);
+    paths.add(parsed.pathname);
+  }
+  const expected = [
+    ...YEARS.map(researchYearUrl),
+    ...coverage.sourceCoverage.map(record => datasetUrl(record.id)),
+    ...catalog.records.map(record => sourceRecordUrl('catalog', record.id)),
+    ...Object.values(polls.years).flat().map(record => sourceRecordUrl('poll', record.id)),
+    ...guides.flatMap(provider => provider.entries.map(entry => sourceRecordUrl('survey', surveyId(provider.id, entry.year)))),
+    ...events.map(milestoneCitationUrl)
+  ];
+  for (const url of expected) assert.ok(paths.has(url), url);
+
+  const index = page(COVERAGE_URL);
+  for (const year of YEARS) assert.ok(index.includes(`href="${researchYearUrl(year)}"`), year);
+  const last = Math.ceil(catalog.records.length / CATALOG_PAGE_SIZE);
+  for (let number = 1; number < last; number++) {
+    assert.ok(hrefs(page(catalogIndexUrl(number))).includes(catalogIndexUrl(number + 1)), number);
+  }
+  assert.ok(hrefs(page(catalogIndexUrl(last))).includes(sourceRecordUrl('catalog', catalog.records.at(-1).id)));
+});
+
+test('dataset pages preserve accessible tables, citation links, and the public CSV values', () => {
+  const pathname = datasetUrl('2024');
+  const html = page(pathname);
+  const snapshot = asset('religion-data').snapshots.find(record => record.id === '2024');
+  const virginia = snapshot.states.VA.categories.Christian;
+  const structured = data(html);
+  assert.equal(structured['@type'], 'Dataset');
+  assert.equal(structured['@id'], origin + pathname);
+  assert.equal(structured.temporalCoverage, '2023/2024');
+  assert.equal(structured.name, `${snapshot.sourceLabel} · ${snapshot.label}`);
+  assert.equal(structured.distribution.contentUrl, `${origin}${pathname}data.csv`);
+  assert.equal(structured.citation[0].url, snapshot.sourceUrl);
+  assert.match(html, /<caption>Share of U\.S\. adults identifying with each religious category<\/caption>/);
+  assert.match(html, /<tbody id="area-state-va">\s*<tr><th scope="rowgroup"/);
+  assert.ok(html.includes(`<td>${esc(virginia.display)}</td>`));
+  assert.doesNotMatch(html, /<script\b(?! type="application\/ld\+json")/);
+  assert.match(read(`${pathname}data.csv`), new RegExp(`area-state-va,Virginia,Christian,${virginia.display.replace('%', '\\%')}`));
+  assert.ok(hrefs(page('/map/state/va/')).includes(`${pathname}#area-state-va`));
+
+  const historical = page(datasetUrl('1906'));
+  assert.match(historical, /<th scope="col">All reported members in the original state census total<\/th>/);
+  const regional = asset('research-gap-review').sourceCoverage.find(record => record.id === 'pew-2000-campaign-religion-affiliation-regions');
+  const regions = page(datasetUrl(regional.id));
+  assert.match(regions, /id="area-region-/);
+  assert.doesNotMatch(regions, /id="area-state-/);
+});
+
+test('poll variants, survey coverage, and individual milestone citations have complete records', () => {
+  const shared = page(sourceRecordUrl('poll', 'aris-national-1990'));
+  assert.ok(hrefs(shared).includes(datasetUrl('nsri-1990-original-religious-affiliation')));
+  assert.ok(hrefs(shared).includes(datasetUrl('aris-1990')));
+  const guide = page(sourceRecordUrl('survey', 'pew-2000'));
+  assert.ok(hrefs(guide).includes(datasetUrl('pew-2000-campaign-religion-affiliation')));
+  const record = asset('events').find(event => event.id === 'the-civil-rights-act-bars-religious-discrimination-in-covered-settings');
+  const pathname = milestoneCitationUrl(record);
+  const citation = page(pathname);
+  assert.ok(hrefs(page(milestoneUrl(record))).includes(pathname));
+  assert.ok(hrefs(page(researchYearUrl(record.year))).includes(pathname));
+  assert.ok(hrefs(citation).includes(milestoneUrl(record)));
+  assert.ok(hrefs(citation).includes(esc(record.sourceUrl)));
+  assert.ok(citation.includes(`id="ref-${referenceId(record.sourceUrl)}"`));
+  assert.equal(data(citation).citation[0].url, record.sourceUrl);
+});
+
+test('the static data renderer excludes held figures and preserves printed suppression and uncertainty', () => {
+  const snapshot = {
+    id: 'test', sourceUrl: 'https://example.org/study', kind: 'membership', measure: 'Reported share',
+    states: {
+      VA: {name: 'Virginia', categories: {sample: {
+        label: 'Published "category"', value: 11, display: 'Suppressed < 20',
+        count: 987654321, countQualifier: 'suppressed', modelInterval: {display: '4–16%'}
+      }}},
+      NY: {name: 'New York', unavailable: true, categories: {held: {label: 'Held figure', display: 'Private raw figure'}}}
+    }
+  };
+  const {content, csv} = renderDatasetData(snapshot);
+  assert.match(content, /Suppressed &lt; 20/);
+  assert.match(content, /95% model interval 4–16%/);
+  assert.match(csv, /"Published ""category"""/);
+  assert.doesNotMatch(content + csv, /987654321|Held figure|Private raw figure/);
+});

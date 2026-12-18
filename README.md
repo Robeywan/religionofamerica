@@ -8,3 +8,9 @@ The site build generates the Yearly Index, the [year directory](https://religion
 Run `node scripts/assign-milestone-ids.mjs` after adding new milestones. Keep each published `id` when editing a title, year, description, or citation. The ID is used in the milestone's permanent `/milestone/<id>/` URL.
 
 Run `npm test` with Node.js 24 to build and verify the site. The generated site is in `dist/`. GitHub Pages publishes that directory after the build and checks pass.
+
+## Research sources and state data
+
+The build publishes the About page, the Source Index, state and regional data tables, year-by-year coverage, and records for every indexed source. Use `/source/dataset/<id>/` for published data, `/source/catalog/<id>/` for an inventory record, `/source/poll/<id>/` for a study or poll, and `/source/citation/<milestone-id>/` for a milestone citation. Dataset pages include a CSV of their public figures. The page supplies the original citation for CSV rows with an empty `original_source` field.
+
+Keep published record IDs when correcting source information. Pooled studies keep one poll URL across their indexed years. Each data table retains the original periods, geography, reported values, and qualifiers. The interactive map and filters use the same records and enhance the generated HTML.

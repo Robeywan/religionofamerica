@@ -5,14 +5,21 @@ import {fileURLToPath} from 'node:url';
 import {
   ERAS, FIRST_YEAR, LAST_YEAR, HOME_YEAR, YEARS, YEAR_DIRECTORY, MILESTONE_ID,
   clampYear, decadeFor, decadeLabel, entryCount, eraFor, eraLabel, eraLinks,
-  esc, eventCard, milestoneUrl, nearbyCards, traditionName, validYear, yearHeading, yearLinks, yearUrl, yearWithNoEntries
+  esc, eventCard, milestoneCitationUrl, milestoneUrl, nearbyCards, traditionName, validYear, yearHeading, yearLinks, yearUrl, yearWithNoEntries
 } from '../yearly-index.js';
+import {ABOUT_URL, COVERAGE_URL, MAP_URL, SOURCES_URL, datasetUrl, researchYearUrl} from '../research-index.js';
+import {loadResearchPages, readResourceCards, staticResearchPanels, writeResearchPages} from './research-pages.mjs';
 
 const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)));
 const output = path.join(root, 'dist');
 const origin = new URL(`https://${fs.readFileSync(path.join(root, 'CNAME'), 'utf8').trim()}`).origin;
-const template = fs.readFileSync(path.join(root, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
-const events = JSON.parse(fs.readFileSync(path.join(root, 'assets/events.json'), 'utf8'));
+const rawTemplate = fs.readFileSync(path.join(root, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
+const readAsset = file => JSON.parse(fs.readFileSync(path.join(root, 'assets', file), 'utf8'));
+const events = readAsset('events.json');
+const research = await loadResearchPages(readAsset);
+const cards = readResourceCards(rawTemplate);
+const panels = staticResearchPanels(research, cards);
+const template = replaceSlot(rawTemplate, 'resources', panels.resources);
 const byYear = new Map(YEARS.map(year => [year, []]));
 const eraCounts = new Map(ERAS.map(era => [era.start, 0]));
 const identifiers = new Set();
@@ -49,7 +56,29 @@ function withMeta(document, title, description, pathname, data) {
   return replaceSlot(document, 'metadata', `<meta name="description" content="${esc(description)}">
   <title>${esc(title)}</title>
   <link rel="canonical" href="${esc(relativeUrl(pathname))}">
-  <script type="application/ld+json">${structured(data)}</script>`);
+  <script type="application/ld+json">${structured({'@id': relativeUrl(pathname), ...data})}</script>`);
+}
+
+function markNavigation(document, view) {
+  return document.replace(/<a class="nav-link(?: active)?"[^>]+>/g, anchor => {
+    const active = anchor.includes(`data-view="${view}"`);
+    return anchor.replace(/class="nav-link(?: active)?"/, `class="nav-link${active ? ' active' : ''}"`)
+      .replace(/ aria-current="page"/, '').replace(/>$/, active ? ' aria-current="page">' : '>');
+  });
+}
+
+function initialPanel(document, id, visible) {
+  const opening = new RegExp(`<(?:div|section) id="${id}"[^>]*>`);
+  if (!opening.test(document)) throw new Error(`Missing site panel: ${id}`);
+  return document.replace(opening, element => element.replace(/ hidden(?=>)/, '').replace(/>$/, visible ? '>' : ' hidden>'));
+}
+
+function fillResearchPanels(document, view) {
+  for (const name of ['map-reading', 'source-count', 'source-review-date', 'source-rows']) {
+    const section = name === 'map-reading' ? 'map' : 'sources';
+    document = replaceSlot(document, name, view === section ? panels[name] : '');
+  }
+  return document;
 }
 
 function stepLink(id, label, arrow, year, className, selectYear = false) {
@@ -82,11 +111,26 @@ function yearNavigation(year) {
   </div>`;
 }
 
+function fillTimeline(document, year, heading = yearHeading(year)) {
+  const items = byYear.get(year);
+  document = replaceSlot(document, 'heading', heading);
+  document = replaceSlot(document, 'count', `${events.length} milestones · ${YEARS.length} years to explore`);
+  document = replaceSlot(document, 'eras', eraLinks(year, eraCounts));
+  document = replaceSlot(document, 'navigation', yearNavigation(year));
+  return replaceSlot(document, 'results', `<div class="results-heading">
+    <div><p id="result-kicker" class="eyebrow">${esc(eraLabel(year))}</p><h3 id="result-title">In ${year}</h3></div>
+    <span id="result-count" class="quiet-label" aria-live="polite">${entryCount(items.length)}</span>
+  </div>
+  <a id="view-year-polls" class="text-button timeline-polls-link" href="${researchYearUrl(year)}">Religion sources for ${year}</a>
+  <div id="event-list">${items.length ? items.map(event => eventCard(event)).join('\n') : `<div class="empty-state"><h4>A year waiting to be explored.</h4><p>${esc(yearWithNoEntries(year))}</p><a href="${YEAR_DIRECTORY}">Browse all years</a></div>`}</div>
+  <div id="nearby-section" class="nearby-section"><div class="small-heading"><h3>Continue the story</h3><span>Nearby milestones</span></div><div id="nearby-list" class="nearby-list">${nearbyCards(events, year)}</div></div>`);
+}
+
 function yearPage(year, pathname) {
   const items = byYear.get(year);
   const title = pathname === '/' ? 'Religion of America' : `${yearHeading(year)} | Religion of America`;
   const description = `Explore ${entryCount(items.length)} for ${year} in the Religion of America historical index.`;
-  let document = withMeta(template, title, description, pathname, {
+  const document = withMeta(template, title, description, pathname, {
     '@type': 'CollectionPage',
     '@id': relativeUrl(pathname),
     name: title,
@@ -102,17 +146,21 @@ function yearPage(year, pathname) {
       }))
     }
   });
-  document = replaceSlot(document, 'heading', yearHeading(year));
-  document = replaceSlot(document, 'count', `${events.length} milestones · ${YEARS.length} years to explore`);
-  document = replaceSlot(document, 'eras', eraLinks(year, eraCounts));
-  document = replaceSlot(document, 'navigation', yearNavigation(year));
-  return replaceSlot(document, 'results', `<div class="results-heading">
-    <div><p id="result-kicker" class="eyebrow">${esc(eraLabel(year))}</p><h3 id="result-title">In ${year}</h3></div>
-    <span id="result-count" class="quiet-label" aria-live="polite">${entryCount(items.length)}</span>
-  </div>
-  <button id="view-year-polls" class="text-button timeline-polls-link" type="button" hidden>Religion sources for this year</button>
-  <div id="event-list">${items.length ? items.map(event => eventCard(event)).join('\n') : `<div class="empty-state"><h4>A year waiting to be explored.</h4><p>${esc(yearWithNoEntries(year))}</p><a href="${YEAR_DIRECTORY}">Browse all years</a></div>`}</div>
-  <div id="nearby-section" class="nearby-section"><div class="small-heading"><h3>Continue the story</h3><span>Nearby milestones</span></div><div id="nearby-list" class="nearby-list">${nearbyCards(events, year)}</div></div>`);
+  return fillResearchPanels(fillTimeline(document, year), 'timeline');
+}
+
+function sectionPage({view, pathname, heading, description, type, mainEntity}) {
+  let document = withMeta(template, `${heading} | Religion of America`, description, pathname, {
+    '@type': type, name: heading, description, mainEntity
+  });
+  document = fillTimeline(document, HOME_YEAR, heading);
+  document = fillResearchPanels(document, view);
+  document = initialPanel(document, 'timeline-panel', false);
+  document = initialPanel(document, 'explore', view === 'map');
+  for (const [name, id] of [['map', 'map-panel'], ['about', 'about'], ['sources', 'sources']]) {
+    document = initialPanel(document, id, name === view);
+  }
+  return markNavigation(document, view);
 }
 
 const head = template.match(/<head>[\s\S]+?<\/head>/)?.[0].replace(/^\s*<script src=.+<\/script>\n/gm, '');
@@ -123,13 +171,13 @@ const header = template.match(/<header class="site-header">[\s\S]+?<\/header>/)?
 const footer = template.match(/<footer class="site-footer">[\s\S]+?<\/footer>/)?.[0];
 if (!head || !header || !footer) throw new Error('The Yearly Index template is missing the shared site layout.');
 
-function readingPage({title, description, pathname, data, content}) {
+function readingPage({title, description, pathname, data, content, section = 'timeline'}) {
   return `<!doctype html>
 <html lang="en">
 ${withMeta(head, title, description, pathname, data)}
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-${header}
+${markNavigation(header, section)}
 <main id="main-content" class="explorer section-wrap" tabindex="-1">
 ${content}
 </main>
@@ -182,7 +230,7 @@ ${eventCard(event, {standalone: true})}`;
     temporalCoverage: String(event.year),
     about: {'@type': 'Thing', name: traditionName(event.tradition)},
     isPartOf: {'@id': relativeUrl(yearUrl(event.year))},
-    citation: {'@type': 'CreativeWork', name: event.sourceLabel, url: event.sourceUrl}
+    citation: {'@type': 'CreativeWork', '@id': relativeUrl(milestoneCitationUrl(event)), name: event.sourceLabel, url: event.sourceUrl}
   }, content});
 }
 
@@ -198,7 +246,7 @@ fs.mkdirSync(output);
 const publicAssets = execFileSync('git', ['ls-files', '-z', '--', 'assets'], {cwd: root, encoding: 'utf8'}).split('\0').filter(Boolean);
 const publicFiles = [
   '.nojekyll', 'CNAME', 'app.js', 'offline-research.js', 'yearly-index.js',
-  'manifest.webmanifest', 'styles.css', 'theme.css', 'sw.js', ...publicAssets
+  'research-index.js', 'manifest.webmanifest', 'styles.css', 'theme.css', 'sw.js', ...publicAssets
 ];
 for (const file of publicFiles) {
   const input = path.join(root, file);
@@ -212,22 +260,64 @@ for (const file of publicFiles) {
   fs.copyFileSync(input, destination);
 }
 
+const entries = new Set();
+
 function writePage(url, document) {
+  if (entries.has(url)) throw new Error(`Duplicate public page: ${url}`);
   const directory = path.join(output, url);
   fs.mkdirSync(directory, {recursive: true});
   fs.writeFileSync(path.join(directory, 'index.html'), document);
+  entries.add(url);
+}
+
+function writeAttachment(url, contents) {
+  const filename = path.join(output, url);
+  fs.mkdirSync(path.dirname(filename), {recursive: true});
+  fs.writeFileSync(filename, contents);
 }
 
 writePage('/', yearPage(HOME_YEAR, '/'));
 writePage(YEAR_DIRECTORY, allYearsPage());
 for (const year of YEARS) writePage(yearUrl(year), yearPage(year, yearUrl(year)));
 for (const event of events) writePage(milestoneUrl(event), milestonePage(event));
+writePage(MAP_URL, sectionPage({
+  view: 'map', pathname: MAP_URL, heading: 'Religion by State', type: 'CollectionPage',
+  description: 'Read religious affiliation, census counts, and historical studies by published reporting area.',
+  mainEntity: {'@id': relativeUrl(datasetUrl(research.defaultMap.id))}
+}));
+writePage(SOURCES_URL, sectionPage({
+  view: 'sources', pathname: SOURCES_URL, heading: 'Source Index', type: 'CollectionPage',
+  description: 'Browse the full inventory of surveys, censuses, and citations with their original studies and review status.',
+  mainEntity: {'@id': relativeUrl(COVERAGE_URL)}
+}));
+writePage(ABOUT_URL, sectionPage({
+  view: 'about', pathname: ABOUT_URL, heading: 'About the Project', type: 'AboutPage',
+  description: 'Learn about the scope and historical sources of the Religion of America project.'
+}));
+writeResearchPages({
+  research, cards, eventsByYear: byYear, absolute: relativeUrl, writeAttachment,
+  write: page => writePage(page.pathname, readingPage(page))
+});
 
-const entries = ['/', YEAR_DIRECTORY, ...YEARS.map(yearUrl), ...events.map(milestoneUrl)];
-fs.writeFileSync(path.join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${entries.map(entry => `  <url><loc>${esc(relativeUrl(entry))}</loc></url>`).join('\n')}
-</urlset>
-`);
+const sitemapNamespace = 'http://www.sitemaps.org/schemas/sitemap/0.9';
+const sitemapLimit = 50_000;
+function sitemapXml(type, entryTag, paths) {
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<${type} xmlns="${sitemapNamespace}">\n${paths.map(entry =>
+    `  <${entryTag}><loc>${esc(relativeUrl(entry))}</loc></${entryTag}>`
+  ).join('\n')}\n</${type}>\n`;
+}
+
+const paths = [...entries];
+if (paths.length <= sitemapLimit) {
+  writeAttachment('/sitemap.xml', sitemapXml('urlset', 'url', paths));
+} else {
+  const maps = [];
+  for (let index = 0; index < paths.length; index += sitemapLimit) {
+    const filename = `/sitemap-${maps.length + 1}.xml`;
+    writeAttachment(filename, sitemapXml('urlset', 'url', paths.slice(index, index + sitemapLimit)));
+    maps.push(filename);
+  }
+  writeAttachment('/sitemap.xml', sitemapXml('sitemapindex', 'sitemap', maps));
+}
 fs.writeFileSync(path.join(output, 'robots.txt'), `Sitemap: ${relativeUrl('/sitemap.xml')}\n`);
-console.log(`Built ${YEARS.length} year pages and ${events.length} permanent milestone pages.`);
+console.log(`Built ${entries.size} public pages with ${YEARS.length} years, ${events.length} milestones, and ${research.snapshots.length} research datasets.`);
