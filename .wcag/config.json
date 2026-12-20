@@ -42,6 +42,13 @@
       "text": "Furnishing American Synagogues",
       "expect": "#event-list #the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis",
       "name": "Search from 1988 finds the 2026 American synagogue exhibition"
+    },
+    {
+      "file": "year/1981/index.html",
+      "selector": "#history-search",
+      "text": "Sacred Spaces around its Tibetan Buddhist Shrine Room",
+      "expect": "#event-list #the-rubin-museum-opens-sacred-spaces-around-its-tibetan-buddhist-shrine-room",
+      "name": "Search finds the Rubin Museum’s 2016 Tibetan Buddhist exhibition"
     }
   ],
   "paths": [
@@ -73,7 +80,15 @@
     "milestone/federal-agencies-publish-rules-for-faith-based-social-services-partnerships/index.html",
     "source/citation/federal-agencies-publish-rules-for-faith-based-social-services-partnerships/index.html",
     "milestone/the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis/index.html",
-    "source/citation/the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis/index.html"
+    "source/citation/the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis/index.html",
+    "milestone/grove-press-publishes-the-autobiography-of-malcolm-x/index.html",
+    "source/citation/grove-press-publishes-the-autobiography-of-malcolm-x/index.html",
+    "milestone/emory-opens-cannon-chapel-for-worship-and-academic-use/index.html",
+    "source/citation/emory-opens-cannon-chapel-for-worship-and-academic-use/index.html",
+    "milestone/southern-baptists-call-for-wider-participation-by-people-with-disabilities/index.html",
+    "source/citation/southern-baptists-call-for-wider-participation-by-people-with-disabilities/index.html",
+    "year/1981/index.html",
+    "sources/year/1981/index.html"
   ],
   "textResizeChecks": [
     {
@@ -87,6 +102,10 @@
     {
       "file": "source/citation/the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis/index.html",
       "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/southern-baptists-call-for-wider-participation-by-people-with-disabilities/index.html",
+      "selector": "h1.event-title"
     }
   ]
 }
