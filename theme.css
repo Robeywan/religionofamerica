@@ -485,7 +485,15 @@ main :is(.era-sidebar .era-button, .year-grid .year-cell, .year-controls .icon-b
 .research-data-table tbody + tbody { border-top: 2px solid var(--line); }
 .timeline-polls-link, .modern-research th a.text-button { display: inline-flex; }
 .modern-research th a.text-button { margin-top: 5px; color: white; text-decoration: none; }
-.reference-link { margin-inline-start: 6px; font-size: .875rem; }
+.reference-link {
+  display: inline-grid;
+  min-inline-size: 24px;
+  min-block-size: 24px;
+  place-items: center;
+  margin-inline-start: 6px;
+  font-size: .875rem;
+  vertical-align: middle;
+}
 main .timeline-polls-link[href]:hover, main .modern-research th a.text-button:hover { color: white; filter: brightness(1.12); }
 .year-directory + .year-directory { margin-top: 28px; }
 .year-directory h2 { font-size: clamp(1.5rem, 3vw, 2rem); }

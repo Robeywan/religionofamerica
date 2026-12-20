@@ -113,21 +113,38 @@ test('dataset pages preserve accessible tables, citation links, and the public C
   assert.doesNotMatch(regions, /id="area-state-/);
 });
 
-test('poll variants, survey coverage, and individual milestone citations have complete records', () => {
+test('poll variants and survey coverage have complete records', () => {
   const shared = page(sourceRecordUrl('poll', 'aris-national-1990'));
   assert.ok(hrefs(shared).includes(datasetUrl('nsri-1990-original-religious-affiliation')));
   assert.ok(hrefs(shared).includes(datasetUrl('aris-1990')));
   const guide = page(sourceRecordUrl('survey', 'pew-2000'));
   assert.ok(hrefs(guide).includes(datasetUrl('pew-2000-campaign-religion-affiliation')));
-  const record = asset('events').find(event => event.id === 'the-civil-rights-act-bars-religious-discrimination-in-covered-settings');
-  const pathname = milestoneCitationUrl(record);
-  const citation = page(pathname);
-  assert.ok(hrefs(page(milestoneUrl(record))).includes(pathname));
-  assert.ok(hrefs(page(researchYearUrl(record.year))).includes(pathname));
-  assert.ok(hrefs(citation).includes(milestoneUrl(record)));
-  assert.ok(hrefs(citation).includes(esc(record.sourceUrl)));
-  assert.ok(citation.includes(`id="ref-${referenceId(record.sourceUrl)}"`));
-  assert.equal(data(citation).citation[0].url, record.sourceUrl);
+});
+
+test('each year source list and citation retain native links and structured references', () => {
+  for (const [year, events] of Map.groupBy(asset('events'), event => event.year)) {
+    const yearPath = researchYearUrl(year);
+    const html = page(yearPath);
+    const expected = events.map(milestoneCitationUrl);
+    assert.deepEqual(hrefs(html).filter(url => url.startsWith('/source/citation/')), expected, yearPath);
+    const records = data(html).mainEntity.itemListElement.map(entry => entry.item['@id']);
+    assert.deepEqual(records.filter(url => url.startsWith(origin + '/source/citation/')),
+      expected.map(url => origin + url), yearPath);
+
+    for (const record of events) {
+      const pathname = milestoneCitationUrl(record);
+      const citation = page(pathname);
+      const links = hrefs(citation);
+      const structured = data(citation);
+      assert.ok(links.includes(milestoneUrl(record)), pathname);
+      assert.ok(links.includes(esc(record.sourceUrl)), pathname);
+      assert.ok(citation.includes(`id="ref-${referenceId(record.sourceUrl)}"`), pathname);
+      assert.equal(structured['@id'], origin + pathname, pathname);
+      assert.equal(structured.about['@id'], origin + milestoneUrl(record), pathname);
+      assert.equal(structured.citation[0].url, record.sourceUrl, pathname);
+      assert.doesNotMatch(citation, /<script\b(?! type="application\/ld\+json")/, pathname);
+    }
+  }
 });
 
 test('the static data renderer excludes held figures and preserves printed suppression and uncertainty', () => {

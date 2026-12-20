@@ -84,7 +84,7 @@ function fillResearchPanels(document, view) {
 function stepLink(id, label, arrow, year, className, selectYear = false) {
   const destination = validYear(year)
     ? `href="${yearUrl(year)}"${selectYear ? ` data-year="${year}"` : ''}`
-    : 'aria-disabled="true"';
+    : 'role="link" aria-disabled="true"';
   return `<a id="${id}" class="${className}" ${destination} aria-label="${label}">${arrow}</a>`;
 }
 

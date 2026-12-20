@@ -2,7 +2,7 @@ name: Build and publish Religion of America
 
 on:
   push:
-    branches: [main]
+    branches: [main, "codex/**"]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -23,6 +23,11 @@ jobs:
         with:
           node-version: 24
       - run: npm test
+      - name: Check WCAG 2.2 A and AA
+        run: |
+          npm ci --prefix .wcag --ignore-scripts --no-fund --no-audit
+          node .wcag/node_modules/playwright/cli.js install --with-deps --only-shell chromium
+          node .wcag/check.cjs
       - name: Upload public site
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v4

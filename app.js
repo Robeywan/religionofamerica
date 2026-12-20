@@ -125,12 +125,17 @@ function matchingEvents(){return events.filter(e=>(state.tradition==='all'||e.tr
 function setYearNavigation(id, year, selectsYear) {
   const link = $(id);
   const available = validYear(year);
-  if (available) link.href = yearUrl(year);
-  else link.removeAttribute('href');
+  if (available) {
+    link.href = yearUrl(year);
+    link.removeAttribute('role');
+    link.removeAttribute('aria-disabled');
+  } else {
+    link.removeAttribute('href');
+    link.setAttribute('role', 'link');
+    link.setAttribute('aria-disabled', 'true');
+  }
   if (selectsYear && available) link.dataset.year = year;
   else delete link.dataset.year;
-  if (available) link.removeAttribute('aria-disabled');
-  else link.setAttribute('aria-disabled', 'true');
 }
 
 function renderIndex(){

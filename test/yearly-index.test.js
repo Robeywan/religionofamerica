@@ -70,6 +70,7 @@ test('the homepage and every year contain their milestone cards and native navig
       assert.ok(control?.includes(`aria-label="${label}"`), pathname);
       if (destination) assert.ok(control.includes(`href="${destination}"`), pathname);
       else {
+        assert.ok(control.includes('role="link"'), pathname);
         assert.ok(control.includes('aria-disabled="true"'), pathname);
         assert.doesNotMatch(control, /\bhref=/, pathname);
       }

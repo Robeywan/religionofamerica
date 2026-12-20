@@ -1,0 +1,46 @@
+{
+  "root": "dist",
+  "sampleLimit": 8,
+  "redirect": false,
+  "generate": [
+    [
+      "scripts/build-site.mjs"
+    ]
+  ],
+  "probes": [
+    {
+      "file": "year/1965/index.html",
+      "selector": "#next-year",
+      "key": "Enter",
+      "expect": "#year-grid [data-year=\"1966\"][aria-current=\"page\"]",
+      "name": "Next year selected by keyboard"
+    },
+    {
+      "file": "year/1996/index.html",
+      "selector": "#history-search",
+      "text": "PsalmSeason",
+      "expect": "#event-list #hebrew-college-and-interfaith-youth-core-launch-psalmseason",
+      "name": "Search finds the 2020 PsalmSeason milestone"
+    },
+    {
+      "file": "year/2026/index.html",
+      "selector": "#previous-year",
+      "key": "Enter",
+      "expect": "#year-grid [data-year=\"2025\"][aria-current=\"page\"]",
+      "name": "Previous year selected by keyboard"
+    }
+  ],
+  "paths": [
+    "year/index.html",
+    "year/1965/index.html",
+    "year/1996/index.html",
+    "year/2026/index.html",
+    "sources/year/1965/index.html",
+    "sources/year/2026/index.html",
+    "source/dataset/2024/index.html",
+    "milestone/duke-ellington-premieres-his-first-sacred-concert/index.html",
+    "milestone/birminghams-16th-street-baptist-church-opens-an-education-center/index.html",
+    "source/citation/duke-ellington-premieres-his-first-sacred-concert/index.html",
+    "source/citation/birminghams-16th-street-baptist-church-opens-an-education-center/index.html"
+  ]
+}
