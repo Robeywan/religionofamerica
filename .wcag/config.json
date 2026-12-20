@@ -23,6 +23,13 @@
       "name": "Search finds the 2020 PsalmSeason milestone"
     },
     {
+      "file": "year/1968/index.html",
+      "selector": "#history-search",
+      "text": "Peniel Chapel",
+      "expect": "#event-list #peniel-chapel-in-eldorado-joins-the-national-register",
+      "name": "Search finds the 2026 Peniel Chapel milestone"
+    },
+    {
       "file": "year/2026/index.html",
       "selector": "#previous-year",
       "key": "Enter",
@@ -33,14 +40,20 @@
   "paths": [
     "year/index.html",
     "year/1965/index.html",
+    "year/1968/index.html",
     "year/1996/index.html",
     "year/2026/index.html",
     "sources/year/1965/index.html",
+    "sources/year/2023/index.html",
     "sources/year/2026/index.html",
     "source/dataset/2024/index.html",
     "milestone/duke-ellington-premieres-his-first-sacred-concert/index.html",
     "milestone/birminghams-16th-street-baptist-church-opens-an-education-center/index.html",
+    "milestone/american-university-dedicates-the-kay-spiritual-life-center/index.html",
+    "milestone/eastern-state-opens-an-exhibit-on-jewish-life-in-prison/index.html",
     "source/citation/duke-ellington-premieres-his-first-sacred-concert/index.html",
-    "source/citation/birminghams-16th-street-baptist-church-opens-an-education-center/index.html"
+    "source/citation/birminghams-16th-street-baptist-church-opens-an-education-center/index.html",
+    "source/citation/american-university-dedicates-the-kay-spiritual-life-center/index.html",
+    "source/citation/eastern-state-opens-an-exhibit-on-jewish-life-in-prison/index.html"
   ]
 }
