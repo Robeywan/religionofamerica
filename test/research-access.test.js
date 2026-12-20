@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {test} from 'node:test';
-import {esc, milestoneCitationUrl, milestoneUrl, YEARS} from '../yearly-index.js';
+import {esc, milestoneCitationUrl, milestoneUrl, yearUrl, YEARS} from '../yearly-index.js';
 import {
   ABOUT_URL, CATALOG_PAGE_SIZE, COVERAGE_URL, MAP_URL, SOURCES_URL, catalogIndexUrl,
   datasetUrl, researchYearUrl, sourceRecordUrl, surveyId
@@ -73,6 +73,7 @@ test('the source and coverage inventories are discoverable and every listed page
     ...catalog.records.map(record => sourceRecordUrl('catalog', record.id)),
     ...Object.values(polls.years).flat().map(record => sourceRecordUrl('poll', record.id)),
     ...guides.flatMap(provider => provider.entries.map(entry => sourceRecordUrl('survey', surveyId(provider.id, entry.year)))),
+    ...asset('faith-modern-sources').records.map(record => sourceRecordUrl('archive', record.id)),
     ...events.map(milestoneCitationUrl)
   ];
   for (const url of expected) assert.ok(paths.has(url), url);
@@ -119,6 +120,53 @@ test('poll variants and survey coverage have complete records', () => {
   assert.ok(hrefs(shared).includes(datasetUrl('aris-1990')));
   const guide = page(sourceRecordUrl('survey', 'pew-2000'));
   assert.ok(hrefs(guide).includes(datasetUrl('pew-2000-campaign-religion-affiliation')));
+});
+
+test('Faith in Modern America has at least 150 distinct sources per year with permanent, script-free citations', () => {
+  const publications = asset('faith-modern-sources').records;
+  const byYear = Map.groupBy(publications, record => record.year);
+  const events = Map.groupBy(asset('events'), record => record.year);
+  const sourceUrlKey = url => {
+    const source = new URL(url);
+    source.hash = '';
+    return source.href.replace(/\/(?=\?|$)/, '');
+  };
+  assert.equal(byYear.size, 51);
+  assert.equal(new Set(publications.map(record => sourceUrlKey(record.sourceUrl))).size, publications.length);
+  assert.ok(hrefs(page(COVERAGE_URL)).includes('/assets/faith-modern-sources.json'));
+
+  for (let year = 1914; year <= 1964; year++) {
+    const records = byYear.get(year);
+    const yearPath = researchYearUrl(year);
+    const html = page(yearPath);
+    const originalSources = new Set([...records, ...events.get(year)].map(record => sourceUrlKey(record.sourceUrl)));
+    assert.ok(originalSources.size >= 150, `Only ${originalSources.size} sources indexed for ${year}`);
+    assert.ok(html.includes(`id="year-source-count">${originalSources.size} distinct sources`), yearPath);
+    assert.ok(page(yearUrl(year)).includes(`<a id="view-year-sources" class="text-button timeline-polls-link" href="${yearPath}">Religion sources for ${year}</a>`), yearPath);
+    assert.ok(hrefs(html).includes('#publications') && hrefs(html).includes('#citations'), yearPath);
+    assert.match(html, /<section class="research-block" id="publications"><h2>Historical publications<\/h2><ul/);
+    assert.doesNotMatch(html, /<script\b(?! type="application\/ld\+json")/, yearPath);
+    const archivePaths = records.map(record => sourceRecordUrl('archive', record.id));
+    assert.deepEqual(hrefs(html).filter(url => url.startsWith('/source/archive/')), archivePaths, yearPath);
+    assert.deepEqual(data(html).mainEntity.itemListElement.map(entry => entry.item['@id'])
+      .filter(url => url.startsWith(origin + '/source/archive/')), archivePaths.map(url => origin + url), yearPath);
+
+    for (const record of records) {
+      const pathname = sourceRecordUrl('archive', record.id);
+      const source = page(pathname);
+      const structured = data(source);
+      assert.ok(source.includes(`<h1 class="reading-heading">${esc(record.title)}</h1>`), pathname);
+      assert.ok(source.includes(`<dd>${esc(record.repository)}</dd>`), pathname);
+      assert.ok(hrefs(source).includes(esc(record.sourceUrl)), pathname);
+      assert.ok(hrefs(source).includes(yearPath), pathname);
+      assert.doesNotMatch(source, /<script\b(?! type="application\/ld\+json")/, pathname);
+      assert.equal(structured['@id'], origin + pathname, pathname);
+      assert.equal(structured['@type'], record.type, pathname);
+      assert.equal(structured.name, record.title, pathname);
+      assert.equal(structured.datePublished || structured.dateCreated, record.date, pathname);
+      assert.equal(structured.citation[0].url, record.sourceUrl, pathname);
+    }
+  }
 });
 
 test('each year source list and citation retain native links and structured references', () => {

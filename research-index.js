@@ -18,6 +18,7 @@ export const SOURCE_STATUSES = {
 export const catalogIndexUrl = (page = 1) => `/sources/catalog/${page > 1 ? `${page}/` : ''}`;
 export const researchYearUrl = year => `/sources/year/${year}/`;
 export const sourceRecordUrl = (kind, id) => `/source/${kind}/${encodeURIComponent(id)}/`;
+export const hasHistoricalPublications = year => year >= 1914 && year <= 1964;
 export const datasetUrl = id => sourceRecordUrl('dataset', id);
 export const surveyId = (provider, year) => `${provider}-${year}`;
 export const areaAnchor = (type, id) => `area-${type}-${encodeURIComponent(id).toLowerCase()}`;

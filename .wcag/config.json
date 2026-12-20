@@ -63,6 +63,38 @@
       "text": "garden of peace and reflection",
       "expect": "#event-list #minnesota-hindus-break-ground-for-a-garden-of-peace-and-reflection",
       "name": "Keyboard search finds the 2015 Minnesota Hindu temple garden"
+    },
+    {
+      "file": "year/1914/index.html",
+      "selector": "#view-year-sources",
+      "key": "Enter",
+      "destination": "/sources/year/1914/",
+      "expect": "#year-source-count",
+      "name": "Yearly Index opens the 1914 source list by keyboard"
+    },
+    {
+      "file": "sources/year/1914/index.html",
+      "selector": "a[href=\"#publications\"]",
+      "key": "Enter",
+      "destination": "/sources/year/1914/#publications",
+      "expect": "#publications h2",
+      "name": "Historical publications jump link works by keyboard"
+    },
+    {
+      "file": "sources/year/1964/index.html",
+      "selector": "a[href=\"/source/archive/friends-journal-1964-01-01/\"]",
+      "key": "Enter",
+      "destination": "/source/archive/friends-journal-1964-01-01/",
+      "expect": "a[href=\"/sources/year/1964/\"]",
+      "name": "1964 source list opens the Friends Journal issue by keyboard"
+    },
+    {
+      "file": "source/archive/friends-journal-1964-01-01/index.html",
+      "selector": "a[href=\"/sources/year/1964/\"]",
+      "key": "Enter",
+      "destination": "/sources/year/1964/",
+      "expect": "#year-source-count",
+      "name": "The source record returns to the 1964 sources by keyboard"
     }
   ],
   "paths": [
@@ -126,7 +158,69 @@
     "milestone/minnesota-hindus-break-ground-for-a-garden-of-peace-and-reflection/index.html",
     "source/citation/minnesota-hindus-break-ground-for-a-garden-of-peace-and-reflection/index.html",
     "milestone/the-union-for-reform-judaism-adopts-a-supreme-court-ethics-resolution/index.html",
-    "source/citation/the-union-for-reform-judaism-adopts-a-supreme-court-ethics-resolution/index.html"
+    "source/citation/the-union-for-reform-judaism-adopts-a-supreme-court-ethics-resolution/index.html",
+    "sources/coverage/index.html",
+    "year/1914/index.html",
+    "year/1943/index.html",
+    "year/1964/index.html",
+    "sources/year/1914/index.html",
+    "sources/year/1915/index.html",
+    "sources/year/1916/index.html",
+    "sources/year/1917/index.html",
+    "sources/year/1918/index.html",
+    "sources/year/1919/index.html",
+    "sources/year/1920/index.html",
+    "sources/year/1921/index.html",
+    "sources/year/1922/index.html",
+    "sources/year/1923/index.html",
+    "sources/year/1924/index.html",
+    "sources/year/1925/index.html",
+    "sources/year/1926/index.html",
+    "sources/year/1927/index.html",
+    "sources/year/1928/index.html",
+    "sources/year/1929/index.html",
+    "sources/year/1930/index.html",
+    "sources/year/1931/index.html",
+    "sources/year/1932/index.html",
+    "sources/year/1933/index.html",
+    "sources/year/1934/index.html",
+    "sources/year/1935/index.html",
+    "sources/year/1936/index.html",
+    "sources/year/1937/index.html",
+    "sources/year/1938/index.html",
+    "sources/year/1939/index.html",
+    "sources/year/1940/index.html",
+    "sources/year/1941/index.html",
+    "sources/year/1942/index.html",
+    "sources/year/1943/index.html",
+    "sources/year/1944/index.html",
+    "sources/year/1945/index.html",
+    "sources/year/1946/index.html",
+    "sources/year/1947/index.html",
+    "sources/year/1948/index.html",
+    "sources/year/1949/index.html",
+    "sources/year/1950/index.html",
+    "sources/year/1951/index.html",
+    "sources/year/1952/index.html",
+    "sources/year/1953/index.html",
+    "sources/year/1954/index.html",
+    "sources/year/1955/index.html",
+    "sources/year/1956/index.html",
+    "sources/year/1957/index.html",
+    "sources/year/1958/index.html",
+    "sources/year/1959/index.html",
+    "sources/year/1960/index.html",
+    "sources/year/1961/index.html",
+    "sources/year/1962/index.html",
+    "sources/year/1963/index.html",
+    "sources/year/1964/index.html",
+    "source/archive/star-of-the-west-v5-n2/index.html",
+    "source/archive/ia-american-books-31061e95fb902f4b/index.html",
+    "source/archive/densho-denson-19431221/index.html",
+    "source/archive/jta-742041/index.html",
+    "source/archive/king-institute-e4168667da066de4/index.html",
+    "source/archive/friends-journal-1964-01-01/index.html",
+    "source/archive/bahai-news-403/index.html"
   ],
   "textResizeChecks": [
     {
@@ -160,6 +254,22 @@
     {
       "file": "milestone/executive-order-11246-bars-religious-discrimination-by-federal-contractors/index.html",
       "selector": "h1.event-title"
+    },
+    {
+      "file": "sources/year/1964/index.html",
+      "selector": "#publications h2"
+    },
+    {
+      "file": "source/archive/ia-american-books-31061e95fb902f4b/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "source/archive/jta-742041/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "source/archive/king-institute-e4168667da066de4/index.html",
+      "selector": "h1.reading-heading"
     }
   ]
 }

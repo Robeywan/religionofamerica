@@ -7,7 +7,7 @@ import {
   clampYear, decadeFor, decadeLabel, entryCount, eraFor, eraLabel, eraLinks,
   esc, eventCard, milestoneCitationUrl, milestoneUrl, nearbyCards, traditionName, validYear, yearHeading, yearLinks, yearUrl, yearWithNoEntries
 } from '../yearly-index.js';
-import {ABOUT_URL, COVERAGE_URL, MAP_URL, SOURCES_URL, datasetUrl, researchYearUrl} from '../research-index.js';
+import {ABOUT_URL, COVERAGE_URL, MAP_URL, SOURCES_URL, datasetUrl, hasHistoricalPublications, researchYearUrl} from '../research-index.js';
 import {loadResearchPages, readResourceCards, staticResearchPanels, writeResearchPages} from './research-pages.mjs';
 
 const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)));
@@ -113,6 +113,8 @@ function yearNavigation(year) {
 
 function fillTimeline(document, year, heading = yearHeading(year)) {
   const items = byYear.get(year);
+  const historical = hasHistoricalPublications(year);
+  const researchUrl = researchYearUrl(year);
   document = replaceSlot(document, 'heading', heading);
   document = replaceSlot(document, 'count', `${events.length} milestones · ${YEARS.length} years to explore`);
   document = replaceSlot(document, 'eras', eraLinks(year, eraCounts));
@@ -121,7 +123,10 @@ function fillTimeline(document, year, heading = yearHeading(year)) {
     <div><p id="result-kicker" class="eyebrow">${esc(eraLabel(year))}</p><h3 id="result-title">In ${year}</h3></div>
     <span id="result-count" class="quiet-label" aria-live="polite">${entryCount(items.length)}</span>
   </div>
-  <a id="view-year-polls" class="text-button timeline-polls-link" href="${researchYearUrl(year)}">Religion sources for ${year}</a>
+  <div class="timeline-source-links">
+    <a id="view-year-sources" class="text-button timeline-polls-link" href="${researchUrl}"${historical ? '' : ' hidden'}>Religion sources for ${year}</a>
+    <a id="view-year-polls" class="text-button timeline-polls-link" href="${researchUrl}"${historical ? ' hidden' : ''}>Religion ${historical ? 'polls' : 'sources'} for ${year}</a>
+  </div>
   <div id="event-list">${items.length ? items.map(event => eventCard(event)).join('\n') : `<div class="empty-state"><h4>A year waiting to be explored.</h4><p>${esc(yearWithNoEntries(year))}</p><a href="${YEAR_DIRECTORY}">Browse all years</a></div>`}</div>
   <div id="nearby-section" class="nearby-section"><div class="small-heading"><h3>Continue the story</h3><span>Nearby milestones</span></div><div id="nearby-list" class="nearby-list">${nearbyCards(events, year)}</div></div>`);
 }

@@ -82,11 +82,11 @@ async function test(){
    page.on('pageerror',e=>{rec.runtime++; if(process.env.WCAG_DEBUG)console.error(file,e.message.slice(0,120),e.stack?.split('\n')[1])});
    try{
     await page.route('**/*',r=>setup.redirect && r.request().url()===base+'redirect.js'?r.fulfill({contentType:'application/javascript',body:'/* inspect redirect fallback */'}):r.request().url().startsWith(base)?r.continue():r.abort());
+    await page.addInitScript({content:axe.source});
     const response=await page.goto(base+file.replace(/(^|\/)index\.html$/i,'$1'),{waitUntil:'domcontentloaded',timeout:25000});
     if(!response?.ok())throw Error('Page load failed');
     await page.waitForLoadState('load'); if(setup.ready && file==='index.html') await page.locator(setup.ready).first().waitFor({state:'attached'}); await page.waitForTimeout(setup.settle||400);
     if(!await page.locator('body').innerText().then(t=>t.trim()))throw Error('No readable page content');
-    await page.evaluate(axe.source);
     async function scan(state){
      const result=await page.evaluate(async tags=>{
       const a=await window.axe.run(document,{runOnly:{type:'tag',values:tags},resultTypes:['violations','incomplete']});
@@ -126,6 +126,7 @@ async function test(){
      await control.focus();
      if(probe.text)await page.keyboard.type(probe.text);
      if(probe.key)await page.keyboard.press(probe.key);
+     if(probe.destination)await page.waitForURL(new URL(probe.destination,base).href,{waitUntil:'domcontentloaded'});
      await page.waitForTimeout(350);
      if(probe.expect)await page.locator(probe.expect).first().waitFor({state:'visible',timeout:4000});
      await scan(probe.name);

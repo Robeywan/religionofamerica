@@ -486,6 +486,7 @@ main :is(.era-sidebar .era-button, .year-grid .year-cell, .year-controls .icon-b
 .research-facts dd { margin: 2px 0 0; }
 .research-data-table th, .research-data-table td { vertical-align: top; }
 .research-data-table tbody + tbody { border-top: 2px solid var(--line); }
+.timeline-source-links { display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: .75rem; }
 .timeline-polls-link, .modern-research th a.text-button { display: inline-flex; }
 .modern-research th a.text-button { margin-top: 5px; color: white; text-decoration: none; }
 .reference-link {
