@@ -15,7 +15,11 @@ const output = path.join(root, 'dist');
 const origin = new URL(`https://${fs.readFileSync(path.join(root, 'CNAME'), 'utf8').trim()}`).origin;
 const rawTemplate = fs.readFileSync(path.join(root, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
 const readAsset = file => JSON.parse(fs.readFileSync(path.join(root, 'assets', file), 'utf8'));
+const compactAssets = new Set(['assets/faith-modern-sources.json', 'assets/survey-source-guide.json']);
 const events = readAsset('events.json');
+const duplicateEntries = events.flatMap(indexedMilestone =>
+  (indexedMilestone.duplicateEntries ?? []).map(entry => ({...entry, indexedMilestone}))
+);
 const research = await loadResearchPages(readAsset);
 const cards = readResourceCards(rawTemplate);
 const panels = staticResearchPanels(research, cards);
@@ -24,7 +28,7 @@ const byYear = new Map(YEARS.map(year => [year, []]));
 const eraCounts = new Map(ERAS.map(era => [era.start, 0]));
 const identifiers = new Set();
 
-for (const event of events) {
+for (const event of [...events, ...duplicateEntries]) {
   if (!validYear(event.year) || typeof event.id !== 'string' || !MILESTONE_ID.test(event.id) || identifiers.has(event.id)) {
     throw new Error(`Invalid year or missing or duplicate permanent ID for ${event.title}. Run the ID assignment script for new entries.`);
   }
@@ -33,6 +37,10 @@ for (const event of events) {
   }
   if (new URL(event.sourceUrl).protocol !== 'https:') throw new Error(`An HTTPS citation is required for ${event.id}.`);
   identifiers.add(event.id);
+  if (event.indexedMilestone) {
+    if (event.year !== event.indexedMilestone.year) throw new Error(`Duplicate entry has a different year: ${event.id}`);
+    continue;
+  }
   byYear.get(event.year).push(event);
   const era = eraFor(event.year);
   eraCounts.set(era.start, eraCounts.get(era.start) + 1);
@@ -171,14 +179,16 @@ function sectionPage({view, pathname, heading, description, type, mainEntity}) {
 const head = template.match(/<head>[\s\S]+?<\/head>/)?.[0].replace(/^\s*<script src=.+<\/script>\n/gm, '');
 const header = template.match(/<header class="site-header">[\s\S]+?<\/header>/)?.[0]
   .replace(/    <button class="install-app-button"[\s\S]+?<\/button>\n/, '')
-  .replace(/ (?:aria-controls|id)="[^"]+"/g, '');
+  .replace(/ (?:aria-controls|id)="[^"]+"/g, '')
+  .replace(/<\/svg>\s+(?=\S)/g, '</svg> ');
 const footer = template.match(/<footer class="site-footer">[\s\S]+?<\/footer>/)?.[0];
 if (!head || !header || !footer) throw new Error('The Yearly Index template is missing the shared site layout.');
 
 function readingPage({title, description, pathname, data, content, section = 'timeline'}) {
+  const metadata = withMeta(head, title, description, pathname, data).replace(/>\s+(?=<)/g, '>');
   return `<!doctype html>
 <html lang="en">
-${withMeta(head, title, description, pathname, data)}
+${metadata}
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 ${markNavigation(header, section).replace(/ data-view="[^"]+"/g, '')}
@@ -188,7 +198,7 @@ ${content}
 ${footer}
 </body>
 </html>
-`.replace(/^ +(?=<)/gm, '');
+`.replace(/^ +(?=<)|^ *\n/gm, '');
 }
 
 function allYearsPage() {
@@ -220,11 +230,21 @@ ${ERAS.map(era => `<section class="year-directory" aria-labelledby="era-${era.st
 function milestonePage(event) {
   const pathname = milestoneUrl(event);
   const title = `${event.title} | Religion of America`;
+  const indexed = event.indexedMilestone;
+  const citations = [event, ...(event.duplicateEntries ?? [])].map(entry => ({
+    '@type': 'CreativeWork', '@id': relativeUrl(milestoneCitationUrl(entry)), name: entry.sourceLabel, url: entry.sourceUrl
+  }));
+  const relatedLinks = indexed
+    ? `<a href="${milestoneUrl(indexed)}">Yearly Index entry for this event</a>`
+    : (event.duplicateEntries ?? []).map(entry =>
+      `<a href="${milestoneCitationUrl(entry)}">Additional citation from ${esc(entry.sourceLabel)}</a>`
+    ).join('\n');
   const content = `<nav class="reading-navigation" aria-label="Milestone navigation">
   <a href="${YEAR_DIRECTORY}">Browse all years</a>
   <a href="${yearUrl(event.year)}">All ${event.year} milestones</a>
 </nav>
-${eventCard(event, {standalone: true})}`;
+${eventCard(event, {standalone: true})}
+${relatedLinks ? `<nav class="reading-navigation" aria-label="Related records">${relatedLinks}</nav>` : ''}`;
   return readingPage({title, description: event.summary, pathname, data: {
     '@type': 'Article',
     '@id': relativeUrl(pathname),
@@ -234,7 +254,7 @@ ${eventCard(event, {standalone: true})}`;
     temporalCoverage: String(event.year),
     about: {'@type': 'Thing', name: traditionName(event.tradition)},
     isPartOf: {'@id': relativeUrl(yearUrl(event.year))},
-    citation: {'@type': 'CreativeWork', '@id': relativeUrl(milestoneCitationUrl(event)), name: event.sourceLabel, url: event.sourceUrl}
+    citation: citations.length === 1 ? citations[0] : citations
   }, content});
 }
 
@@ -261,7 +281,13 @@ for (const file of publicFiles) {
   }
   const destination = path.join(output, file);
   fs.mkdirSync(path.dirname(destination), {recursive: true});
-  fs.copyFileSync(input, destination);
+  if (file === 'assets/events.json') {
+    fs.writeFileSync(destination, JSON.stringify(events));
+  } else if (compactAssets.has(file)) {
+    fs.writeFileSync(destination, JSON.stringify(readAsset(path.basename(file))));
+  } else {
+    fs.copyFileSync(input, destination);
+  }
 }
 
 const entries = new Set();
@@ -270,7 +296,8 @@ function writePage(url, document) {
   if (entries.has(url)) throw new Error(`Duplicate public page: ${url}`);
   const directory = path.join(output, url);
   fs.mkdirSync(directory, {recursive: true});
-  fs.writeFileSync(path.join(directory, 'index.html'), document);
+  const publicHtml = document.replace(/<!-- yearly:[a-z-]+:(?:start|end) -->/g, '');
+  fs.writeFileSync(path.join(directory, 'index.html'), publicHtml);
   entries.add(url);
 }
 
@@ -283,7 +310,7 @@ function writeAttachment(url, contents) {
 writePage('/', yearPage(HOME_YEAR, '/'));
 writePage(YEAR_DIRECTORY, allYearsPage());
 for (const year of YEARS) writePage(yearUrl(year), yearPage(year, yearUrl(year)));
-for (const event of events) writePage(milestoneUrl(event), milestonePage(event));
+for (const event of [...events, ...duplicateEntries]) writePage(milestoneUrl(event), milestonePage(event));
 writePage(MAP_URL, sectionPage({
   view: 'map', pathname: MAP_URL, heading: 'Religion by State', type: 'CollectionPage',
   description: 'Read religious affiliation, census counts, and historical studies by published reporting area.',
@@ -299,7 +326,7 @@ writePage(ABOUT_URL, sectionPage({
   description: 'Learn about the scope and historical sources of the Religion of America project.'
 }));
 writeResearchPages({
-  research, cards, eventsByYear: byYear, absolute: relativeUrl, writeAttachment,
+  research, cards, eventsByYear: byYear, duplicateEntries, absolute: relativeUrl, writeAttachment,
   write: page => writePage(page.pathname, readingPage(page))
 });
 

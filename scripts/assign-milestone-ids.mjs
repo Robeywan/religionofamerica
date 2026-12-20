@@ -5,7 +5,7 @@ const file = new URL('../assets/events.json', import.meta.url);
 const events = JSON.parse(fs.readFileSync(file, 'utf8'));
 const used = new Set();
 
-for (const event of events) {
+for (const event of events.flatMap(event => [event, ...(event.duplicateEntries ?? [])])) {
   if (event.id === undefined) continue;
   if (typeof event.id !== 'string' || !MILESTONE_ID.test(event.id) || used.has(event.id)) {
     throw new Error(`Invalid or duplicate milestone ID: ${event.id}`);

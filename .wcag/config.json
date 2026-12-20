@@ -157,6 +157,23 @@
       "selector": ".research-data-table th[scope=\"rowgroup\"] a[aria-label^=\"Original evidence for\"]",
       "expect": ".research-data-table th[scope=\"rowgroup\"] a[aria-label^=\"Original evidence for\"]:focus-visible",
       "name": "Reach shared survey evidence by keyboard"
+    },
+    {
+      "file": "year/1934/index.html",
+      "selector": "#view-year-sources",
+      "ready": "#history-search",
+      "key": "Enter",
+      "destination": "/sources/year/1934/",
+      "expect": "#year-source-count",
+      "name": "The 1934 Yearly Index opens its source list by keyboard"
+    },
+    {
+      "file": "milestone/bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design/index.html",
+      "selector": "nav[aria-label=\"Related records\"] a",
+      "key": "Enter",
+      "destination": "/milestone/bahai-delegates-choose-the-design-for-the-wilmette-temple/",
+      "expect": "nav[aria-label=\"Related records\"] a[href=\"/source/citation/bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design/\"]",
+      "name": "The original Bahá’í permalink leads to the indexed milestone and its additional citation"
     }
   ],
   "paths": [
@@ -457,7 +474,17 @@
     "milestone/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
     "source/citation/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
     "milestone/a-worship-building-for-alpine-presbyterian-church-in-longview-is-dedicated/index.html",
-    "source/citation/a-worship-building-for-alpine-presbyterian-church-in-longview-is-dedicated/index.html"
+    "source/citation/a-worship-building-for-alpine-presbyterian-church-in-longview-is-dedicated/index.html",
+    "milestone/the-methodist-episcopal-church-opens-local-preaching-licenses-to-women/index.html",
+    "source/citation/the-methodist-episcopal-church-opens-local-preaching-licenses-to-women/index.html",
+    "milestone/detroits-shaarey-zedek-introduces-a-religious-ceremony-for-girls/index.html",
+    "source/citation/detroits-shaarey-zedek-introduces-a-religious-ceremony-for-girls/index.html",
+    "milestone/mountain-view-buddhists-lease-a-gathering-place-for-their-congregation/index.html",
+    "source/citation/mountain-view-buddhists-lease-a-gathering-place-for-their-congregation/index.html",
+    "milestone/saint-john-neumann-parish-is-established-in-bryn-mawr/index.html",
+    "source/citation/saint-john-neumann-parish-is-established-in-bryn-mawr/index.html",
+    "milestone/bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design/index.html",
+    "source/citation/bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design/index.html"
   ],
   "textResizeChecks": [
     {
@@ -530,6 +557,14 @@
     },
     {
       "file": "source/citation/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/the-methodist-episcopal-church-opens-local-preaching-licenses-to-women/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/the-methodist-episcopal-church-opens-local-preaching-licenses-to-women/index.html",
       "selector": "h1.reading-heading"
     }
   ]

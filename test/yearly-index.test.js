@@ -51,7 +51,7 @@ test('each year in A Changing Landscape has at least 150 distinct milestones', (
 });
 
 test('Faith in Modern America preserves distinct milestones and per-year coverage', () => {
-  const yearsAtTarget = new Set([1914, 1915, 1916, 1917, 1950, 1960]);
+  const yearsAtTarget = new Set([1914, 1915, 1916, 1917, 1920, 1934, 1950, 1960]);
   for (let year = 1914; year <= 1964; year++) {
     const records = itemsByYear.get(year) ?? [];
     const titles = new Set(records.map(record => record.title.normalize('NFKC')
@@ -136,11 +136,34 @@ test('each milestone has a unique permanent URL, accessible text, and a traceabl
     assert.equal(data.temporalCoverage, String(event.year), pathname);
     assert.equal(data.about.name, traditionName(event.tradition), pathname);
     assert.equal(data.isPartOf['@id'], canonical(yearUrl(event.year)), pathname);
-    assert.equal(data.citation.name, event.sourceLabel, pathname);
-    assert.equal(data.citation.url, event.sourceUrl, pathname);
-    assert.equal(data.citation['@id'], canonical(milestoneCitationUrl(event)), pathname);
+    const citations = [data.citation].flat();
+    assert.equal(citations[0].name, event.sourceLabel, pathname);
+    assert.equal(citations[0].url, event.sourceUrl, pathname);
+    assert.equal(citations[0]['@id'], canonical(milestoneCitationUrl(event)), pathname);
     assert.ok(hrefs(content).includes(milestoneCitationUrl(event)), pathname);
   }
+});
+
+test('the merged 1920 Bahá’í record retains both permanent pages and sources', () => {
+  const indexed = events.find(event => event.id === 'bahai-delegates-choose-the-design-for-the-wilmette-temple');
+  const duplicate = indexed.duplicateEntries.find(event => event.id === 'bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design');
+  const fromYear = eventHrefs(main(page(yearUrl(indexed.year))));
+  assert.equal(fromYear.filter(url => url === milestoneUrl(indexed)).length, 1);
+  assert.ok(!fromYear.includes(milestoneUrl(duplicate)));
+
+  const indexedPage = page(milestoneUrl(indexed));
+  assert.ok(hrefs(main(indexedPage)).includes(milestoneCitationUrl(duplicate)));
+  assert.deepEqual(metadata(indexedPage, milestoneUrl(indexed), 'Article').citation.map(source => source.url),
+    [indexed.sourceUrl, duplicate.sourceUrl]);
+
+  const legacyPage = page(milestoneUrl(duplicate));
+  assert.ok(main(legacyPage).includes(esc(duplicate.summary)));
+  assert.ok(hrefs(legacyPage).includes(milestoneUrl(indexed)));
+  assert.ok(hrefs(legacyPage).includes(milestoneCitationUrl(duplicate)));
+
+  const sourcePage = page(milestoneCitationUrl(duplicate));
+  assert.ok(hrefs(sourcePage).includes(milestoneUrl(indexed)));
+  assert.ok(hrefs(sourcePage).includes(esc(duplicate.sourceUrl)));
 });
 
 test('the sitemap matches the public HTML inventory and the build includes the timeline dataset', () => {
@@ -148,7 +171,9 @@ test('the sitemap matches the public HTML inventory and the build includes the t
   const locations = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
   const maps = sitemap.includes('<sitemapindex') ? locations(sitemap).map(url => read(new URL(url).pathname)) : [sitemap];
   const listed = new Set(maps.flatMap(locations));
-  for (const pathname of ['/', YEAR_DIRECTORY, ...YEARS.map(yearUrl), ...events.map(milestoneUrl)]) {
+  const duplicates = events.flatMap(event => event.duplicateEntries ?? []);
+  for (const pathname of ['/', YEAR_DIRECTORY, ...YEARS.map(yearUrl), ...events.map(milestoneUrl),
+    ...duplicates.map(milestoneUrl), ...duplicates.map(milestoneCitationUrl)]) {
     assert.ok(listed.has(canonical(pathname)), pathname);
   }
   assert.equal(read('robots.txt'), `Sitemap: ${canonical('/sitemap.xml')}\n`);

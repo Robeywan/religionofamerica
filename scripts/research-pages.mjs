@@ -478,18 +478,19 @@ function surveyPage(write, record, snapshotById, absolute) {
 }
 
 function milestoneSourcePage(write, event, absolute) {
+  const milestone = event.indexedMilestone ?? event;
   const references = [{label: event.sourceLabel, url: event.sourceUrl}];
-  const description = `Citation for the ${event.year} milestone “${event.title}.”`;
-  const content = `<p>Cited for <a href="${milestoneUrl(event)}">${esc(event.title)}</a> in the ${event.year} Yearly Index.</p>
+  const description = `Citation for the ${milestone.year} milestone “${milestone.title}.”`;
+  const content = `<p>Cited for <a href="${milestoneUrl(milestone)}">${esc(milestone.title)}</a> in the ${milestone.year} Yearly Index.</p>
     ${referenceList(references, 'Original citation')}
     ${yearNav([event.year])}`;
   const data = sourceData(event.sourceLabel, description, references, {
-    about: {'@id': absolute(milestoneUrl(event))}
+    about: {'@id': absolute(milestoneUrl(milestone))}
   });
   recordPage(write, milestoneCitationUrl(event), event.sourceLabel, description, content, data);
 }
 
-export function writeResearchPages({research, eventsByYear, cards, write, writeAttachment, absolute}) {
+export function writeResearchPages({research, eventsByYear, duplicateEntries, cards, write, writeAttachment, absolute}) {
   coveragePage(write, research, absolute);
   statePages(write, research, absolute);
   const catalog = research.catalog.records;
@@ -527,4 +528,5 @@ export function writeResearchPages({research, eventsByYear, cards, write, writeA
     sourceYearPage(write, year, research, events, absolute);
     for (const event of events) milestoneSourcePage(write, event, absolute);
   }
+  for (const event of duplicateEntries) milestoneSourcePage(write, event, absolute);
 }
