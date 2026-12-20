@@ -212,3 +212,29 @@ test('the static data renderer excludes held figures and preserves printed suppr
   assert.match(csv, /"Published ""category"""/);
   assert.doesNotMatch(content + csv, /987654321|Held figure|Private raw figure/);
 });
+
+test('data tables provide one link for shared evidence and keep distinct row sources', () => {
+  const shared = 'https://example.org/virginia';
+  const distinct = 'https://example.org/virginia/category-two';
+  const snapshot = {
+    id: 'test', sourceUrl: 'https://example.org/study', kind: 'membership', measure: 'Reported share',
+    states: {
+      VA: {
+        name: 'Virginia', sourceUrl: shared,
+        categories: {first: {label: 'Category one', value: 4}, second: {label: 'Category two', value: 6}}
+      }
+    }
+  };
+  const virginia = content => content.match(/<tbody id="area-state-va">([\s\S]+?)<\/tbody>/)?.[1];
+  const rendered = renderDatasetData(snapshot);
+  const rows = virginia(rendered.content);
+  assert.match(rows, /<th scope="rowgroup" rowspan="2">Virginia<small><a[^>]+aria-label="Original evidence for Virginia"/);
+  assert.deepEqual(hrefs(rows), [shared]);
+  assert.equal(rendered.csv.split(shared).length - 1, 2);
+
+  snapshot.states.VA.categories.second.sourceUrl = distinct;
+  const separate = virginia(renderDatasetData(snapshot).content);
+  assert.deepEqual(hrefs(separate), [shared, distinct]);
+  assert.match(separate, /aria-label="Original evidence for Category one in Virginia"/);
+  assert.match(separate, /aria-label="Original evidence for Category two in Virginia"/);
+});

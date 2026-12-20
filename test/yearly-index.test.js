@@ -50,6 +50,17 @@ test('each year in A Changing Landscape has at least 150 distinct milestones', (
   }
 });
 
+test('Faith in Modern America preserves distinct milestones and per-year coverage', () => {
+  const yearsAtTarget = new Set([1914, 1915, 1916, 1917, 1950, 1960]);
+  for (let year = 1914; year <= 1964; year++) {
+    const records = itemsByYear.get(year) ?? [];
+    const titles = new Set(records.map(record => record.title.normalize('NFKC')
+      .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
+    assert.equal(titles.size, records.length, `${year} has a repeated milestone title`);
+    assert.ok(titles.size >= (yearsAtTarget.has(year) ? 150 : 84), `${year} has ${titles.size} milestones`);
+  }
+});
+
 test('the year directory links to every year under its era without JavaScript', () => {
   const html = page(YEAR_DIRECTORY);
   const content = main(html);

@@ -171,8 +171,7 @@ function sectionPage({view, pathname, heading, description, type, mainEntity}) {
 const head = template.match(/<head>[\s\S]+?<\/head>/)?.[0].replace(/^\s*<script src=.+<\/script>\n/gm, '');
 const header = template.match(/<header class="site-header">[\s\S]+?<\/header>/)?.[0]
   .replace(/    <button class="install-app-button"[\s\S]+?<\/button>\n/, '')
-  .replace(/ aria-controls="[^"]+"/g, '')
-  .replace(' aria-current="page"', '');
+  .replace(/ (?:aria-controls|id)="[^"]+"/g, '');
 const footer = template.match(/<footer class="site-footer">[\s\S]+?<\/footer>/)?.[0];
 if (!head || !header || !footer) throw new Error('The Yearly Index template is missing the shared site layout.');
 
@@ -182,14 +181,14 @@ function readingPage({title, description, pathname, data, content, section = 'ti
 ${withMeta(head, title, description, pathname, data)}
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-${markNavigation(header, section)}
+${markNavigation(header, section).replace(/ data-view="[^"]+"/g, '')}
 <main id="main-content" class="explorer section-wrap" tabindex="-1">
 ${content}
 </main>
 ${footer}
 </body>
 </html>
-`;
+`.replace(/^ +(?=<)/gm, '');
 }
 
 function allYearsPage() {

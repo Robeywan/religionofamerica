@@ -120,10 +120,23 @@ function dataTable(groups, snapshot, includeCounts, caption, labelId) {
   return `<div class="table-scroll research-data-table" tabindex="0" role="region" aria-labelledby="${labelId}">
     <table><caption>${esc(caption)}</caption>
     <thead><tr><th scope="col">${esc(label)}</th><th scope="col">${esc(measure)}</th><th scope="col">Reported value</th>${includeCounts ? `<th scope="col">${esc(snapshot.countColumnLabel || 'Reported count')}</th><th scope="col">${esc(snapshot.denominatorLabel || 'Denominator')}</th>` : ''}${includeNotes ? '<th scope="col">Notes and evidence</th>' : ''}</tr></thead>
-    ${groups.map(group => `<tbody id="${group.id}">${group.rows.map((row, index) => {
-      const sourceLink = row.source && row.source !== snapshot.sourceUrl ? ` <a href="${esc(row.source)}" aria-label="Original evidence for ${esc(row.label)} in ${esc(group.label)}">Evidence</a>` : '';
-      return `<tr>${index === 0 ? `<th scope="rowgroup" rowspan="${group.rows.length}">${esc(group.label)}${group.notes.length ? `<small>${esc(group.notes.join(' · '))}</small>` : ''}</th>` : ''}<th scope="row">${esc(row.label)}</th><td>${esc(row.value)}</td>${includeCounts ? `<td>${esc(row.count)}</td><td>${esc(row.denominator)}</td>` : ''}${includeNotes ? `<td>${esc([row.interval, row.note].filter(Boolean).join(' · '))}${sourceLink}</td>` : ''}</tr>`;
-    }).join('\n')}</tbody>`).join('\n')}
+    ${groups.map(group => {
+      const firstSource = group.rows[0]?.source;
+      const sharedSource = group.rows.length > 1 && firstSource && firstSource !== snapshot.sourceUrl
+        && group.rows.every(row => row.source === firstSource) ? firstSource : null;
+      const groupNotes = group.notes.length ? `<small>${esc(group.notes.join(' · '))}</small>` : '';
+      const groupEvidence = sharedSource
+        ? `<small><a href="${esc(sharedSource)}" aria-label="Original evidence for ${esc(group.label)}">Evidence</a></small>`
+        : '';
+      const groupHeading = `<th scope="rowgroup" rowspan="${group.rows.length}">${esc(group.label)}${groupNotes}${groupEvidence}</th>`;
+      const rows = group.rows.map((row, index) => {
+        const sourceLink = !sharedSource && row.source && row.source !== snapshot.sourceUrl
+          ? ` <a href="${esc(row.source)}" aria-label="Original evidence for ${esc(row.label)} in ${esc(group.label)}">Evidence</a>`
+          : '';
+        return `<tr>${index === 0 ? groupHeading : ''}<th scope="row">${esc(row.label)}</th><td>${esc(row.value)}</td>${includeCounts ? `<td>${esc(row.count)}</td><td>${esc(row.denominator)}</td>` : ''}${includeNotes ? `<td>${esc([row.interval, row.note].filter(Boolean).join(' · '))}${sourceLink}</td>` : ''}</tr>`;
+      }).join('\n');
+      return `<tbody id="${group.id}">${rows}</tbody>`;
+    }).join('\n')}
     </table>
   </div>`;
 }

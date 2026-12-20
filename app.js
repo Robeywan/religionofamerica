@@ -18,6 +18,7 @@ let pollsByYear = null;
 let renderedPollYear = null;
 let events=[],snapshots=[],shapes=[],labels=[],researchLeads=[],modernCatalog={records:[]},modernCatalogPage=0;
 let researchRequest;
+let historySearchTimer;
 const RESEARCH_FILES = [
   'religion-data.json', 'us-states.json', 'us-state-labels.json', 'historical-religion-data.json',
   'state-year-research.json', 'historical-gss-state-model.json', 'state-records-1975-2000.json',
@@ -139,15 +140,22 @@ function setYearNavigation(id, year, selectsYear) {
 }
 
 function renderIndex(){
+  clearTimeout(historySearchTimer);
   if (state.view === 'timeline') {
     const heading = yearHeading(state.year);
     $('page-heading').textContent = heading;
     document.title = location.pathname === '/' && state.year === HOME_YEAR ? 'Religion of America' : `${heading} | Religion of America`;
   }
   const focused=document.activeElement;
-  const restoreFocus=focused?.closest('#year-grid, #nearby-list') && focused.dataset.year
-    ? `#${focused.parentElement.id} [data-year="${focused.dataset.year}"]`
-    : focused?.dataset?.era ? `[data-era="${focused.dataset.era}"]` : null;
+  let restoreFocus;
+  if (focused?.closest('#year-grid, #nearby-list') && focused.dataset.year) {
+    restoreFocus = `#${focused.parentElement.id} [data-year="${focused.dataset.year}"]`;
+  } else if (focused?.dataset?.era) {
+    restoreFocus = `[data-era="${focused.dataset.era}"]`;
+  } else if (focused?.matches('#event-list a[href]')) {
+    const card = focused.closest('.event-card[id]');
+    if (card) restoreFocus = `#${CSS.escape(card.id)} a[href="${CSS.escape(focused.getAttribute('href'))}"]`;
+  }
   $('year-select').value=state.year;
   setYearNavigation('previous-year', state.year - 1, true);
   setYearNavigation('next-year', state.year + 1, true);
@@ -561,7 +569,11 @@ function openMapSelection(event) {
 function bind(){
   $('year-select').addEventListener('change',e=>setYear(e.target.value));
   $('tradition-filter').addEventListener('change',e=>{state.tradition=e.target.value;state.highlights=state.tradition!=='all';renderIndex();});
-  $('history-search').addEventListener('input',e=>{state.search=e.target.value.trim();renderIndex();});
+  $('history-search').addEventListener('input', event => {
+    state.search = event.target.value.trim();
+    clearTimeout(historySearchTimer);
+    historySearchTimer = setTimeout(renderIndex, 150);
+  });
   $('show-highlights').addEventListener('click',()=>{state.highlights=true;renderIndex();});
   $('timeline-panel').addEventListener('click', event => {
     if (!events.length || !plainClick(event)) return;

@@ -1,7 +1,7 @@
 'use strict';
 
 const shellPrefix = 'religion-of-america-shell-';
-const shellCache = shellPrefix + 'v5';
+const shellCache = shellPrefix + 'v6';
 const indexCache = 'religion-of-america-yearly-index';
 const readingCache = 'religion-of-america-reading-v1';
 const scope = self.registration.scope;
@@ -19,6 +19,7 @@ const shell = new Set([
   resource('theme.css'),
   resource('manifest.webmanifest'),
   resource('assets/emblem.svg'),
+  resource('assets/navigation-icons.svg'),
   resource('assets/app-icon-192.png'),
   resource('assets/app-icon-512.png'),
   resource('assets/christ-the-redeemer-rio.jpg'),

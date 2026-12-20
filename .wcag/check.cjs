@@ -1,7 +1,7 @@
 // WCAG 2.2 Level AA release check. Node 22+, see REVIEW.md.
 'use strict';
-const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
-const modules=[__dirname,path.join(require('node:os').homedir(),'Codex Projects','Tools','WCAG-2.2-AA','.wcag')]; const dependency=name=>require(require.resolve(name,{paths:modules}));
+const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),os=require('node:os');
+const modules=[__dirname,path.join(os.homedir(),'Codex Projects','Tools','WCAG-2.2-AA','.wcag')]; const dependency=name=>require(require.resolve(name,{paths:modules}));
 const {chromium}=dependency('playwright'),axe=dependency('axe-core'),{parse}=dependency('parse5');
 const setup=JSON.parse(fs.readFileSync(process.env.WCAG_CONFIG||path.join(__dirname,'config.json'),'utf8'));
 const root=fs.realpathSync(process.argv[2]||setup.root);
@@ -74,18 +74,26 @@ async function test(){
  const edge=path.join(process.env['ProgramFiles(x86)']||'','Microsoft','Edge','Application','msedge.exe');
  const browser=await chromium.launch({executablePath:process.env.WCAG_BROWSER||(process.platform==='win32'&&fs.existsSync(edge)?edge:undefined)});
  report.browser=browser.version();
- try{
-  for(const file of pages)for(const width of [1366,320,768]){
+ const cases=[...pages].flatMap(file=>[1366,320,768].map(width=>({file,width})));
+ let nextCase=0, finished=0;
+ async function checkPage(file,width){
    const page=await browser.newPage({viewport:{width,height:850},hasTouch:width<1024,serviceWorkers:'block',reducedMotion:'reduce'});
    page.setDefaultTimeout(12000);
    const rec={file,width,states:[],violations:[],review:[],runtime:0};report.checks.push(rec);
+   let stage='initial page';
+   const url=base+file.replace(/(^|\/)index\.html$/i,'$1');
+   async function openPage(){
+    const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:25000});
+    if(!response?.ok())throw Error('Page load failed');
+    await page.waitForLoadState('load');
+    if(setup.ready && file==='index.html') await page.locator(setup.ready).first().waitFor({state:'attached'});
+    await page.waitForTimeout(setup.settle||400);
+   }
    page.on('pageerror',e=>{rec.runtime++; if(process.env.WCAG_DEBUG)console.error(file,e.message.slice(0,120),e.stack?.split('\n')[1])});
    try{
     await page.route('**/*',r=>setup.redirect && r.request().url()===base+'redirect.js'?r.fulfill({contentType:'application/javascript',body:'/* inspect redirect fallback */'}):r.request().url().startsWith(base)?r.continue():r.abort());
     await page.addInitScript({content:axe.source});
-    const response=await page.goto(base+file.replace(/(^|\/)index\.html$/i,'$1'),{waitUntil:'domcontentloaded',timeout:25000});
-    if(!response?.ok())throw Error('Page load failed');
-    await page.waitForLoadState('load'); if(setup.ready && file==='index.html') await page.locator(setup.ready).first().waitFor({state:'attached'}); await page.waitForTimeout(setup.settle||400);
+    await openPage();
     if(!await page.locator('body').innerText().then(t=>t.trim()))throw Error('No readable page content');
     async function scan(state){
      const result=await page.evaluate(async tags=>{
@@ -121,20 +129,60 @@ async function test(){
     await page.keyboard.press('Tab');
     rec.focus=await page.evaluate(()=>{const el=document.activeElement;return el&&el!==document.body?el.tagName:null});
     if(!rec.focus&&await page.locator('a[href]:visible, button:visible:enabled, input:visible:enabled, select:visible:enabled, summary:visible').count())throw Error('First Tab did not reach an interactive element');
-    for(const probe of (setup.probes||[]).filter(p=>p.file===file&&(!p.width||p.width===width))){
+    const probes=(setup.probes||[]).filter(p=>p.file===file&&(!p.width||p.width===width));
+    for(const [index,probe] of probes.entries()){
+     stage=probe.name;
+     const asset=probe.holdUntilFocused && new URL(probe.holdUntilFocused,base).href;
+     let release, holdAsset;
+     if(asset){
+      const held=new Promise(resolve=>{release=resolve});
+      holdAsset=async route=>{await held;await route.fallback()};
+      await page.route(asset,holdAsset);
+     }
      const control=page.locator(probe.selector).first();
-     await control.focus();
-     if(probe.text)await page.keyboard.type(probe.text);
-     if(probe.key)await page.keyboard.press(probe.key);
-     if(probe.destination)await page.waitForURL(new URL(probe.destination,base).href,{waitUntil:'domcontentloaded'});
-     await page.waitForTimeout(350);
-     if(probe.expect)await page.locator(probe.expect).first().waitFor({state:'visible',timeout:4000});
-     await scan(probe.name);
-     if(probe.dismiss)await page.keyboard.press(probe.dismiss);
+     try{
+      if(index>0||asset){
+       await openPage();
+       await page.keyboard.press('Tab');
+      }
+      if(probe.ready)await page.locator(probe.ready).first().waitFor({state:'visible'});
+      await control.waitFor({state:'visible'});
+      const focused=await control.evaluate(element=>{
+       element.focus();
+       return element===document.activeElement;
+      });
+      if(!focused)throw Error('Control did not receive keyboard focus');
+      release?.();
+      if(probe.text)await page.keyboard.type(probe.text);
+      if(probe.key)await page.keyboard.press(probe.key);
+      if(probe.destination)await page.waitForURL(new URL(probe.destination,base).href,{waitUntil:'domcontentloaded'});
+      await page.waitForTimeout(350);
+      if(probe.expect)await page.locator(probe.expect).first().waitFor({state:'visible',timeout:asset?12000:4000});
+      if(asset&&!await control.evaluate(element=>element===document.activeElement))throw Error('Control lost keyboard focus while loading the resource');
+      await scan(probe.name);
+      if(probe.dismiss)await page.keyboard.press(probe.dismiss);
+     }finally{
+      if(asset){
+       release();
+       await page.unroute(asset,holdAsset);
+      }
+     }
     }
     if(rec.runtime)throw Error('Uncaught page error. Check required services and scripts.');
-   }catch(e){report.errors.push([file,width,e.message.split('\n')[0].slice(0,160)])}
+   }catch(e){report.errors.push([file,width,stage,e.message.split('\n')[0].slice(0,160)])}
    finally{await page.close()}
+ }
+ try{
+  const workers=Array.from({length:Math.min(3,os.availableParallelism(),cases.length)},async()=>{
+   while(nextCase<cases.length){
+    const {file,width}=cases[nextCase++];
+    await checkPage(file,width);
+    finished++;
+    if(finished%100===0)console.log(finished+' of '+cases.length+' browser cases checked');
+   }
+  });
+  for(const result of await Promise.allSettled(workers)){
+   if(result.status==='rejected')report.errors.push([result.reason.message.split('\n')[0]]);
   }
  }finally{await browser.close()}
 }

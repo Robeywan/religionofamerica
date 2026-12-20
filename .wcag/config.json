@@ -106,6 +106,7 @@
     {
       "file": "year/1967/index.html",
       "selector": "a[href=\"/milestone/a-bahai-student-club-holds-its-first-public-program-at-the-university-of-wis/\"]",
+      "ready": "#history-search",
       "key": "Enter",
       "destination": "/milestone/a-bahai-student-club-holds-its-first-public-program-at-the-university-of-wis/",
       "expect": "h1.event-title",
@@ -118,6 +119,44 @@
       "destination": "/source/citation/boston-area-jains-secure-a-building-for-communal-worship-in-norwood/",
       "expect": "a[href=\"/milestone/boston-area-jains-secure-a-building-for-communal-worship-in-norwood/\"]",
       "name": "Open the Jain milestone’s source record by keyboard"
+    },
+    {
+      "file": "year/1914/index.html",
+      "selector": "a[href=\"/milestone/maryland-delegates-reject-a-compulsory-bible-reading-bill/\"]",
+      "ready": "#history-search",
+      "key": "Enter",
+      "destination": "/milestone/maryland-delegates-reject-a-compulsory-bible-reading-bill/",
+      "expect": "h1.event-title",
+      "name": "Open a new Faith in Modern America milestone from the Yearly Index by keyboard"
+    },
+    {
+      "file": "year/1914/index.html",
+      "selector": "a[href=\"/milestone/maryland-delegates-reject-a-compulsory-bible-reading-bill/\"]",
+      "holdUntilFocused": "/assets/events.json",
+      "expect": "#history-search",
+      "name": "Preserve milestone focus when the enhanced Yearly Index loads"
+    },
+    {
+      "file": "milestone/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
+      "selector": "a[href=\"/source/citation/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/\"]",
+      "key": "Enter",
+      "destination": "/source/citation/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/",
+      "expect": "a[href=\"/milestone/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/\"]",
+      "name": "Open a new Faith in Modern America citation by keyboard"
+    },
+    {
+      "file": "source/citation/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
+      "selector": "a[href=\"/milestone/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/\"]",
+      "key": "Enter",
+      "destination": "/milestone/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/",
+      "expect": "h1.event-title",
+      "name": "Return to the Faith in Modern America milestone by keyboard"
+    },
+    {
+      "file": "source/dataset/2024/index.html",
+      "selector": ".research-data-table th[scope=\"rowgroup\"] a[aria-label^=\"Original evidence for\"]",
+      "expect": ".research-data-table th[scope=\"rowgroup\"] a[aria-label^=\"Original evidence for\"]:focus-visible",
+      "name": "Reach shared survey evidence by keyboard"
     }
   ],
   "paths": [
@@ -358,7 +397,67 @@
     "milestone/baptist-joint-committee-criticizes-an-appeals-court-ruling-on-texas-classroo/index.html",
     "source/citation/baptist-joint-committee-criticizes-an-appeals-court-ruling-on-texas-classroo/index.html",
     "milestone/virginia-theological-seminary-awards-stephen-colbert-evelyn-mcgee-colbert-de/index.html",
-    "source/citation/virginia-theological-seminary-awards-stephen-colbert-evelyn-mcgee-colbert-de/index.html"
+    "source/citation/virginia-theological-seminary-awards-stephen-colbert-evelyn-mcgee-colbert-de/index.html",
+    "year/1915/index.html",
+    "year/1916/index.html",
+    "year/1917/index.html",
+    "year/1918/index.html",
+    "year/1919/index.html",
+    "year/1920/index.html",
+    "year/1921/index.html",
+    "year/1922/index.html",
+    "year/1923/index.html",
+    "year/1924/index.html",
+    "year/1925/index.html",
+    "year/1926/index.html",
+    "year/1927/index.html",
+    "year/1928/index.html",
+    "year/1929/index.html",
+    "year/1930/index.html",
+    "year/1931/index.html",
+    "year/1932/index.html",
+    "year/1933/index.html",
+    "year/1934/index.html",
+    "year/1935/index.html",
+    "year/1936/index.html",
+    "year/1937/index.html",
+    "year/1938/index.html",
+    "year/1939/index.html",
+    "year/1940/index.html",
+    "year/1941/index.html",
+    "year/1942/index.html",
+    "year/1944/index.html",
+    "year/1945/index.html",
+    "year/1946/index.html",
+    "year/1947/index.html",
+    "year/1948/index.html",
+    "year/1949/index.html",
+    "year/1950/index.html",
+    "year/1951/index.html",
+    "year/1952/index.html",
+    "year/1953/index.html",
+    "year/1954/index.html",
+    "year/1955/index.html",
+    "year/1956/index.html",
+    "year/1957/index.html",
+    "year/1958/index.html",
+    "year/1959/index.html",
+    "year/1960/index.html",
+    "year/1961/index.html",
+    "year/1962/index.html",
+    "year/1963/index.html",
+    "milestone/maryland-delegates-reject-a-compulsory-bible-reading-bill/index.html",
+    "source/citation/maryland-delegates-reject-a-compulsory-bible-reading-bill/index.html",
+    "milestone/houston-dedicates-the-new-temple-beth-israel/index.html",
+    "source/citation/houston-dedicates-the-new-temple-beth-israel/index.html",
+    "milestone/illinois-issues-its-first-bahai-marriage-license/index.html",
+    "source/citation/illinois-issues-its-first-bahai-marriage-license/index.html",
+    "milestone/bahais-form-alaskas-first-local-spiritual-assembly/index.html",
+    "source/citation/bahais-form-alaskas-first-local-spiritual-assembly/index.html",
+    "milestone/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
+    "source/citation/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
+    "milestone/a-worship-building-for-alpine-presbyterian-church-in-longview-is-dedicated/index.html",
+    "source/citation/a-worship-building-for-alpine-presbyterian-church-in-longview-is-dedicated/index.html"
   ],
   "textResizeChecks": [
     {
@@ -419,6 +518,18 @@
     },
     {
       "file": "source/citation/virginia-theological-seminary-awards-stephen-colbert-evelyn-mcgee-colbert-de/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "year/1960/index.html",
+      "selector": "#three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu .event-title"
+    },
+    {
+      "file": "milestone/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/three-lutheran-denominations-convene-to-constitute-the-american-lutheran-chu/index.html",
       "selector": "h1.reading-heading"
     }
   ]
