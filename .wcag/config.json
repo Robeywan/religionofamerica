@@ -49,6 +49,13 @@
       "text": "Sacred Spaces around its Tibetan Buddhist Shrine Room",
       "expect": "#event-list #the-rubin-museum-opens-sacred-spaces-around-its-tibetan-buddhist-shrine-room",
       "name": "Search finds the Rubin Museum’s 2016 Tibetan Buddhist exhibition"
+    },
+    {
+      "file": "year/1966/index.html",
+      "selector": "#history-search",
+      "text": "The Study Quran",
+      "expect": "#event-list #harperone-publishes-the-study-quran",
+      "name": "Keyboard search finds the 2015 edition of The Study Quran"
     }
   ],
   "paths": [
@@ -88,7 +95,19 @@
     "milestone/southern-baptists-call-for-wider-participation-by-people-with-disabilities/index.html",
     "source/citation/southern-baptists-call-for-wider-participation-by-people-with-disabilities/index.html",
     "year/1981/index.html",
-    "sources/year/1981/index.html"
+    "sources/year/1981/index.html",
+    "year/1966/index.html",
+    "sources/year/1966/index.html",
+    "year/2015/index.html",
+    "sources/year/2015/index.html",
+    "milestone/john-hines-is-installed-as-presiding-bishop-of-the-episcopal-church/index.html",
+    "source/citation/john-hines-is-installed-as-presiding-bishop-of-the-episcopal-church/index.html",
+    "milestone/the-supreme-court-upholds-minnesotas-state-fair-booth-rule-in-a-krishna-wors/index.html",
+    "source/citation/the-supreme-court-upholds-minnesotas-state-fair-booth-rule-in-a-krishna-wors/index.html",
+    "milestone/harperone-publishes-the-study-quran/index.html",
+    "source/citation/harperone-publishes-the-study-quran/index.html",
+    "milestone/the-episcopal-diocese-of-the-great-lakes-elects-its-first-diocesan-bishop/index.html",
+    "source/citation/the-episcopal-diocese-of-the-great-lakes-elects-its-first-diocesan-bishop/index.html"
   ],
   "textResizeChecks": [
     {
@@ -105,6 +124,14 @@
     },
     {
       "file": "milestone/southern-baptists-call-for-wider-participation-by-people-with-disabilities/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "year/2026/index.html",
+      "selector": "#the-episcopal-diocese-of-the-great-lakes-elects-its-first-diocesan-bishop .event-title"
+    },
+    {
+      "file": "milestone/the-episcopal-diocese-of-the-great-lakes-elects-its-first-diocesan-bishop/index.html",
       "selector": "h1.event-title"
     }
   ]
