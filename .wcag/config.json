@@ -35,6 +35,13 @@
       "key": "Enter",
       "expect": "#year-grid [data-year=\"2025\"][aria-current=\"page\"]",
       "name": "Previous year selected by keyboard"
+    },
+    {
+      "file": "year/1988/index.html",
+      "selector": "#history-search",
+      "text": "Furnishing American Synagogues",
+      "expect": "#event-list #the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis",
+      "name": "Search from 1988 finds the 2026 American synagogue exhibition"
     }
   ],
   "paths": [
@@ -54,6 +61,32 @@
     "source/citation/duke-ellington-premieres-his-first-sacred-concert/index.html",
     "source/citation/birminghams-16th-street-baptist-church-opens-an-education-center/index.html",
     "source/citation/american-university-dedicates-the-kay-spiritual-life-center/index.html",
-    "source/citation/eastern-state-opens-an-exhibit-on-jewish-life-in-prison/index.html"
+    "source/citation/eastern-state-opens-an-exhibit-on-jewish-life-in-prison/index.html",
+    "year/1988/index.html",
+    "year/2016/index.html",
+    "sources/year/1988/index.html",
+    "sources/year/2016/index.html",
+    "milestone/iowas-amish-school-dispute-draws-statewide-attention/index.html",
+    "source/citation/iowas-amish-school-dispute-draws-statewide-attention/index.html",
+    "milestone/the-fezana-journal-begins-publication/index.html",
+    "source/citation/the-fezana-journal-begins-publication/index.html",
+    "milestone/federal-agencies-publish-rules-for-faith-based-social-services-partnerships/index.html",
+    "source/citation/federal-agencies-publish-rules-for-faith-based-social-services-partnerships/index.html",
+    "milestone/the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis/index.html",
+    "source/citation/the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis/index.html"
+  ],
+  "textResizeChecks": [
+    {
+      "file": "year/2026/index.html",
+      "selector": "#the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis .event-title"
+    },
+    {
+      "file": "milestone/the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis/index.html",
+      "selector": "h1.reading-heading"
+    }
   ]
 }

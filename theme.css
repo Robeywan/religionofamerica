@@ -432,7 +432,10 @@ main :is(.era-sidebar .era-button, .year-grid .year-cell, .year-controls .icon-b
 .year-key { gap: 12px; flex-wrap: wrap; color: var(--muted); font-size: .8125rem; }
 .results-heading { gap: 12px; margin-bottom: 12px; }
 .results-heading h3 { font-size: 2.25rem; overflow-wrap: anywhere; }
-.event-card { border-left: 4px solid var(--tab-edge); }
+.event-card {
+  border-left: 4px solid var(--tab-edge);
+  overflow-wrap: anywhere;
+}
 .event-meta { color: var(--muted); flex-wrap: wrap; font-size: .8125rem; }
 .tradition-tag, .nearby-card .tradition-tag {
   font-size: .8125rem;

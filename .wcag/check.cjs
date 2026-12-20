@@ -60,7 +60,8 @@ async function test(){
  walk();if(!files.length)throw Error('No HTML in output');
  if(!files.includes('index.html')&&!setup.entry)throw Error('Missing entry page');
  for(const f of files)structure(f);
- const pages=new Set([setup.entry||'index.html',...(setup.paths||[]),...process.argv.slice(3)]);
+ const resizeChecks=setup.textResizeChecks||[];
+ const pages=new Set([setup.entry||'index.html',...(setup.paths||[]),...resizeChecks.map(check=>check.file),...process.argv.slice(3)]);
  if(files.length<=12)files.forEach(f=>pages.add(f));
  else {
   const sample=[...families.values()];
@@ -96,6 +97,27 @@ async function test(){
      if(result.overflow>1)rec.violations.push({state,id:'horizontal-overflow-review',count:1});
     }
     await scan('initial');
+    for (const check of resizeChecks.filter(check => check.file === file)) {
+     const heading = page.locator(check.selector);
+     await heading.waitFor({state: 'visible'});
+     const fits = await heading.evaluate(element => {
+      const previousStyle = element.getAttribute('style');
+      element.style.fontSize = Number.parseFloat(getComputedStyle(element).fontSize) * 2 + 'px';
+      element.style.lineHeight = '1.5';
+      element.style.letterSpacing = '0.12em';
+      element.style.wordSpacing = '0.16em';
+      const bounds = element.getBoundingClientRect();
+      const text = document.createRange();
+      text.selectNodeContents(element);
+      const lines = [...text.getClientRects()];
+      if (previousStyle === null) element.removeAttribute('style');
+      else element.setAttribute('style', previousStyle);
+      return lines.length > 0 && lines.every(line => line.left >= bounds.left - 1 && line.right <= bounds.right + 1);
+     });
+     const state = '200% heading size with custom text spacing';
+     rec.states.push(state);
+     if (!fits) rec.violations.push({state, id: 'resized-heading-overflow', count: 1});
+    }
     await page.keyboard.press('Tab');
     rec.focus=await page.evaluate(()=>{const el=document.activeElement;return el&&el!==document.body?el.tagName:null});
     if(!rec.focus&&await page.locator('a[href]:visible, button:visible:enabled, input:visible:enabled, select:visible:enabled, summary:visible').count())throw Error('First Tab did not reach an interactive element');
