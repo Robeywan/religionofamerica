@@ -40,6 +40,16 @@ function eventHrefs(html) {
   return hrefs(html).filter(url => url.startsWith('/milestone/'));
 }
 
+test('each year in A Changing Landscape has at least 150 distinct milestones', () => {
+  for (let year = 1965; year <= 2026; year++) {
+    const records = itemsByYear.get(year) ?? [];
+    const titles = new Set(records.map(record => record.title.normalize('NFKC')
+      .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
+    assert.equal(titles.size, records.length, `${year} has a repeated milestone title`);
+    assert.ok(titles.size >= 150, `${year} has ${titles.size} milestones`);
+  }
+});
+
 test('the year directory links to every year under its era without JavaScript', () => {
   const html = page(YEAR_DIRECTORY);
   const content = main(html);
