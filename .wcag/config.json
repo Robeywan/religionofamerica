@@ -56,6 +56,13 @@
       "text": "The Study Quran",
       "expect": "#event-list #harperone-publishes-the-study-quran",
       "name": "Keyboard search finds the 2015 edition of The Study Quran"
+    },
+    {
+      "file": "year/2013/index.html",
+      "selector": "#history-search",
+      "text": "garden of peace and reflection",
+      "expect": "#event-list #minnesota-hindus-break-ground-for-a-garden-of-peace-and-reflection",
+      "name": "Keyboard search finds the 2015 Minnesota Hindu temple garden"
     }
   ],
   "paths": [
@@ -107,7 +114,19 @@
     "milestone/harperone-publishes-the-study-quran/index.html",
     "source/citation/harperone-publishes-the-study-quran/index.html",
     "milestone/the-episcopal-diocese-of-the-great-lakes-elects-its-first-diocesan-bishop/index.html",
-    "source/citation/the-episcopal-diocese-of-the-great-lakes-elects-its-first-diocesan-bishop/index.html"
+    "source/citation/the-episcopal-diocese-of-the-great-lakes-elects-its-first-diocesan-bishop/index.html",
+    "year/2006/index.html",
+    "sources/year/2006/index.html",
+    "year/2013/index.html",
+    "sources/year/2013/index.html",
+    "milestone/executive-order-11246-bars-religious-discrimination-by-federal-contractors/index.html",
+    "source/citation/executive-order-11246-bars-religious-discrimination-by-federal-contractors/index.html",
+    "milestone/hartford-seminary-establishes-a-center-for-religion-research/index.html",
+    "source/citation/hartford-seminary-establishes-a-center-for-religion-research/index.html",
+    "milestone/minnesota-hindus-break-ground-for-a-garden-of-peace-and-reflection/index.html",
+    "source/citation/minnesota-hindus-break-ground-for-a-garden-of-peace-and-reflection/index.html",
+    "milestone/the-union-for-reform-judaism-adopts-a-supreme-court-ethics-resolution/index.html",
+    "source/citation/the-union-for-reform-judaism-adopts-a-supreme-court-ethics-resolution/index.html"
   ],
   "textResizeChecks": [
     {
@@ -132,6 +151,14 @@
     },
     {
       "file": "milestone/the-episcopal-diocese-of-the-great-lakes-elects-its-first-diocesan-bishop/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "year/1965/index.html",
+      "selector": "#executive-order-11246-bars-religious-discrimination-by-federal-contractors .event-title"
+    },
+    {
+      "file": "milestone/executive-order-11246-bars-religious-discrimination-by-federal-contractors/index.html",
       "selector": "h1.event-title"
     }
   ]
