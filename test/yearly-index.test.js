@@ -51,13 +51,13 @@ test('each year in A Changing Landscape has at least 150 distinct milestones', (
 });
 
 test('Faith in Modern America preserves distinct milestones and per-year coverage', () => {
-  const yearsAtTarget = new Set([1914, 1915, 1916, 1917, 1920, 1934, 1950, 1960]);
+  const yearsAtTarget = new Set([1914, 1915, 1916, 1917, 1918, 1920, 1924, 1930, 1932, 1934, 1948, 1950, 1958, 1960, 1962]);
   for (let year = 1914; year <= 1964; year++) {
     const records = itemsByYear.get(year) ?? [];
     const titles = new Set(records.map(record => record.title.normalize('NFKC')
       .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
     assert.equal(titles.size, records.length, `${year} has a repeated milestone title`);
-    assert.ok(titles.size >= (yearsAtTarget.has(year) ? 150 : 84), `${year} has ${titles.size} milestones`);
+    assert.ok(titles.size >= (yearsAtTarget.has(year) ? 150 : 100), `${year} has ${titles.size} milestones`);
   }
 });
 
@@ -164,6 +164,42 @@ test('the merged 1920 Bahá’í record retains both permanent pages and sources
   const sourcePage = page(milestoneCitationUrl(duplicate));
   assert.ok(hrefs(sourcePage).includes(milestoneUrl(indexed)));
   assert.ok(hrefs(sourcePage).includes(esc(duplicate.sourceUrl)));
+});
+
+test('chronology corrections retain milestone and citation permalinks', () => {
+  const moved = events.find(event => event.id === 'theodore-edgar-mccarrick-is-appointed-bishop-of-metuchen-new-jersey');
+  assert.equal(moved.year, 1981);
+  assert.ok(eventHrefs(main(page(yearUrl(1981)))).includes(milestoneUrl(moved)));
+
+  const milone = events.find(event => event.id === 'anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska');
+  const paola = events.find(event => event.id === 'saint-francis-of-paola-parish-is-established-in-greenpoint-brooklyn');
+  const berkeley = events.find(event => event.id === 'berkeley-buddhists-dedicate-a-temple-on-channing-way');
+  const corrected = [
+    {event: milone, year: 1981, formerYear: 1918, previousId: `${milone.id}-2`},
+    {event: paola, year: 1918, formerYear: 1920, previousId: 'the-brooklyn-diocese-establishes-saint-francis-of-paola-parish-in-greenpoint'},
+    {event: berkeley, year: 1921, formerYear: 1921, previousId: 'the-berkeley-buddhist-temple-is-dedicated'}
+  ];
+  for (const {event, year, formerYear, previousId} of corrected) {
+    assert.equal(event.year, year);
+    const previous = event.duplicateEntries.find(entry => entry.id === previousId);
+    const previousUrl = milestoneUrl(previous);
+    assert.equal(previous.year, year);
+    assert.ok(!eventHrefs(main(page(yearUrl(formerYear)))).includes(previousUrl));
+    const yearLinks = eventHrefs(main(page(yearUrl(year))));
+    assert.ok(yearLinks.includes(milestoneUrl(event)));
+    assert.ok(!yearLinks.includes(previousUrl));
+    const previousHtml = page(previousUrl);
+    assert.equal(metadata(previousHtml, previousUrl, 'Article').temporalCoverage, String(year));
+    assert.ok(hrefs(main(previousHtml)).includes(milestoneUrl(event)));
+    const citationLinks = hrefs(main(page(milestoneCitationUrl(previous))));
+    assert.ok(citationLinks.includes(milestoneUrl(event)));
+    assert.ok(citationLinks.includes(esc(previous.sourceUrl)));
+  }
+  const mainCitation = metadata(page(milestoneUrl(milone)), milestoneUrl(milone), 'Article').citation;
+  assert.equal(mainCitation.url, milone.sourceUrl);
+
+  const baptist = {id: 'the-national-baptist-convention-u-s-a-inc-convenes-in-memphis'};
+  assert.match(main(page(milestoneUrl(baptist))), /convenes in St\. Louis/);
 });
 
 test('the sitemap matches the public HTML inventory and the build includes the timeline dataset', () => {

@@ -174,6 +174,29 @@
       "destination": "/milestone/bahai-delegates-choose-the-design-for-the-wilmette-temple/",
       "expect": "nav[aria-label=\"Related records\"] a[href=\"/source/citation/bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design/\"]",
       "name": "The original Bahá’í permalink leads to the indexed milestone and its additional citation"
+    },
+    {
+      "file": "year/1918/index.html",
+      "selector": "#history-search",
+      "text": "training school for military camp workers",
+      "expect": "#event-list #the-jewish-welfare-board-opens-a-training-school-for-military-camp-workers",
+      "name": "Search finds the Jewish Welfare Board’s training school"
+    },
+    {
+      "file": "milestone/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/index.html",
+      "selector": "a[href=\"/source/citation/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/\"]",
+      "key": "Enter",
+      "destination": "/source/citation/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/",
+      "expect": "h1.reading-heading",
+      "name": "Howard Thurman’s milestone opens its citation by keyboard"
+    },
+    {
+      "file": "milestone/anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska-2/index.html",
+      "selector": "nav[aria-label=\"Related records\"] a",
+      "key": "Enter",
+      "destination": "/milestone/anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska/",
+      "expect": "time[datetime=\"1981\"]",
+      "name": "The original Milone permalink opens the milestone in its corrected year"
     }
   ],
   "paths": [
@@ -484,7 +507,13 @@
     "milestone/saint-john-neumann-parish-is-established-in-bryn-mawr/index.html",
     "source/citation/saint-john-neumann-parish-is-established-in-bryn-mawr/index.html",
     "milestone/bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design/index.html",
-    "source/citation/bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design/index.html"
+    "source/citation/bahai-temple-unity-selects-louis-bourgeoiss-wilmette-design/index.html",
+    "milestone/the-jewish-welfare-board-opens-a-training-school-for-military-camp-workers/index.html",
+    "source/citation/the-jewish-welfare-board-opens-a-training-school-for-military-camp-workers/index.html",
+    "milestone/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/index.html",
+    "source/citation/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/index.html",
+    "milestone/anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska-2/index.html",
+    "source/citation/anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska-2/index.html"
   ],
   "textResizeChecks": [
     {
@@ -566,6 +595,14 @@
     {
       "file": "source/citation/the-methodist-episcopal-church-opens-local-preaching-licenses-to-women/index.html",
       "selector": "h1.reading-heading"
+    },
+    {
+      "file": "year/1918/index.html",
+      "selector": "#the-jewish-welfare-board-opens-a-training-school-for-military-camp-workers .event-title"
+    },
+    {
+      "file": "milestone/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/index.html",
+      "selector": "h1.event-title"
     }
   ]
 }

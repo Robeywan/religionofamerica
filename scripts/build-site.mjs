@@ -177,9 +177,11 @@ function sectionPage({view, pathname, heading, description, type, mainEntity}) {
 }
 
 const head = template.match(/<head>[\s\S]+?<\/head>/)?.[0].replace(/^\s*<script src=.+<\/script>\n/gm, '');
+// The shared navigation symbols set their own coordinate system.
 const header = template.match(/<header class="site-header">[\s\S]+?<\/header>/)?.[0]
   .replace(/    <button class="install-app-button"[\s\S]+?<\/button>\n/, '')
   .replace(/ (?:aria-controls|id)="[^"]+"/g, '')
+  .replace(/ viewBox="0 0 24 24"(?=><use href="\/assets\/navigation-icons\.svg#)/g, '')
   .replace(/<\/svg>\s+(?=\S)/g, '</svg> ');
 const footer = template.match(/<footer class="site-footer">[\s\S]+?<\/footer>/)?.[0];
 if (!head || !header || !footer) throw new Error('The Yearly Index template is missing the shared site layout.');
@@ -231,12 +233,17 @@ function milestonePage(event) {
   const pathname = milestoneUrl(event);
   const title = `${event.title} | Religion of America`;
   const indexed = event.indexedMilestone;
-  const citations = [event, ...(event.duplicateEntries ?? [])].map(entry => ({
+  const sources = new Map([[event.sourceUrl, event]]);
+  for (const duplicate of event.duplicateEntries ?? []) {
+    if (!sources.has(duplicate.sourceUrl)) sources.set(duplicate.sourceUrl, duplicate);
+  }
+  const entries = [...sources.values()];
+  const citations = entries.map(entry => ({
     '@type': 'CreativeWork', '@id': relativeUrl(milestoneCitationUrl(entry)), name: entry.sourceLabel, url: entry.sourceUrl
   }));
   const relatedLinks = indexed
     ? `<a href="${milestoneUrl(indexed)}">Yearly Index entry for this event</a>`
-    : (event.duplicateEntries ?? []).map(entry =>
+    : entries.slice(1).map(entry =>
       `<a href="${milestoneCitationUrl(entry)}">Additional citation from ${esc(entry.sourceLabel)}</a>`
     ).join('\n');
   const content = `<nav class="reading-navigation" aria-label="Milestone navigation">
