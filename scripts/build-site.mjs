@@ -187,7 +187,9 @@ const footer = template.match(/<footer class="site-footer">[\s\S]+?<\/footer>/)?
 if (!head || !header || !footer) throw new Error('The Yearly Index template is missing the shared site layout.');
 
 function readingPage({title, description, pathname, data, content, section = 'timeline'}) {
-  const metadata = withMeta(head, title, description, pathname, data).replace(/>\s+(?=<)/g, '>');
+  const metadata = withMeta(head, title, description, pathname, data)
+    .replace(' type="image/svg+xml"', '')
+    .replace(/>\s+(?=<)/g, '>');
   return `<!doctype html>
 <html lang="en">
 ${metadata}
@@ -200,7 +202,7 @@ ${content}
 ${footer}
 </body>
 </html>
-`.replace(/^ +(?=<)|^ *\n/gm, '');
+`.replace(/>[\t ]*\r?\n\s*(?=<)/g, '>');
 }
 
 function allYearsPage() {

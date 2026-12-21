@@ -197,6 +197,38 @@
       "destination": "/milestone/anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska/",
       "expect": "time[datetime=\"1981\"]",
       "name": "The original Milone permalink opens the milestone in its corrected year"
+    },
+    {
+      "file": "year/1931/index.html",
+      "selector": "a[href=\"/milestone/the-greek-orthodox-community-in-phoenix-holds-its-first-divine-liturgy/\"]",
+      "ready": "#history-search",
+      "key": "Enter",
+      "destination": "/milestone/the-greek-orthodox-community-in-phoenix-holds-its-first-divine-liturgy/",
+      "expect": "h1.event-title",
+      "name": "Open the Phoenix Greek Orthodox milestone from 1931 by keyboard"
+    },
+    {
+      "file": "year/1936/index.html",
+      "selector": "#history-search",
+      "text": "Hakalau Jōdo Mission dedicates its new temple",
+      "expect": "#event-list #hakalau-jodo-mission-dedicates-its-new-temple",
+      "name": "Search finds the Hakalau Jōdo Mission dedication"
+    },
+    {
+      "file": "milestone/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html",
+      "selector": "a[href=\"/source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/\"]",
+      "key": "Enter",
+      "destination": "/source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/",
+      "expect": "h1.reading-heading",
+      "name": "The La Plata Project milestone opens its citation by keyboard"
+    },
+    {
+      "file": "sources/year/1943/index.html",
+      "selector": "#citations a[href=\"/source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/\"]",
+      "key": "Enter",
+      "destination": "/source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/",
+      "expect": "a[href=\"/milestone/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/\"]",
+      "name": "The 1943 source list opens the La Plata Project citation by keyboard"
     }
   ],
   "paths": [
@@ -513,7 +545,19 @@
     "milestone/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/index.html",
     "source/citation/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/index.html",
     "milestone/anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska-2/index.html",
-    "source/citation/anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska-2/index.html"
+    "source/citation/anthony-michael-milone-is-appointed-auxiliary-bishop-of-omaha-nebraska-2/index.html",
+    "milestone/the-greek-orthodox-community-in-phoenix-holds-its-first-divine-liturgy/index.html",
+    "source/citation/the-greek-orthodox-community-in-phoenix-holds-its-first-divine-liturgy/index.html",
+    "milestone/hakalau-jodo-mission-dedicates-its-new-temple/index.html",
+    "source/citation/hakalau-jodo-mission-dedicates-its-new-temple/index.html",
+    "milestone/the-buddhist-church-of-sacramento-dedicates-its-young-buddhist-association-h/index.html",
+    "source/citation/the-buddhist-church-of-sacramento-dedicates-its-young-buddhist-association-h/index.html",
+    "milestone/quaker-hill-hostel-opens-for-refugees-in-richmond-indiana/index.html",
+    "source/citation/quaker-hill-hostel-opens-for-refugees-in-richmond-indiana/index.html",
+    "milestone/mennonites-open-their-first-civilian-public-service-camp-in-grottoes/index.html",
+    "source/citation/mennonites-open-their-first-civilian-public-service-camp-in-grottoes/index.html",
+    "milestone/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html",
+    "source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html"
   ],
   "textResizeChecks": [
     {
@@ -603,6 +647,14 @@
     {
       "file": "milestone/howard-thurman-lectures-on-faith-at-the-national-baptist-convention/index.html",
       "selector": "h1.event-title"
+    },
+    {
+      "file": "milestone/the-buddhist-church-of-sacramento-dedicates-its-young-buddhist-association-h/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html",
+      "selector": "h1.reading-heading"
     }
   ]
 }
