@@ -106,6 +106,7 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
   box-shadow: var(--panel-shadow);
 }
 .brand { color: #103b53; }
+.brand.home-title { max-width: 40%; overflow-wrap: anywhere; }
 .brand > span { font-size: clamp(1.625rem, 2.4vw, 2.125rem); }
 .brand img { border-radius: 50%; box-shadow: 0 0 0 2px #f7ce6d; }
 .site-header nav {
@@ -581,6 +582,7 @@ main .timeline-polls-link[href]:hover, main .modern-research th a.text-button:ho
   .map-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; }
 }
 @media (max-width: 1030px) {
+  .brand.home-title { max-width: 100%; }
   .site-header { flex-direction: column; gap: 16px; padding-block: 15px; }
   .site-header nav { width: min(100%, 50rem); grid-template-columns: 1fr 1.18fr 1.2fr 1fr; }
   .site-header nav a.nav-link { padding: 10px 6px; }

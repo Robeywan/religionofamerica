@@ -141,9 +141,13 @@ function fillTimeline(document, year, heading = yearHeading(year)) {
 
 function yearPage(year, pathname) {
   const items = byYear.get(year);
-  const title = pathname === '/' ? 'Religion of America' : `${yearHeading(year)} | Religion of America`;
+  const title = pathname === '/' ? 'American Religious History' : `${yearHeading(year)} | Religion of America`;
+  const pageTemplate = pathname === '/' ? template
+    .replace('class="brand"', 'class="brand home-title"')
+    .replace('aria-label="Religion of America home"', `aria-label="${title} home"`)
+    .replace('<span>Religion of America</span>', `<span>${title}</span>`) : template;
   const description = `Explore ${entryCount(items.length)} for ${year} in the Religion of America historical index.`;
-  const document = withMeta(template, title, description, pathname, {
+  const document = withMeta(pageTemplate, title, description, pathname, {
     '@type': 'CollectionPage',
     '@id': relativeUrl(pathname),
     name: title,

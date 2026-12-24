@@ -9,6 +9,13 @@
   ],
   "probes": [
     {
+      "file": "index.html",
+      "selector": ".brand[aria-label=\"American Religious History home\"]",
+      "key": "Enter",
+      "expect": ".brand > span:text-is(\"American Religious History\")",
+      "name": "The homepage title returns to American Religious History by keyboard"
+    },
+    {
       "file": "year/1965/index.html",
       "selector": "#next-year",
       "key": "Enter",
@@ -560,6 +567,10 @@
     "source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html"
   ],
   "textResizeChecks": [
+    {
+      "file": "index.html",
+      "selector": ".brand.home-title > span"
+    },
     {
       "file": "year/2026/index.html",
       "selector": "#the-cleveland-museum-of-art-opens-an-exhibition-on-american-synagogue-furnis .event-title"

@@ -10,6 +10,10 @@ import {
 } from './research-index.js';
 
 const $ = id => document.getElementById(id);
+const brand = document.querySelector('.site-header .brand');
+const brandLabel = brand.querySelector('span');
+const homeTitle = brandLabel.textContent;
+const isHomePage = () => location.pathname === '/' || location.pathname === '/index.html';
 const state = {year:HOME_YEAR,decade:decadeFor(HOME_YEAR),tradition:'all',search:'',highlights:false,view:'timeline',mapState:'VA',reportingRegion:null,mapReligion:'Christian',mapPeriod:'2024',mapYear:2024};
 const eraCounts = new Map(ERAS.map(era => [era.start, 0]));
 let renderedLocation = location.href;
@@ -56,6 +60,16 @@ function viewAddress(view) {
   return `${MAP_URL}#map/${state.mapPeriod}/${encodeURIComponent(state.mapReligion)}/${geography}${year}`;
 }
 
+function syncHeader() {
+  $('timeline-nav').href = viewAddress('timeline');
+  const title = isHomePage() ? homeTitle : 'Religion of America';
+  if (brandLabel.textContent !== title) {
+    brand.classList.toggle('home-title', isHomePage());
+    brandLabel.textContent = title;
+    brand.setAttribute('aria-label', `${title} home`);
+  }
+}
+
 function updateAddress(addHistory = false) {
   const address = viewAddress(state.view);
   if (address !== location.pathname + location.hash) {
@@ -63,7 +77,7 @@ function updateAddress(addHistory = false) {
     else history.replaceState(null, '', address);
   }
   renderedLocation = location.href;
-  $('timeline-nav').href = viewAddress('timeline');
+  syncHeader();
 }
 
 function selectView(view, addHistory = false) {
@@ -85,7 +99,7 @@ function restoreLocation(fragment) {
     state.year = route === '#year' && /^\d{4}$/.test(period) ? clampYear(period) : pathYear ?? HOME_YEAR;
     state.decade = decadeFor(state.year);
   }
-  $('timeline-nav').href = viewAddress('timeline');
+  syncHeader();
   if (route !== '#map' || !snapshots.length) return true;
 
   const snapshot = snapshots.find(record => record.id === period);
@@ -144,7 +158,7 @@ function renderIndex(){
   if (state.view === 'timeline') {
     const heading = yearHeading(state.year);
     $('page-heading').textContent = heading;
-    document.title = location.pathname === '/' && state.year === HOME_YEAR ? 'Religion of America' : `${heading} | Religion of America`;
+    document.title = isHomePage() && state.year === HOME_YEAR ? homeTitle : `${heading} | Religion of America`;
   }
   const focused=document.activeElement;
   let restoreFocus;
