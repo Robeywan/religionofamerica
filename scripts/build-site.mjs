@@ -202,7 +202,7 @@ ${content}
 ${footer}
 </body>
 </html>
-`.replace(/>[\t ]*\r?\n\s*(?=<)/g, '>');
+`.replace(/^ +(?=<)|^ *\n/gm, '').replace(/>[\t ]*\r?\n\s*(?=<)/g, '>');
 }
 
 function allYearsPage() {
@@ -257,7 +257,6 @@ ${relatedLinks ? `<nav class="reading-navigation" aria-label="Related records">$
   return readingPage({title, description: event.summary, pathname, data: {
     '@type': 'Article',
     '@id': relativeUrl(pathname),
-    mainEntityOfPage: relativeUrl(pathname),
     headline: event.title,
     description: event.summary,
     temporalCoverage: String(event.year),

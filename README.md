@@ -3,7 +3,9 @@ Religion of America explores religious history in the American colonies and Unit
 
 ## Yearly Index
 
-The site build generates the Yearly Index, the [year directory](https://religionofamerica.org/year/), a page for each year, and a permanent page for each milestone. The HTML and XML sitemap are generated from the public records in `assets/events.json`. That file also supplies the structured data for the interactive index.
+The site build generates the Yearly Index, the [year directory](https://americanreligioushistory.com/year/), a page for each year, and a permanent page for each milestone. The HTML and XML sitemap are generated from the public records in `assets/events.json`. That file also supplies the structured data for the interactive index.
+
+GitHub Pages serves the primary domain. The Cloudflare Worker in `scripts/legacy-domain-redirect.mjs` forwards requests from ReligionOfAmerica.org and its www address to the corresponding primary URL. Its service worker endpoint lets existing app installations pick up the move.
 
 Run `node scripts/assign-milestone-ids.mjs` after adding new milestones. Keep each published `id` when editing a title, year, description, or citation. The ID is used in the milestone's permanent `/milestone/<id>/` URL.
 

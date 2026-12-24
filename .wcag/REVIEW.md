@@ -124,3 +124,10 @@ Record date, build or commit, reviewer, page and state, affected criteria, brows
 - Edge checked visible focus, heading and link names, year-to-milestone-to-citation navigation with scripting disabled, and reflow at 1366, 768 and 320 CSS pixels. The mobile review covered forced colors, custom text spacing at 200% text size, portrait and landscape touch emulation, and search and its empty state. The service worker reopened the previously visited 1943 reading pages and served cached navigation icons offline.
 - Shared reading pages omit redundant markup whitespace to fit the GitHub Pages size limit. The sampled original and compacted pages had matching visible text and geometry at all three widths and pixel-identical desktop and tablet captures. Narrow screenshots of the original and updated layout were reviewed alongside the new milestone.
 - Full screen-reader use, physical touch, browser zoom and broader manual contrast checks remain open.
+
+### 2026-12-24 UTC — AmericanReligiousHistory.com domain migration
+
+- The primary domain supplies canonical URLs, structured identifiers and sitemap entries. The legacy domain forwards public paths and query strings over HTTPS. The legacy service worker endpoint supports online forwarding and access to previously cached pages when offline.
+- The build removes redundant markup indentation and a duplicate article URL to fit the GitHub Pages size limit. Edge compared rendered text and layout with the published milestone and confirmed matching geometry at 1366, 768 and 320 CSS pixels. It also checked visible focus, heading names and native milestone-to-citation links with JavaScript disabled.
+- Unit tests exercise the legacy forwarding response, the service worker update and offline fallback. The release checks cover the existing year, milestone, citation, map and source paths. Live checks verify the direct and forwarded URLs, sitemap origin and app resources.
+- Full screen-reader use, physical touch, browser zoom and broader manual contrast checks remain open.
