@@ -112,7 +112,7 @@ function restoreSnapshotTables({schema, tokens, data}) {
   return decode(data);
 }
 
-export function decodeSnapshotPart(part) {
+export function decodeResearchData(part) {
   if (part?.encoding === 'snapshot-tables-v2') {
     part = restoreSnapshotTables(part);
   } else if (part?.encoding === 'snapshot-strings-v1') {
@@ -121,6 +121,11 @@ export function decodeSnapshotPart(part) {
   } else if (part?.encoding !== undefined) {
     throw new Error('Unknown state-record encoding');
   }
+  return part;
+}
+
+export function decodeSnapshotPart(encoded) {
+  const part = decodeResearchData(encoded);
   if (!Array.isArray(part?.snapshots)) throw new Error('Invalid state-record data part');
   return part;
 }

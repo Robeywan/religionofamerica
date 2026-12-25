@@ -8,7 +8,7 @@ import {
   esc, eventCard, milestoneCitationUrl, milestoneUrl, nearbyCards, traditionName, validYear, yearHeading, yearLinks, yearUrl, yearWithNoEntries
 } from '../yearly-index.js';
 import {ABOUT_URL, COVERAGE_URL, MAP_URL, SOURCES_URL, datasetUrl, decodeSnapshotPart, hasHistoricalPublications, researchYearUrl} from '../research-index.js';
-import {encodeSnapshotPart} from './compact-snapshots.mjs';
+import {encodeResearchData, encodeSnapshotPart, researchTables} from './compact-snapshots.mjs';
 import {loadResearchPages, readResourceCards, staticResearchPanels, writeResearchPages} from './research-pages.mjs';
 
 const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)));
@@ -35,6 +35,9 @@ for (const event of [...events, ...duplicateEntries]) {
   }
   if (!['title', 'tradition', 'summary', 'sourceLabel', 'sourceUrl'].every(key => typeof event[key] === 'string' && event[key].trim())) {
     throw new Error(`Incomplete public milestone: ${event.id}`);
+  }
+  if (event.tradition.length > 100 || /[\r\n{}<>]/.test(event.tradition)) {
+    throw new Error(`Invalid public tradition label for ${event.id}.`);
   }
   if (new URL(event.sourceUrl).protocol !== 'https:') throw new Error(`An HTTPS citation is required for ${event.id}.`);
   identifiers.add(event.id);
@@ -182,12 +185,29 @@ function sectionPage({view, pathname, heading, description, type, mainEntity}) {
 }
 
 const head = template.match(/<head>[\s\S]+?<\/head>/)?.[0].replace(/^\s*<script src=.+<\/script>\n/gm, '');
-// The shared navigation symbols set their own coordinate system.
+// On static reading pages the same four decorative symbols would otherwise
+// be repeated in over 100,000 documents. Render them from the shared CSS.
+const iconRules = [];
+const sprite = fs.readFileSync(path.join(root, 'assets/navigation-icons.svg'), 'utf8');
 const header = template.match(/<header class="site-header">[\s\S]+?<\/header>/)?.[0]
   .replace(/    <button class="install-app-button"[\s\S]+?<\/button>\n/, '')
   .replace(/ (?:aria-controls|id)="[^"]+"/g, '')
-  .replace(/ viewBox="0 0 24 24"(?=><use href="\/assets\/navigation-icons\.svg#)/g, '')
-  .replace(/<\/svg>\s+(?=\S)/g, '</svg> ');
+  .replace(/\s*<svg aria-hidden="true"[^>]*><use href="\/assets\/navigation-icons\.svg#([a-z]+)"\/><\/svg>\s*/g, (_, name) => {
+    const symbol = sprite.match(new RegExp('<symbol id="' + name + '" viewBox="0 0 24 24">([\\s\\S]+?)</symbol>'));
+    if (!symbol) throw new Error('Missing navigation symbol: ' + name);
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + symbol[1] + '</svg>';
+    const href = {timeline: YEAR_DIRECTORY, map: MAP_URL, about: ABOUT_URL, sources: SOURCES_URL}[name];
+    if (!href) throw new Error('Missing navigation destination: ' + name);
+    iconRules.push(`.site-header nav a[href="${href}"]::before { --icon: url("data:image/svg+xml,${encodeURIComponent(svg)}"); }`);
+    return '';
+  });
+if (iconRules.length !== 4) throw new Error('Incomplete reading navigation icons');
+const readingStyles = [
+  fs.readFileSync(path.join(root, 'styles.css'), 'utf8'),
+  '.site-header nav a::before { content: ""; display: block; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }',
+  ...iconRules,
+  fs.readFileSync(path.join(root, 'theme.css'), 'utf8').replaceAll('.site-header nav svg', '.site-header nav a::before')
+].join('\n');
 const footer = template.match(/<footer class="site-footer">[\s\S]+?<\/footer>/)?.[0];
 if (!head || !header || !footer) throw new Error('The Yearly Index template is missing the shared site layout.');
 
@@ -197,7 +217,9 @@ if (!head || !header || !footer) throw new Error('The Yearly Index template is m
 function compactLayout(markup) {
   return markup.replace(/ (aria-current|aria-hidden|charset|class|content|height|name|rel|target|width)="([a-zA-Z0-9_#-]+)"/g, ' $1=$2');
 }
-const readingHead = compactLayout(head.replace(' type="image/svg+xml"', '').replace('</head>', ''));
+const readingHead = compactLayout(head.replace(' type="image/svg+xml"', '').replace('</head>', '')
+  .replace(/<link rel="stylesheet" href="\/styles.css[^"]*">\s*<link rel="stylesheet" href="\/theme.css[^"]*">/,
+    '<link rel="stylesheet" href="/reading.css?v=257">'));
 const readingFooter = compactLayout(footer);
 const readingHeaders = new Map();
 
@@ -306,6 +328,8 @@ for (const file of publicFiles) {
   fs.mkdirSync(path.dirname(destination), {recursive: true});
   if (file === 'assets/events.json') {
     fs.writeFileSync(destination, JSON.stringify(events));
+  } else if (researchTables.has(path.basename(file))) {
+    fs.writeFileSync(destination, JSON.stringify(encodeResearchData(readAsset(path.basename(file)))));
   } else if (/^assets\/(?:modern-state-records|state-year-research)-part-\d+\.json$/.test(file)) {
     const records = decodeSnapshotPart(readAsset(path.basename(file)));
     fs.writeFileSync(destination, JSON.stringify(encodeSnapshotPart(records)));
@@ -333,6 +357,7 @@ function writeAttachment(url, contents) {
   fs.writeFileSync(filename, contents);
 }
 
+writeAttachment('/reading.css', readingStyles);
 writePage('/', yearPage(HOME_YEAR, '/'));
 writePage(YEAR_DIRECTORY, allYearsPage());
 for (const year of YEARS) writePage(yearUrl(year), yearPage(year, yearUrl(year)));

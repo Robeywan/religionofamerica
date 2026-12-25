@@ -1,4 +1,17 @@
-// Encode only generated map files. Keep source data and public CSVs unchanged.
+// Internal PWA data only. Do not pack the public downloads or yearly index.
+export const researchTables = new Set([
+  'religion-data.json', 'national-religion-data.json', 'state-year-research.json',
+  'modern-state-records.json', 'historical-gss-state-model.json', 'historical-religion-data.json',
+  'state-records-1975-2000.json', 'census-expanded-state-records.json', 'yearly-religion-polls.json'
+]);
+
+export function encodeResearchData(record) {
+  // The offline installer needs this list before the app has been loaded.
+  const table = encodeSnapshotPart(record);
+  if (record.snapshotFiles) table.snapshotFiles = record.snapshotFiles;
+  return table;
+}
+
 export function encodeSnapshotPart(part) {
   const schema = [], tokens = [];
   const shapes = new Map(), references = new Map(), counts = new Map();

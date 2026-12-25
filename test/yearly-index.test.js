@@ -73,6 +73,41 @@ test('every Expansion and Change year has at least 150 distinct sourced mileston
   }
 });
 
+test('A New Nation retains distinct, individually sourced records for all 74 years', () => {
+  // The first eleven years have fewer documented entries. Allow continued additions.
+  const earlyCoverage = [101, 91, 74, 63, 72, 77, 80, 114, 106, 111, 99];
+  for (let year = 1776; year <= 1849; year++) {
+    const records = itemsByYear.get(year) ?? [];
+    const titles = new Set(records.map(record => record.title.normalize('NFKC')
+      .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
+    assert.equal(titles.size, records.length, year + ' has a repeated milestone title');
+    assert.ok(records.length >= (earlyCoverage[year - 1776] ?? 150), 'Lost coverage for ' + year);
+    for (const record of records) {
+      assert.match(record.id, MILESTONE_ID);
+      assert.ok(record.summary?.trim() && record.sourceLabel?.trim(), record.id);
+      assert.match(record.sourceUrl, /^https?:\/\//);
+    }
+  }
+});
+
+test('reading pages retain labeled navigation and a shared offline stylesheet', () => {
+  const css = read('reading.css');
+  const navigation = [...css.matchAll(/\.site-header nav a\[href="([^"]+)"\]::before \{ --icon: url\("data:image\/svg\+xml,/g)];
+  assert.deepEqual(navigation.map(match => match[1]), [YEAR_DIRECTORY, '/map/', '/about/', '/sources/']);
+  assert.match(css, /\.site-header nav a::before \{ display: none; \}/);
+  assert.ok(read('sw.js').includes("resource('reading.css')"));
+  const record = itemsByYear.get(1776).at(-1);
+  for (const url of [YEAR_DIRECTORY, milestoneUrl(record), milestoneCitationUrl(record), '/sources/year/1849/']) {
+    const html = page(url);
+    assert.match(html, /<link rel=stylesheet href="\/reading\.css\?v=\d+">/);
+    const nav = html.match(/<nav\b[^>]*aria-label="Main navigation"[^>]*>([\s\S]+?)<\/nav>/)?.[1];
+    assert.ok(nav, url);
+    assert.deepEqual(hrefs(nav), navigation.map(match => match[1]));
+    assert.deepEqual([...nav.matchAll(/<a\b[^>]*>([^<]+)<\/a>/g)].map(m => m[1].trim()),
+      ['Yearly Index', 'Religion by State', 'About the Project', 'Source Index']);
+  }
+});
+
 test('the year directory links to every year under its era without JavaScript', () => {
   const html = page(YEAR_DIRECTORY);
   const content = main(html);

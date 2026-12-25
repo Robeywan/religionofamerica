@@ -5,9 +5,9 @@ import {
 } from './yearly-index.js';
 import {
   ABOUT_URL, MAP_URL, SOURCES_URL, catalogRow, datasetUrl, hasHistoricalPublications, isHistoricalMap as isOld,
-  loadSnapshotParts, mapCoverageText, mapKind, mapRecords, modelIntervalText,
+  decodeResearchData, loadSnapshotParts, mapCoverageText, mapKind, mapRecords, modelIntervalText,
   prepareSnapshots, reportedCountText, reportedValue, researchYearUrl, reviewDateText, sourceRecordUrl, sourceYears, surveyId
-} from './research-index.js?v=2';
+} from './research-index.js?v=3';
 
 const $ = id => document.getElementById(id);
 const brand = document.querySelector('.site-header .brand');
@@ -680,9 +680,10 @@ async function fetchData(file, signal) {
 }
 
 async function loadResearchData(read) {
-  const pollsRequest = read(POLL_FILE).catch(() => null);
+  const readTable = async file => decodeResearchData(await read(file));
+  const pollsRequest = readTable(POLL_FILE).catch(() => null);
   const [modernData,shapeData,labelData,historicalData,yearResearch,historicalModel,lateCenturyRecords,nationalData,modernRecords,catalog,guide,expandedCensusRecords] = await Promise.all(
-    RESEARCH_FILES.map(read)
+    RESEARCH_FILES.map(readTable)
   );
   await Promise.all([
     loadSnapshotParts(yearResearch, 'state-year-research', read),

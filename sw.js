@@ -1,7 +1,7 @@
 'use strict';
 
 const shellPrefix = 'religion-of-america-shell-';
-const shellCache = shellPrefix + 'v7';
+const shellCache = shellPrefix + 'v8';
 const indexCache = 'religion-of-america-yearly-index';
 const readingCache = 'religion-of-america-reading-v1';
 const scope = self.registration.scope;
@@ -16,6 +16,7 @@ const shell = new Set([
   resource('yearly-index.js'),
   resource('research-index.js'),
   resource('styles.css'),
+  resource('reading.css'),
   resource('theme.css'),
   resource('manifest.webmanifest'),
   resource('assets/emblem.svg'),

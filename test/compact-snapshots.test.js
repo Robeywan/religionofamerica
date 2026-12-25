@@ -1,8 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {decodeSnapshotPart, loadSnapshotParts} from '../research-index.js';
-import {encodeSnapshotPart} from '../scripts/compact-snapshots.mjs';
+import {decodeResearchData, decodeSnapshotPart, loadSnapshotParts} from '../research-index.js';
+import {encodeSnapshotPart, researchTables} from '../scripts/compact-snapshots.mjs';
+
+test('online and saved research tables retain every field, value and offline file list', () => {
+  const load = file => JSON.parse(fs.readFileSync(file, 'utf8'));
+  for (const file of researchTables) {
+    const original = load('assets/' + file);
+    const published = load('dist/assets/' + file);
+    assert.equal(published.encoding, 'snapshot-tables-v2', file);
+    assert.deepEqual(published.snapshotFiles, original.snapshotFiles, file);
+    assert.deepEqual(decodeResearchData(published), original, file);
+    assert.equal(decodeResearchData(original), original, file);
+  }
+  for (const file of ['modern-source-catalog', 'research-gap-review', 'faith-modern-sources', 'survey-source-guide']) {
+    assert.deepEqual(load('dist/assets/' + file + '.json'), load('assets/' + file + '.json'), file);
+  }
+});
 
 test('a map can combine cached plain and string-table data with new files', async () => {
   const shared = 'Repeated citation';

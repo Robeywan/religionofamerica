@@ -6,13 +6,13 @@ import {test} from 'node:test';
 import {esc, milestoneCitationUrl, milestoneUrl, yearUrl, YEARS} from '../yearly-index.js';
 import {
   ABOUT_URL, CATALOG_PAGE_SIZE, COVERAGE_URL, MAP_URL, SOURCES_URL, catalogIndexUrl,
-  datasetUrl, researchYearUrl, sourceRecordUrl, surveyId
+  datasetUrl, decodeResearchData, researchYearUrl, sourceRecordUrl, surveyId
 } from '../research-index.js';
 import {referenceId, renderDatasetData} from '../scripts/research-public-data.mjs';
 
 const output = fileURLToPath(new URL('../dist/', import.meta.url));
 const read = file => fs.readFileSync(path.join(output, file), 'utf8');
-const asset = file => JSON.parse(read(`/assets/${file}.json`));
+const asset = file => decodeResearchData(JSON.parse(read(`/assets/${file}.json`)));
 const page = pathname => read(path.join(pathname, 'index.html'));
 const origin = `https://${read('CNAME').trim()}`;
 const hrefs = html => [...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1]);
