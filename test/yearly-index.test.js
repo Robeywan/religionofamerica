@@ -60,6 +60,19 @@ test('each year in Faith in Modern America has at least 150 distinct sourced mil
   }
 });
 
+test('every Expansion and Change year has at least 150 distinct sourced milestones', () => {
+  for (let year = 1850; year <= 1913; year++) {
+    const records = itemsByYear.get(year) ?? [];
+    const titles = new Set(records.map(record => record.title.normalize('NFKC')
+      .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
+    assert.equal(titles.size, records.length, year + ' has a repeated milestone title');
+    assert.ok(titles.size >= 150, year + ' has only ' + titles.size + ' milestones');
+    for (const record of records) {
+      assert.ok(record.sourceLabel?.trim() && /^https?:\/\//.test(record.sourceUrl), record.id);
+    }
+  }
+});
+
 test('the year directory links to every year under its era without JavaScript', () => {
   const html = page(YEAR_DIRECTORY);
   const content = main(html);

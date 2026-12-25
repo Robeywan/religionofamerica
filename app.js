@@ -7,7 +7,7 @@ import {
   ABOUT_URL, MAP_URL, SOURCES_URL, catalogRow, datasetUrl, hasHistoricalPublications, isHistoricalMap as isOld,
   loadSnapshotParts, mapCoverageText, mapKind, mapRecords, modelIntervalText,
   prepareSnapshots, reportedCountText, reportedValue, researchYearUrl, reviewDateText, sourceRecordUrl, sourceYears, surveyId
-} from './research-index.js';
+} from './research-index.js?v=2';
 
 const $ = id => document.getElementById(id);
 const brand = document.querySelector('.site-header .brand');
@@ -448,6 +448,9 @@ function renderMapLegend(snapshot, indexScale, max){
   document.querySelector('.no-data-key').innerHTML=`<i></i> ${esc(snapshot?.missingLabel||'Not reported')}`;
 }
 
+const mapCountHeading = $('table-count-heading');
+const mapBaseHeading = $('table-base-heading');
+
 function renderMap(){
   renderYearResearch();
   renderSurveyGuide();
@@ -494,9 +497,15 @@ function renderMap(){
   $('table-national-heading').textContent=snapshot?.nationalComparisonLabel ? snapshot.nationalComparisonLabel+' measure' : 'U.S. national measure';
   $('table-area-heading').textContent = regionType || 'Source state or region';
   $('table-value-heading').textContent = regionType ? regionType + ' measure' : 'State measure';
-  $('table-count-heading').hidden=!old;$('table-base-heading').hidden=!old;
-  $('table-count-heading').textContent=snapshot?.countColumnLabel||(kind==='population-estimate'?'Estimated Jewish population':'Recorded count');
-  $('table-base-heading').textContent=snapshot?.denominatorLabel||'Denominator';
+  // Include exactly the column headers present in the active dataset's rows.
+  if (old) {
+    mapCountHeading.textContent = snapshot?.countColumnLabel || (kind === 'population-estimate' ? 'Estimated Jewish population' : 'Recorded count');
+    mapBaseHeading.textContent = snapshot?.denominatorLabel || 'Denominator';
+    $('table-national-heading').after(mapCountHeading, mapBaseHeading);
+  } else {
+    mapCountHeading.remove();
+    mapBaseHeading.remove();
+  }
   const tableStates = regionType ? [] : [...shapes].sort((a,b)=>a.name.localeCompare(b.name));
   $('state-data-table').innerHTML=tableStates.map(s=>{
     const record=snapshot?.states[s.abbr],c=record?.categories?.[state.mapReligion];

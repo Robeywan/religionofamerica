@@ -88,18 +88,49 @@ function restoreSnapshotStrings(value, strings) {
   return value;
 }
 
+// Each tagged array holds a literal list (0), a row of a known shape (>0),
+// or a single reference into the repeated-string table (<0).
+function restoreSnapshotTables({schema, tokens, data}) {
+  if (!Array.isArray(schema) || !schema.every(keys => Array.isArray(keys)
+      && keys.every(key => typeof key === 'string') && new Set(keys).size === keys.length)
+      || !Array.isArray(tokens) || !tokens.every(token => typeof token === 'string')) {
+    throw new Error('Invalid state-record tables');
+  }
+  function decode(row) {
+    if (row === null || typeof row !== 'object') return row;
+    if (!Array.isArray(row) || !Number.isSafeInteger(row[0])) throw new Error('Invalid state-record row');
+    const tag = row[0];
+    if (tag === 0) return row.slice(1).map(decode);
+    if (tag < 0) {
+      if (row.length !== 1 || -tag > tokens.length) throw new Error('Invalid state-record string reference');
+      return tokens[-tag - 1];
+    }
+    const keys = schema[tag - 1];
+    if (!keys || keys.length !== row.length - 1) throw new Error('Invalid state-record fields');
+    return Object.fromEntries(keys.map((key, i) => [key, decode(row[i + 1])]));
+  }
+  return decode(data);
+}
+
+export function decodeSnapshotPart(part) {
+  if (part?.encoding === 'snapshot-tables-v2') {
+    part = restoreSnapshotTables(part);
+  } else if (part?.encoding === 'snapshot-strings-v1') {
+    if (!Array.isArray(part.strings)) throw new Error('Invalid state-record string table');
+    part = restoreSnapshotStrings(part.data, part.strings);
+  } else if (part?.encoding !== undefined) {
+    throw new Error('Unknown state-record encoding');
+  }
+  if (!Array.isArray(part?.snapshots)) throw new Error('Invalid state-record data part');
+  return part;
+}
+
 export async function loadSnapshotParts(recordSet, fileStem, read) {
   if (!recordSet.snapshotFiles?.length) return;
   const partName = new RegExp(`^${fileStem}-part-\\d+\\.json$`);
   const parts = await Promise.all(recordSet.snapshotFiles.map(async file => {
     if (!partName.test(file)) throw new Error('Invalid state-record data part');
-    let part = await read(file);
-    if (part?.encoding === 'snapshot-strings-v1') {
-      if (!Array.isArray(part.strings)) throw new Error('Invalid state-record string table');
-      part = restoreSnapshotStrings(part.data, part.strings);
-    }
-    if (!Array.isArray(part?.snapshots)) throw new Error('Invalid state-record data part');
-    return part.snapshots;
+    return decodeSnapshotPart(await read(file)).snapshots;
   }));
   const complete = [...recordSet.snapshots, ...parts.flat()];
   if (complete.length !== recordSet.snapshotCount) throw new Error('Incomplete state-record data');

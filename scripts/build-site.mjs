@@ -7,7 +7,8 @@ import {
   clampYear, decadeFor, decadeLabel, entryCount, eraFor, eraLabel, eraLinks,
   esc, eventCard, milestoneCitationUrl, milestoneUrl, nearbyCards, traditionName, validYear, yearHeading, yearLinks, yearUrl, yearWithNoEntries
 } from '../yearly-index.js';
-import {ABOUT_URL, COVERAGE_URL, MAP_URL, SOURCES_URL, datasetUrl, hasHistoricalPublications, researchYearUrl} from '../research-index.js';
+import {ABOUT_URL, COVERAGE_URL, MAP_URL, SOURCES_URL, datasetUrl, decodeSnapshotPart, hasHistoricalPublications, researchYearUrl} from '../research-index.js';
+import {encodeSnapshotPart} from './compact-snapshots.mjs';
 import {loadResearchPages, readResourceCards, staticResearchPanels, writeResearchPages} from './research-pages.mjs';
 
 const root = fs.realpathSync(fileURLToPath(new URL('..', import.meta.url)));
@@ -305,6 +306,9 @@ for (const file of publicFiles) {
   fs.mkdirSync(path.dirname(destination), {recursive: true});
   if (file === 'assets/events.json') {
     fs.writeFileSync(destination, JSON.stringify(events));
+  } else if (/^assets\/(?:modern-state-records|state-year-research)-part-\d+\.json$/.test(file)) {
+    const records = decodeSnapshotPart(readAsset(path.basename(file)));
+    fs.writeFileSync(destination, JSON.stringify(encodeSnapshotPart(records)));
   } else if (compactAssets.has(file)) {
     fs.writeFileSync(destination, JSON.stringify(readAsset(path.basename(file))));
   } else {

@@ -145,7 +145,9 @@ async function test(){
        await openPage();
        await page.keyboard.press('Tab');
       }
-      if(probe.ready)await page.locator(probe.ready).first().waitFor({state:'visible'});
+      // Large map datasets can still be loading when the static HTML is ready.
+      // Only the readiness wait changes. Keep interaction timeouts independent.
+      if(probe.ready)await page.locator(probe.ready).first().waitFor({state:'visible',timeout:probe.readyTimeoutMs ?? 12000});
       await control.waitFor({state:'visible'});
       const focused=await control.evaluate(element=>{
        element.focus();
