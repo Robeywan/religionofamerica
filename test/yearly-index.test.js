@@ -96,6 +96,11 @@ test('reading pages retain labeled navigation and a shared offline stylesheet', 
   assert.deepEqual(navigation.map(match => match[1]), [YEAR_DIRECTORY, '/map/', '/about/', '/sources/']);
   assert.match(css, /\.site-header nav a::before \{ display: none; \}/);
   assert.ok(read('sw.js').includes("resource('reading.css')"));
+  for (const sheet of [css, read('theme.css')]) {
+    const rule = sheet.match(/\.event-card \.event-source\s*\{([^}]*min-height[^}]*)\}/)?.[1];
+    assert.ok(rule && parseFloat(rule.match(/min-height:\s*(\d+)px/)?.[1]) >= 24);
+    assert.ok(parseFloat(rule.match(/min-width:\s*(\d+)px/)?.[1]) >= 24);
+  }
   const record = itemsByYear.get(1776).at(-1);
   for (const url of [YEAR_DIRECTORY, milestoneUrl(record), milestoneCitationUrl(record), '/sources/year/1849/']) {
     const html = page(url);

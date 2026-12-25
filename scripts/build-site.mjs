@@ -219,7 +219,7 @@ function compactLayout(markup) {
 }
 const readingHead = compactLayout(head.replace(' type="image/svg+xml"', '').replace('</head>', '')
   .replace(/<link rel="stylesheet" href="\/styles.css[^"]*">\s*<link rel="stylesheet" href="\/theme.css[^"]*">/,
-    '<link rel="stylesheet" href="/reading.css?v=257">'));
+    '<link rel="stylesheet" href="/reading.css?v=258">'));
 const readingFooter = compactLayout(footer);
 const readingHeaders = new Map();
 

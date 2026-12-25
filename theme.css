@@ -454,7 +454,12 @@ main :is(.era-sidebar .era-button, .year-grid .year-cell, .year-controls .icon-b
 }
 .event-year, .nearby-card .nearby-year { color: #00645d; }
 .event-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
-.event-card .event-source { max-width: 100%; }
+.event-card .event-source {
+  max-width: 100%;
+  min-width: 28px;
+  min-height: 28px;
+  margin-top: 11px;
+}
 .nearby-card, .source-grid > a { background: white; border-radius: 10px; border-top: 4px solid var(--tab-edge); }
 .nearby-card h4 { font-size: 1rem; font-weight: 650; }
 .nearby-card:hover, .source-grid > a:hover { background: #f1fbfc; border-color: var(--tab-edge); }
