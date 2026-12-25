@@ -50,14 +50,13 @@ test('each year in A Changing Landscape has at least 150 distinct milestones', (
   }
 });
 
-test('Faith in Modern America preserves distinct milestones and per-year coverage', () => {
-  const yearsAtTarget = new Set([1914, 1915, 1916, 1917, 1918, 1920, 1924, 1930, 1932, 1934, 1943, 1945, 1948, 1950, 1958, 1960, 1962]);
+test('each year in Faith in Modern America has at least 150 distinct sourced milestones', () => {
   for (let year = 1914; year <= 1964; year++) {
     const records = itemsByYear.get(year) ?? [];
     const titles = new Set(records.map(record => record.title.normalize('NFKC')
       .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
     assert.equal(titles.size, records.length, `${year} has a repeated milestone title`);
-    assert.ok(titles.size >= (yearsAtTarget.has(year) ? 150 : 117), `${year} has ${titles.size} milestones`);
+    assert.ok(titles.size >= 150, `${year} has ${titles.size} milestones`);
   }
 });
 
@@ -164,6 +163,34 @@ test('the merged 1920 Bahá’í record retains both permanent pages and sources
   const sourcePage = page(milestoneCitationUrl(duplicate));
   assert.ok(hrefs(sourcePage).includes(milestoneUrl(indexed)));
   assert.ok(hrefs(sourcePage).includes(esc(duplicate.sourceUrl)));
+});
+
+test('consolidated milestones keep their original records and distinct citations', () => {
+  for (const previousId of [
+    'the-national-bahai-office-opens-at-green-acre',
+    'american-synagogue-council-of-all-shades-of-judaism-is-formed',
+    'geyserville-hosts-its-first-bahai-summer-school',
+    'rabbis-at-columbus-adopt-new-principles-for-reform-judaism',
+    'the-bahai-centenary-is-celebrated-in-wilmette'
+  ]) {
+    const indexed = events.find(item => item.duplicateEntries?.some(entry => entry.id === previousId));
+    assert.ok(indexed, previousId);
+    const previous = indexed.duplicateEntries.find(entry => entry.id === previousId);
+    const yearLinks = eventHrefs(main(page(yearUrl(indexed.year))));
+    assert.equal(yearLinks.filter(link => link === milestoneUrl(indexed)).length, 1);
+    assert.ok(!yearLinks.includes(milestoneUrl(previous)));
+    const oldPage = main(page(milestoneUrl(previous)));
+    assert.ok(oldPage.includes(esc(previous.summary)));
+    assert.ok(hrefs(oldPage).includes(milestoneUrl(indexed)));
+    assert.ok(hrefs(oldPage).includes(milestoneCitationUrl(previous)));
+    const links = hrefs(main(page(milestoneCitationUrl(previous))));
+    assert.ok(links.includes(milestoneUrl(indexed)));
+    assert.ok(links.includes(esc(previous.sourceUrl)));
+    const html = page(milestoneUrl(indexed));
+    const citations = [metadata(html, milestoneUrl(indexed), 'Article').citation].flat();
+    assert.deepEqual(citations.map(item => item.url),
+      [...new Set([indexed, ...indexed.duplicateEntries].map(item => item.sourceUrl))]);
+  }
 });
 
 test('chronology corrections retain milestone and citation permalinks', () => {

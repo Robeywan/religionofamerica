@@ -236,6 +236,46 @@
       "destination": "/source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/",
       "expect": "a[href=\"/milestone/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/\"]",
       "name": "The 1943 source list opens the La Plata Project citation by keyboard"
+    },
+    {
+      "file": "year/1921/index.html",
+      "selector": "#history-search",
+      "text": "Baptists and Methodists federate in Harrison Valley",
+      "expect": "#event-list #baptists-and-methodists-federate-in-harrison-valley",
+      "name": "Search the 1921 index for the Harrison Valley congregations"
+    },
+    {
+      "file": "year/1956/index.html",
+      "selector": "a[href=\"/milestone/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/\"]",
+      "ready": "#history-search",
+      "key": "Enter",
+      "destination": "/milestone/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/",
+      "expect": "h1.event-title",
+      "name": "Open the Montgomery day of prayer from 1956 by keyboard"
+    },
+    {
+      "file": "milestone/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/index.html",
+      "selector": "a[href=\"/source/citation/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/\"]",
+      "key": "Enter",
+      "destination": "/source/citation/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/",
+      "expect": "h1.reading-heading",
+      "name": "The Montgomery day of prayer links to the King Papers citation"
+    },
+    {
+      "file": "sources/year/1956/index.html",
+      "selector": "#citations a[href=\"/source/citation/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/\"]",
+      "key": "Enter",
+      "destination": "/source/citation/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/",
+      "expect": "a[href=\"/milestone/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/\"]",
+      "name": "Open the King Papers citation from the 1956 source list by keyboard"
+    },
+    {
+      "file": "milestone/rabbis-at-columbus-adopt-new-principles-for-reform-judaism/index.html",
+      "selector": "a[href=\"/milestone/reform-rabbis-adopt-the-columbus-platform/\"]",
+      "key": "Enter",
+      "destination": "/milestone/reform-rabbis-adopt-the-columbus-platform/",
+      "expect": "h1.event-title",
+      "name": "The original Columbus Platform link leads to the consolidated record"
     }
   ],
   "paths": [
@@ -564,7 +604,27 @@
     "milestone/mennonites-open-their-first-civilian-public-service-camp-in-grottoes/index.html",
     "source/citation/mennonites-open-their-first-civilian-public-service-camp-in-grottoes/index.html",
     "milestone/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html",
-    "source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html"
+    "source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html",
+    "milestone/national-baptists-endorse-a-bishops-appeal-for-black-americans-rights/index.html",
+    "source/citation/national-baptists-endorse-a-bishops-appeal-for-black-americans-rights/index.html",
+    "milestone/baptists-and-methodists-federate-in-harrison-valley/index.html",
+    "source/citation/baptists-and-methodists-federate-in-harrison-valley/index.html",
+    "milestone/the-american-jewish-conference-accepts-conditions-for-continued-reform-parti/index.html",
+    "source/citation/the-american-jewish-conference-accepts-conditions-for-continued-reform-parti/index.html",
+    "milestone/quaker-lawyers-organize-legal-help-for-conscientious-objectors/index.html",
+    "source/citation/quaker-lawyers-organize-legal-help-for-conscientious-objectors/index.html",
+    "milestone/swami-paramananda-establishes-ananda-ashrama-in-southern-california/index.html",
+    "source/citation/swami-paramananda-establishes-ananda-ashrama-in-southern-california/index.html",
+    "milestone/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/index.html",
+    "source/citation/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/index.html",
+    "milestone/hurricane-carla-interrupts-rosh-hashanah-in-south-texas/index.html",
+    "source/citation/hurricane-carla-interrupts-rosh-hashanah-in-south-texas/index.html",
+    "milestone/united-synagogue-expels-a-brooklyn-congregation-over-bingo-fundraising/index.html",
+    "source/citation/united-synagogue-expels-a-brooklyn-congregation-over-bingo-fundraising/index.html",
+    "milestone/rabbis-at-columbus-adopt-new-principles-for-reform-judaism/index.html",
+    "source/citation/rabbis-at-columbus-adopt-new-principles-for-reform-judaism/index.html",
+    "milestone/reform-rabbis-adopt-the-columbus-platform/index.html",
+    "source/citation/reform-rabbis-adopt-the-columbus-platform/index.html"
   ],
   "textResizeChecks": [
     {
@@ -665,6 +725,30 @@
     },
     {
       "file": "source/citation/mennonite-and-brethren-relief-workers-begin-the-la-plata-project-in-puerto-r/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/the-american-jewish-conference-accepts-conditions-for-continued-reform-parti/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/the-american-jewish-conference-accepts-conditions-for-continued-reform-parti/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/montgomery-boycott-leaders-organize-a-day-of-prayer-and-walking/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/national-baptists-endorse-a-bishops-appeal-for-black-americans-rights/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/national-baptists-endorse-a-bishops-appeal-for-black-americans-rights/index.html",
       "selector": "h1.reading-heading"
     }
   ]

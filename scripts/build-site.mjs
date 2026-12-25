@@ -190,23 +190,33 @@ const header = template.match(/<header class="site-header">[\s\S]+?<\/header>/)?
 const footer = template.match(/<footer class="site-footer">[\s\S]+?<\/footer>/)?.[0];
 if (!head || !header || !footer) throw new Error('The Yearly Index template is missing the shared site layout.');
 
+// This layout repeats on tens of thousands of pages. Compact only fixed template
+// attributes, before inserting any record data. Keep URLs quoted and omit the
+// optional HTML end tags immediately before <body> and at the end of the file.
+function compactLayout(markup) {
+  return markup.replace(/ (aria-current|aria-hidden|charset|class|content|height|name|rel|target|width)="([a-zA-Z0-9_#-]+)"/g, ' $1=$2');
+}
+const readingHead = compactLayout(head.replace(' type="image/svg+xml"', '').replace('</head>', ''));
+const readingFooter = compactLayout(footer);
+const readingHeaders = new Map();
+
 function readingPage({title, description, pathname, data, content, section = 'timeline'}) {
-  const metadata = withMeta(head, title, description, pathname, data)
-    .replace(' type="image/svg+xml"', '')
+  if (!readingHeaders.has(section)) {
+    const navigation = markNavigation(header, section).replace(/ data-view="[^"]+"/g, '').replace(/\s+<\/a>/g, '</a>');
+    readingHeaders.set(section, compactLayout(navigation));
+  }
+  const metadata = withMeta(readingHead, title, description, pathname, data)
     .replace(/>\s+(?=<)/g, '>');
   return `<!doctype html>
 <html lang="en">
 ${metadata}
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-${markNavigation(header, section).replace(/ data-view="[^"]+"/g, '')}
+${readingHeaders.get(section)}
 <main id="main-content" class="explorer section-wrap" tabindex="-1">
 ${content}
 </main>
-${footer}
-</body>
-</html>
-`.replace(/^ +(?=<)|^ *\n/gm, '').replace(/>[\t ]*\r?\n\s*(?=<)/g, '>');
+${readingFooter}`.replace(/^ +(?=<)|^ *\n/gm, '').replace(/>[\t ]*\r?\n\s*(?=<)/g, '>');
 }
 
 function allYearsPage() {
