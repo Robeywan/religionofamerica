@@ -82,19 +82,23 @@ async function test(){
    const rec={file,width,states:[],violations:[],review:[],runtime:0};report.checks.push(rec);
    let stage='initial page';
    const url=base+file.replace(/(^|\/)index\.html$/i,'$1');
-   async function openPage(){
+   const timeline=file==='index.html'||/^year\/\d{4}\/index\.html$/.test(file);
+   const headings=resizeChecks.filter(check=>check.file===file);
+   async function indexReady(){
+    await page.locator('#index-filters:not([hidden]) #history-search').waitFor({state:'visible',timeout:25000});
+   }
+   async function openPage(holdingIndex=false){
     const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:25000});
     if(!response?.ok())throw Error('Page load failed');
     await page.waitForLoadState('load');
     if(setup.ready && file==='index.html') await page.locator(setup.ready).first().waitFor({state:'attached'});
+    if(timeline&&!holdingIndex)await indexReady();
     await page.waitForTimeout(setup.settle||400);
    }
    page.on('pageerror',e=>{rec.runtime++; if(process.env.WCAG_DEBUG)console.error(file,e.message.slice(0,120),e.stack?.split('\n')[1])});
    try{
     await page.route('**/*',r=>setup.redirect && r.request().url()===base+'redirect.js'?r.fulfill({contentType:'application/javascript',body:'/* inspect redirect fallback */'}):r.request().url().startsWith(base)?r.continue():r.abort());
     await page.addInitScript({content:axe.source});
-    await openPage();
-    if(!await page.locator('body').innerText().then(t=>t.trim()))throw Error('No readable page content');
     async function scan(state){
      const result=await page.evaluate(async tags=>{
       const a=await window.axe.run(document,{runOnly:{type:'tag',values:tags},resultTypes:['violations','incomplete']});
@@ -104,28 +108,53 @@ async function test(){
      rec.review.push(...result.review);rec.passes=result.passes;rec.overflow=Math.max(rec.overflow||0,result.overflow);
      if(result.overflow>1)rec.violations.push({state,id:'horizontal-overflow-review',count:1});
     }
-    await scan('initial');
-    for (const check of resizeChecks.filter(check => check.file === file)) {
-     const heading = page.locator(check.selector);
-     await heading.waitFor({state: 'visible'});
-     const fits = await heading.evaluate(element => {
-      const previousStyle = element.getAttribute('style');
-      element.style.fontSize = Number.parseFloat(getComputedStyle(element).fontSize) * 2 + 'px';
-      element.style.lineHeight = '1.5';
-      element.style.letterSpacing = '0.12em';
-      element.style.wordSpacing = '0.16em';
-      const bounds = element.getBoundingClientRect();
-      const text = document.createRange();
-      text.selectNodeContents(element);
-      const lines = [...text.getClientRects()];
-      if (previousStyle === null) element.removeAttribute('style');
-      else element.setAttribute('style', previousStyle);
-      return lines.length > 0 && lines.every(line => line.left >= bounds.left - 1 && line.right <= bounds.right + 1);
-     });
-     const state = '200% heading size with custom text spacing';
-     rec.states.push(state);
-     if (!fits) rec.violations.push({state, id: 'resized-heading-overflow', count: 1});
+    async function checkHeadings(phase){
+     for (const check of headings) {
+      const heading = page.locator(check.selector);
+      await heading.waitFor({state: 'visible'});
+      const fits = await heading.evaluate(element => {
+       const previousStyle = element.getAttribute('style');
+       element.style.fontSize = Number.parseFloat(getComputedStyle(element).fontSize) * 2 + 'px';
+       element.style.lineHeight = '1.5';
+       element.style.letterSpacing = '0.12em';
+       element.style.wordSpacing = '0.16em';
+       const bounds = element.getBoundingClientRect();
+       const text = document.createRange();
+       text.selectNodeContents(element);
+       const lines = [...text.getClientRects()];
+       if (previousStyle === null) element.removeAttribute('style');
+       else element.setAttribute('style', previousStyle);
+       return lines.length > 0 && lines.every(line => line.left >= bounds.left - 1 && line.right <= bounds.right + 1);
+      });
+      const state = phase + ' 200% heading size with custom text spacing ' + check.selector;
+      rec.states.push(state);
+      if (!fits) rec.violations.push({state, id: 'resized-heading-overflow', count: 1});
+     }
     }
+    // Loading the timeline replaces the event cards. Measure the static nodes
+    // before allowing that replacement, then scan their interactive versions.
+    if(timeline&&headings.length){
+     const asset=base+'assets/events.json';
+     let release;
+     const held=new Promise(resolve=>{release=resolve});
+     const hold=async route=>{await held;await route.fallback()};
+     await page.route(asset,hold);
+     try{
+      stage='static index';
+      await openPage(true);
+      await page.locator('#index-filters[hidden]').waitFor({state:'attached'});
+      await scan(stage);
+      await checkHeadings(stage);
+     }finally{
+      release();
+      await page.unroute(asset,hold);
+     }
+     stage='interactive index';
+     await indexReady();
+    }else await openPage();
+    if(!await page.locator('body').innerText().then(t=>t.trim()))throw Error('No readable page content');
+    await scan('initial');
+    await checkHeadings('initial');
     await page.keyboard.press('Tab');
     rec.focus=await page.evaluate(()=>{const el=document.activeElement;return el&&el!==document.body?el.tagName:null});
     if(!rec.focus&&await page.locator('a[href]:visible, button:visible:enabled, input:visible:enabled, select:visible:enabled, summary:visible').count())throw Error('First Tab did not reach an interactive element');
@@ -142,7 +171,7 @@ async function test(){
      const control=page.locator(probe.selector).first();
      try{
       if(index>0||asset){
-       await openPage();
+       await openPage(Boolean(asset));
        await page.keyboard.press('Tab');
       }
       // Large map datasets can still be loading when the static HTML is ready.
