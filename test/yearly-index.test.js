@@ -74,14 +74,12 @@ test('every Expansion and Change year has at least 150 distinct sourced mileston
 });
 
 test('A New Nation retains distinct, individually sourced records for all 74 years', () => {
-  // The first eleven years have fewer documented entries. Allow continued additions.
-  const earlyCoverage = [101, 91, 74, 63, 72, 77, 80, 114, 106, 111, 99];
   for (let year = 1776; year <= 1849; year++) {
     const records = itemsByYear.get(year) ?? [];
     const titles = new Set(records.map(record => record.title.normalize('NFKC')
       .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
     assert.equal(titles.size, records.length, year + ' has a repeated milestone title');
-    assert.ok(records.length >= (earlyCoverage[year - 1776] ?? 150), 'Lost coverage for ' + year);
+    assert.ok(records.length >= 150, 'Lost coverage for ' + year);
     for (const record of records) {
       assert.match(record.id, MILESTONE_ID);
       assert.ok(record.summary?.trim() && record.sourceLabel?.trim(), record.id);

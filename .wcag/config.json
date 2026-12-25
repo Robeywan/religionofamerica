@@ -367,6 +367,38 @@
       "destination": "/source/citation/y1787-methodists-require-local/",
       "expect": "a[href=\"/milestone/y1787-methodists-require-local/\"]",
       "name": "Open the conference minutes citation from the 1787 source list by keyboard"
+    },
+    {
+      "file": "year/1779/index.html",
+      "selector": "#history-search",
+      "text": "Isaac Touro leaves Newport under British protection",
+      "expect": "#event-list #y1779-isaac-touro-leaves-newport-under-british",
+      "name": "Find Isaac Touro in the 1779 index"
+    },
+    {
+      "file": "year/1779/index.html",
+      "selector": "a[href=\"/milestone/y1779-isaac-touro-leaves-newport-under-british/\"]",
+      "ready": "#history-search",
+      "key": "Enter",
+      "destination": "/milestone/y1779-isaac-touro-leaves-newport-under-british/",
+      "expect": "h1.event-title",
+      "name": "Open the 1779 account of Isaac Touro by keyboard"
+    },
+    {
+      "file": "milestone/y1779-isaac-touro-leaves-newport-under-british/index.html",
+      "selector": "a[href=\"/source/citation/y1779-isaac-touro-leaves-newport-under-british/\"]",
+      "key": "Enter",
+      "destination": "/source/citation/y1779-isaac-touro-leaves-newport-under-british/",
+      "expect": "h1.reading-heading",
+      "name": "Follow the citation to the Newport Historical Society record"
+    },
+    {
+      "file": "sources/year/1779/index.html",
+      "selector": "#citations a[href=\"/source/citation/y1779-isaac-touro-leaves-newport-under-british/\"]",
+      "key": "Enter",
+      "destination": "/source/citation/y1779-isaac-touro-leaves-newport-under-british/",
+      "expect": "a[href=\"/milestone/y1779-isaac-touro-leaves-newport-under-british/\"]",
+      "name": "Reach Isaac Touro’s citation from the 1779 source index by keyboard"
     }
   ],
   "paths": [
@@ -1033,7 +1065,39 @@
     "year/1848/index.html",
     "sources/year/1848/index.html",
     "year/1849/index.html",
-    "sources/year/1849/index.html"
+    "sources/year/1849/index.html",
+    "milestone/y1776-mary-goddard-prints-elhanan-winchesters/index.html",
+    "source/citation/y1776-mary-goddard-prints-elhanan-winchesters/index.html",
+    "milestone/y1779-isaac-touro-leaves-newport-under-british/index.html",
+    "source/citation/y1779-isaac-touro-leaves-newport-under-british/index.html",
+    "milestone/y1779-a-manumission-for-dinah-nevill-bontury/index.html",
+    "source/citation/y1779-a-manumission-for-dinah-nevill-bontury/index.html",
+    "milestone/y1779-kennett-records-a-manumission-for/index.html",
+    "source/citation/y1779-kennett-records-a-manumission-for/index.html",
+    "milestone/y1779-a-manumission-for-christian-john-appears/index.html",
+    "source/citation/y1779-a-manumission-for-christian-john-appears/index.html",
+    "milestone/y1786-philadelphia-catholics-gain-a-local/index.html",
+    "source/citation/y1786-philadelphia-catholics-gain-a-local/index.html",
+    "milestone/y1777-robert-aitken-prints-an-english-new/index.html",
+    "source/citation/y1777-robert-aitken-prints-an-english-new/index.html",
+    "milestone/y1778-elisabeth-rominger-is-baptized-in/index.html",
+    "source/citation/y1778-elisabeth-rominger-is-baptized-in/index.html",
+    "milestone/y1780-haudenosaunee-visitors-join-a-field-mass/index.html",
+    "source/citation/y1780-haudenosaunee-visitors-join-a-field-mass/index.html",
+    "milestone/y1781-newports-synagogue-serves-as-a-meeting/index.html",
+    "source/citation/y1781-newports-synagogue-serves-as-a-meeting/index.html",
+    "milestone/y1782-samuel-strub-receives-baptism-among-the/index.html",
+    "source/citation/y1782-samuel-strub-receives-baptism-among-the/index.html",
+    "milestone/y1783-jewish-petitioners-contest-pennsylvanias/index.html",
+    "source/citation/y1783-jewish-petitioners-contest-pennsylvanias/index.html",
+    "milestone/y1784-philadelphia-jews-petition-for-a-ritual/index.html",
+    "source/citation/y1784-philadelphia-jews-petition-for-a-ritual/index.html",
+    "milestone/y1785-a-shaker-statement-sets-out-the-beliefs-of/index.html",
+    "source/citation/y1785-a-shaker-statement-sets-out-the-beliefs-of/index.html",
+    "milestone/y1779-norwalk-loses-its-meetinghouse-and/index.html",
+    "source/citation/y1779-norwalk-loses-its-meetinghouse-and/index.html",
+    "milestone/y1779-a-school-modeled-on-kingswood-comes-under/index.html",
+    "source/citation/y1779-a-school-modeled-on-kingswood-comes-under/index.html"
   ],
   "textResizeChecks": [
     {
@@ -1206,6 +1270,38 @@
     },
     {
       "file": "source/citation/y1776-abiel-leonard-becomes/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/y1779-isaac-touro-leaves-newport-under-british/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/y1779-isaac-touro-leaves-newport-under-british/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/y1779-a-manumission-for-dinah-nevill-bontury/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/y1779-a-manumission-for-dinah-nevill-bontury/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/y1779-kennett-records-a-manumission-for/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/y1779-kennett-records-a-manumission-for/index.html",
+      "selector": "h1.reading-heading"
+    },
+    {
+      "file": "milestone/y1786-philadelphia-catholics-gain-a-local/index.html",
+      "selector": "h1.event-title"
+    },
+    {
+      "file": "source/citation/y1786-philadelphia-catholics-gain-a-local/index.html",
       "selector": "h1.reading-heading"
     }
   ]
