@@ -31,7 +31,7 @@ export function referenceList(items, title = 'Original sources and supporting re
   return `<section class="research-block" aria-labelledby="references-heading">
     <h2 id="references-heading">${esc(title)}</h2>
     <ul class="research-link-list">${references.map(({label, url}) =>
-      `<li id="ref-${referenceId(url)}"><a href="${esc(url)}">${esc(label)}</a> <a class="reference-link" href="#ref-${referenceId(url)}" aria-label="Permanent link for ${esc(label)}">#</a></li>`
+      `<li id="ref-${referenceId(url)}"><a href="${esc(url)}">${esc(label)}</a> <a class="reference-link" href="#ref-${referenceId(url)}" aria-label="${references.length === 1 ? 'Permanent link to this citation' : 'Permanent link for ' + esc(label)}">#</a></li>`
     ).join('\n')}</ul>
   </section>`;
 }

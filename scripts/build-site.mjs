@@ -2,8 +2,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {gzipSync} from 'node:zlib';
 import {
-  ERAS, FIRST_YEAR, LAST_YEAR, HOME_YEAR, YEARS, YEAR_DIRECTORY, MILESTONE_ID,
+  ERAS, FIRST_YEAR, LAST_YEAR, HOME_YEAR, YEARS, YEAR_DIRECTORY, MILESTONE_ID, RECORDS_ORIGIN,
   clampYear, decadeFor, decadeLabel, entryCount, eraFor, eraLabel, eraLinks,
   esc, eventCard, milestoneCitationUrl, milestoneUrl, nearbyCards, traditionName, validYear, yearHeading, yearLinks, yearUrl, yearWithNoEntries
 } from '../yearly-index.js';
@@ -164,7 +166,7 @@ function yearPage(year, pathname) {
       itemListElement: items.map((event, index) => ({
         '@type': 'ListItem',
         position: index + 1,
-        item: {'@id': relativeUrl(milestoneUrl(event)), name: event.title}
+        item: {'@id': relativeUrl(milestoneUrl(event))}
       }))
     }
   });
@@ -220,7 +222,7 @@ const aliases = new Map(Object.entries({
   'footer-top': 't', 'footer-brand': 'l', 'reading-navigation': 'r',
   'research-reading': 's', 'research-link-list': 'u', 'reference-link': 'k',
   'event-links': 'e', 'event-body': 'd', 'event-meta': 'm', 'event-year': 'w',
-  'tradition-tag': 'g', explorer: 'x', 'section-wrap': 'y'
+  'tradition-tag': 'g', explorer: 'x', 'section-wrap': 'y', 'research-block': 'q'
 }));
 const readingStyles = originalStyles.replace(/\.([a-z][a-z0-9-]*)\b/g,
   (selector, name) => aliases.has(name) ? ':is(' + selector + ',.' + aliases.get(name) + ')' : selector);
@@ -235,14 +237,15 @@ function compactReadingContent(content) {
   // end tags at specified HTML boundaries, keeping headers and values intact.
   return content
     .replace(/<([a-z][a-z0-9]*) class="([a-z0-9-]+)"/g, (attr, tag, name) =>
-      aliases.has(name) ? '<' + tag + ' class=' + aliases.get(name) : attr)
+      aliases.has(name) && (name !== 'research-block' || content.includes('Original citation'))
+        ? '<' + tag + ' class=' + aliases.get(name) : attr)
     .replace(/<th scope="row">/g, '<th scope=row>')
     .replace(/<span aria-hidden="true">/g, '<span aria-hidden=true>')
     .replace(/<\/(?:li|dt|tr)>|<\/th>(?=<td)|<\/p>(?=<\/(?:article|section|div)>|<p>|<section )/g, '');
 }
 const readingHead = compactLayout(head.replace(' type="image/svg+xml"', '').replace('</head>', '')
   .replace(/<link rel="stylesheet" href="\/styles.css[^"]*">\s*<link rel="stylesheet" href="\/theme.css[^"]*">/,
-    '<link rel="stylesheet" href="/reading.css?v=259">'));
+    '<link rel="stylesheet" href="/reading.css?v=260">'));
 // Link the full photograph credit, source and license on the About page.
 const readingFooter = compactLayout(footer.replace(/<p class="backdrop-credit"[^>]*>.*?<\/p>/,
   '<p class="backdrop-credit"><a href="/about/#photo">Backdrop by Donatas Dabravolskas · CC BY-SA 4.0</a></p>'));
@@ -366,14 +369,23 @@ for (const file of publicFiles) {
 }
 
 const entries = new Set();
+const archive = new Map();
 
 function writePage(url, document) {
   if (entries.has(url)) throw new Error(`Duplicate public page: ${url}`);
-  const directory = path.join(output, url);
+  const parsed = new URL(url, origin);
+  if (![RECORDS_ORIGIN, origin].includes(parsed.origin)) throw new Error('Unexpected page origin: ' + url);
+  const directory = path.join(output, parsed.pathname);
   fs.mkdirSync(directory, {recursive: true});
   const publicHtml = document.replace(/<!-- yearly:[a-z-]+:(?:start|end) -->/g, '');
   fs.writeFileSync(path.join(directory, 'index.html'), publicHtml);
   entries.add(url);
+  if (parsed.origin === RECORDS_ORIGIN) {
+    const year = parsed.pathname.match(/^\/(?:milestone|source\/citation)\/cb(1[56]\d\d)-[a-f0-9]{14}\/$/)?.[1];
+    if (!year) throw new Error('Unexpected archive URL: ' + url);
+    if (!archive.has(year)) archive.set(year, {});
+    archive.get(year)[parsed.pathname] = publicHtml;
+  }
 }
 
 function writeAttachment(url, contents) {
@@ -414,7 +426,24 @@ function sitemapXml(type, entryTag, paths) {
   ).join('\n')}\n</${type}>\n`;
 }
 
-const paths = [...entries];
+const paths = [...entries].filter(entry => entry.startsWith('/'));
+const recordUrls = [...entries].filter(entry => entry.startsWith(RECORDS_ORIGIN + '/'));
+if (recordUrls.length + paths.length !== entries.size || recordUrls.length > sitemapLimit) {
+  throw new Error('Check the two sitemap inventories before release');
+}
+// The archive reads these immutable, content-addressed public bundles after
+// the tested build goes live. Keep the full HTML in dist for the release checks.
+const bundles = {};
+function publishBundle(key, text) {
+  const bytes = gzipSync(text, {level: 9});
+  const digest = createHash('sha256').update(bytes).digest('hex');
+  if (bytes.length > 2_000_000 || Buffer.byteLength(text) > 8_000_000) throw new Error('Split archive bundle ' + key);
+  writeAttachment(`/assets/colonial/${key}-${digest}.bin`, bytes);
+  bundles[key] = digest;
+}
+for (const [year, pages] of archive) publishBundle(year, JSON.stringify(pages));
+publishBundle('sitemap', sitemapXml('urlset', 'url', recordUrls));
+writeAttachment('/assets/colonial/manifest.json', JSON.stringify({origin: RECORDS_ORIGIN, bundles}));
 if (paths.length <= sitemapLimit) {
   writeAttachment('/sitemap.xml', sitemapXml('urlset', 'url', paths));
 } else {

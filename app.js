@@ -2,12 +2,12 @@ import {
   ERAS, FIRST_YEAR, LAST_YEAR, HOME_YEAR, YEARS, YEAR_DIRECTORY, clampYear, decadeFor,
   decadeLabel, entryCount, eraFor, eraLabel, eraLinks, esc, eventCard, external,
   nearbyCards, tag, traditionName, validYear, yearFromPath, yearHeading, yearLinks, yearUrl, yearWithNoEntries
-} from './yearly-index.js';
+} from './yearly-index.js?v=260';
 import {
   ABOUT_URL, MAP_URL, SOURCES_URL, catalogRow, datasetUrl, hasHistoricalPublications, hasRegisterNotes, isHistoricalMap as isOld,
   decodeResearchData, loadSnapshotParts, mapCoverageText, mapKind, mapRecords, modelIntervalText,
   prepareSnapshots, reportedCountText, reportedValue, researchYearUrl, reviewDateText, sourceRecordUrl, sourceYears, surveyId
-} from './research-index.js?v=4';
+} from './research-index.js?v=5';
 
 const $ = id => document.getElementById(id);
 const brand = document.querySelector('.site-header .brand');

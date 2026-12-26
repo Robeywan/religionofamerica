@@ -21,8 +21,11 @@ export const external = url => /^https:\/\//.test(url) ? esc(url) : '#';
 export const traditionName = tradition => tradition === 'Other traditions' ? 'Religious landscape' : tradition;
 export const yearHeading = year => `Religion in ${year}`;
 export const yearUrl = year => `${YEAR_DIRECTORY}${year}/`;
-export const milestoneUrl = event => `/milestone/${event.id}/`;
-export const milestoneCitationUrl = event => `/source/citation/${event.id}/`;
+// Publication location is fixed by the permanent ID, even if a date is corrected.
+export const RECORDS_ORIGIN = 'https://records.religionofamerica.org';
+const recordHost = id => /^cb1[56]\d\d-[a-f0-9]{14}$/.test(id) ? RECORDS_ORIGIN : '';
+export const milestoneUrl = event => `${recordHost(event.id)}/milestone/${event.id}/`;
+export const milestoneCitationUrl = event => `${recordHost(event.id)}/source/citation/${event.id}/`;
 export const validYear = year => Number.isInteger(year) && year >= FIRST_YEAR && year <= LAST_YEAR;
 export const clampYear = year => Math.max(FIRST_YEAR, Math.min(LAST_YEAR, Number(year)));
 export const decadeFor = year => Math.floor(year / 10) * 10;
@@ -79,7 +82,7 @@ export function eventCard(event, {standalone = false} = {}) {
       <div class="event-links">
         <a class="event-source" href="${external(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceLabel)} <span aria-hidden="true">↗</span></a>
         ${!standalone && id ? `<a class="event-source" href="${milestoneUrl(event)}" aria-label="Permanent link for ${title}">Permanent link</a>` : ''}
-        ${id ? `<a class="event-source" href="${milestoneCitationUrl(event)}" aria-label="Source record for ${title}">Source record</a>` : ''}
+        ${id ? `<a class="event-source" href="${milestoneCitationUrl(event)}"${standalone ? '' : ` aria-label="Source record for ${title}"`}>Source record</a>` : ''}
       </div>
     </div>
   </article>`;

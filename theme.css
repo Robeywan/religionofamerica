@@ -40,7 +40,7 @@ h2, .map-chart-heading h3, .state-detail h3, .event-card h4 { color: #123654; }
 }
 .section-heading { margin: 14px 0 24px; }
 .quiet-label, .small-heading > span { font-size: .8125rem; color: var(--muted); }
-#index-count, #result-count { color: var(--ink); }
+#index-count, #result-count { color: var(--ink); white-space: normal; overflow-wrap: anywhere; }
 .explorer { padding-top: 22px; }
 
 /* The accessible data table sets the style for every expandable panel. */
@@ -106,11 +106,13 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
   border-bottom: 1px solid #b7d4da;
   box-shadow: var(--panel-shadow);
 }
-.brand { color: #103b53; }
-.brand.home-title { max-width: 40%; overflow-wrap: anywhere; }
+.brand { color: #103b53; overflow-wrap: anywhere; max-width: 40%; }
 .brand > span { font-size: clamp(1.625rem, 2.4vw, 2.125rem); }
 .brand img { border-radius: 50%; box-shadow: 0 0 0 2px #f7ce6d; }
+/* The header also has to reflow with enlarged text and a fixed viewport. */
 .site-header nav {
+  min-width: 0;
+  max-width: 100%;
   display: grid;
   grid-template-columns: repeat(4, auto);
   grid-auto-flow: column;
@@ -144,12 +146,14 @@ details > summary:focus-visible { outline: 3px solid var(--tab-icon); outline-of
   text-align: center;
   gap: 9px;
   min-height: 48px;
-  padding-inline: clamp(.875rem, 1.38vw, 1.4rem);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  padding-inline: min(1.38vw, 1.4rem);
   text-transform: none;
   font-size: .9625rem;
   font-weight: 700;
 }
-.install-app-button { white-space: nowrap; }
 .site-header nav .install-app-button svg { display: block; }
 .install-app-help {
   width: min(32rem, calc(100% - 2rem));
@@ -385,15 +389,15 @@ main a:not(.nav-link):not([data-view]):hover { color: #004f53; text-decoration-c
 
 #index-count { margin-bottom: 12px; text-align: right; }
 .era-sidebar h3, .small-heading h3 { color: var(--ink); font-size: 1.0625rem; }
-.era-sidebar .era-button { padding: 13px; margin-bottom: 10px; }
+.era-sidebar .era-button { overflow-wrap: anywhere; padding: 13px; margin-bottom: 10px; }
 .era-button .era-name, .era-button.active .era-name {
   color: white;
   font-size: .9375rem;
   font-weight: 700;
 }
-.era-button .era-years { align-items: baseline; gap: 6px; color: #e3f5ff; font-size: .8125rem; font-weight: 500; margin-top: 6px; }
+.era-button .era-years { flex-wrap: wrap; align-items: baseline; gap: 6px; color: #e3f5ff; font-size: .8125rem; font-weight: 500; margin-top: 6px; }
 .era-years span, .era-button.active .era-years { color: var(--tab-icon); font-weight: 700; }
-.era-count { display: grid; justify-items: end; gap: 2px; line-height: 1.2; }
+.era-count { min-width: 0; max-width: 100%; display: grid; justify-items: end; gap: 2px; line-height: 1.2; }
 .era-count .era-count-label { font-size: .6875rem; font-weight: 500; }
 .sidebar-note p { font-size: .875rem; line-height: 1.6; color: var(--muted); }
 .year-controls { gap: 7px; }
@@ -588,7 +592,7 @@ main .timeline-polls-link[href]:hover, main .modern-research th a.text-button:ho
   .map-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; }
 }
 @media (max-width: 1030px) {
-  .brand.home-title { max-width: 100%; }
+  .site-header .brand { max-width: 100%; }
   .site-header { flex-direction: column; gap: 16px; padding-block: 15px; }
   .site-header nav { width: min(100%, 50rem); grid-template-columns: 1fr 1.18fr 1.2fr 1fr; }
   .site-header nav a.nav-link { padding: 10px 6px; }

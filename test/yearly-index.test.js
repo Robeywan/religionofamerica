@@ -3,8 +3,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {test} from 'node:test';
+import {gunzipSync} from 'node:zlib';
 import {
-  ERAS, FIRST_YEAR, HOME_YEAR, LAST_YEAR, MILESTONE_ID, YEAR_DIRECTORY, YEARS,
+  ERAS, FIRST_YEAR, HOME_YEAR, LAST_YEAR, MILESTONE_ID, YEAR_DIRECTORY, YEARS, RECORDS_ORIGIN,
   esc, eventCard, milestoneCitationUrl, milestoneUrl, traditionName, yearFromPath, yearUrl
 } from '../yearly-index.js';
 
@@ -13,8 +14,8 @@ const read = file => fs.readFileSync(path.join(output, file), 'utf8');
 const origin = `https://${read('CNAME').trim()}`;
 const events = JSON.parse(fs.readFileSync(new URL('../assets/events.json', import.meta.url), 'utf8'));
 const itemsByYear = Map.groupBy(events, event => event.year);
-const page = pathname => read(path.join(pathname, 'index.html'));
-const canonical = pathname => `${origin}${pathname}`;
+const page = pathname => read(path.join(new URL(pathname, origin).pathname, 'index.html'));
+const canonical = pathname => new URL(pathname, origin).href;
 const headings = html => [...html.matchAll(/<h([1-6])\b/g)].map(match => Number(match[1]));
 const hrefs = html => [...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1]);
 const linkedYears = html => hrefs(html).filter(url => yearFromPath(url) !== null);
@@ -37,7 +38,7 @@ function metadata(html, pathname, type) {
 }
 
 function eventHrefs(html) {
-  return hrefs(html).filter(url => url.startsWith('/milestone/'));
+  return hrefs(html).filter(url => url.startsWith('/milestone/') || url.startsWith(RECORDS_ORIGIN + '/milestone/'));
 }
 
 test('each year in A Changing Landscape has at least 150 distinct milestones', () => {
@@ -319,7 +320,10 @@ test('the sitemap matches the public HTML inventory and the build includes the t
   const sitemap = read('sitemap.xml');
   const locations = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
   const maps = sitemap.includes('<sitemapindex') ? locations(sitemap).map(url => read(new URL(url).pathname)) : [sitemap];
-  const listed = new Set(maps.flatMap(locations));
+  const {bundles} = JSON.parse(read('assets/colonial/manifest.json'));
+  const archiveMap = gunzipSync(fs.readFileSync(path.join(output, 'assets/colonial/sitemap-' + bundles.sitemap + '.bin'))).toString();
+  assert.ok(locations(archiveMap).every(link => new URL(link).origin === RECORDS_ORIGIN));
+  const listed = new Set([...maps.flatMap(locations), ...locations(archiveMap)]);
   const duplicates = events.flatMap(event => event.duplicateEntries ?? []);
   for (const pathname of ['/', YEAR_DIRECTORY, ...YEARS.map(yearUrl), ...events.map(milestoneUrl),
     ...duplicates.map(milestoneUrl), ...duplicates.map(milestoneCitationUrl)]) {

@@ -200,8 +200,10 @@ function collectionData(title, description, links, absolute) {
     '@type': 'CollectionPage', name: title, description,
     mainEntity: {
       '@type': 'ItemList', numberOfItems: links.length,
-      itemListElement: links.map(({href, text}, position) => ({
-        '@type': 'ListItem', position: position + 1, item: {'@id': absolute(href), name: text}
+      // Link to each fully described entity instead of repeating the entire
+      // source label on every regional and annual index in the JSON-LD.
+      itemListElement: links.map(({href}, position) => ({
+        '@type': 'ListItem', position: position + 1, item: {'@id': absolute(href)}
       }))
     }
   };
@@ -358,7 +360,13 @@ function sourceYearPage(write, year, research, events, absolute) {
     overview = `<p id="year-source-count">${sourceCount} distinct sources across the historical publications and milestone citations below.</p>
       ${navigation([['#publications', 'Historical publications'], ['#citations', 'Milestone citations']], 'On this source page')}`;
   }
-  if (hasRegisterNotes(year)) {
+  if (hasRegisterNotes(year) && year < 1700) {
+    const registerNote = year >= 1594
+      ? '<p>A single page of a church register can document several different baptisms, marriages or burials. Dates follow the cited editions. Indexers sometimes standardized names. Marriage banns record an intention to marry. An application or license alone cannot establish that a wedding took place.</p>' : '';
+    overview += `<p>Records from New Spain and the Caribbean give context for religious life in the colonies. They include events outside the present-day United States. Surviving records favor institutions that kept written accounts. Entry counts cannot tell us how common a belief or practice was.</p>
+      ${registerNote}<p>For archival files, the year follows the catalogue. Allegations in an Inquisition file are evidence of what officials or witnesses reported. They do not establish a person’s beliefs or guilt.</p>
+      ${navigation([['#citations', 'Go to milestone citations']], 'On this source page')}`;
+  } else if (hasRegisterNotes(year)) {
     overview += `<p>Each baptism or marriage in the index marks a separate event. A single page of a church register can document several of them. Names and dates follow the cited editions, which vary in spelling and calendar conventions.</p>
       <p>Church registers from New York and New England supply many of these entries. Their availability shapes the selection, so the counts cannot tell us how common a faith was.</p>
       ${navigation([['#citations', 'Go to milestone citations']], 'On this source page')}`;
@@ -485,14 +493,15 @@ function surveyPage(write, record, snapshotById, absolute) {
 function milestoneSourcePage(write, event, absolute) {
   const milestone = event.indexedMilestone ?? event;
   const references = [{label: event.sourceLabel, url: event.sourceUrl}];
-  const description = `Citation for the ${milestone.year} milestone “${milestone.title}.”`;
   const content = `<p>Cited for <a href="${milestoneUrl(milestone)}">${esc(milestone.title)}</a> in the ${milestone.year} Yearly Index.</p>
     ${referenceList(references, 'Original citation')}
     ${yearNav([event.year])}`;
-  const data = sourceData(event.sourceLabel, description, references, {
+  const data = {
+    '@type': 'CreativeWork', name: event.sourceLabel, temporalCoverage: String(milestone.year),
+    citation: [{'@type': 'CreativeWork', url: event.sourceUrl}],
     about: {'@id': absolute(milestoneUrl(milestone))}
-  });
-  recordPage(write, milestoneCitationUrl(event), event.sourceLabel, description, content, data);
+  };
+  recordPage(write, milestoneCitationUrl(event), event.sourceLabel, null, content, data);
 }
 
 export function writeResearchPages({research, eventsByYear, duplicateEntries, cards, write, writeAttachment, absolute}) {

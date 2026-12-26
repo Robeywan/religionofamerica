@@ -74,6 +74,7 @@ async function test(){
  const edge=path.join(process.env['ProgramFiles(x86)']||'','Microsoft','Edge','Application','msedge.exe');
  const browser=await chromium.launch({executablePath:process.env.WCAG_BROWSER||(process.platform==='win32'&&fs.existsSync(edge)?edge:undefined)});
  report.browser=browser.version();
+ const archiveHost='https://records.religionofamerica.org/';
  const cases=[...pages].flatMap(file=>[1366,320,768].map(width=>({file,width})));
  let nextCase=0, finished=0;
  async function checkPage(file,width){
@@ -81,7 +82,7 @@ async function test(){
    page.setDefaultTimeout(12000);
    const rec={file,width,states:[],violations:[],review:[],runtime:0};report.checks.push(rec);
    let stage='initial page';
-   const url=base+file.replace(/(^|\/)index\.html$/i,'$1');
+   const url=(/^(?:milestone|source\/citation)\/cb1[56]\d\d-[a-f0-9]{14}\//.test(file)?archiveHost:base)+file.replace(/(^|\/)index\.html$/i,'$1');
    const timeline=file==='index.html'||/^year\/\d{4}\/index\.html$/.test(file);
    const headings=resizeChecks.filter(check=>check.file===file);
    async function indexReady(){
@@ -97,7 +98,20 @@ async function test(){
    }
    page.on('pageerror',e=>{rec.runtime++; if(process.env.WCAG_DEBUG)console.error(file,e.message.slice(0,120),e.stack?.split('\n')[1])});
    try{
-    await page.route('**/*',r=>setup.redirect && r.request().url()===base+'redirect.js'?r.fulfill({contentType:'application/javascript',body:'/* inspect redirect fallback */'}):r.request().url().startsWith(base)?r.continue():r.abort());
+    // Never reach production during a candidate check. Archive bundles are
+    // matched byte for byte against these files by the packaging test.
+    await page.route('**/*',async r=>{
+     const request=r.request().url();
+     if(setup.redirect && request===base+'redirect.js')return r.fulfill({contentType:'application/javascript',body:'/* inspect redirect fallback */'});
+     if(request.startsWith(base))return r.continue();
+     if(request.startsWith(archiveHost)){
+      const u=new URL(request);
+      const response=await page.request.get(base+u.pathname.slice(1)+u.search);
+      if(!response.ok())rec.runtime++;
+      return r.fulfill({response});
+     }
+     return r.abort();
+    });
     await page.addInitScript({content:axe.source});
     // Both counts sit directly over the photograph. axe cannot resolve the
     // composite color. Bound the background using the light overlay over black
@@ -185,6 +199,27 @@ async function test(){
     if(!await page.locator('body').innerText().then(t=>t.trim()))throw Error('No readable page content');
     await scan('initial');
     await checkHeadings('initial');
+    if(file==='index.html'||/^milestone\/cb1[56]\d\d-/.test(file)){
+     const state='200% root font and increased navigation spacing';
+     const fits=await page.evaluate(()=>{
+      const elements=[document.documentElement,...document.querySelectorAll('.site-header *')];
+      const styles=elements.map(el=>el.getAttribute('style'));
+      try{
+       document.documentElement.style.setProperty('font-size','200%','important');
+       for(const el of elements.slice(1)){
+        el.style.setProperty('letter-spacing','.12em','important');
+        el.style.setProperty('word-spacing','.16em','important');
+        el.style.setProperty('line-height','1.5','important');
+       }
+       return document.documentElement.scrollWidth<=innerWidth+1 &&
+        [...document.querySelectorAll('.site-header a')].every(a=>a.scrollWidth<=a.clientWidth+1);
+      }finally{
+       elements.forEach((el,i)=>styles[i]===null?el.removeAttribute('style'):el.setAttribute('style',styles[i]));
+      }
+     });
+     rec.states.push(state);
+     if(!fits)rec.violations.push({state,id:'enlarged-navigation-overflow',count:1});
+    }
     await page.keyboard.press('Tab');
     rec.focus=await page.evaluate(()=>{const el=document.activeElement;return el&&el!==document.body?el.tagName:null});
     if(!rec.focus&&await page.locator('a[href]:visible, button:visible:enabled, input:visible:enabled, select:visible:enabled, summary:visible').count())throw Error('First Tab did not reach an interactive element');

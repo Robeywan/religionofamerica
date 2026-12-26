@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {test} from 'node:test';
-import {esc, milestoneCitationUrl, milestoneUrl, yearUrl, YEARS} from '../yearly-index.js';
+import {esc, milestoneCitationUrl, milestoneUrl, yearUrl, YEARS, RECORDS_ORIGIN} from '../yearly-index.js';
+import {gunzipSync} from 'node:zlib';
 import {
   ABOUT_URL, CATALOG_PAGE_SIZE, COVERAGE_URL, MAP_URL, SOURCES_URL, catalogIndexUrl,
   datasetUrl, decodeResearchData, researchYearUrl, sourceRecordUrl, surveyId
@@ -13,7 +14,8 @@ import {referenceId, renderDatasetData} from '../scripts/research-public-data.mj
 const output = fileURLToPath(new URL('../dist/', import.meta.url));
 const read = file => fs.readFileSync(path.join(output, file), 'utf8');
 const asset = file => decodeResearchData(JSON.parse(read(`/assets/${file}.json`)));
-const page = pathname => read(path.join(pathname, 'index.html'));
+const page = pathname => read(path.join(new URL(pathname, origin).pathname, 'index.html'));
+const canonical = pathname => new URL(pathname, origin).href;
 const origin = `https://${read('CNAME').trim()}`;
 const hrefs = html => [...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1]);
 const data = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
@@ -61,6 +63,15 @@ test('the source and coverage inventories are discoverable and every listed page
   const listed = maps.flatMap(locations);
   assert.equal(new Set(listed).size, listed.length);
   const paths = new Set();
+  const {bundles} = JSON.parse(read('assets/colonial/manifest.json'));
+  const archive = locations(gunzipSync(fs.readFileSync(path.join(output, 'assets/colonial/sitemap-' + bundles.sitemap + '.bin'))).toString());
+  for (const url of archive) {
+    const parsed = new URL(url);
+    assert.equal(parsed.origin, RECORDS_ORIGIN);
+    assert.ok(fs.existsSync(path.join(output, parsed.pathname, 'index.html')), url);
+    assert.ok(!paths.has(url), url);
+    paths.add(url);
+  }
   for (const url of listed) {
     const parsed = new URL(url);
     assert.equal(parsed.origin, origin);
@@ -174,10 +185,11 @@ test('each year source list and citation retain native links and structured refe
     const yearPath = researchYearUrl(year);
     const html = page(yearPath);
     const expected = events.map(milestoneCitationUrl);
-    assert.deepEqual(hrefs(html).filter(url => url.startsWith('/source/citation/')), expected, yearPath);
+    assert.deepEqual(hrefs(html).filter(url => url.startsWith('/source/citation/') ||
+      url.startsWith(RECORDS_ORIGIN + '/source/citation/')), expected, yearPath);
     const records = data(html).mainEntity.itemListElement.map(entry => entry.item['@id']);
-    assert.deepEqual(records.filter(url => url.startsWith(origin + '/source/citation/')),
-      expected.map(url => origin + url), yearPath);
+    assert.deepEqual(records.filter(url => url.startsWith(origin + '/source/citation/') ||
+      url.startsWith(RECORDS_ORIGIN + '/source/citation/')), expected.map(canonical), yearPath);
 
     for (const record of events) {
       const pathname = milestoneCitationUrl(record);
@@ -187,8 +199,8 @@ test('each year source list and citation retain native links and structured refe
       assert.ok(links.includes(milestoneUrl(record)), pathname);
       assert.ok(links.includes(esc(record.sourceUrl)), pathname);
       assert.ok(citation.includes(`id="ref-${referenceId(record.sourceUrl)}"`), pathname);
-      assert.equal(structured['@id'], origin + pathname, pathname);
-      assert.equal(structured.about['@id'], origin + milestoneUrl(record), pathname);
+      assert.equal(structured['@id'], canonical(pathname), pathname);
+      assert.equal(structured.about['@id'], canonical(milestoneUrl(record)), pathname);
       assert.equal(structured.citation[0].url, record.sourceUrl, pathname);
       assert.doesNotMatch(citation, /<script\b(?! type="application\/ld\+json")/, pathname);
     }
