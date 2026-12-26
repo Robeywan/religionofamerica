@@ -65,7 +65,8 @@ function replaceSlot(document, slot, content) {
 }
 
 function withMeta(document, title, description, pathname, data) {
-  return replaceSlot(document, 'metadata', `<meta name="description" content="${esc(description)}">
+  const snippet = description ? `<meta name="description" content="${esc(description)}">` : '';
+  return replaceSlot(document, 'metadata', `${snippet}
   <title>${esc(title)}</title>
   <link rel="canonical" href="${esc(relativeUrl(pathname))}">
   <script type="application/ld+json">${structured({'@id': relativeUrl(pathname), ...data})}</script>`);
@@ -139,7 +140,7 @@ function fillTimeline(document, year, heading = yearHeading(year)) {
     <a id="view-year-sources" class="text-button timeline-polls-link" href="${researchUrl}"${historical ? '' : ' hidden'}>Religion sources for ${year}</a>
     <a id="view-year-polls" class="text-button timeline-polls-link" href="${researchUrl}"${historical ? ' hidden' : ''}>Religion ${historical ? 'polls' : 'sources'} for ${year}</a>
   </div>
-  <div id="event-list">${items.length ? items.map(event => eventCard(event)).join('\n') : `<div class="empty-state"><h4>A year waiting to be explored.</h4><p>${esc(yearWithNoEntries(year))}</p><a href="${YEAR_DIRECTORY}">Browse all years</a></div>`}</div>
+  <div id="event-list">${items.length ? items.map(event => eventCard(event).replace(/>\s*\n\s*</g, '><')).join('') : `<div class="empty-state"><h4>A year waiting to be explored.</h4><p>${esc(yearWithNoEntries(year))}</p><a href="${YEAR_DIRECTORY}">Browse all years</a></div>`}</div>
   <div id="nearby-section" class="nearby-section"><div class="small-heading"><h3>Continue the story</h3><span>Nearby milestones</span></div><div id="nearby-list" class="nearby-list">${nearbyCards(events, year)}</div></div>`);
 }
 
@@ -202,7 +203,7 @@ const header = template.match(/<header class="site-header">[\s\S]+?<\/header>/)?
     return '';
   });
 if (iconRules.length !== 4) throw new Error('Incomplete reading navigation icons');
-const readingStyles = [
+const originalStyles = [
   fs.readFileSync(path.join(root, 'styles.css'), 'utf8'),
   '.site-header nav a::before { content: ""; display: block; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }',
   ...iconRules,
@@ -211,16 +212,40 @@ const readingStyles = [
 const footer = template.match(/<footer class="site-footer">[\s\S]+?<\/footer>/)?.[0];
 if (!head || !header || !footer) throw new Error('The Yearly Index template is missing the shared site layout.');
 
-// This layout repeats on tens of thousands of pages. Compact only fixed template
-// attributes, before inserting any record data. Keep URLs quoted and omit the
-// optional HTML end tags immediately before <body> and at the end of the file.
+// These fixed class names occur on over 100,000 script-free pages. Emit the
+// same styles with short aliases, retaining the original selectors for older
+// offline documents. No event text, URLs, IDs or JSON-LD pass through the map.
+const aliases = new Map(Object.entries({
+  'nav-link': 'n', brand: 'b', 'site-footer': 'f', 'backdrop-credit': 'c',
+  'footer-top': 't', 'footer-brand': 'l', 'reading-navigation': 'r',
+  'research-reading': 's', 'research-link-list': 'u', 'reference-link': 'k',
+  'event-links': 'e', 'event-body': 'd', 'event-meta': 'm', 'event-year': 'w',
+  'tradition-tag': 'g', explorer: 'x', 'section-wrap': 'y'
+}));
+const readingStyles = originalStyles.replace(/\.([a-z][a-z0-9-]*)\b/g,
+  (selector, name) => aliases.has(name) ? ':is(' + selector + ',.' + aliases.get(name) + ')' : selector);
 function compactLayout(markup) {
-  return markup.replace(/ (aria-current|aria-hidden|charset|class|content|height|name|rel|target|width)="([a-zA-Z0-9_#-]+)"/g, ' $1=$2');
+  return markup.replace(/ class="([a-z0-9 -]+)"/g, (attr, names) =>
+    ' class="' + names.split(' ').map(name => aliases.get(name) ?? name).join(' ') + '"')
+    .replace(/ (aria-current|aria-hidden|charset|class|content|height|name|rel|target|width)="([a-zA-Z0-9_#-]+)"/g, ' $1=$2');
+}
+
+function compactReadingContent(content) {
+  // Only shorten attributes in the generated opening tags. Omit optional
+  // end tags at specified HTML boundaries, keeping headers and values intact.
+  return content
+    .replace(/<([a-z][a-z0-9]*) class="([a-z0-9-]+)"/g, (attr, tag, name) =>
+      aliases.has(name) ? '<' + tag + ' class=' + aliases.get(name) : attr)
+    .replace(/<th scope="row">/g, '<th scope=row>')
+    .replace(/<span aria-hidden="true">/g, '<span aria-hidden=true>')
+    .replace(/<\/(?:li|dt|tr)>|<\/th>(?=<td)|<\/p>(?=<\/(?:article|section|div)>|<p>|<section )/g, '');
 }
 const readingHead = compactLayout(head.replace(' type="image/svg+xml"', '').replace('</head>', '')
   .replace(/<link rel="stylesheet" href="\/styles.css[^"]*">\s*<link rel="stylesheet" href="\/theme.css[^"]*">/,
-    '<link rel="stylesheet" href="/reading.css?v=258">'));
-const readingFooter = compactLayout(footer);
+    '<link rel="stylesheet" href="/reading.css?v=259">'));
+// Link the full photograph credit, source and license on the About page.
+const readingFooter = compactLayout(footer.replace(/<p class="backdrop-credit"[^>]*>.*?<\/p>/,
+  '<p class="backdrop-credit"><a href="/about/#photo">Backdrop by Donatas Dabravolskas · CC BY-SA 4.0</a></p>'));
 const readingHeaders = new Map();
 
 function readingPage({title, description, pathname, data, content, section = 'timeline'}) {
@@ -228,7 +253,7 @@ function readingPage({title, description, pathname, data, content, section = 'ti
     const navigation = markNavigation(header, section).replace(/ data-view="[^"]+"/g, '').replace(/\s+<\/a>/g, '</a>');
     readingHeaders.set(section, compactLayout(navigation));
   }
-  const metadata = withMeta(readingHead, title, description, pathname, data)
+  const metadata = withMeta(readingHead, title, data.description === description ? null : description, pathname, data)
     .replace(/>\s+(?=<)/g, '>');
   return `<!doctype html>
 <html lang="en">
@@ -236,8 +261,8 @@ ${metadata}
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 ${readingHeaders.get(section)}
-<main id="main-content" class="explorer section-wrap" tabindex="-1">
-${content}
+<main id="main-content" class="x y" tabindex=-1>
+${compactReadingContent(content)}
 </main>
 ${readingFooter}`.replace(/^ +(?=<)|^ *\n/gm, '').replace(/>[\t ]*\r?\n\s*(?=<)/g, '>');
 }

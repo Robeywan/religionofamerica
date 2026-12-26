@@ -73,6 +73,40 @@ test('every Expansion and Change year has at least 150 distinct sourced mileston
   }
 });
 
+test('Awakening and Revolution retains distinct, individually sourced records for all 76 years', () => {
+  for (let year = 1700; year <= 1775; year++) {
+    const records = itemsByYear.get(year) ?? [];
+    const titles = new Set(records.map(record => record.title.normalize('NFKC')
+      .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
+    assert.equal(titles.size, records.length, year + ' has a repeated milestone title');
+    assert.ok(records.length >= 150, 'Lost coverage for ' + year);
+    const sources = page(`/sources/year/${year}/`);
+    assert.ok(sources.includes('href="#citations"') && sources.includes('id="citations"'));
+    assert.match(sources, /A single page of a church register/);
+    const descriptions = new Set(records.map(record => record.summary.trim()));
+    assert.equal(descriptions.size, records.length, year + ' has a repeated description');
+    for (const record of records) {
+      assert.match(record.id, MILESTONE_ID);
+      assert.ok(record.summary?.trim() && record.sourceLabel?.trim(), record.id);
+      assert.match(record.sourceUrl, /^https?:\/\//);
+    }
+  }
+});
+
+test('standalone reading pages link to the complete photograph credit and license', () => {
+  const record = itemsByYear.get(1731)[0];
+  for (const pathname of [milestoneUrl(record), milestoneCitationUrl(record), '/sources/year/1731/']) {
+    const footer = page(pathname).split('<footer').at(-1);
+    assert.ok(hrefs(footer).includes('/about/#photo'), pathname);
+    assert.match(footer, /Donatas Dabravolskas.*CC BY-SA 4\.0/);
+  }
+  const credit = page('/about/').match(/<p [^>]*id="photo"[^>]*>([\s\S]*?)<\/p>/)?.[1];
+  assert.ok(credit);
+  assert.ok(hrefs(credit).includes('https://commons.wikimedia.org/wiki/File:Redentor_Over_Clouds_1.jpg'));
+  assert.ok(hrefs(credit).includes('https://creativecommons.org/licenses/by-sa/4.0/'));
+  assert.match(credit, /rel="license\b/);
+});
+
 test('A New Nation retains distinct, individually sourced records for all 74 years', () => {
   for (let year = 1776; year <= 1849; year++) {
     const records = itemsByYear.get(year) ?? [];

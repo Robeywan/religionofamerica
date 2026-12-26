@@ -358,6 +358,11 @@ function sourceYearPage(write, year, research, events, absolute) {
     overview = `<p id="year-source-count">${sourceCount} distinct sources across the historical publications and milestone citations below.</p>
       ${navigation([['#publications', 'Historical publications'], ['#citations', 'Milestone citations']], 'On this source page')}`;
   }
+  if (year >= 1700 && year <= 1775) {
+    overview += `<p>Each baptism or marriage in the index marks a separate event. A single page of a church register can document several of them. Names and dates follow the cited editions, which vary in spelling and calendar conventions.</p>
+      <p>Church registers from New York and New England supply many of these entries. Their availability shapes the selection, so the counts cannot tell us how common a faith was.</p>
+      ${navigation([['#citations', 'Go to milestone citations']], 'On this source page')}`;
+  }
   const sections = [
     ...(publications.length ? [['publications', 'Historical publications', archiveLinks(publications)]] : []),
     ['datasets', 'State and regional datasets', maps, 'No verified dataset has been added for this year.'],
