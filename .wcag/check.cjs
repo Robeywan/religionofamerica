@@ -212,7 +212,7 @@ async function test(){
         el.style.setProperty('line-height','1.5','important');
        }
        return document.documentElement.scrollWidth<=innerWidth+1 &&
-        [...document.querySelectorAll('.site-header a')].every(a=>a.scrollWidth<=a.clientWidth+1);
+        [...document.querySelectorAll('.site-header a, .year-grid .year-cell, .decade-top .text-button, .nearby-card h4')].every(a=>a.scrollWidth<=a.clientWidth+1);
       }finally{
        elements.forEach((el,i)=>styles[i]===null?el.removeAttribute('style'):el.setAttribute('style',styles[i]));
       }

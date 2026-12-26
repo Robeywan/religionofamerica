@@ -410,7 +410,7 @@ main a:not(.nav-link):not([data-view]):hover { color: #004f53; text-decoration-c
 }
 .year-top > .text-button span, .research-card a[data-view] > span { display: none; }
 .decade-top { border-color: var(--line); font-weight: 700; font-size: 1rem; color: var(--ink); }
-.decade-top .text-button { width: 36px; height: 34px; }
+.decade-top .text-button { width: max(36px, 1.4rem); min-height: 34px; padding: 0; flex-shrink: 0; }
 .year-controls .icon-button, .decade-top .text-button { display: inline-grid; place-items: center; }
 .year-grid .year-cell {
   display: block;
@@ -466,6 +466,8 @@ main :is(.era-sidebar .era-button, .year-grid .year-cell, .year-controls .icon-b
   margin-top: 11px;
 }
 .nearby-card, .source-grid > a { background: white; border-radius: 10px; border-top: 4px solid var(--tab-edge); }
+.small-heading { flex-wrap: wrap; }
+.nearby-card, .small-heading { overflow-wrap: anywhere; }
 .nearby-card h4 { font-size: 1rem; font-weight: 650; }
 .nearby-card:hover, .source-grid > a:hover { background: #f1fbfc; border-color: var(--tab-edge); }
 .year-gap-note button.text-button { margin-top: 8px; }
@@ -671,6 +673,14 @@ main .timeline-polls-link[href]:hover, main .modern-research th a.text-button:ho
   .poll-card { padding: 13px; }
   .map-legend { font-size: .75rem; }
   .composition-row, .composition-heading { font-size: .8125rem; }
+}
+.year-browser { container-type: inline-size; }
+/* Keep each decade in even rows when enlarged dates need more room. */
+@container (max-width: calc(28.5rem + 63px)) {
+  .year-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@container (max-width: calc(14.25rem + 32px)) {
+  .year-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (forced-colors: active) {
   select { appearance: auto !important; }
