@@ -80,6 +80,7 @@ test('Awakening and Revolution retains distinct, individually sourced records fo
       .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()));
     assert.equal(titles.size, records.length, year + ' has a repeated milestone title');
     assert.ok(records.length >= 150, 'Lost coverage for ' + year);
+    assert.ok(page(yearUrl(year)).includes(`<a id="view-year-sources" class="text-button timeline-polls-link" href="/sources/year/${year}/">Religion sources for ${year}</a>`), year);
     const sources = page(`/sources/year/${year}/`);
     assert.ok(sources.includes('href="#citations"') && sources.includes('id="citations"'));
     assert.match(sources, /A single page of a church register/);

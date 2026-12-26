@@ -409,6 +409,15 @@
     },
     {
       "file": "year/1731/index.html",
+      "selector": "#view-year-sources",
+      "ready": "#history-search",
+      "key": "Enter",
+      "destination": "/sources/year/1731/",
+      "expect": "a[href=\"#citations\"]",
+      "name": "Open the 1731 register notes and citation list from the interactive year by keyboard"
+    },
+    {
+      "file": "year/1731/index.html",
       "selector": "a[href=\"/milestone/y1731-robert-cross-affirms/\"]",
       "ready": "#history-search",
       "key": "Enter",

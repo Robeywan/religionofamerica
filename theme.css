@@ -40,6 +40,7 @@ h2, .map-chart-heading h3, .state-detail h3, .event-card h4 { color: #123654; }
 }
 .section-heading { margin: 14px 0 24px; }
 .quiet-label, .small-heading > span { font-size: .8125rem; color: var(--muted); }
+#index-count, #result-count { color: var(--ink); }
 .explorer { padding-top: 22px; }
 
 /* The accessible data table sets the style for every expandable panel. */

@@ -99,7 +99,37 @@ async function test(){
    try{
     await page.route('**/*',r=>setup.redirect && r.request().url()===base+'redirect.js'?r.fulfill({contentType:'application/javascript',body:'/* inspect redirect fallback */'}):r.request().url().startsWith(base)?r.continue():r.abort());
     await page.addInitScript({content:axe.source});
+    // Both counts sit directly over the photograph. axe cannot resolve the
+    // composite color. Bound the background using the light overlay over black
+    // so that a darker crop at another screen width cannot hide the labels.
+    async function checkIndexCounts(state) {
+     const findings=await page.evaluate(()=>{
+      const rgb=value=>value.match(/[\d.]+/g).map(Number);
+      const luminance=channels=>channels.reduce((sum,n,i)=>{
+       const s=n/255;
+       return sum+[.2126,.7152,.0722][i]*(s<=.04045?s/12.92:((s+.055)/1.055)**2.4);
+      },0);
+      const overlay=getComputedStyle(document.body,'::before');
+      const gradient=overlay.backgroundImage.split('), url(')[0];
+      const stops=(gradient.match(/rgba?\([^)]+\)/g)||[]).map(rgb);
+      if(!gradient.startsWith('linear-gradient(')||stops.length<2||overlay.opacity!=='1'){
+       throw Error('Review the index count contrast check for the changed backdrop');
+      }
+      const darkest=[0,1,2].map(i=>Math.floor(Math.min(...stops.map(stop=>stop[i]*(stop[3]??1)))));
+      return ['#index-count','#result-count'].flatMap(selector=>{
+       const label=document.querySelector(selector);
+       if(!label?.textContent.trim()) throw Error('Missing count: '+selector);
+       const style=getComputedStyle(label);
+       const color=rgb(style.color);
+       const ratio=(luminance(darkest)+.05)/(luminance(color.slice(0,3))+.05);
+       return ratio>=4.5&&style.opacity==='1'&&(color[3]??1)===1
+        ? [] : [{target:[selector],reason:'Minimum contrast for opaque count text is 4.5 to 1. Computed '+ratio.toFixed(2)}];
+      });
+     });
+     if(findings.length)rec.violations.push({state,id:'index-count-contrast',sc:['wcag143'],count:findings.length,nodes:findings});
+    }
     async function scan(state){
+     if(timeline&&(state==='initial'||state==='static index'))await checkIndexCounts(state);
      const result=await page.evaluate(async tags=>{
       const a=await window.axe.run(document,{runOnly:{type:'tag',values:tags},resultTypes:['violations','incomplete']});
       return {violations:a.violations.map(v=>({id:v.id,count:v.nodes.length,sc:v.tags.filter(t=>/^wcag\d{3,}$/.test(t)),nodes:v.nodes.slice(0,5).map(n=>({target:n.target,reason:n.failureSummary?.slice(-250)}))})),review:a.incomplete.map(i=>[i.id,i.nodes.length]),passes:a.passes.length,overflow:document.documentElement.scrollWidth-window.innerWidth};

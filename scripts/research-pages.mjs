@@ -3,7 +3,7 @@ import {
 } from '../yearly-index.js';
 import {
   CATALOG_PAGE_SIZE, COVERAGE_URL, MAP_URL, SOURCES_URL, SOURCE_ID, SOURCE_STATUSES, areaAnchor,
-  catalogIndexUrl, catalogRow, datasetUrl, hasHistoricalPublications, loadSnapshotParts, mapCoverageText, prepareSnapshots,
+  catalogIndexUrl, catalogRow, datasetUrl, hasHistoricalPublications, hasRegisterNotes, loadSnapshotParts, mapCoverageText, prepareSnapshots,
   researchYearUrl, reviewDateText, sourceRecordUrl, sourceYears, surveyId
 } from '../research-index.js';
 import {
@@ -358,7 +358,7 @@ function sourceYearPage(write, year, research, events, absolute) {
     overview = `<p id="year-source-count">${sourceCount} distinct sources across the historical publications and milestone citations below.</p>
       ${navigation([['#publications', 'Historical publications'], ['#citations', 'Milestone citations']], 'On this source page')}`;
   }
-  if (year >= 1700 && year <= 1775) {
+  if (hasRegisterNotes(year)) {
     overview += `<p>Each baptism or marriage in the index marks a separate event. A single page of a church register can document several of them. Names and dates follow the cited editions, which vary in spelling and calendar conventions.</p>
       <p>Church registers from New York and New England supply many of these entries. Their availability shapes the selection, so the counts cannot tell us how common a faith was.</p>
       ${navigation([['#citations', 'Go to milestone citations']], 'On this source page')}`;

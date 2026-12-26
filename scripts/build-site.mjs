@@ -7,7 +7,7 @@ import {
   clampYear, decadeFor, decadeLabel, entryCount, eraFor, eraLabel, eraLinks,
   esc, eventCard, milestoneCitationUrl, milestoneUrl, nearbyCards, traditionName, validYear, yearHeading, yearLinks, yearUrl, yearWithNoEntries
 } from '../yearly-index.js';
-import {ABOUT_URL, COVERAGE_URL, MAP_URL, SOURCES_URL, datasetUrl, decodeSnapshotPart, hasHistoricalPublications, researchYearUrl} from '../research-index.js';
+import {ABOUT_URL, COVERAGE_URL, MAP_URL, SOURCES_URL, datasetUrl, decodeSnapshotPart, hasHistoricalPublications, hasRegisterNotes, researchYearUrl} from '../research-index.js';
 import {encodeResearchData, encodeSnapshotPart, researchTables} from './compact-snapshots.mjs';
 import {loadResearchPages, readResourceCards, staticResearchPanels, writeResearchPages} from './research-pages.mjs';
 
@@ -126,7 +126,7 @@ function yearNavigation(year) {
 
 function fillTimeline(document, year, heading = yearHeading(year)) {
   const items = byYear.get(year);
-  const historical = hasHistoricalPublications(year);
+  const historical = hasHistoricalPublications(year) || hasRegisterNotes(year);
   const researchUrl = researchYearUrl(year);
   document = replaceSlot(document, 'heading', heading);
   document = replaceSlot(document, 'count', `${events.length} milestones · ${YEARS.length} years to explore`);

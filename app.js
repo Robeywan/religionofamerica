@@ -4,10 +4,10 @@ import {
   nearbyCards, tag, traditionName, validYear, yearFromPath, yearHeading, yearLinks, yearUrl, yearWithNoEntries
 } from './yearly-index.js';
 import {
-  ABOUT_URL, MAP_URL, SOURCES_URL, catalogRow, datasetUrl, hasHistoricalPublications, isHistoricalMap as isOld,
+  ABOUT_URL, MAP_URL, SOURCES_URL, catalogRow, datasetUrl, hasHistoricalPublications, hasRegisterNotes, isHistoricalMap as isOld,
   decodeResearchData, loadSnapshotParts, mapCoverageText, mapKind, mapRecords, modelIntervalText,
   prepareSnapshots, reportedCountText, reportedValue, researchYearUrl, reviewDateText, sourceRecordUrl, sourceYears, surveyId
-} from './research-index.js?v=3';
+} from './research-index.js?v=4';
 
 const $ = id => document.getElementById(id);
 const brand = document.querySelector('.site-header .brand');
@@ -183,13 +183,14 @@ function renderIndex(){
   $('result-kicker').textContent=state.search?'ACROSS ALL YEARS':state.highlights?`${FIRST_YEAR}–${LAST_YEAR}`:eraLabel(state.year);
   $('result-title').textContent=state.search?`Results for “${state.search}”`:state.highlights?'The historical highlights':`In ${state.year}`;
   const showYearLinks = !state.search && !state.highlights;
+  const registerYear = hasRegisterNotes(state.year);
   const sourcesLink = $('view-year-sources');
   if (sourcesLink) {
-    sourcesLink.hidden = !showYearLinks || !hasHistoricalPublications(state.year);
+    sourcesLink.hidden = !showYearLinks || !(registerYear || hasHistoricalPublications(state.year));
     sourcesLink.textContent = `Religion sources for ${state.year}`;
     sourcesLink.href = researchYearUrl(state.year);
   }
-  $('view-year-polls').hidden = !showYearLinks;
+  $('view-year-polls').hidden = !showYearLinks || (registerYear && !!sourcesLink);
   $('view-year-polls').textContent = 'Religion polls for ' + state.year;
   $('view-year-polls').href = researchYearUrl(state.year);
   $('result-count').textContent=entryCount(results.length);
